@@ -1,0 +1,227 @@
+{
+  "case_id": "event_sorting:166",
+  "task": "event_sorting",
+  "system": "temporal_vector_v2",
+  "thread_id": "cluster_00559_t0",
+  "question": {
+    "question": "Arrange these events in chronological order (earliest first).",
+    "events_shuffled": [
+      "A procedural requirement is established mandating that a certified copy of the inspection-based approval must be attached to the Bill of Entry for every individual consignment during customs clearance.",
+      "The committee composition for inspecting industrial establishments is explicitly expanded to include the First Secretary of Customs Policy at the National Board of Revenue.",
+      "The National Board of Revenue mandates that a committee comprising representatives from the VAT office and the Ministry of Industry must inspect the applicant institution and submit a report to the Chairman of the National Board of Revenue to qualify for import duty concessions."
+    ]
+  },
+  "answer": "{\"ordered_indices\": [0, 2, 1]}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": [
+      0,
+      2,
+      1
+    ],
+    "method": "json_indices",
+    "format_failure": false,
+    "kendall_tau": -0.33333333333333337,
+    "pairwise_accuracy": 0.3333333333333333
+  },
+  "trace": {
+    "system": "temporal_vector_v2",
+    "query": "A procedural requirement is established mandating that a certified copy of the inspection-based approval must be attached to the Bill of Entry for every individual consignment during customs clearance.\nThe committee composition for inspecting industrial establishments is explicitly expanded to include the First Secretary of Customs Policy at the National Board of Revenue.\nThe National Board of Revenue mandates that a committee comprising representatives from the VAT office and the Ministry of Industry must inspect the applicant institution and submit a report to the Chairman of the National Board of Revenue to qualify for import duty concessions.",
+    "as_of": null,
+    "date_resolution": "date unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "20170601_130-AIN__১ জুন, ২০১৭_clause_2",
+          "clause_id": "20170601_130-AIN__১ জুন, ২০১৭_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_1720",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:130/2017",
+          "document": "20170601_130-AIN_",
+          "source_file": "customs_sros_OCR/20170601_130-AIN_/20170601_130-AIN__output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20170601_130-AIN_/20170601_130-AIN__output.json",
+          "ocr_identifier_date": "2017-06-01",
+          "archive_date": "2017-06-01",
+          "publication_date": null,
+          "issuance_date": "2017-06-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "১। প্রযোজ্য সকল দলিলাদি দাখিল বা সম্পাদন নিশ্চিতকরণসহ বলবৎ আমদানি নীতি আদেশ কিংবা অন্যবিধ কোন বিধি নিষেধ অনুযায়ী সকল পণ্যের আমদানিযোগ্যতা সংশ্লিষ্ট কাস্টম হাউস বা স্টেশন কর্তৃক নিশ্চিত হইতে হইবে।",
+        "text_offsets": [
+          0,
+          195
+        ]
+      },
+      {
+        "source": {
+          "id": "20250929_২৫ সেপ্টেম্বর, ২০২৫_clause_7",
+          "clause_id": "20250929_২৫ সেপ্টেম্বর, ২০২৫_clause_7",
+          "section": "clause_7",
+          "merged_clause_id": "clause_3210",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:384/2025",
+          "document": "20250929",
+          "source_file": "customs_sros_OCR/20250929/20250929_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250929/20250929_output.json",
+          "ocr_identifier_date": "2025-09-25",
+          "archive_date": "2025-09-29",
+          "publication_date": null,
+          "issuance_date": "2025-09-25",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "৭। পণ্য উৎপাদনের আগে বা পরে রপ্তানি আদেশ বাতিল হইবার পর যদি নতুন নতুন রপ্তানি আদেশ পাওয়া যায় এবং এরূপ রপ্তানি আদেশের পণ্য ইতিমধ্যে এই প্রজ্ঞাপনের আওতায় আমদানিকৃত উপকরণ দ্বারা উৎপাদন করা সম্ভব হইলে কমিশনার, কাস্টমস, এক্সাইজ ও ভ্যাট কমিশনারেট-কে সকল দলিলসহ লিখিতভাবে অবহিত করিতে হইবে এবং অনুচ্ছেদ-২ তে বর্ণিত সময়ের মধ্যে রপ্তানি সম্পন্ন করিতে হইবে, তবে অধিকতর সময়ের প্রয়োজন হইলে শিল্প প্রত",
+        "text_offsets": [
+          0,
+          387
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_193-AIN_2025_15_Customs_২৯ মে, ২০২৫_clause_5",
+          "clause_id": "20250602_193-AIN_2025_15_Customs_২৯ মে, ২০২৫_clause_5",
+          "section": "clause_5",
+          "merged_clause_id": "clause_3013",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:193/2025",
+          "document": "20250602_193-AIN_2025_15_Customs",
+          "source_file": "customs_sros_OCR/20250602_193-AIN_2025_15_Customs/20250602_193-AIN_2025_15_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_193-AIN_2025_15_Customs/20250602_193-AIN_2025_15_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "৪। অনুচ্ছেদ-৩ এর মাধ্যমে গঠিত কমিটি সংশ্লিষ্ট প্রতিষ্ঠান সরেজমিন যাচাইপূর্বক চেয়ারম্যান, জাতীয় রাজস্ব বোর্ড বরাবর পরিশিষ্ট-১ অনুযায়ী একটি প্রতিবেদন দাখিল করিবেন এবং উক্ত প্রতিবেদন অনুযায়ী প্রতিষ্ঠানের শিল্প স্থাপন সংক্রান্ত কার্যক্রম সন্তোষজনক বিবেচিত হইলে আবেদনকারী প্রতিষ্ঠানকে এই প্রজ্ঞাপনের অধীন রেয়াতি হারে পণ্য আমদানির অনুমোদন প্রদান করা হইবে; উক্ত অনুমোদনপত্রের সত্যায়",
+        "text_offsets": [
+          0,
+          375
+        ]
+      },
+      {
+        "source": {
+          "id": "20160602_148-AIN_2016_10-Customs_২ জুন, ২০১৬_clause_3",
+          "clause_id": "20160602_148-AIN_2016_10-Customs_২ জুন, ২০১৬_clause_3",
+          "section": "clause_3",
+          "merged_clause_id": "clause_1592",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:148/2016",
+          "document": "20160602_148-AIN_2016_10-Customs",
+          "source_file": "customs_sros_OCR/20160602_148-AIN_2016_10-Customs/20160602_148-AIN_2016_10-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20160602_148-AIN_2016_10-Customs/20160602_148-AIN_2016_10-Customs_output.json",
+          "ocr_identifier_date": "2016-06-02",
+          "archive_date": "2016-06-02",
+          "publication_date": null,
+          "issuance_date": "2016-06-02",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.047619047619047616,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "(২) বিল অব এন্ট্রি দাখিলকালে যথাযথ মূল্যসংযোজন কর (মূসক) কর্তৃপক্ষ কর্তৃক মূসক বিধিমালার অনুমোদিত মূসক-৭ ফরম অথবা কাঁচামালের আবশ্যকতা সংক্রান্ত দলিলাদির সত্যায়িত কপি সংযুক্ত করিতে হইবে।",
+        "text_offsets": [
+          0,
+          186
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_194-AIN_2025_16_Customs_২৯ মে, ২০২৫_clause_4",
+          "clause_id": "20250602_194-AIN_2025_16_Customs_২৯ মে, ২০২৫_clause_4",
+          "section": "clause_4",
+          "merged_clause_id": "clause_3021",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:194/2025",
+          "document": "20250602_194-AIN_2025_16_Customs",
+          "source_file": "customs_sros_OCR/20250602_194-AIN_2025_16_Customs/20250602_194-AIN_2025_16_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_194-AIN_2025_16_Customs/20250602_194-AIN_2025_16_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.047619047619047616,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "৪। অনুচ্ছেদ-৩ এর মাধ্যমে গঠিত কমিটি আবেদনিত প্রতিষ্ঠান সরেজমিন যাচাইপূর্বক চেয়ারম্যান, জাতীয় রাজস্ব বোর্ড বরাবর পরিশিষ্ট-১ অনুযায়ী একটি প্রতিবেদন দাখিল করিবেন এবং উক্ত প্রতিবেদন অনুযায়ী প্রতিষ্ঠানের শিল্প স্থাপন সংক্রান্ত কার্যক্রম সন্তোষজনক ব",
+        "text_offsets": [
+          0,
+          243
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 76.72,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 3,
+      "sdk_seed_count": 0,
+      "sdk_expanded_candidates": 0,
+      "date_windows": [],
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 76.72,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 14953.96,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2264,
+    "completion_tokens": 14,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 3,
+  "gold_evidence_recall": 0.3333333333333333,
+  "gold_evidence_hit": true,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

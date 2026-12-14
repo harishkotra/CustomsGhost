@@ -1,0 +1,227 @@
+{
+  "case_id": "event_sorting:30",
+  "task": "event_sorting",
+  "system": "temporal_graph_v2",
+  "thread_id": "cluster_00018_t2",
+  "question": {
+    "question": "Arrange these events in chronological order (earliest first).",
+    "events_shuffled": [
+      "Implementation of mandatory electronic seals on containers and vehicles for authorized operators, alongside a requirement for annual onsite performance evaluations.",
+      "Introduction of system-based audits and risk-based selection methodologies to evaluate business operations and customs compliance.",
+      "Formalization of intelligence-led inspection mandates and cross-departmental reporting obligations for irregularities or duty evasion."
+    ]
+  },
+  "answer": "{\"ordered_indices\": [1, 2, 0]}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": [
+      1,
+      2,
+      0
+    ],
+    "method": "json_indices",
+    "format_failure": false,
+    "kendall_tau": 0.33333333333333337,
+    "pairwise_accuracy": 0.6666666666666666
+  },
+  "trace": {
+    "system": "temporal_graph_v2",
+    "query": "Implementation of mandatory electronic seals on containers and vehicles for authorized operators, alongside a requirement for annual onsite performance evaluations.\nIntroduction of system-based audits and risk-based selection methodologies to evaluate business operations and customs compliance.\nFormalization of intelligence-led inspection mandates and cross-departmental reporting obligations for irregularities or duty evasion.",
+    "as_of": null,
+    "date_resolution": "date unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "20250217_2024_2024-06-06_clause_25",
+          "clause_id": "20250217_2024_2024-06-06_clause_25",
+          "section": "clause_25",
+          "merged_clause_id": "clause_1138",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20250217_2024",
+          "source_file": "customs_rules_OCR/20250217_2024/20250217_2024_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20250217_2024/20250217_2024_output.json",
+          "ocr_identifier_date": "2024-06-06",
+          "archive_date": "2025-02-17",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.061000000000000006,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "5.4.2 (a) The measures put in place to prevent unauthorized access to and / or tampering with cargo units, particularly in open storage areas, should be described by the EO. Examples include:—\n- constant supervision,\n- training staff and making them aware of risks,\n- proper use of seals,\n- instructions on procedures to follow in the case of unauthorized entry.\n\n(b) Are these measures set down in instructions for the staff of the EO?\nIf Yes, a brief description of the instructions or a reference to its name / number should be provided by the EO.\nIf No, an explanation should be required from the EO as to how unauthorized access to and / or tampering with cargo units, particularly in open storage areas is controlled.\nYes No",
+        "text_offsets": [
+          0,
+          730
+        ]
+      },
+      {
+        "source": {
+          "id": "20250310_Customs_Risk_Management_Rules_2025_০৪ মার্চ, ২০২৫_clause_9",
+          "clause_id": "20250310_Customs_Risk_Management_Rules_2025_০৪ মার্চ, ২০২৫_clause_9",
+          "section": "clause_9",
+          "merged_clause_id": "clause_1231",
+          "title": "সিলেক্টভিটি নির্ণায়ক",
+          "kind": "clause",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20250310_Customs_Risk_Management_Rules_2025",
+          "source_file": "customs_rules_OCR/20250310_Customs_Risk_Management_Rules_2025/20250310_Customs_Risk_Management_Rules_2025_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20250310_Customs_Risk_Management_Rules_2025/20250310_Customs_Risk_Management_Rules_2025_output.json",
+          "ocr_identifier_date": "2025-03-04",
+          "archive_date": "2025-03-10",
+          "publication_date": null,
+          "issuance_date": "2025-03-04",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.061000000000000006,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "৯। সিলেক্টভিটি নির্ণায়ক।—কাস্টমস কম্পিউটার সিস্টেম নিম্নরূপ সিলেক্টভিটি নির্ণায়ক ব্যবহার করিবে, যথা:—\n(ক) এক বা একাধিক নির্ধারিত ঝুঁকি নির্দেশকের বিপরীতে ঘোষণার উপাত্তসমূহ এবং তৎসংশ্লিষ্ট অন্যান্য উপাত্তসমূহ তুলনা করিয়া সম্ভাব্য ঝুঁকি নিরূপণের লক্ষ্যে একটি স্বয়ংক্রিয় ঝুঁকি ব্যবস্থাপনা পদ্ধতি প্রতিষ্ঠা করা হইবে;\n(খ) ঝুঁকি ব্যবস্থাপনার মাধ্যমে ঝুঁকি নিরসনের লক্ষ্যে পণ্যচালান কাস",
+        "text_offsets": [
+          0,
+          381
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_222",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_222",
+          "section": "clause_222",
+          "merged_clause_id": "clause_549",
+          "title": "Definition and Scope of Disputes for ADR",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.061000000000000006,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "192C. Definition and Scope of Disputes for ADR.- (1) For the purposes of this chapter, \"dispute\" means any case or proceeding pending before any customs authority or any court including Supreme Court of Bangladesh in respect of the levy, assessment, classification collection or refund of duty and taxes and/or, for imposition of fine and/or, penalty, it also includes an assessment objected to in writing to the concerned commissioner by the concerned importer in relation to the determination of customs valuation of that assessment.\n(2) The following disputes may be dealt with ADR,-\n(a) Subject to the provision of section 25 sub-section (1),(2),(4),(5) and(6) customs valuation related disputes, falling under the pre- shipment inspection system or otherwise, arising out of customs assessment and disputes pending with any customs or appellate authority or before any court including the Supreme Court of Bangladesh shall fall under this category; and\n(b) Any other disputes, arising out of submission of Bill of Entry or Bill of Export in case of import or export, as the case may be, or issuance of Demand Notice or show cause Notice in relation to any Bill of Entry or Bill of Export by the concerned customs authorities and pending with any customs or Appellate authority or court including the Supreme Court of Bangladesh falling under this Act, excluding the following-\n(i) fraud or criminal cases and disputes;\n(ii) disputes involving seizure and confiscation of prohibited, restricted, smuggled goods;\n(iii) disputes involving allegations of money laundering;\n[]\n(v) disputes on alleged evasion of duties and taxes through the resort to misdeclaration of [] name and quantity of goods, fraud of documents, violation of import and export policy or violations of customs bonded warehouse related licensing and/or bond related conditions; and\n(C) penalty related pending disputes of pre-shipment inspection agency.",
+        "text_offsets": [
+          0,
+          1925
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_206-AIN_2024_58_Customs_২৯ মে, ২০২৪ খ্রিষ্টাব্দ_clause_5",
+          "clause_id": "20240606_206-AIN_2024_58_Customs_২৯ মে, ২০২৪ খ্রিষ্টাব্দ_clause_5",
+          "section": "clause_5",
+          "merged_clause_id": "clause_2737",
+          "title": "শুল্কায়ন",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:206/2024",
+          "document": "20240606_206-AIN_2024_58_Customs",
+          "source_file": "customs_sros_OCR/20240606_206-AIN_2024_58_Customs/20240606_206-AIN_2024_58_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_206-AIN_2024_58_Customs/20240606_206-AIN_2024_58_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.05809523809523809,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "৫। শুল্কায়ন।⎯ (১) আইনের ধারা ৮১ অনুযায়ী দাখিলকৃত পণ্য ঘোষণা ধারা ৯০ এর বিধান অনুযায়ী শুল্কায়ন করিতে হইবে।\n(২) শুল্কায়নের ক্ষেত্রে নিম্নবর্ণিত বিষয়সমূহ অনুসরণীয় হইবে, যথা:-\n(ক) আমদানিকারক বা রপ্তানিকারক বা তাহার মনোনীত এজেন্ট কর্তৃক বিধি ৪ অনুযায়ী পণ্য ঘোষণা সম্পর্কিত দলিলাদি নির্দিষ্ট সময়ের মধ্যে যথাযথ কর্মকর্তার নিকট দাখিল করিবেন;\n(খ) যথাযথ কর্মকর্তা তদ্কর্তৃক শু",
+        "text_offsets": [
+          0,
+          366
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_133",
+          "clause_id": "metadata_21",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "শব্দ সংক্ষেপ (List of Abbreviations)",
+          "kind": "metadata",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.05809523809523809,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "শব্দ সংক্ষেপ (List of Abbreviations)\n\nAEO= Authorized Economic Operator\nAEO-LO= Authorized Economic Operator-Logistics Operator\nAIN= Agent Identification Number\nBCT= Bangladesh Customs Tariff\nBIN= Business Identification Number\nCEN= Customs Enforcement Network\nCIC= Central Intelligence Cell\nCIID= Customs Intelligence and Investigation Directorate\nCPC= Customs Procedure Code\nCRMC= Customs Risk Management Commissionerate\nCVIAC= Customs Valuation and Internal Audit Commissionerate\nERP= Enterprise Resources Planning\nESPIN= Express Service Provider Identification Number\nFCL= Full Container Load\nFOB= Free on Board\nGAAP= Generally Accepted Accounting Principle\nICIS= Independent Commodity Intelligence Services\nIFRS= International Financial Reporting Standard\nIVAS= Integrated VAT Administration System\n",
+        "text_offsets": [
+          0,
+          804
+        ]
+      }
+    ],
+    "context_tokens": 2044,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 981.89,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 3,
+      "sdk_seed_count": 102,
+      "sdk_expanded_candidates": 192,
+      "date_windows": [],
+      "ranked_candidates": 198,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 981.89,
+  "context_tokens": 2044,
+  "explanation": null,
+  "generation_ms": 643.4,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2226,
+    "completion_tokens": 14,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 4,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

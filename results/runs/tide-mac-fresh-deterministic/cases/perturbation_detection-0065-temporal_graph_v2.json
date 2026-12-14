@@ -1,0 +1,190 @@
+{
+  "case_id": "perturbation_detection:65",
+  "task": "perturbation_detection",
+  "system": "temporal_graph_v2",
+  "thread_id": "cluster_00023_t0",
+  "question": {
+    "statement": "Under the 2025-05-18 Transit/Transshipment Rules, customs authorities must ensure the release of bonds or guarantees within 10 working days after the completion of the transit process.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The provided document does not contain any information about the release of bonds or guarantees within 10 working days after the completion of the transit process. The document discusses the requirement for a bank guarantee to be submitted for transit or transshipment consignments but does not mention a specific timeframe for the release of bonds or guarantees.\", \"verdict\": \"INCORRECT\"}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_graph_v2",
+    "query": "Under the 2025-05-18 Transit/Transshipment Rules, customs authorities must ensure the release of bonds or guarantees within 10 working days after the completion of the transit process.",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "20250518_._২৭ মে, ২০২১_clause_10",
+          "clause_id": "20250518_._২৭ মে, ২০২১_clause_10",
+          "section": "clause_10",
+          "merged_clause_id": "clause_2983",
+          "title": "ট্রানজিট বা ট্রান্সশিপমেন্ট গ্যারান্টি",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": null,
+          "document": "20250518_.",
+          "source_file": "customs_sros_OCR/20250518_./20250518_._output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250518_./20250518_._output.json",
+          "ocr_identifier_date": "2021-05-27",
+          "archive_date": "2025-05-18",
+          "publication_date": null,
+          "issuance_date": "2021-05-25",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.07236904761904761,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "১০। ট্রানজিট বা ট্রান্সশিপমেন্ট গ্যারান্টি।—(১) সংশ্লিষ্ট চুক্তি, প্রটোকল বা স্ট্যান্ডার্ড অপারেটিং প্রসিডিউর এ ভিন্নতর কোনো কিছু উল্লেখ না থাকিলে, ট্রানজিট বা ট্রান্সশিপমেন্ট পণ্য চালানের রাজস্ব ঝুঁকি হ্রাস এবং অন্যবিধ অনিয়মের আশঙ্কা রোধকল্পে প্রতিটি ট্রানজিট বা ট্রান্সশিপমেন্ট চালানের ক্ষেত্রে বাংলাদেশের কোনো তফসিলি ব্যাংক হইতে প্রযোজ্য শুল্ক-করের সমপরিমাণ অর্থের নিঃশর্ত ও অব্যাহত ব্যাংক গ্যারান্টি দাখিল করিতে হইবে।\n(২) সংশ্লিষ্ট চুক্তি বা প্রটোকল বা স্ট্যান্ডার্ড অপারেটিং প্রসিডিউর",
+        "text_offsets": [
+          0,
+          490
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_210-AIN_2024_62_Customs_২৯ মে, ২০২৪ খ্রিষ্টাব্দ_clause_5",
+          "clause_id": "20240606_210-AIN_2024_62_Customs_২৯ মে, ২০২৪ খ্রিষ্টাব্দ_clause_5",
+          "section": "clause_5",
+          "merged_clause_id": "clause_2804",
+          "title": "সাধারণ বন্ড সম্পাদনের পদ্ধতি",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:210/2024",
+          "document": "20240606_210-AIN_2024_62_Customs",
+          "source_file": "customs_sros_OCR/20240606_210-AIN_2024_62_Customs/20240606_210-AIN_2024_62_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_210-AIN_2024_62_Customs/20240606_210-AIN_2024_62_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.062429315476190475,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "৫। সাধারণ বন্ড সম্পাদনের পদ্ধতি।— (১) লাইসেন্সি তাহার বা লিমিটেড প্রতিষ্ঠানের ক্ষেত্রে তাহার পরিচালকগণের স্বাক্ষরসহ, লিয়েন ব্যাংক কর্তৃক সত্যায়িত করিয়া ২,০০০/- (দুই হাজার) টাকার নন-জুডিশিয়াল স্ট্যাম্পে লাইসেন্সিং বিধিমালায় উল্লিখিত পরিমাণ অর্থসহ বন্ডসহ আবেদন করিবে।\n(২) উপ-ধারা (১) এর অধীন প্রদত্ত আবেদন পর্যালোচনাপূর্বক সরাসরি রপ্তানিমুখী ও প্রচ্ছন্ন রপ্তানিমুখী (পোশাক শিল্প ব্যতীত) শিল্প প্রতিষ্ঠানের ওয়ারহাউস লাইসেন্স নবায়ন থাকিলে ১ (এক) বৎসরের জন্য সাধারণ বন্ড জারি করা যাইবে।\n(",
+        "text_offsets": [
+          0,
+          483
+        ]
+      },
+      {
+        "source": {
+          "id": "20250929_২৫ সেপ্টেম্বর, ২০২৫_clause_7",
+          "clause_id": "20250929_২৫ সেপ্টেম্বর, ২০২৫_clause_7",
+          "section": "clause_7",
+          "merged_clause_id": "clause_3210",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:384/2025",
+          "document": "20250929",
+          "source_file": "customs_sros_OCR/20250929/20250929_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250929/20250929_output.json",
+          "ocr_identifier_date": "2025-09-25",
+          "archive_date": "2025-09-29",
+          "publication_date": null,
+          "issuance_date": "2025-09-25",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.058165760869565215,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "৭। পণ্য উৎপাদনের আগে বা পরে রপ্তানি আদেশ বাতিল হইবার পর যদি নতুন নতুন রপ্তানি আদেশ পাওয়া যায় এবং এরূপ রপ্তানি আদেশের পণ্য ইতিমধ্যে এই প্রজ্ঞাপনের আওতায় আমদানিকৃত উপকরণ দ্বারা উৎপাদন করা সম্ভব হইলে কমিশনার, কাস্টমস, এক্সাইজ ও ভ্যাট কমিশনারেট-কে সকল দলিলসহ লিখিতভাবে অবহিত করিতে হইবে এবং অনুচ্ছেদ-২ তে বর্ণিত সময়ের মধ্যে রপ্তানি সম্পন্ন করিতে হইবে, তবে অধিকতর সময়ের প্রয়োজন হইলে শিল্প প্রতিষ্ঠানের আবেদনের প্রেক্ষিতে ও কাস্টমস, এক্সাইজ ও ভ্যাট কমিশনারেট এর কমিশনার এর মতামতের ভিত্তিতে জাতীয়",
+        "text_offsets": [
+          0,
+          488
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_7",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_7",
+          "section": "clause_7",
+          "merged_clause_id": "clause_797",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.055580168776371314,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "৭. প্রত্যেক কাস্টমস স্টেশনে বিধ",
+        "text_offsets": [
+          0,
+          31
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 373.08,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 36,
+      "sdk_expanded_candidates": 69,
+      "date_windows": [
+        [
+          "2025-05-18",
+          "2025-05-18"
+        ]
+      ],
+      "ranked_candidates": 81,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 373.08,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 3678.12,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2235,
+    "completion_tokens": 79,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 16,
+  "gold_evidence_recall": 0.0625,
+  "gold_evidence_hit": true,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

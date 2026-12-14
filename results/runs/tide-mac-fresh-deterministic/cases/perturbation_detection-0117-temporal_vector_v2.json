@@ -1,0 +1,221 @@
+{
+  "case_id": "perturbation_detection:117",
+  "task": "perturbation_detection",
+  "system": "temporal_vector_v2",
+  "thread_id": "cluster_00079_t0",
+  "question": {
+    "statement": "Section 204B of the Customs Act 1969 mandates the strict maintenance of confidentiality for sensitive information provided by importers or agents for official customs audit purposes.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not contain any reference to Section 204B of the Customs Act 1969 or any specific mandate regarding the strict maintenance of confidentiality for sensitive information provided by importers or agents for official customs audit purposes. The documents cover various aspects of customs regulations but do not mention the specific section or confidentiality requirement stated in the question.\", \"verdict\": \"INCORRECT\"}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_vector_v2",
+    "query": "Section 204B of the Customs Act 1969 mandates the strict maintenance of confidentiality for sensitive information provided by importers or agents for official customs audit purposes.",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_58",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_58",
+          "section": "clause_58",
+          "merged_clause_id": "clause_385",
+          "title": "Signature and contents of import manifest and amendment thereof",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.06545454545454546,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "45. Signature and contents of import manifest and amendment thereof.- (1) Every manifest delivered under section 43 or section 44 shall be signed by the person-in-charge of the conveyance or his duly authorised agent and shall specify all goods imported in such conveyance showing separately all goods, if any, intended to be landed, transhipped, transited or taken on to another customs-station or to a destination outside 1[Bangladesh] and stores intended for consumption at the customs-station or in the outward voyage or journey, and shall be made out in such form and contain such further particulars as the Board may from time to time direct 2[:]\n3[Provided that the manifest transmitted to the Customs computer system by a registered user shall be deemed to have been signed by him.]\n(2) The appropriate officer shall permit the person-in-charge of a conveyance or his duly authorised agent to correct any obvious error in the import manifest or to supply any omission which in the opinion of such officer results from accident or inadvertence, by furnishing an amended or supplementary import manifest and shall levy thereon such fees as the Board from time to time directs.\n4[(3) Notwithstanding anything contained in sub-section (2), the Board may specify, by special Order, the manner, conditions, limitations or restrictions under which the appropriate officer shall permit the person-in-charge of a conveyance, or his duly authorised agent, to submit an amended or supplementary import manifest in special circumstances and shall levy thereon such fees as the Board may direct.]",
+        "text_offsets": [
+          0,
+          1591
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_267",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_267",
+          "section": "clause_267",
+          "merged_clause_id": "clause_594",
+          "title": "Keeping of business record",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.05846153846153847,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "1[211. Keeping of business record.- 2[(1)] Every licensee, importer, exporter or their agents shall keep or cause to be kept such records as may be specified by the Board, for a period of three years.]\n(2) Every such person must, as and when required by an officer of Customs.-\n(a) make the records and accounts available to Customs;\n(b) provide copies of the records and accounts as required; and\n(c) answer any question relevant to the matters arising under this Act asked by any officer of Customs in respect of them.\n(3) Where for the purpose of complying with sub-section (2) of this section, information is recorded or stored by means of an electronic or other device, the licensee, importer, exporter, or its agent, shall, at the request of an officer of Customs, operate the device, or cause it to be operated, to fulfil the requirements of sub-sections (2).]\n3[(4) For the purposes of sub-section (2) and (3) the audit agencies appointed by the Government under section 25A and an employee of that agency shall be deemed to be the officers of Customs.]",
+        "text_offsets": [
+          0,
+          1061
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_107",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_107",
+          "section": "clause_107",
+          "merged_clause_id": "clause_434",
+          "title": "Audit or examination of records",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.05703703703703704,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "83C. Audit or examination of records.- (1) An officer of Customs may at any time enter any premises or place where records are kept pursuant to section 211 of this Act and audit and examine those records either in relation to specific transactions or to the adequacy or integrity of the manual or electronic system or systems by which such records are created and stored.\n(2) For the purposes of sub-section (1) of this section, an officer of Custom shall have full and free access to all lands, buildings and places and to all books, records and documents, whether in the custody or under the control of the licensee, importer, exporter or any other person, for the purpose of inspecting any books, records, and documents and any property, process, or matter that the officer considers.-\n(a) necessary or relevant for the purpose of collecting any duty under the Act or for the purpose of carrying out any other function lawfully conferred on the officer, or\n(b) likely to provide any information otherwise required for the purposes of this Act or for the discharge of any functions under this Act.\n(3) The officer of Customs may make extracts from or copies of any such books, documents or records.\n(4) Notwithstanding sub-section (2) and (3) of this section, an officer of Customs shall not enter any private dwelling except with the consent of an occupier or owner thereof or pursuant to a warrant issued under this Act.]",
+        "text_offsets": [
+          0,
+          1425
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_286",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_286",
+          "section": "clause_286",
+          "merged_clause_id": "clause_613",
+          "title": "THE THIRD SCHEDULE",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.05333333333333334,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": " of any goods to deal with them as provided in section 94.\n\n11. Matters pertaining to the manufacturing and other operation carried on in the warehouse.\n\n12. Transshipment and prohibition and regulation and restriction of transshipment of goods without payment of duty; power of officers of customs in that behalf ; and the fees for transshipment.\n\n13. Export of frustrated cargo under section 138.\n\n14. Transport of goods from one port of 51[Bangladesh] to another through foreign territory; condition as to the due arrival of such goods at the destination.\n\n15. Conditions and restrictions applying to the transit of goods to a foreign territory without payment of duty;\n\n16. Bill of Export.\n\n17. Baggage of passengers and the crew; definition. declaration, custody, examinations, assessment and clearance of such baggage ; transit and transshipment of each baggage; circumstances and conditions under which such baggage or any specified class of goods included in such baggage would be exempt from duty; extent of such exemption.\n\n18. Matter pertaining to the import or export of goods by post; examination, assessment, clearance, transit of transshipment of the goods so imported or to be exported.\n\n19. Prevention of the taking out of 2[Bangladesh] of any coastal goods the export of which is dutiable of prohibited under this Act or any other law; prevention of the substitution of imported goods or export goods by coastal goods on board a vessel; prohibiting the conveyance of any specified class of goods generally, or to or between specified ports in a coastal vessel.\n\n20. Power to be exercised by an officer stationed at a factory or building under section 176.\n\n21. Licensing of agents: the form of the licence and fee payable therefor; the authority competent to grant the licence. the period of validity of the licence; qualifications of the licence; conditions and restrictions applying to the licence including furnishing of security; 52[circumstances in which penalty may be imposed on the licensee or licence may be suspended or revoked; appeals against the penalty or suspension or revocation of the licence.]\n\n22. Matters pertaining to any business for the regulation of which a notification may be issued under section 212; the accounts and records to be maintained, and the information to be furnished, by persons engaged in such business.\n\n53[22A.Reward under section217A.]\n\n23. Any other matter necessary for giving effect to the provisions of this Act.",
+        "text_offsets": [
+          2593,
+          5071
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_34",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_34",
+          "section": "clause_34",
+          "merged_clause_id": "clause_361",
+          "title": "Requisition to produce documents",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.05030303030303031,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": " enter, remove or otherwise deal with any goods; or\n(b) goods have been seized under this Act, an officer of Customs not below the rank of an Assistant Commissioner may, by notice in writing, require that person or any person whom the officer suspects to be or to have been the owner, importer or exporter of those goods, or agent thereof, as the case may be, as and when required, to produce and deliver to the officer or to any other specified Customs officer all books of account, invoice books, or other books, records or documents in which any entry or memorandum appears or may be supposed to appear in respect of the purchase, importation, exportation, cost, or value of, or payment for, the goods and any other goods so imported or exported or otherwise dealt with within a period of three years preceding the date of the notice.\n(2) In addition to the requirements of sub-section (1) of this section, an officer of Customs not below the rank of an Assistant Commissioner may require the owner or importer or exporter of those goods, or agent thereof, as the case may be, as and 3[when necessary], to-\n(a) produce for the inspection of the officer or any specified Customs officer, and allow the officer to make copies of or extracts from, any of the documents, books, or records referred to in sub-section (1), 4[* *]\n4[(aa) transmit or send, by electronic or other means, the information contained in those documents, books or records, and]\n(b) answer any question concerning those documents, books, or records.",
+        "text_offsets": [
+          335,
+          1856
+        ]
+      }
+    ],
+    "context_tokens": 2044,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 34.32,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 0,
+      "sdk_expanded_candidates": 0,
+      "date_windows": [
+        [
+          "1969-01-01",
+          "1969-12-31"
+        ]
+      ],
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 34.32,
+  "context_tokens": 2044,
+  "explanation": null,
+  "generation_ms": 18942.71,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2257,
+    "completion_tokens": 87,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 4,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

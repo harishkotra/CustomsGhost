@@ -1,0 +1,212 @@
+{
+  "case_id": "perturbation_detection:287",
+  "task": "perturbation_detection",
+  "system": "vector",
+  "thread_id": "cluster_00357_t0",
+  "question": {
+    "statement": "The 'Conveyance and Cargo Declaration and Pre-arrival Processing Rule 2025' introduced 'Form-K' as the standardized form for appointing an agent to submit declarations on behalf of the person in charge.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The provided document (metadata_1673) indicates that 'ফরম-খ' (Form-K) is used for authorizing an agent to submit declarations on behalf of the person in charge, as per rule 6(2) of the Conveyance and Cargo Declaration and Pre-arrival Processing Rule 2025. This aligns with the statement's claim.\", \"verdict\": \"CORRECT\"}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": "CORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "vector",
+    "query": "The 'Conveyance and Cargo Declaration and Pre-arrival Processing Rule 2025' introduced 'Form-K' as the standardized form for appointing an agent to submit declarations on behalf of the person in charge.",
+    "as_of": null,
+    "date_resolution": "unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "metadata_1673",
+          "clause_id": "metadata_7",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "‘ফরম-খ’ [বিধি ৬(২) দ্রষ্টব্য]",
+          "kind": "metadata",
+          "instrument_type": "sros",
+          "instrument": "sro:230/2025",
+          "document": "20250602_230-AIN_2025_52_Customs",
+          "source_file": "customs_sros_OCR/20250602_230-AIN_2025_52_Customs/20250602_230-AIN_2025_52_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_230-AIN_2025_52_Customs/20250602_230-AIN_2025_52_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8553451299667358,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": "‘ফরম-খ’ \n[বিধি ৬(২) দ্রষ্টব্য]\nAuthorization for Appointing Agent \n\nRecord no: \nDate:\n\nTo \nCommissioner of Customs/ Customs Station Chief \n………….. Customs House/Customs Station \n\nAs per rule 6(2) of the Conveyance and Cargo declaration, and Pre-arrival Processing Rule 2025, I am authorizing (Name of the Agent, AIN, Carrier Code, if any, Address) the following person for submitting declaration of the following conveyance and/or cargo on behalf of me: \n\n(a) Lorry/Truck receipt No. and Date: \n(b) Lorry/Truck No. (can be submitted in attachment if not covered here): \n(c) Invoice No.: \n(d) L/C No., L/C opening date, Bank Name and branch: \n(e) Description of goods: \n(f) Quantity of goods: Weight: …... kg, No. of Packages: …..., Unit: …... \n(g) Consignor/ Exporter’s Name and Address: \n(h) Consignee/ Importer’s Name and Address: \n(i) Car pass (Should be attached with the authorization): \n(j) Any other relevant information, if any: \n\nCopy to: Agent (Name and Address) \n\nPerson in-charge/ Owner/Operator/Agent on behalf of the conveyance \n(Signature, Name, address, contract number and email, if any)",
+        "text_offsets": [
+          0,
+          1103
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_206-AIN_2024_58_Customs_২৯ মে, ২০২৪ খ্রিষ্টাব্দ_clause_5",
+          "clause_id": "20240606_206-AIN_2024_58_Customs_২৯ মে, ২০২৪ খ্রিষ্টাব্দ_clause_5",
+          "section": "clause_5",
+          "merged_clause_id": "clause_2737",
+          "title": "শুল্কায়ন",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:206/2024",
+          "document": "20240606_206-AIN_2024_58_Customs",
+          "source_file": "customs_sros_OCR/20240606_206-AIN_2024_58_Customs/20240606_206-AIN_2024_58_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_206-AIN_2024_58_Customs/20240606_206-AIN_2024_58_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8429549932479858,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "৫। শুল্কায়ন।⎯ (১) আইনের ধারা ৮১ অনুযায়ী দাখিলকৃত পণ্য ঘোষণা ধারা ৯০ এর বিধান অনুযায়ী শুল্কায়ন করিতে হইবে।\n(২) শুল্কায়নের ক্ষেত্রে নিম্নবর্ণিত বিষয়সমূহ অনুসরণীয় হইবে, যথা:-\n(ক) আমদানিকারক বা রপ্তানিকারক বা তাহার মনোনীত এজেন্ট কর্তৃক বিধি ৪ অনুযায়ী পণ্য ঘোষণা সম্পর্কিত দলিলাদি নির্দিষ্ট সময়ের মধ্যে যথাযথ কর্মকর্তার নিকট দাখিল করিবেন;\n(খ) যথাযথ কর্মকর্তা তদ্কর্তৃক শুল্কায়নের জন্য নির্ধারিত পণ্য ঘোষণা শুল্কায়নকালে-\n(অ) পুঙ্খানুপুঙ্খরূপে পরীক্ষা করিয়া পণ্যের",
+        "text_offsets": [
+          0,
+          457
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_266",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_266",
+          "section": "clause_266",
+          "merged_clause_id": "clause_593",
+          "title": "Liability of agent appointment by the person-in-charge of a conveyance",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8376119136810303,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "210. Liability of agent appointment by the person-in-charge of a conveyance.- (1) Anything which the person-in-charge of a conveyance is required or empowered to do under this Act may, with the express or implied consent of the person-in-charge and the approval of the appropriate officer, be done by his agent.\n\n(2) An agent appointed by the person-in-charge of a conveyance, and any person who represents himself to any officer of customs as an agent of any such person-in-charge and is accepted as such by that officer, shall be liable for the fulfilment in respect of the matter in question of all obligations imposed on such person-in-charge by or under this Act or any law for the time being in force, and to penalties ( including confiscation) which may be incurred in respect of that matter.",
+        "text_offsets": [
+          0,
+          799
+        ]
+      },
+      {
+        "source": {
+          "id": "20240605_০৩ জুন ২০২৪_clause_2",
+          "clause_id": "20240605_০৩ জুন ২০২৪_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_766",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20240605",
+          "source_file": "customs_gos_OCR/20240605/20240605_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20240605/20240605_output.json",
+          "ocr_identifier_date": "2024-06-03",
+          "archive_date": "2024-06-05",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8375726342201233,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": "২। অনুচ্ছেদ-১ অনুযায়ী সমুদ্র/নৌ বন্দরে জাহাজের মাধ্যমে আগমনী কার্গোর ক্ষেত্রে উক্ত জাহাজের মাস্টার বা ভারপ্রাপ্ত ব্যক্তি (person-in-charge) অথবা তাহার পক্ষে উক্ত জাহাজের মালিক বা পরিচালনাকারী বা তাহার মনোনীত শিপিং এজেন্ট কর্তৃক ইলেকট্রনিকভাবে কাস্টমস কম্পিউটার সিস্টেমে কার্গো ঘোষণা দাখিল করিতে হইবে;",
+        "text_offsets": [
+          0,
+          300
+        ]
+      },
+      {
+        "source": {
+          "id": "20240924_২৩-০৯-২০২৪_clause_2",
+          "clause_id": "20240924_২৩-০৯-২০২৪_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_790",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20240924",
+          "source_file": "customs_gos_OCR/20240924/20240924_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20240924/20240924_output.json",
+          "ocr_identifier_date": null,
+          "archive_date": "2024-09-24",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8371105194091797,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 5,
+        "text": "২। সাব-কন্ট্রাক্ট বা চুক্তিভিত্তিক পণ্য উৎপাদনপূর্বক রপ্তানি সংক্রান্ত এ আদেশ জনস্বার্থে কাস্টমস আইন ২০২৩ এর ধারা ২৬৬ এ প্রদত্ত ক্ষমতাবলে জারি করা হইলো এবং অবিলম্বে তা কার্যকর হইবে।",
+        "text_offsets": [
+          0,
+          181
+        ]
+      }
+    ],
+    "context_tokens": 1986,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 20.93,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 20.93,
+  "context_tokens": 1986,
+  "explanation": null,
+  "generation_ms": 18674.57,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2180,
+    "completion_tokens": 93,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 3,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

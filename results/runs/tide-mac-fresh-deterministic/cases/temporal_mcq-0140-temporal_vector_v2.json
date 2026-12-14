@@ -1,0 +1,207 @@
+{
+  "case_id": "temporal_mcq:140",
+  "task": "temporal_mcq",
+  "system": "temporal_vector_v2",
+  "thread_id": "cluster_00145_t1",
+  "question": {
+    "question": "Under which legal instrument was the National Board of Revenue empowered to amend the Freight Forwarders (Licensing and Operations) Rules 2008?",
+    "options": [
+      "Customs Act 2023",
+      "Warehouse Licensing Rules 2024",
+      "Customs Act 1969",
+      "AEO Committee Charter 2024"
+    ]
+  },
+  "answer": "{\"reasoning\": \"The Customs Act 1969 is referenced in the provided documents as the primary legal instrument for customs regulations in Bangladesh. Document 3 mentions the amendment of the Freight Forwarders (Licensing and Operations) Rules 2008 in relation to the Customs Act 1969. The other options are not mentioned in the context of amending the Freight Forwarders (Licensing and Operations) Rules 2008.\", \"choice_index\": 2}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": 2,
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_vector_v2",
+    "query": "Under which legal instrument was the National Board of Revenue empowered to amend the Freight Forwarders (Licensing and Operations) Rules 2008?",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_2",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_329",
+          "title": "Definitions",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.060000000000000005,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "2. Definitions.- In this Act, unless there in anything repugnant in the subject or context-\n4[(a) \"agent\" means any person, including a shipping agent, clearing and forwarding agent, cargo agent 5[and freight forwarding agent], licenced under section 207, or any person permitted to transact any business under section 208;]\n6[(aa) \"Appellate Tribunal\" means the Customs, Excise and মূল্য সংযোজন কর Appellate Tribunal constituted under section 196;]\n(b) \"appropriate officer\", in relation to any functions to be performed under this Act, means the officer of customs to whom such functions have been assigned by or under this Act;\n7[(bb) \"Bangladesh customs-waters\" means the waters extending into the sea to a distance of twelve nautical miles measured from the appropriate base line on the coast of Bangladesh;]\n8[(c) \"bill of entry\" means a bill of entry delivered under section 79, and includes, an electronically transmitted bill of entry in such cases and in such manner containing such particulars as the Board may specify;]\n1(d) \"bill of export\" means a bill of export delivered under section 131, and includes an electronically transmitted bill of export in such cases and in such manner containing such particulars as the Board may specify;\n2[(e)\"Board\" means the National Board of Revenue constituted under the National Board of Revenue Order, 1972 (P.O. No. 76 of 1972);]\n(f) \"coastal goods\" means goods transported in a vessel from one port in 3[Bangladesh] to another, but dose not include imported goods on which customs duty has not been paid;\n4[(ff) \"container\" means a receptacle of permanent nature, having an internal volume of one meter or more, full or partially enclosed to constitute a compartment for containing goods and specially designed to facilitate carriage of goods by one or more modes of transport, without intermediate reloading, and ready handling, particularly when transferred from one mode of transport to another and strong enough for repeated use;\n(fff) \"controlling authority\", in relating to any customs-airport, customs-port, customs-inland container depot or customs- station, means the owner or legal occupier thereof or any person having legal control thereof;]\n(g) \"conveyance\" means any means",
+        "text_offsets": [
+          0,
+          2241
+        ]
+      },
+      {
+        "source": {
+          "id": "20240314_._১৪ মার্চ, ২০২৪_clause_2",
+          "clause_id": "20240314_._১৪ মার্চ, ২০২৪_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_2545",
+          "title": "সংজ্ঞা",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:54/2024",
+          "document": "20240314_.",
+          "source_file": "customs_sros_OCR/20240314_./20240314_._output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240314_./20240314_._output.json",
+          "ocr_identifier_date": "2024-03-14",
+          "archive_date": "2024-03-14",
+          "publication_date": null,
+          "issuance_date": "2024-03-14",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.05291666666666667,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "২। সংজ্ঞা।—(১) বিষয় বা প্রসঙ্গের পরিপন্থী কোনো কিছু না থাকিলে, এই বিধিমালায়,—\n\n(ক) “আইন” অর্থ Customs Act, 1969 (Act No. IV of 1969);\n\n(খ) “আমদানি ম্যানিফেস্ট” অর্থ আইনের section 2 এর clause (11)- এ সংজ্ঞায়িত import manifest;\n\n(গ) “এজেন্ট” অর্থ আইনের section 2 এর clause (a)- এ সংজ্ঞায়িত agent;\n\n(ঘ) “কমিশনার” অর্থ আইনের section 3 এর অধীন নিযুক্ত কমিশনার অব কাস্টমস এবং, ক্ষেত্রমত, মূল্য সংযোজন কর ও সম্পূরক শুল্ক আইন, ২০১২ এর ধারা ৭৮ এর অধীন নিযুক্ত কমিশনার, মূল্য সংযোজন কর;\n\n(ঙ) “সিস্টেম” অর্থ আইনের section 2 এর clause (ii)- এ সংজ্ঞায়িত customs computer system।\n\n(২) এই বিধিমালায় ব্যবহৃত যে সক",
+        "text_offsets": [
+          0,
+          597
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_532",
+          "clause_id": "metadata_3",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "এস,আর,ও নং- ১৩৯-আইন/২০১৪/২৫০৩/কাস্টমস",
+          "kind": "metadata",
+          "instrument_type": "sros",
+          "instrument": "sro:139/2014",
+          "document": "20140605_139-AIN_2014_2503-Customs",
+          "source_file": "customs_sros_OCR/20140605_139-AIN_2014_2503-Customs/20140605_139-AIN_2014_2503-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20140605_139-AIN_2014_2503-Customs/20140605_139-AIN_2014_2503-Customs_output.json",
+          "ocr_identifier_date": "2014-06-05",
+          "archive_date": "2014-06-05",
+          "publication_date": null,
+          "issuance_date": "2014-06-05",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.05023719165085389,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "এস,আর,ও নং- ১৩৯-আইন/২০১৪/২৫০৩/কাস্টমস ।- Customs Act, 1969 (Act No. IV of 1969) এর section 207 ও section 219 এবং THIRD SCHEDULE এর Item 21 এর সহিত পঠিতব্য, এ প্রদত্ত ক্ষমতাবলে, জাতীয় রাজস্ব বোর্ড, ফ্রেইট ফরওয়ার্ডার্স (লাইসেন্সিং ও কার্য-পরিচালনা) বিধিমালা, ২০০৮ এর নিম্নরূপ অধিকতর সংশোধন করিল, যথা :-\n\nউপরি-উক্ত বিধিমালা-",
+        "text_offsets": [
+          0,
+          321
+        ]
+      },
+      {
+        "source": {
+          "id": "20250216_SRO-217-Ain-2024-67-Customs_৬ জুন, ২০২৪_clause_5",
+          "clause_id": "20250216_SRO-217-Ain-2024-67-Customs_৬ জুন, ২০২৪_clause_5",
+          "section": "clause_5",
+          "merged_clause_id": "clause_1070",
+          "title": "অথরাইজড ইকোনোমিক অপারেটর (AEO) হিসাবে আবেদনের যোগ্যতা",
+          "kind": "clause",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20250216_SRO-217-Ain-2024-67-Customs",
+          "source_file": "customs_rules_OCR/20250216_SRO-217-Ain-2024-67-Customs/20250216_SRO-217-Ain-2024-67-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20250216_SRO-217-Ain-2024-67-Customs/20250216_SRO-217-Ain-2024-67-Customs_output.json",
+          "ocr_identifier_date": "2024-06-06",
+          "archive_date": "2025-02-16",
+          "publication_date": null,
+          "issuance_date": "2024-06-04",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.04828703703703704,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "1.1.1 | The name, address, date of establishment, including website address, if applicable, should be stated by the EO. If part of a group, a brief description of the group should be provided by the EO and it should be indicated if any other entities in the group— (a) already has an AEO recognition; or (b) has applied for an AEO recognition and is currently undergoing an AEO audit by customs. |  |\n| 1.1.2 | The following information about the EO should be provided:— (a) Full details of the owners or main shareholders, including the percentage shareholding held. (b) Full details of the board members and / or managers. (c) Full details of the advisory board, if any, and board of directors. (d) Full details of the person in charge of, or exercising control over the management of the EO’s business activities. (Details should include full names and addresses, dates of birth and Identification Numbers (“IDs”) or National Insurance Numbers of the persons concerned.) |  |\n| 1.1.3 | Details of the person in chage of customs matters within the EO’s business should be provided by the EO. (The details should include full name",
+        "text_offsets": [
+          20912,
+          22043
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 55.69,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 0,
+      "sdk_expanded_candidates": 0,
+      "date_windows": [
+        [
+          "1969-01-01",
+          "1969-12-31"
+        ],
+        [
+          "2008-01-01",
+          "2008-12-31"
+        ],
+        [
+          "2023-01-01",
+          "2023-12-31"
+        ],
+        [
+          "2024-01-01",
+          "2024-12-31"
+        ]
+      ],
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": true
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 55.69,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 18950.43,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2249,
+    "completion_tokens": 102,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 1,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

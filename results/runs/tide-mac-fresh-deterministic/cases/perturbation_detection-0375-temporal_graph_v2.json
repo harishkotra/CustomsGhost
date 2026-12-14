@@ -1,0 +1,190 @@
+{
+  "case_id": "perturbation_detection:375",
+  "task": "perturbation_detection",
+  "system": "temporal_graph_v2",
+  "thread_id": "cluster_00513_t0",
+  "question": {
+    "statement": "The Authorized Economic Operator Center is responsible for notifying applicants of deficiencies in documentation, requiring a response within 90 days as per the 2024-06-13 rules.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not contain information about the Authorized Economic Operator Center notifying applicants of deficiencies in documentation or a 90-day response requirement. The documents focus on the procedures for evaluating the eligibility and conditions for approval of Authorized Economic Operators after receiving a complete application. There is no mention of deficiency notifications or a 90-day response period in the given texts.\", \"verdict\": \"INCORRECT\"}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_graph_v2",
+    "query": "The Authorized Economic Operator Center is responsible for notifying applicants of deficiencies in documentation, requiring a response within 90 days as per the 2024-06-13 rules.",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "20250216_SRO-217-Ain-2024-67-Customs_৬ জুন, ২০২৪_clause_7",
+          "clause_id": "20250216_SRO-217-Ain-2024-67-Customs_৬ জুন, ২০২৪_clause_7",
+          "section": "clause_7",
+          "merged_clause_id": "clause_1072",
+          "title": "আবেদন প্রক্রিয়াকরণ",
+          "kind": "clause",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20250216_SRO-217-Ain-2024-67-Customs",
+          "source_file": "customs_rules_OCR/20250216_SRO-217-Ain-2024-67-Customs/20250216_SRO-217-Ain-2024-67-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20250216_SRO-217-Ain-2024-67-Customs/20250216_SRO-217-Ain-2024-67-Customs_output.json",
+          "ocr_identifier_date": "2024-06-06",
+          "archive_date": "2025-02-16",
+          "publication_date": null,
+          "issuance_date": "2024-06-04",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.08023076923076923,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "৭। আবেদন প্রক্রিয়াকরণ।— (১) বিধি ৬ অনুযায়ী পূর্ণাঙ্গ আবেদন প্রাপ্তির পর অথরাইজড ইকোনোমিক অপারেটর স্বীকৃতি প্রাপ্তির যোগ্যতা ও শর্তাবলি মূল্যায়ন করিবার উদ্যোগ গ্রহণ করিতে হইবে।\n(২) অথরাইজড ইকোনোমিক অপারেটর এর স্বীকৃতি প্রাপ্তির যোগ্যতা ও শর্তাবলি মূল্যায়ন করিবার লক্ষ্যে মহাপরিচালক, সেন্টার প্রয়োজনীয় সংখ্যক কর্মকর্তার সমন্বয়ে এক বা একাধিক মূল্যায়নকারী টিম গঠন করিবে।\n(৩) মহাপরিচালক, সেন্টার প্রতিটি আবেদন প্রক্রিয়াকরণের জন্য উপ-বিধি (২) এর আওতায় গঠিত কোনো মূল্যায",
+        "text_offsets": [
+          0,
+          471
+        ]
+      },
+      {
+        "source": {
+          "id": "20250217_2024_2024-06-06_clause_7",
+          "clause_id": "20250217_2024_2024-06-06_clause_7",
+          "section": "clause_7",
+          "merged_clause_id": "clause_1120",
+          "title": "আবেদন প্রক্রিয়াকরণ",
+          "kind": "clause",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20250217_2024",
+          "source_file": "customs_rules_OCR/20250217_2024/20250217_2024_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20250217_2024/20250217_2024_output.json",
+          "ocr_identifier_date": "2024-06-06",
+          "archive_date": "2025-02-17",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.0743114543114543,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "৭। আবেদন প্রক্রিয়াকরণ।—(১) বিধি ৬ অনুযায়ী পূর্ণাঙ্গ আবেদন প্রাপ্তির পর অথরাইজড ইকোনমিক অপারেটরের স্বীকৃতি প্রাপ্তির যোগ্যতা ও শর্তাবলি মূল্যায়নের কার্যধারা উদ্যোগ গ্রহণ করিতে হইবে।\n(২) অথরাইজড ইকোনমিক অপারেটরের স্বীকৃতি প্রাপ্তির যোগ্যতা ও শর্তাবলি মূল্যায়ন করিবার লক্ষ্যে মহাপরিচালক, সেন্টার প্রয়োজনীয় সংখ্যক কর্মকর্তার সমন্বয়ে এক বা একাধিক মূল্যায়নকারী টিম গঠন করিবে।\n(৩) মহাপরিচালক, সেন্টার প্রতিটি আবেদন প্রক্রিয়াকরণের জন্য উপ-বিধি (২) এর আওতায় গঠিত কোনো মূল্য",
+        "text_offsets": [
+          0,
+          464
+        ]
+      },
+      {
+        "source": {
+          "id": "20240613_217-_2024_67_০৪ জুন, ২০২৪_clause_7",
+          "clause_id": "20240613_217-_2024_67_০৪ জুন, ২০২৪_clause_7",
+          "section": "clause_7",
+          "merged_clause_id": "clause_2873",
+          "title": "আবেদন প্রক্রিয়াকরণ",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": null,
+          "document": "20240613_217-_2024_67",
+          "source_file": "customs_sros_OCR/20240613_217-_2024_67/20240613_217-_2024_67_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240613_217-_2024_67/20240613_217-_2024_67_output.json",
+          "ocr_identifier_date": "2024-06-04",
+          "archive_date": "2024-06-13",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.07083916083916084,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "৭। আবেদন প্রক্রিয়াকরণ।—(১) বিধি ৬ অনুযায়ী পূর্ণাঙ্গ আবেদন প্রাপ্তির পর অথরাইজড ইকোনমিক অপারেটরদের স্বীকৃতির প্রাপ্তির যোগ্যতা ও শর্তাবলি মূল্যায়নের প্রক্রিয়া উদ্যোগ গ্রহণ করিতে হইবে।\n(২) অথরাইজড ইকোনমিক অপারেটরের স্বীকৃতির প্রাপ্তির যোগ্যতা ও শর্তাবলি মূল্যায়ন করিবার লক্ষ্যে মহাপরিচালক, সেন্টার প্রয়োজনীয় সংখ্যক কর্মকর্তার সমন্বয়ে এক বা একাধিক মূল্যায়নকারী টিম গঠন করিবে।\n(৩) মহাপরিচালক, সেন্টার প্রতিটি আবেদন প্রক্রিয়াকরণের জন্য উপ-বিধি (২) এর আওতায় গঠিত কোনো ম",
+        "text_offsets": [
+          0,
+          474
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_19",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_19",
+          "section": "clause_19",
+          "merged_clause_id": "clause_809",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.05615551145589032,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "১. অথরাইজড ইকোনমিক অপ",
+        "text_offsets": [
+          0,
+          21
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 404.57,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 36,
+      "sdk_expanded_candidates": 72,
+      "date_windows": [
+        [
+          "2024-06-13",
+          "2024-06-13"
+        ]
+      ],
+      "ranked_candidates": 84,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 404.57,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 4117.19,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2231,
+    "completion_tokens": 87,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 3,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

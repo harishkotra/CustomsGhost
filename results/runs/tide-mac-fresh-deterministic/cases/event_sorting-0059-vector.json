@@ -1,0 +1,163 @@
+{
+  "case_id": "event_sorting:59",
+  "task": "event_sorting",
+  "system": "vector",
+  "thread_id": "cluster_00066_t0",
+  "question": {
+    "question": "Arrange these events in chronological order (earliest first).",
+    "events_shuffled": [
+      "Mandating electronic verification of tax compliance via the system.",
+      "Formalization of automated decisions, electronic record retention, and specific procedures for express services.",
+      "Standardization of cargo declaration segments and electronic registration procedures.",
+      "Integration of status management for authorized economic operators, deferred payment, and automated risk management lanes."
+    ]
+  },
+  "answer": "{\"ordered_indices\": [2, 1, 3, 0]}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": [
+      2,
+      1,
+      3,
+      0
+    ],
+    "method": "json_indices",
+    "format_failure": false,
+    "kendall_tau": -0.6666666666666669,
+    "pairwise_accuracy": 0.16666666666666666
+  },
+  "trace": {
+    "system": "vector",
+    "query": "Mandating electronic verification of tax compliance via the system.\nFormalization of automated decisions, electronic record retention, and specific procedures for express services.\nStandardization of cargo declaration segments and electronic registration procedures.\nIntegration of status management for authorized economic operators, deferred payment, and automated risk management lanes.",
+    "as_of": null,
+    "date_resolution": "unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "20180628_214-AIN_2018_37_Customs_28 June, 2018_clause_6",
+          "clause_id": "20180628_214-AIN_2018_37_Customs_28 June, 2018_clause_6",
+          "section": "clause_6",
+          "merged_clause_id": "clause_1882",
+          "title": "আবেদন দাখিল ও আনুষঙ্গিক বিষয়াদি",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:214/2018",
+          "document": "20180628_214-AIN_2018_37_Customs",
+          "source_file": "customs_sros_OCR/20180628_214-AIN_2018_37_Customs/20180628_214-AIN_2018_37_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20180628_214-AIN_2018_37_Customs/20180628_214-AIN_2018_37_Customs_output.json",
+          "ocr_identifier_date": "2018-06-28",
+          "archive_date": "2018-06-28",
+          "publication_date": null,
+          "issuance_date": "2018-06-28",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8506314754486084,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": "7.3 | Are goods of different risk levels stored separately? [Yes / No] a) The criteria for any separate storage, such as hazardous goods, high-value goods, chemicals, weapons, air cargo / air mail should be described by the EO. b) How it is ensured that the goods are immediately recorded in the logistical accounts / stock records should be described by the EO. c) Are there documented procedures dealing with a) and b)? [Yes / No] If Yes, the procedures should be described briefly by the EO or a reference to their name(s) / number(s). If No to a), b) or c), how is the storage of goods of different risk levels organized and controlled? |\n| 5.7.4 | a) How are goods protected against unauthorized access to the warehousing part of the EO’s premises? b) How compliance with this arrangement is checked, should be described by the EO? c) Is there a written procedure dealing with a) and b)? [Yes / No] If Yes, it should be described in brief by the EO or a reference to its name / number should be provided. If No, how is the arrangement for protecting goods against unauthorized access to the warehousing part of the EO’s premises organized and controlled by the EO? |\n| 5.8.1 | a) The locations / areas of the EO’s activities, designated for production of goods, should be described by the EO. |\n| 5.8.2 | a) Are there security measures protecting goods against unauthorized access to the production area? [Yes / No] b) How compliance with this arrangement is checked should be described by the EO? c) Is there a written procedure dealing with a) and b)? [Yes / No] If Yes, the procedure should be described briefly by the EO or a reference made to its name / number If No, how are goods in the production area protected by the EO against such unauthorized access? |\n| 5.8.3 | Is there a written procedure, prepared by the EO, dealing with the packing of goods? If Yes, the procedure should be described briefly by the EO or a reference made to its name / number. If No, how is the arrangement organized and controlled by the EO? [Yes / No] |\n| 5.9.1 | a) How the management of the loading of goods, for example, allocation of responsibilities, checks on goods and means of transport, recording of results, provision of information",
+        "text_offsets": [
+          28040,
+          30275
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_206-AIN_2024_58_Customs_২৯ মে, ২০২৪ খ্রিষ্টাব্দ_clause_5",
+          "clause_id": "20240606_206-AIN_2024_58_Customs_২৯ মে, ২০২৪ খ্রিষ্টাব্দ_clause_5",
+          "section": "clause_5",
+          "merged_clause_id": "clause_2737",
+          "title": "শুল্কায়ন",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:206/2024",
+          "document": "20240606_206-AIN_2024_58_Customs",
+          "source_file": "customs_sros_OCR/20240606_206-AIN_2024_58_Customs/20240606_206-AIN_2024_58_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_206-AIN_2024_58_Customs/20240606_206-AIN_2024_58_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8464441299438477,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "৫। শুল্কায়ন।⎯ (১) আইনের ধারা ৮১ অনুযায়ী দাখিলকৃত পণ্য ঘোষণা ধারা ৯০ এর বিধান অনুযায়ী শুল্কায়ন করিতে হইবে।\n(২) শুল্কায়নের ক্ষেত্রে নিম্নবর্ণিত বিষয়সমূহ অনুসরণীয় হইবে, যথা:-\n(ক) আমদানিকারক বা রপ্তানিকারক বা তাহার মনোনীত এজেন্ট কর্তৃক বিধি ৪ অনুযায়ী পণ্য ঘোষণা সম্পর্কিত দলিলাদি নির্দিষ্ট সময়ের মধ্যে যথাযথ কর্মকর্তার নিকট দাখিল করিবেন;\n(খ) যথাযথ কর্মকর্তা তদ্কর্তৃক শুল্কায়নের জন্য নির্ধারিত পণ্য ঘোষণা শুল্কায়নকালে-\n(অ) পুঙ্খানুপুঙ্খরূপে পরীক্ষা করিয়া পণ্যের",
+        "text_offsets": [
+          0,
+          457
+        ]
+      },
+      {
+        "source": {
+          "id": "20250310_Customs_Risk_Management_Rules_2025_০৪ মার্চ, ২০২৫_clause_9",
+          "clause_id": "20250310_Customs_Risk_Management_Rules_2025_০৪ মার্চ, ২০২৫_clause_9",
+          "section": "clause_9",
+          "merged_clause_id": "clause_1231",
+          "title": "সিলেক্টভিটি নির্ণায়ক",
+          "kind": "clause",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20250310_Customs_Risk_Management_Rules_2025",
+          "source_file": "customs_rules_OCR/20250310_Customs_Risk_Management_Rules_2025/20250310_Customs_Risk_Management_Rules_2025_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20250310_Customs_Risk_Management_Rules_2025/20250310_Customs_Risk_Management_Rules_2025_output.json",
+          "ocr_identifier_date": "2025-03-04",
+          "archive_date": "2025-03-10",
+          "publication_date": null,
+          "issuance_date": "2025-03-04",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8446246385574341,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "৯। সিলেক্টভিটি নির্ণায়ক।—কাস্টমস কম্পিউটার সিস্টেম নিম্নরূপ সিলেক্টভিটি নির্ণায়ক ব্যবহার করিবে, যথা:—\n(ক) এক বা একাধিক নির্ধারিত ঝুঁকি নির্দেশকের বিপরীতে ঘোষণার উপাত্তসমূহ এবং তৎসংশ্লিষ্ট অন্যান্য উপাত্তসমূহ তুলনা করিয়া সম্ভাব্য ঝুঁকি নিরূপণের লক্ষ্যে একটি স্বয়ংক্রিয় ঝুঁকি ব্যবস্থাপনা পদ্ধতি প্রতিষ্ঠা করা হইবে;\n(খ) ঝুঁকি ব্যবস্থাপনার মাধ্যমে ঝুঁকি নিরসনের লক্ষ্যে পণ্যচালান কাস্টমস কম্পিউটার সিস্টেমে রেড লেন, ইয়েলো লেন, ব্লু লেন ও গ্রিন লেন হিসেবে চিহ্নিত হইবে এবং আগত যাত্র",
+        "text_offsets": [
+          0,
+          480
+        ]
+      }
+    ],
+    "context_tokens": 1961,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 67.65,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 67.65,
+  "context_tokens": 1961,
+  "explanation": null,
+  "generation_ms": 14062.44,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2137,
+    "completion_tokens": 17,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 4,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

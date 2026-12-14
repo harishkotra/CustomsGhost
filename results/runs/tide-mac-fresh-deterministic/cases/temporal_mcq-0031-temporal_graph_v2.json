@@ -1,0 +1,190 @@
+{
+  "case_id": "temporal_mcq:31",
+  "task": "temporal_mcq",
+  "system": "temporal_graph_v2",
+  "thread_id": "cluster_00018_t2",
+  "question": {
+    "question": "Which document explicitly strengthened audit enforcement and introduced formal cross-departmental reporting requirements for AEO irregularities?",
+    "options": [
+      "Audit Guidelines (2023-09-27)",
+      "AEO Rules 2024 (2024-06-13)",
+      "Standing Order (2025-01-21)",
+      "Customs Valuation Order (2025-01-21)"
+    ]
+  },
+  "answer": "{\"reasoning\": \"The documents provided do not explicitly mention the Audit Guidelines, Standing Order, or Customs Valuation Order. However, the AEO Rules 2024 (2024-06-13) document contains detailed questions about the detection of irregularities, quality assurance measures, and written procedures, which suggest a strengthened audit enforcement and formal cross-departmental reporting requirements.\", \"choice_index\": 1}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": 1,
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_graph_v2",
+    "query": "Which document explicitly strengthened audit enforcement and introduced formal cross-departmental reporting requirements for AEO irregularities?",
+    "as_of": null,
+    "date_resolution": "date unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "20180628_214-AIN_2018_37_Customs_28 June, 2018_clause_6",
+          "clause_id": "20180628_214-AIN_2018_37_Customs_28 June, 2018_clause_6",
+          "section": "clause_6",
+          "merged_clause_id": "clause_1882",
+          "title": "আবেদন দাখিল ও আনুষঙ্গিক বিষয়াদি",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:214/2018",
+          "document": "20180628_214-AIN_2018_37_Customs",
+          "source_file": "customs_sros_OCR/20180628_214-AIN_2018_37_Customs/20180628_214-AIN_2018_37_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20180628_214-AIN_2018_37_Customs/20180628_214-AIN_2018_37_Customs_output.json",
+          "ocr_identifier_date": "2018-06-28",
+          "archive_date": "2018-06-28",
+          "publication_date": null,
+          "issuance_date": "2018-06-28",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.061000000000000006,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": ", the name, address and approved identification number of the representative, for example, customs broker, should be included by the EO [Yes / No] c) Does the EO represent other persons in customs formalities? If Yes, who and how (directly or indirectly)? (The most significant clients should be named.) [Yes / No] |\n| 2.1.1 | Have infringements of customs and taxation rules been detected in respect of the EO, in the last three years? If so, they should be briefly described by the EO with reference to the following factors: Minor infringements / repeated infringements / serious infringements a) How were the infringements notified by the EO, to customs / tax authority / relevant governmental agencies? b) What quality assurance measures were introduced by the EO to avoid a recurrence of such infringements? c) Are notes kept by the EO of these quality assurance measures? d) Are there written procedures in place to cater for a), b) and c)? If Yes, a brief description of the procedures should be provided by the EO or a reference to the name(s) / number(s) of the related documents should be provided by the EO. If No, what arrangements has the EO put in place to deal with the matter of infringements? [Yes / No] |\n| 2.1.2 | Has the EO been convicted of any serious infringement(s) of criminal laws related to its business activities? If Yes, describe the infringement(s) and when committed. Reference should also be made to any court sentence [Yes / No] |\n| 3.1.1 | Does the accounting system facilitate a full audit trail of customs activities or tax-relevant movement of goods? If Yes, describe the essential features of this audit trail. If No, the application for AEO recognition might be rejected by customs. [Yes / No] |\n| 3.2.1 | a) What computer system (hardware / software) is used for the EO’s business activities and customs matters in particular? b) Information on the following should be provided by the EO in relation to the extent of; - separation of functions between development, testing and operation, - separation of functions between users, - access controls (which ones / to whom), - traceability between business system and the customs declaration system. |\n| 3.2.2 | Can the logistical system of the EO distinguish between different categories of goods, for example, duty paid and duty suspended, and indicate their locations If Yes",
+        "text_offsets": [
+          4475,
+          6840
+        ]
+      },
+      {
+        "source": {
+          "id": "20250216_SRO-217-Ain-2024-67-Customs_৬ জুন, ২০২৪_clause_5",
+          "clause_id": "20250216_SRO-217-Ain-2024-67-Customs_৬ জুন, ২০২৪_clause_5",
+          "section": "clause_5",
+          "merged_clause_id": "clause_1070",
+          "title": "অথরাইজড ইকোনোমিক অপারেটর (AEO) হিসাবে আবেদনের যোগ্যতা",
+          "kind": "clause",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20250216_SRO-217-Ain-2024-67-Customs",
+          "source_file": "customs_rules_OCR/20250216_SRO-217-Ain-2024-67-Customs/20250216_SRO-217-Ain-2024-67-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20250216_SRO-217-Ain-2024-67-Customs/20250216_SRO-217-Ain-2024-67-Customs_output.json",
+          "ocr_identifier_date": "2024-06-06",
+          "archive_date": "2025-02-16",
+          "publication_date": null,
+          "issuance_date": "2024-06-04",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.05809523809523809,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": " been detected in respect of the EO, in the last three years? If so, they should be briefly described by the EO with reference to the following factors:— Minor infringements / repeated infringements / serious infringements. (a) How were the infringements notified by the EO, to customs / tax authority / relevant governmental agencies? (b) What quality assurance measures were introduced by the EO to avoid a recurrence of such infringements? (c) Are notes kept by the EO of these quality assurance measures? (d) Are there written procedures in place to cater for (a), (b) and (c)? If Yes, a brief description of the procedures should be provided by the EO or a reference to the name(s) / number(s) of the related documents should be provided by the EO. If No, what arrangements has the EO put in place to deal with the matter of infringements? | Yes / No |\n| 2.1.2 | Has the EO been convicted of any serious infringement(s) of criminal laws related to its business activities? If Yes, describe the infringement(s) and when committed. Reference should also be made to any court sentence. | Yes / No |\n| 2.2.1 | Does the applicant has previous record of refusal / revocation / suspension of AEO status? | Yes / No |\n| 3.1.1 | Does the accounting system facilitate a full audit trail of customs activities or tax-relevant movement of goods? If Yes, describe the essential features of this audit trail. If No, the application for AEO recognition might be rejected by customs. | Yes / No |\n| 3.2.1 | (a) What computer system (hardware/software) is used for the EO’s business activities and customs matters in particular? (b) Information on the following should be provided by the EO in relation to the extent of— - separation of functions between development, testing and operation, - separation of functions between users, - access controls (which ones/to whom), - traceability between business system and the customs declaration system. |  |\n| 3.2.2 | Can the logistical system of the EO distinguish between different categories of goods, for example, duty paid and duty suspended, and indicate their locations? If Yes, details should be provided by the EO. If No, how does the EO distinguish between the different categories of goods and indicate their locations? | Yes / No |\n| 3.2.3 (a) | At",
+        "text_offsets": [
+          25158,
+          27450
+        ]
+      },
+      {
+        "source": {
+          "id": "20250217_2024_2024-06-06_clause_50",
+          "clause_id": "20250217_2024_2024-06-06_clause_50",
+          "section": "clause_50",
+          "merged_clause_id": "clause_1163",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20250217_2024",
+          "source_file": "customs_rules_OCR/20250217_2024/20250217_2024_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20250217_2024/20250217_2024_output.json",
+          "ocr_identifier_date": "2024-06-06",
+          "archive_date": "2025-02-17",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.05545454545454546,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "5.9.7 (a) Does the EO have controls in place for detecting irregularities concerning the loading of goods?\nYes No\n\n(b) Is there a written procedure dealing with (a) in place?\nIf Yes, the procedure should be briefly described by the EO or a reference made to its name / number.\nIf No, how are irregularities concerning the loading of goods controlled by the EO?\nYes No",
+        "text_offsets": [
+          0,
+          367
+        ]
+      },
+      {
+        "source": {
+          "id": "20240613_217-_2024_67_০৪ জুন, ২০২৪_clause_23",
+          "clause_id": "20240613_217-_2024_67_০৪ জুন, ২০২৪_clause_23",
+          "section": "clause_23",
+          "merged_clause_id": "clause_2889",
+          "title": "Self-Assessment Questionnaire (SAQ)",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": null,
+          "document": "20240613_217-_2024_67",
+          "source_file": "customs_sros_OCR/20240613_217-_2024_67/20240613_217-_2024_67_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240613_217-_2024_67/20240613_217-_2024_67_output.json",
+          "ocr_identifier_date": "2024-06-04",
+          "archive_date": "2024-06-13",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.05304347826086957,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": " reference made to their names / numbers should be provided by the EO.\n(c) If No, how is the accuracy of customs declarations verified by the EO? Yes No\n3.5.2 (a) Are there instructions in place by the EO, relating to the notification of irregularities, (suspicion of theft, burglary or smuggling connected with customs-related goods), to customs or other OGAs?\nIf No, how are irregularities notified by the EO to customs or other OGAs? Yes No\n(b) Are these instructions documented (work instructions, manuals, guidance material)?\nIf Yes, the instructions should be described briefly or a reference made to their names / numbers should be provided by the EO. Yes No\n(c) Over the last year, have there been any (presumed) irregularities detected by the EO, and notified to customs or OGA?\nIf Yes, details should be provided by the EO. Yes No\nSection 4: Financial solvency\nSub-section 4.1: Bankruptcy / Insolvency\n4.1.1 Have any bankruptcy or insolvency proceedings been initiated in respect of the assets of the EO in the last three years?\nIf Yes, please provide details. Yes No\nSub-section 4.2: Financial Standing\n4.2.1 Has the EO had a consistently good financial standing sufficient to meet financial commitments, over the last three years?\nIf Yes,—\n- evidence should be provided by the EO, such as a letter from the auditors or audited report, a copy of finalized accounts (including management accounts), etc.\n- if the accounts have not been audited, evidence should be provided by the EO from the related bank or financial institution.\nIf No, full details should be provided by the EO. Yes No\n4.2.2 If a newly established business, all records and information in relation to the financial status should be provided, for example, latest cash flow, balance sheet, profit and loss",
+        "text_offsets": [
+          3543,
+          5325
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 349.35,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 34,
+      "sdk_expanded_candidates": 72,
+      "date_windows": [],
+      "ranked_candidates": 84,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 349.35,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 4269.31,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2285,
+    "completion_tokens": 90,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 18,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "case_id": "perturbation_detection:115",
+  "task": "perturbation_detection",
+  "system": "temporal_vector_v2",
+  "thread_id": "cluster_00079_t0",
+  "question": {
+    "statement": "The 2025-03-10 Customs Rules formalize selectivity criteria for risk management, categorizing consignments into Red, Yellow, Blue, and Green lanes.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The provided documents indicate that the Customs Risk Management Rules of 2025 do formalize selectivity criteria for risk management. Clause 9 specifically mentions the use of selectivity criteria to categorize consignments into different lanes (Red, Yellow, Blue, and Green) based on risk assessment. However, the exact phrasing and categorization details are not explicitly provided in the given text, but the overall concept is consistent with the statement. The statement does not contain any specific values, percentages, or dates that contradict the documents.\", \"verdict\": \"CORRECT\"}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": "CORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_vector_v2",
+    "query": "The 2025-03-10 Customs Rules formalize selectivity criteria for risk management, categorizing consignments into Red, Yellow, Blue, and Green lanes.",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "20250310_Customs_Risk_Management_Rules_2025_০৪ মার্চ, ২০২৫_clause_2",
+          "clause_id": "20250310_Customs_Risk_Management_Rules_2025_০৪ মার্চ, ২০২৫_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_1224",
+          "title": "সংজ্ঞা",
+          "kind": "clause",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20250310_Customs_Risk_Management_Rules_2025",
+          "source_file": "customs_rules_OCR/20250310_Customs_Risk_Management_Rules_2025/20250310_Customs_Risk_Management_Rules_2025_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20250310_Customs_Risk_Management_Rules_2025/20250310_Customs_Risk_Management_Rules_2025_output.json",
+          "ocr_identifier_date": "2025-03-04",
+          "archive_date": "2025-03-10",
+          "publication_date": null,
+          "issuance_date": "2025-03-04",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.06628787878787878,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "ির্বাচিত পণ্যচালানের দলিলাদি পরীক্ষা ও নিরীক্ষা এবং পণ্য শতভাগ কায়িক পরীক্ষার জন্য নির্দিষ্ট ও চিহ্নিত করে;\n(র) “সিলেক্টভিটি (selectivity)” অর্থ কাস্টমস রিস্ক ম্যানেজমেন্ট কমিশনারেট কর্তৃক পরিচালিত কাস্টমস কম্পিউটার সিস্টেম দ্বারা বা উক্ত দপ্তর কর্তৃক ম্যানুয়ালি নির্ধারিত কার্যক্রম যাহা কোনো পণ্যচালানের ক্ষেত্রে নির্ধারিত ঝুঁকি নিরসন পদ্ধতি নির্দিষ্ট ও চিহ্নিত করে এবং যাহা ঝুঁকি নির্ণায়ক (risk indicator) অথবা দৈবচয়ন অথবা উভয়ের ভিত্তিতে ব্যবহার্য;\n(ল) “স্বয়ংক্রিয় ঝুঁকি ব্যবস্থাপনা পদ্ধতি (Automated Risk Management System) (এআরএমএস)” অ",
+        "text_offsets": [
+          4777,
+          5323
+        ]
+      },
+      {
+        "source": {
+          "id": "20250310_Customs_Risk_Management_Rules_2025_০৪ মার্চ, ২০২৫_clause_9",
+          "clause_id": "20250310_Customs_Risk_Management_Rules_2025_০৪ মার্চ, ২০২৫_clause_9",
+          "section": "clause_9",
+          "merged_clause_id": "clause_1231",
+          "title": "সিলেক্টভিটি নির্ণায়ক",
+          "kind": "clause",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20250310_Customs_Risk_Management_Rules_2025",
+          "source_file": "customs_rules_OCR/20250310_Customs_Risk_Management_Rules_2025/20250310_Customs_Risk_Management_Rules_2025_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20250310_Customs_Risk_Management_Rules_2025/20250310_Customs_Risk_Management_Rules_2025_output.json",
+          "ocr_identifier_date": "2025-03-04",
+          "archive_date": "2025-03-10",
+          "publication_date": null,
+          "issuance_date": "2025-03-04",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.06431159420289856,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "৯। সিলেক্টভিটি নির্ণায়ক।—কাস্টমস কম্পিউটার সিস্টেম নিম্নরূপ সিলেক্টভিটি নির্ণায়ক ব্যবহার করিবে, যথা:—\n(ক) এক বা একাধিক নির্ধারিত ঝুঁকি নির্দেশকের বিপরীতে ঘোষণার উপাত্তসমূহ এবং তৎসংশ্লিষ্ট অন্যান্য উপাত্তসমূহ তুলনা করিয়া সম্ভাব্য ঝুঁকি নিরূপণের লক্ষ্যে একটি স্বয়ংক্রিয় ঝুঁকি ব্যবস্থাপনা পদ্ধতি প্রতিষ্ঠা করা হইবে;\n(খ) ঝুঁকি ব্যবস্থাপনার মাধ্যমে ঝুঁকি নিরসনের লক্ষ্যে পণ্যচালান কাস্টমস কম্পিউটার সিস্টেমে রেড লেন, ইয়েলো লেন, ব্লু লেন ও গ্রিন লেন হিসেবে চিহ্নিত হইবে এবং আগত যাত্র",
+        "text_offsets": [
+          0,
+          480
+        ]
+      },
+      {
+        "source": {
+          "id": "20250310_Customs_Risk_Management_Rules_2025_০৪ মার্চ, ২০২৫_clause_3",
+          "clause_id": "20250310_Customs_Risk_Management_Rules_2025_০৪ মার্চ, ২০২৫_clause_3",
+          "section": "clause_3",
+          "merged_clause_id": "clause_1225",
+          "title": "কাস্টমস রিস্ক ম্যানেজমেন্ট কমিশনারেট (সিআরএমসি) এর ক্ষমতা ও কার্যাবলি",
+          "kind": "clause",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20250310_Customs_Risk_Management_Rules_2025",
+          "source_file": "customs_rules_OCR/20250310_Customs_Risk_Management_Rules_2025/20250310_Customs_Risk_Management_Rules_2025_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20250310_Customs_Risk_Management_Rules_2025/20250310_Customs_Risk_Management_Rules_2025_output.json",
+          "ocr_identifier_date": "2025-03-04",
+          "archive_date": "2025-03-10",
+          "publication_date": null,
+          "issuance_date": "2025-03-04",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.0625,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "তকরণের লক্ষ্যে টার্গেটিং ইন্টেলিজেন্স (targeting intelligence), কৃত্রিম বুদ্ধিমত্তা (artificial intelligence) এবং উপাত্ত বিশ্লেষণ ও ঝুঁকি ব্যবস্থাপনার অন্যাবিধ কৌশল প্রয়োগ করে সকল প্রকার ঝুঁকি ব্যবস্থাপনা বাস্তবায়ন করা;\n(ঙ) কাস্টমস সংক্রান্ত ঝুঁকি ব্যবস্থাপনা এবং এতদসংক্রান্ত ঝুঁকি প্রোফাইল (risk profile) তৈরি করা;\n(চ) কাস্টমস কম্পিউটার সিস্টেম ও স্বয়ংক্রিয় ঝুঁকি ব্যবস্থাপনা সিস্টেমের সিলেক্টভিটি নির্ণায়কের সামগ্রিক ব্যবস্থাপনা অর্থাৎ ঝুঁকির ভিত্তিতে পণ্য চালান রেড বা ইয়েলো বা ব্লু বা গ্রিন লেন নির্বাচন করা;\n(ছ) অনলাইন ভিত্তিক",
+        "text_offsets": [
+          490,
+          1024
+        ]
+      }
+    ],
+    "context_tokens": 1983,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 32.25,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 0,
+      "sdk_expanded_candidates": 0,
+      "date_windows": [
+        [
+          "2025-03-10",
+          "2025-03-10"
+        ]
+      ],
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 32.25,
+  "context_tokens": 1983,
+  "explanation": null,
+  "generation_ms": 19455.47,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2183,
+    "completion_tokens": 122,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 2,
+  "gold_evidence_recall": 1.0,
+  "gold_evidence_hit": true,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

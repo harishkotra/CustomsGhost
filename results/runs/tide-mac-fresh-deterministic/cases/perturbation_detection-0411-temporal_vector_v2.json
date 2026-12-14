@@ -1,0 +1,225 @@
+{
+  "case_id": "perturbation_detection:411",
+  "task": "perturbation_detection",
+  "system": "temporal_vector_v2",
+  "thread_id": "cluster_00749_t1",
+  "question": {
+    "statement": "Under the current regulatory regime, business entities previously certified under the Authorized Economic Operator (Accreditation) Rules 2018 must now adhere to the operational procedures prescribed by the Authorized Economic Operator (Recognition and Operation) Rules 2024.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The statement mentions that business entities previously certified under the Authorized Economic Operator (Accreditation) Rules 2018 must now adhere to the operational procedures prescribed by the Authorized Economic Operator (Recognition and Operation) Rules 2024. Document 1 confirms that the new rules apply to previously accredited entities, and Document 4 specifies that these entities will be recognized under the new rules and will receive new accreditation certificates. Therefore, the statement is accurate.\", \"verdict\": \"CORRECT\"}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": "CORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_vector_v2",
+    "query": "Under the current regulatory regime, business entities previously certified under the Authorized Economic Operator (Accreditation) Rules 2018 must now adhere to the operational procedures prescribed by the Authorized Economic Operator (Recognition and Operation) Rules 2024.",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_150",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_150",
+          "section": "clause_150",
+          "merged_clause_id": "clause_940",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.0584375,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "১. অথরাইজড ইকোনমিক অপারেটর (স্বীকৃতি প্রদান) বিধিমালা, ২০১৮ এর আওতায় স্বীকৃতি সনদপ্রাপ্ত অথরাইজড ইকোনমিক অপারেটরগণের প্রতিষ্ঠান ও সুবিধা নতুন অথরাইজড ইকোনমিক অপারেটর (স্বীকৃতি প্রদান ও পরিচালনা) বিধিমালা, ২০২৪ এর বিধি ২০ অনুসারে ব্যবস্থিত হবে।",
+        "text_offsets": [
+          0,
+          243
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_115",
+          "clause_id": "metadata_3",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "বিষয়: অথরাইজড ইকোনমিক অপারেটর (স্বীকৃতি প্রদান ও পরিচালনা) বিধিমালা, ২০২৪ এর উদ্দেশ্য বাস্তবায়নকল্পে বিস্তারিত কার্যপদ্ধতি সংক্রান্ত স্ট্যান্ডার্ড অপারেটিং প্রসিডিউর (Standard Operating Procedure) জারীকরণ।",
+          "kind": "metadata",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.05605654761904762,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "বিষয়: অথরাইজড ইকোনমিক অপারেটর (স্বীকৃতি প্রদান ও পরিচালনা) বিধিমালা, ২০২৪ এর উদ্দেশ্য বাস্তবায়নকল্পে বিস্তারিত কার্যপদ্ধতি সংক্রান্ত স্ট্যান্ডার্ড অপারেটিং প্রসিডিউর (Standard Operating Procedure) জারীকরণ।",
+        "text_offsets": [
+          0,
+          207
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_19",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_19",
+          "section": "clause_19",
+          "merged_clause_id": "clause_809",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.053892045454545456,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "১. অথরাইজড ইকোনমিক অপারেটর-এর স্বীকৃতির লক্ষ্যে আবেদন দাখিলের পূর্বে আবেদন দাখিলে ইচ্ছুক কোন ব্যক্তি বা প্রতিষ্ঠানের বা AEO সেন্টার ও কাস্টমস স্টেশনে কর্মরতদের অথরাইজড ইকোনমিক অপারেটর (স্বীকৃতি প্রদান ও পরিচালনা) বিধিমালা, ২০২৪ এর বিধি ৫-এ বর্ণিত বিষয়সমূহ সম্পর্কে সুস্পষ্ট ধারণা থাকতে হবে এবং আবেদন দাখিল ও প্রক্রিয়াকরণের ক্ষেত্রে উক্ত বিষয়সমূহ যথাযথভাবে অনুসরণ করতে হবে।",
+        "text_offsets": [
+          0,
+          372
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_151",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_151",
+          "section": "clause_151",
+          "merged_clause_id": "clause_941",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05191576086956522,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "২. সেন্টার পুরাতন বিধিমালার আওতায় স্বীকৃতিপ্রাপ্ত প্রতিষ্ঠানকে অথরাইজড ইকোনমিক অপারেটর (স্বীকৃতি প্রদান ও পরিচালনা) বিধিমালা, ২০২৪ এর আওতায় শ্রেণি-১ হিসাবে গণ্য করে পুরাতন সনদ বাতিলক্রমে নতুন স্বীকৃতি সনদ নম্বর ও সনদ প্রদান করবে এবং",
+        "text_offsets": [
+          0,
+          232
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_213-AIN_2024_65_Customs_২৯ মে, ২০২৪_clause_3",
+          "clause_id": "20240606_213-AIN_2024_65_Customs_২৯ মে, ২০২৪_clause_3",
+          "section": "clause_3",
+          "merged_clause_id": "clause_2829",
+          "title": "লাইসেন্স গ্রহণ",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:213/2024",
+          "document": "20240606_213-AIN_2024_65_Customs",
+          "source_file": "customs_sros_OCR/20240606_213-AIN_2024_65_Customs/20240606_213-AIN_2024_65_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_213-AIN_2024_65_Customs/20240606_213-AIN_2024_65_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.051250000000000004,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "৩। লাইসেন্স গ্রহণ।– সরাসরি রপ্তানিমুখী পোশাক শিল্প প্রতিষ্ঠানকে এই বিধিমালার অধীন প্রদত্ত সুবিধা ভোগ করিবার নিমিত্ত আইনের ধারা ১২ এবং ওয়্যারহাউস লাইসেন্সিং বিধিমালা, ২০২৪ এর আওতায় ওয়্যারহাউস লাইসেন্স প্রাপ্ত হইতে হইবে।",
+        "text_offsets": [
+          0,
+          218
+        ]
+      }
+    ],
+    "context_tokens": 2022,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 30.6,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 0,
+      "sdk_expanded_candidates": 0,
+      "date_windows": [
+        [
+          "2018-01-01",
+          "2018-12-31"
+        ],
+        [
+          "2024-01-01",
+          "2024-12-31"
+        ]
+      ],
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 30.6,
+  "context_tokens": 2022,
+  "explanation": null,
+  "generation_ms": 8905.0,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2226,
+    "completion_tokens": 106,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 3,
+  "gold_evidence_recall": 0.3333333333333333,
+  "gold_evidence_hit": true,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

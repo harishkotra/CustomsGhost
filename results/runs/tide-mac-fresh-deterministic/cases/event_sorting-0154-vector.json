@@ -1,0 +1,192 @@
+{
+  "case_id": "event_sorting:154",
+  "task": "event_sorting",
+  "system": "vector",
+  "thread_id": "cluster_00485_t0",
+  "question": {
+    "question": "Arrange these events in chronological order (earliest first).",
+    "events_shuffled": [
+      "The National Board of Revenue mandates the use of a formal declaration template for lift manufacturing inputs.",
+      "The National Board of Revenue introduces standardized declaration templates for the production of prefabricated building structures and motorcycles.",
+      "The National Board of Revenue expands the standardized declaration template to include electronics such as air conditioners, ATMs, and CCTV cameras."
+    ]
+  },
+  "answer": "{\"ordered_indices\": [1, 0, 2]}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": [
+      1,
+      0,
+      2
+    ],
+    "method": "json_indices",
+    "format_failure": false,
+    "kendall_tau": 0.33333333333333337,
+    "pairwise_accuracy": 0.6666666666666666
+  },
+  "trace": {
+    "system": "vector",
+    "query": "The National Board of Revenue mandates the use of a formal declaration template for lift manufacturing inputs.\nThe National Board of Revenue introduces standardized declaration templates for the production of prefabricated building structures and motorcycles.\nThe National Board of Revenue expands the standardized declaration template to include electronics such as air conditioners, ATMs, and CCTV cameras.",
+    "as_of": null,
+    "date_resolution": "unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "20250929_২৫ সেপ্টেম্বর, ২০২৫_clause_7",
+          "clause_id": "20250929_২৫ সেপ্টেম্বর, ২০২৫_clause_7",
+          "section": "clause_7",
+          "merged_clause_id": "clause_3210",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:384/2025",
+          "document": "20250929",
+          "source_file": "customs_sros_OCR/20250929/20250929_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250929/20250929_output.json",
+          "ocr_identifier_date": "2025-09-25",
+          "archive_date": "2025-09-29",
+          "publication_date": null,
+          "issuance_date": "2025-09-25",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8552402257919312,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": "৭। পণ্য উৎপাদনের আগে বা পরে রপ্তানি আদেশ বাতিল হইবার পর যদি নতুন নতুন রপ্তানি আদেশ পাওয়া যায় এবং এরূপ রপ্তানি আদেশের পণ্য ইতিমধ্যে এই প্রজ্ঞাপনের আওতায় আমদানিকৃত উপকরণ দ্বারা উৎপাদন করা সম্ভব হইলে কমিশনার, কাস্টমস, এক্সাইজ ও ভ্যাট কমিশনারেট-কে সকল দলিলসহ লিখিতভাবে অবহিত করিতে হইবে এবং অনুচ্ছেদ-২ তে বর্ণিত সময়ের মধ্যে রপ্তানি সম্পন্ন করিতে হইবে, তবে অধিকতর সময়ের প্রয়োজন হইলে শিল্প প্রতিষ্ঠানের আবেদনের প্রেক্ষিতে ও কাস্টমস, এক্সাইজ ও ভ্যাট কমিশনারেট এর কমিশনার এর মতামতের ভিত্তিতে জাতীয়",
+        "text_offsets": [
+          0,
+          488
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_193-AIN_2025_15_Customs_২৯ মে, ২০২৫_clause_6",
+          "clause_id": "20250602_193-AIN_2025_15_Customs_২৯ মে, ২০২৫_clause_6",
+          "section": "clause_6",
+          "merged_clause_id": "clause_3014",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:193/2025",
+          "document": "20250602_193-AIN_2025_15_Customs",
+          "source_file": "customs_sros_OCR/20250602_193-AIN_2025_15_Customs/20250602_193-AIN_2025_15_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_193-AIN_2025_15_Customs/20250602_193-AIN_2025_15_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8508310914039612,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "৫। ই-বাইক ও ই-বাইক এক্সেসরিজ উৎপাদনকারী কর্তৃক প্রতি একক ই-বাইক উৎপাদনের জন্য সম্ভাব্য বা যৌক্তিক অপচয়সহ কী কী উপকরণ কী পরিমাণে আবশ্যক (উপকরণ-উৎপাদ সহগ) সে সম্পর্কিত তথ্য পরিশিষ্ট-২ অনুযায়ী ৩ (তিন) কপি পণ্য আমদানির পূর্বেই সংশ্লিষ্ট ভ্যাট কমিশনারেট এর কমিশনার বরাবর দাখিল করিতে হইবে এবং কমিশনার উক্ত উপকরণ-উৎপাদ সহগ অনুমোদনপূর্বক প্রতিস্বাক্ষর করিবেন এবং একটি কপি অফিসের রেকর্ডহিসাবে সংরক্ষণ করিবেন, দ্বিতীয় কপি জাতীয় রাজস্ব বোর্ডের সদস্য (কাস্টমস নীতি) বরাবরে প্রেরণ করিবেন এবং অপর ক",
+        "text_offsets": [
+          0,
+          484
+        ]
+      },
+      {
+        "source": {
+          "id": "20220717_202-_2022_110_২৮ জুন, ২০২২_clause_3",
+          "clause_id": "20220717_202-_2022_110_২৮ জুন, ২০২২_clause_3",
+          "section": "clause_3",
+          "merged_clause_id": "clause_2363",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": null,
+          "document": "20220717_202-_2022_110",
+          "source_file": "customs_sros_OCR/20220717_202-_2022_110/20220717_202-_2022_110_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20220717_202-_2022_110/20220717_202-_2022_110_output.json",
+          "ocr_identifier_date": "2022-06-28",
+          "archive_date": "2022-07-17",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8503978848457336,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "(২) Automated Teller Machine (ATM) এবং Closed Circuit Camera উৎপাদনকারী শিল্প প্রতিষ্ঠান কর্তৃক কারখানা স্থাপনের পর এই প্রজ্ঞাপনের অধীন রেয়াতী সুবিধায় কাঁচামাল বা যন্ত্রাংশ আমদানির অনুমোদনের জন্য জাতীয় রাজস্ব বোর্ডের সদস্য (কাস্টমস: নীতি ও আইসিটি) বরাবর আবেদন করিতে হইবে এবং উক্ত আবেদন বিবেচনার ক্ষেত্রে প্রথম সচিব (কাস্টমস নীতি) জাতীয় রাজস্ব বোর্ড, সংশ্লিষ্ট ভ্যাট বিভাগীয় কর্মকর্তা এবং শিল্প মন্ত্রণালয়ের প্রতিনিধির সমন্বয়ে গঠিত কমিটি আবেদনকারী প্রতিষ্ঠান সরেজমিনে পরিদর্শন ও যাচাইপূর্বক জাতীয় রাজস্ব বোর্ডের সদস্য",
+        "text_offsets": [
+          0,
+          516
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_193-AIN_2025_15_Customs_২৯ মে, ২০২৫_clause_3",
+          "clause_id": "20250602_193-AIN_2025_15_Customs_২৯ মে, ২০২৫_clause_3",
+          "section": "clause_3",
+          "merged_clause_id": "clause_3011",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:193/2025",
+          "document": "20250602_193-AIN_2025_15_Customs",
+          "source_file": "customs_sros_OCR/20250602_193-AIN_2025_15_Customs/20250602_193-AIN_2025_15_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_193-AIN_2025_15_Customs/20250602_193-AIN_2025_15_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8484365940093994,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": "২। এই প্রজ্ঞাপনে উল্লেখিত অব্যাহতির সুযোগ গ্রহণের জন্য",
+        "text_offsets": [
+          0,
+          54
+        ]
+      }
+    ],
+    "context_tokens": 2046,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 20.57,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 20.57,
+  "context_tokens": 2046,
+  "explanation": null,
+  "generation_ms": 13692.56,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2222,
+    "completion_tokens": 14,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 5,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

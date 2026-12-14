@@ -1,0 +1,274 @@
+{
+  "case_id": "perturbation_detection:118",
+  "task": "perturbation_detection",
+  "system": "vector",
+  "thread_id": "cluster_00079_t0",
+  "question": {
+    "statement": "The 2023-09-27 NBR Directive introduced a new tiered fee structure for PSI agencies based on the CIF value of the imported goods.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not contain any information about a 2023-09-27 NBR Directive that introduced a new tiered fee structure for PSI agencies based on the CIF value of the imported goods. The documents mention customs regulations and orders but do not specify the exact directive or fee structure as mentioned in the statement.\", \"verdict\": \"INCORRECT\"}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "vector",
+    "query": "The 2023-09-27 NBR Directive introduced a new tiered fee structure for PSI agencies based on the CIF value of the imported goods.",
+    "as_of": "2023-09-27",
+    "date_resolution": "single dated reference",
+    "evidence": [
+      {
+        "source": {
+          "id": "20200611_127-AIN_2020_78_Customs_৩ জুন, ২০২০_clause_2",
+          "clause_id": "20200611_127-AIN_2020_78_Customs_৩ জুন, ২০২০_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_2006",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:127/2020",
+          "document": "20200611_127-AIN_2020_78_Customs",
+          "source_file": "customs_sros_OCR/20200611_127-AIN_2020_78_Customs/20200611_127-AIN_2020_78_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20200611_127-AIN_2020_78_Customs/20200611_127-AIN_2020_78_Customs_output.json",
+          "ocr_identifier_date": "2020-06-03",
+          "archive_date": "2020-06-11",
+          "publication_date": null,
+          "issuance_date": "2020-06-03",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8604405522346497,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": "২। ৩০ মে, ২০১৮ খ্রিস্টাব্দ তারিখে জারীকৃত জাতীয় রাজস্ব বোর্ডের বিশেষ আদেশ প্রজ্ঞাপন নং ২১৮/২০১৮/কাস্টমস এতদ্দ্বারা রহিত করা হইল।",
+        "text_offsets": [
+          0,
+          128
+        ]
+      },
+      {
+        "source": {
+          "id": "20240924_২৩-০৯-২০২৪_clause_2",
+          "clause_id": "20240924_২৩-০৯-২০২৪_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_790",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20240924",
+          "source_file": "customs_gos_OCR/20240924/20240924_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20240924/20240924_output.json",
+          "ocr_identifier_date": null,
+          "archive_date": "2024-09-24",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8598931431770325,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "২। সাব-কন্ট্রাক্ট বা চুক্তিভিত্তিক পণ্য উৎপাদনপূর্বক রপ্তানি সংক্রান্ত এ আদেশ জনস্বার্থে কাস্টমস আইন ২০২৩ এর ধারা ২৬৬ এ প্রদত্ত ক্ষমতাবলে জারি করা হইলো এবং অবিলম্বে তা কার্যকর হইবে।",
+        "text_offsets": [
+          0,
+          181
+        ]
+      },
+      {
+        "source": {
+          "id": "20240912_১২-০৯-২০২৪_clause_4",
+          "clause_id": "20240912_১২-০৯-২০২৪_clause_4",
+          "section": "clause_4",
+          "merged_clause_id": "clause_786",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20240912",
+          "source_file": "customs_gos_OCR/20240912/20240912_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20240912/20240912_output.json",
+          "ocr_identifier_date": null,
+          "archive_date": "2024-09-12",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8577749133110046,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "৪। কাস্টমস আইন, ২০২৩ (২০২৩ সনের ৫৭ নং আইন) এর ধারা ২৬৬ এ প্রদত্ত ক্ষমতাবলে এ আদেশ জারী করা হল।",
+        "text_offsets": [
+          0,
+          94
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_1574",
+          "clause_id": "metadata_2",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "পরিশিষ্ট-১",
+          "kind": "metadata",
+          "instrument_type": "sros",
+          "instrument": "sro:193/2025",
+          "document": "20250602_193-AIN_2025_15_Customs",
+          "source_file": "customs_sros_OCR/20250602_193-AIN_2025_15_Customs/20250602_193-AIN_2025_15_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_193-AIN_2025_15_Customs/20250602_193-AIN_2025_15_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8550646305084229,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": "পরিশিষ্ট-১\n\n[অনুচ্ছেদ ৪ দ্রষ্টব্য]\nকারখানা পরিদর্শন প্রতিবেদন\n\nআমরা নিম্নস্বাক্ষরকারীগণ বিগত ------------খ্রি. তারিখ-------------------- নামীয় ই-বাইক ও ই-বাইক এক্সেসরিজ উৎপাদনকারী শিল্প কারখানা সরেজমিনে পরিদর্শন করিয়াছি। পরিদর্শনে প্রাপ্ত তথ্যাদি নিম্নরূপ, যথা:-\n\n১। প্রতিষ্ঠানের নাম ও ঠিকানা :\n২। মূসক নিবন্ধন নম্বর (BIN) :\n৩। মালিক/স্বত্বাধিকারীর নাম ও ঠিকানা (বর্তমান/স্থায়ী) :\n৪। আয়কর সনদ নম্বর (TIN) :\n৫। জমি ও ভবনের বিবরণ :\n(ক) জমি ও ভবন নিজস্ব কিনা :\n(খ) মোট জমির পরিমাণ :\n(গ) কারখানা ভবনের (ওয়ারহাউসসহ) আয়তন :\n(ঘ) কারখানা ভবনের প্রকৃ",
+        "text_offsets": [
+          0,
+          547
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_97",
+          "clause_id": "metadata_12",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "অধ্যায়-৮ কাস্টমস পোস্ট ক্লিয়ারেন্স অডিট পরবর্তী পদক্ষেপ",
+          "kind": "metadata",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20230927",
+          "source_file": "customs_gos_OCR/20230927/20230927_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20230927/20230927_output.json",
+          "ocr_identifier_date": "2023-10-10",
+          "archive_date": "2023-09-27",
+          "publication_date": null,
+          "issuance_date": "2023-09-27",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8547418713569641,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 5,
+        "text": "কাস্টমস পোস্ট ক্লিয়ারেন্স অডিট ম্যানুয়াল, ২০২৩\nঅধ্যায়-৮\nকাস্টমস পোস্ট ক্লিয়ারেন্স অডিট পরবর্তী পদক্ষেপ",
+        "text_offsets": [
+          0,
+          106
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_1664",
+          "clause_id": "metadata_2",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "প্রস্তাবনা",
+          "kind": "metadata",
+          "instrument_type": "sros",
+          "instrument": "sro:229/2025",
+          "document": "20250602_229-AIN_2025_51_Customs",
+          "source_file": "customs_sros_OCR/20250602_229-AIN_2025_51_Customs/20250602_229-AIN_2025_51_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_229-AIN_2025_51_Customs/20250602_229-AIN_2025_51_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8546016812324524,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 6,
+        "text": "− জাতীয় রাজস্ব বোর্ড, কাস্টমস আইন, ২০২৩ (২০২৩ সনের ৫৭ নং আইন) এর ধারা ২৬৩, ধারা ২৫৮ এবং এবং দ্বিতীয় তফসিলের ক্রমিক নং (৫৫) এর সহিত পঠিতব্য, এ প্রদত্ত ক্ষমতাবলে, নিম্নরূপ বিধিমালা প্রণয়ন করিল, যথা:-",
+        "text_offsets": [
+          0,
+          200
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_172-AIN_2024_24_Customs_২৯ মে, ২০২৪_clause_9",
+          "clause_id": "20240606_172-AIN_2024_24_Customs_২৯ মে, ২০২৪_clause_9",
+          "section": "clause_9",
+          "merged_clause_id": "clause_2627",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:172/2024",
+          "document": "20240606_172-AIN_2024_24_Customs",
+          "source_file": "customs_sros_OCR/20240606_172-AIN_2024_24_Customs/20240606_172-AIN_2024_24_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_172-AIN_2024_24_Customs/20240606_172-AIN_2024_24_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.854432225227356,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 7,
+        "text": "২। ২২ মে, ২০২৩ খ্রিষ্টাব্দ তারিখে জারীকৃত এস.আর.ও. ন",
+        "text_offsets": [
+          0,
+          52
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 56.25,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 56.25,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 18734.0,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2255,
+    "completion_tokens": 83,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 6,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

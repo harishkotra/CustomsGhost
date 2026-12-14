@@ -1,0 +1,291 @@
+{
+  "case_id": "event_sorting:16",
+  "task": "event_sorting",
+  "system": "temporal_vector_v2",
+  "thread_id": "cluster_00010_t0",
+  "question": {
+    "question": "Arrange these milestones in the evolution of industrial duty concessions in chronological order.",
+    "events_shuffled": [
+      "The government introduces a multi-table structure for specific industrial raw material concessions.",
+      "The government mandates a three percent cap on ad valorem duty for specific imports.",
+      "The government transitions the legal framework for industrial concessions to the Customs Act.",
+      "The government standardizes a five percent excess duty exemption for industrial inputs."
+    ]
+  },
+  "answer": "{\"ordered_indices\": [2, 1, 3, 0]}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": [
+      2,
+      1,
+      3,
+      0
+    ],
+    "method": "json_indices",
+    "format_failure": false,
+    "kendall_tau": 0.0,
+    "pairwise_accuracy": 0.5
+  },
+  "trace": {
+    "system": "temporal_vector_v2",
+    "query": "The government introduces a multi-table structure for specific industrial raw material concessions.\nThe government mandates a three percent cap on ad valorem duty for specific imports.\nThe government transitions the legal framework for industrial concessions to the Customs Act.\nThe government standardizes a five percent excess duty exemption for industrial inputs.",
+    "as_of": null,
+    "date_resolution": "date unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_107",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_107",
+          "section": "clause_107",
+          "merged_clause_id": "clause_897",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "১৮. সংশ্লিষ্ট কাস্টমস স্টেশন কর্তৃপক্ষ দাখিলকৃত পণ্য ঘোষণা (বিল অব এন্ট্রি/বিল অব এক্সপোর্ট) অনুসারে সংশ্লিষ্ট স্বীকৃতিপ্রাপ্ত প্রতিষ্ঠানকে প্রযোজ্য শুল্ক ও কর (যদি থাকে) সরকারি কোষাগারে জমা প্রদান করার সুযোগ প্রদান করবে।",
+        "text_offsets": [
+          0,
+          221
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_111",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_111",
+          "section": "clause_111",
+          "merged_clause_id": "clause_901",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "২২. মনোনীত কর্মকর্তা মনোনয়ন প্রাপ্তির ৩ (তিন) কার্যদিবসের মধ্যে প্রতিষ্ঠানের অজ্ঞানে আমদানি পণ্য বা রপ্তানিব্য পণ্য কায়িক পরীক্ষা করে পরিশিষ্ট ৭.৫ অনুসারে কায়িক পরীক্ষণ প্রতিবেদন সংশ্লিষ্ট বিভাগীয় কর্মকর্তা বরাবর প্রেরণ করবে।",
+        "text_offsets": [
+          0,
+          225
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_3",
+          "clause_id": "metadata_1",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "১৯৬৯ সনের ৪ নং আইন",
+          "kind": "metadata",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-bangla",
+          "source_file": "customs_acts_OCR/customs-act-1969-bangla/customs-act-1969-bangla_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-bangla/customs-act-1969-bangla_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "১৯৬৯ সনের ৪ নং আইন\n(৮ই মার্চ, ১৯৬৯)\n\nকাস্টমস সম্পর্কিত আইন একীকৃত করণ এবং সংশোধনকল্পে প্রণীত আইন।",
+        "text_offsets": [
+          0,
+          97
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_171-AIN_2024_23_Customs_২৯ মে, ২০২৪_clause_8",
+          "clause_id": "20240606_171-AIN_2024_23_Customs_২৯ মে, ২০২৪_clause_8",
+          "section": "clause_8",
+          "merged_clause_id": "clause_2616",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:171/2024",
+          "document": "20240606_171-AIN_2024_23_Customs",
+          "source_file": "customs_sros_OCR/20240606_171-AIN_2024_23_Customs/20240606_171-AIN_2024_23_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_171-AIN_2024_23_Customs/20240606_171-AIN_2024_23_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "(৭) শর্ত (৫) অনুযায়ী প্রদত্ত অঙ্গীকার লঙ্ঘিত হইয়াছে মর্মে প্রমাণিত হইলে, আমদানিকৃত যন্ত্রপাতি ও যন্ত্রাংশের উপর প্রযোজ্য সমুদয় শুল্ক ও কর মাসিক ৫% (পাঁচ শতাংশ) সুদসহ আদায়যোগ্য হইবে।",
+        "text_offsets": [
+          0,
+          181
+        ]
+      },
+      {
+        "source": {
+          "id": "20250929_২৫ সেপ্টেম্বর, ২০২৫_clause_3",
+          "clause_id": "20250929_২৫ সেপ্টেম্বর, ২০২৫_clause_3",
+          "section": "clause_3",
+          "merged_clause_id": "clause_3206",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:384/2025",
+          "document": "20250929",
+          "source_file": "customs_sros_OCR/20250929/20250929_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250929/20250929_output.json",
+          "ocr_identifier_date": "2025-09-25",
+          "archive_date": "2025-09-29",
+          "publication_date": null,
+          "issuance_date": "2025-09-25",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.047619047619047616,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "৩। রপ্তানি শেষে শিল্প প্রতিষ্ঠান এই প্রজ্ঞাপনের আওতায় কাঁচামাল আমদানি ও তদ্দ্বারা উৎপাদিত পণ্য রপ্তানি সংশ্লিষ্ট দলিলাদি সংশ্লিষ্ট কাস্টমস, এক্সাইজ ও ভ্যাট কমিশনারেট এর নিকট দাখিল করিবেন।",
+        "text_offsets": [
+          0,
+          187
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_817",
+          "clause_id": "metadata_2",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "এস.আর.ও. নং ১৪৭-আইন/২০১৭/৩৩/কাস্টমস",
+          "kind": "metadata",
+          "instrument_type": "sros",
+          "instrument": "sro:147/2017",
+          "document": "20170601_147-AIN_",
+          "source_file": "customs_sros_OCR/20170601_147-AIN_/20170601_147-AIN__output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20170601_147-AIN_/20170601_147-AIN__output.json",
+          "ocr_identifier_date": "2017-06-01",
+          "archive_date": "2017-06-01",
+          "publication_date": null,
+          "issuance_date": "2017-06-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.047619047619047616,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 6,
+        "text": "এস.আর.ও. নং ১৪৭-আইন/২০১৭/৩৩/কাস্টমস।- Customs Act, 1969 (Act No. IV of 1969) এর section 219 এ প্রদত্ত ক্ষমতাবলে, section 13 এবং section 207 এর উদ্দেশ্য পূরণকল্পে, জাতীয় রাজস্ব বোর্ড, কুরিয়ার সার্ভিস (শুল্কায়ন) পরিচালনা এবং লাইসেন্সিং বিধিমালা, ২০১৬ এর নিম্নরূপ সংশোধন করিল, যথা:-\n\nউপরিউক্ত বিধিমালার-",
+        "text_offsets": [
+          0,
+          302
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_146",
+          "clause_id": "metadata_3",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "বিষয়",
+          "kind": "metadata",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250416",
+          "source_file": "customs_gos_OCR/20250416/20250416_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250416/20250416_output.json",
+          "ocr_identifier_date": "2024-04-15",
+          "archive_date": "2025-04-16",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.047619047619047616,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 7,
+        "text": "বিষয়ঃ বাণিজ্যিক আমদানিকারক কর্তৃক অপরিশোধিত ভোজ্য তেল (এইচ এস কোড হেডিং ১৫.০৭, ১৫.১১ ও ১৫.১৮) আমদানির ক",
+        "text_offsets": [
+          0,
+          104
+        ]
+      }
+    ],
+    "context_tokens": 2046,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 75.29,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 4,
+      "sdk_seed_count": 0,
+      "sdk_expanded_candidates": 0,
+      "date_windows": [],
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 75.29,
+  "context_tokens": 2046,
+  "explanation": null,
+  "generation_ms": 14886.7,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2236,
+    "completion_tokens": 17,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 4,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

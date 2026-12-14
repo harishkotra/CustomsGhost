@@ -1,0 +1,192 @@
+{
+  "case_id": "event_sorting:41",
+  "task": "event_sorting",
+  "system": "vector",
+  "thread_id": "cluster_00047_t3",
+  "question": {
+    "question": "Arrange these events in chronological order (earliest first).",
+    "events_shuffled": [
+      "The timeframe for submitting a baggage declaration due to error or unavoidable circumstances is set to seven days from the arrival date.",
+      "The timeframe for submitting a baggage declaration due to error or unavoidable circumstances is set to twenty-one days from the arrival date.",
+      "The timeframe for submitting a baggage declaration due to error or unavoidable circumstances is set to three days from the arrival date."
+    ]
+  },
+  "answer": "{\"ordered_indices\": [2, 0, 1]}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": [
+      2,
+      0,
+      1
+    ],
+    "method": "json_indices",
+    "format_failure": false,
+    "kendall_tau": -0.33333333333333337,
+    "pairwise_accuracy": 0.3333333333333333
+  },
+  "trace": {
+    "system": "vector",
+    "query": "The timeframe for submitting a baggage declaration due to error or unavoidable circumstances is set to seven days from the arrival date.\nThe timeframe for submitting a baggage declaration due to error or unavoidable circumstances is set to twenty-one days from the arrival date.\nThe timeframe for submitting a baggage declaration due to error or unavoidable circumstances is set to three days from the arrival date.",
+    "as_of": null,
+    "date_resolution": "unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_92",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_92",
+          "section": "clause_92",
+          "merged_clause_id": "clause_419",
+          "title": "Entry for home-consumption or warehousing",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8706534504890442,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": "79. Entry for home-consumption or warehousing.- (1) The owner of any imported goods shall make entry of such goods for home-consumption or warehousing or for any other approved purpose by delivering to the appropriate officer a bill of entry thereof in such form and manner and containing such particulars as the Board may direct:\nProvided that, if the owner makes and subscribes a declaration before the appropriate officer to the effect that he is unable, for want of 3[such information as is essential for submitting a bill of entry], then the said officer shall permit him, previous to the entry thereof, to examine the goods in the presence of an officer of customs or to deposit such goods in a public warehouse appointed under section 12 without warehousing the same, pending the production of such information.\n4[(1A) The Commissioner of Customs may within the period specified in sub-section (2) require the owner who has delivered or transmitted a bill of entry in electronic form to submit to the appropriate officer a paper bill of entry duly signed by the owner or his authorized agent, containing such information and documents as the said Commissioner may specify;]\n5[(2) A bill of entry under sub-section (1) may be presented and the goods be cleared at any time within 20[thirty] days of the date of unloading thereof at a customs-port or a land customs-station or customs-inland container depot or 21[within twenty one days of] the date of unloading thereof at a customs- airport or within such extended period as the 6[Commissioner of Customs] may deem fit:\n7[Provided that the Commissioner of Customs may permit a bill of entry to be presented even before the delivery of the manifest if the vessel or the aircraft by which the goods have been shipped for importation into Bangladesh is expected to arrive within thirty days from the date of such presentation.]\n(3) If the 6[Commissioner of Customs] is satisfied that the rate of customs-duty is not adversely affected and that there was no intention to defraud, he may in exceptional circumstances and for reasons to be recorded in writing permit substitution of a bill of entry for home-consumption for a bill of entry for warehousing or vice versa.",
+        "text_offsets": [
+          0,
+          2221
+        ]
+      },
+      {
+        "source": {
+          "id": "20240613_217-_2024_67_০৪ জুন, ২০২৪_clause_7",
+          "clause_id": "20240613_217-_2024_67_০৪ জুন, ২০২৪_clause_7",
+          "section": "clause_7",
+          "merged_clause_id": "clause_2873",
+          "title": "আবেদন প্রক্রিয়াকরণ",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": null,
+          "document": "20240613_217-_2024_67",
+          "source_file": "customs_sros_OCR/20240613_217-_2024_67/20240613_217-_2024_67_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240613_217-_2024_67/20240613_217-_2024_67_output.json",
+          "ocr_identifier_date": "2024-06-04",
+          "archive_date": "2024-06-13",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8664672374725342,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "৭। আবেদন প্রক্রিয়াকরণ।—(১) বিধি ৬ অনুযায়ী পূর্ণাঙ্গ আবেদন প্রাপ্তির পর অথরাইজড ইকোনমিক অপারেটরদের স্বীকৃতির প্রাপ্তির যোগ্যতা ও শর্তাবলি মূল্যায়নের প্রক্রিয়া উদ্যোগ গ্রহণ করিতে হইবে।\n(২) অথরাইজড ইকোনমিক অপারেটরের স্বীকৃতির প্রাপ্তির যোগ্যতা ও শর্তাবলি মূল্যায়ন করিবার লক্ষ্যে মহাপরিচালক, সেন্টার প্রয়োজনীয় সংখ্যক কর্মকর্তার সমন্বয়ে এক বা একাধিক মূল্যায়নকারী টিম গঠন করিবে।\n(৩) মহাপরিচালক, সেন্টার প্রতিটি আবেদন প্রক্রিয়াকরণের জন্য উপ-বিধি (২) এর আওতায় গঠিত কোনো ম",
+        "text_offsets": [
+          0,
+          474
+        ]
+      },
+      {
+        "source": {
+          "id": "20230425_২৪ এপ্রিল, ২০২৩_clause_4",
+          "clause_id": "20230425_২৪ এপ্রিল, ২০২৩_clause_4",
+          "section": "clause_4",
+          "merged_clause_id": "clause_667",
+          "title": "ট্রানজিট অপারেটর হিসাবে তালিকাভুক্তকরণ",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20230425",
+          "source_file": "customs_gos_OCR/20230425/20230425_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20230425/20230425_output.json",
+          "ocr_identifier_date": "2023-04-24",
+          "archive_date": "2023-04-25",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8585227131843567,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "৫। ট্রানজিট অপারেটর হিসাবে তালিকাভুক্তকরণ: (১) ট্রানজিট বা ট্রানশিপমেন্ট পণ্যের অপারেটর হিসাবে তালিকাভুক্তির লক্ষ্যে অনুচ্ছেদ ৫(ক) এ বর্ণিত অনুমোদিত ব্যক্তি নিম্নবর্ণিত দলিলাদিসহ কাস্টম হাউসের লাইসেন্সিং কর্তৃপক্ষ বরাবরে আবেদন করিবেন:\nক) পরিশিষ্ট-৪ অনুযায়ী আবেদন;\nখ) ক্লিয়ারিং ও ফরওয়ার্ডিং এজেন্ট লাইসেন্সের হালনাগাদ নবায়িত সত্যায়িত অনুলিপি;\nগ) তথ্য প্রযুক্তি সক্ষমতার বিবরণী;\n(২) লাইসেন্সিং কর্তৃপক্ষ লাইসেন্স শাখায় সংরক্ষিত তথ্য এবং কাস্টমস কম্পিউটার সিস্টেম হইতে প্রাপ্ত তথ্যের ভিত্ত",
+        "text_offsets": [
+          0,
+          492
+        ]
+      },
+      {
+        "source": {
+          "id": "20250216_SRO-217-Ain-2024-67-Customs_৬ জুন, ২০২৪_clause_7",
+          "clause_id": "20250216_SRO-217-Ain-2024-67-Customs_৬ জুন, ২০২৪_clause_7",
+          "section": "clause_7",
+          "merged_clause_id": "clause_1072",
+          "title": "আবেদন প্রক্রিয়াকরণ",
+          "kind": "clause",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20250216_SRO-217-Ain-2024-67-Customs",
+          "source_file": "customs_rules_OCR/20250216_SRO-217-Ain-2024-67-Customs/20250216_SRO-217-Ain-2024-67-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20250216_SRO-217-Ain-2024-67-Customs/20250216_SRO-217-Ain-2024-67-Customs_output.json",
+          "ocr_identifier_date": "2024-06-06",
+          "archive_date": "2025-02-16",
+          "publication_date": null,
+          "issuance_date": "2024-06-04",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8572185039520264,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": "৭। আবেদন প্রক্রিয়াকরণ।— (১) বিধি ৬ অনুযায়ী পূর্ণাঙ্গ আবেদন প্রাপ্তির পর",
+        "text_offsets": [
+          0,
+          71
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 69.22,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 69.22,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 14281.4,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2258,
+    "completion_tokens": 14,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 3,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

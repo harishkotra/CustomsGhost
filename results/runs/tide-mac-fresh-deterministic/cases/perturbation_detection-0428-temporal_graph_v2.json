@@ -1,0 +1,356 @@
+{
+  "case_id": "perturbation_detection:428",
+  "task": "perturbation_detection",
+  "system": "temporal_graph_v2",
+  "thread_id": "cluster_00773_t0",
+  "question": {
+    "statement": "On June 6, 2024, furniture was officially reclassified as a standalone 'Industrial Sector' in the First Schedule to support industrial development.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not contain any information regarding the reclassification of furniture as a standalone 'Industrial Sector' in the First Schedule on June 6, 2024. The documents mention the revocation of certain SROs related to customs regulations but do not address the reclassification of furniture or any changes to the First Schedule.\", \"verdict\": \"INCORRECT\"}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_graph_v2",
+    "query": "On June 6, 2024, furniture was officially reclassified as a standalone 'Industrial Sector' in the First Schedule to support industrial development.",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "20240606_184-AIN_2024_36_Customs_২৯ মে, ২০২৪_clause_2",
+          "clause_id": "20240606_184-AIN_2024_36_Customs_২৯ মে, ২০২৪_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_2648",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:184/2024",
+          "document": "20240606_184-AIN_2024_36_Customs",
+          "source_file": "customs_sros_OCR/20240606_184-AIN_2024_36_Customs/20240606_184-AIN_2024_36_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_184-AIN_2024_36_Customs/20240606_184-AIN_2024_36_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.07835588972431078,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "২। অভ্যন্তরীণ সম্পদ বিভাগ কর্তৃক ৩ জুন, ২০২১ খ্রিষ্টাব্দ তারিখে জারীকৃত প্রজ্ঞাপন এস.আর.ও. নং ১২৪-আইন/২০২১/১৩/কাস্টমস এতদ্দ্বারা রহিত করা হইল।",
+        "text_offsets": [
+          0,
+          142
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_173-AIN_2024_25_Customs_২৯ মে, ২০২৪_clause_2",
+          "clause_id": "20240606_173-AIN_2024_25_Customs_২৯ মে, ২০২৪_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_2630",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:173/2024",
+          "document": "20240606_173-AIN_2024_25_Customs",
+          "source_file": "customs_sros_OCR/20240606_173-AIN_2024_25_Customs/20240606_173-AIN_2024_25_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_173-AIN_2024_25_Customs/20240606_173-AIN_2024_25_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.06469579120214329,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "২। ২৯ জুন, ২০২২ খ্রিস্টাব্দ তারিখে জারীকৃত প্রজ্ঞাপন এস,আর,ও নং ২০১-আইন/২০২২/১০৯/কাস্টমস এতদ্দ্বারা রহিত করা হইল।",
+        "text_offsets": [
+          0,
+          113
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_162-AIN_2024_14_Customs_২৯ মে, ২০২৪_clause_2",
+          "clause_id": "20240606_162-AIN_2024_14_Customs_২৯ মে, ২০২৪_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_2572",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:162/2024",
+          "document": "20240606_162-AIN_2024_14_Customs",
+          "source_file": "customs_sros_OCR/20240606_162-AIN_2024_14_Customs/20240606_162-AIN_2024_14_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_162-AIN_2024_14_Customs/20240606_162-AIN_2024_14_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.06307017543859648,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "২। ১ জুন, ২০২২ খ্রিষ্টাব্দ তারিখে জারীকৃত প্রজ্ঞাপন এস,আর,ও নং ১১৮-আইন/২০২২/৬৬/কাস্টমস এতদ্দ্বারা রহিত করা হইল।",
+        "text_offsets": [
+          0,
+          111
+        ]
+      },
+      {
+        "source": {
+          "id": "20240708_236-_2024_78_২৬ জুন, ২০২৪_clause_2",
+          "clause_id": "20240708_236-_2024_78_২৬ জুন, ২০২৪_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_2943",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:236/2024",
+          "document": "20240708_236-_2024_78",
+          "source_file": "customs_sros_OCR/20240708_236-_2024_78/20240708_236-_2024_78_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240708_236-_2024_78/20240708_236-_2024_78_output.json",
+          "ocr_identifier_date": "2024-06-26",
+          "archive_date": "2024-07-08",
+          "publication_date": null,
+          "issuance_date": "2024-06-26",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.06027950310559006,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "২। ৩০ মে, ২০২৪ খ্রিষ্টাব্দ তারিখ জারীকৃত প্রজ্ঞাপন এস.আর.ও. নং ১৯৯-আইন/২০২৪/৫১/কাস্টমস এতদ্বারা রহিত করা হইল।",
+        "text_offsets": [
+          0,
+          109
+        ]
+      },
+      {
+        "source": {
+          "id": "20210603_129-AIN_2021_18_Customs_১০ জ্যৈষ্ঠ, ১৪২৮ বঙ্গাব্দ/২৪ মে, ২০২১ খ্রিষ্টাব্দ_clause_2",
+          "clause_id": "20210603_129-AIN_2021_18_Customs_১০ জ্যৈষ্ঠ, ১৪২৮ বঙ্গাব্দ/২৪ মে, ২০২১ খ্রিষ্টাব্দ_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_2126",
+          "title": "২।",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:129/2021",
+          "document": "20210603_129-AIN_2021_18_Customs",
+          "source_file": "customs_sros_OCR/20210603_129-AIN_2021_18_Customs/20210603_129-AIN_2021_18_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20210603_129-AIN_2021_18_Customs/20210603_129-AIN_2021_18_Customs_output.json",
+          "ocr_identifier_date": "2021-05-24",
+          "archive_date": "2021-06-03",
+          "publication_date": null,
+          "issuance_date": "2021-05-24",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05982513901082821,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "২। ৩ জুন, ২০২০ খ্রিষ্টাব্দ তারিখে জারীকৃত প্রজ্ঞাপন এস.আর.ও. নং ১২৪-আইন/২০২০/৭৫/ কাস্টমস এতদ্দ্বারা রহিত করা হইল।",
+        "text_offsets": [
+          0,
+          113
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_169-AIN_2024_21_Customs_২৯ মে, ২০২৪_clause_5",
+          "clause_id": "20240606_169-AIN_2024_21_Customs_২৯ মে, ২০২৪_clause_5",
+          "section": "clause_5",
+          "merged_clause_id": "clause_2601",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:169/2024",
+          "document": "20240606_169-AIN_2024_21_Customs",
+          "source_file": "customs_sros_OCR/20240606_169-AIN_2024_21_Customs/20240606_169-AIN_2024_21_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_169-AIN_2024_21_Customs/20240606_169-AIN_2024_21_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05710827067669173,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 6,
+        "text": "৫। ৩ জুন, ২০২১ খ্রিস্টাব্দ তারিখে জারীকৃত প্রজ্ঞাপন এস.আর.ও. নং- ১২০-আইন/২০২১/০৯/কাস্টমস এতদ্দ্বারা রহিত করা হইল।",
+        "text_offsets": [
+          0,
+          113
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_213-AIN_2024_65_Customs_২৯ মে, ২০২৪_clause_3",
+          "clause_id": "20240606_213-AIN_2024_65_Customs_২৯ মে, ২০২৪_clause_3",
+          "section": "clause_3",
+          "merged_clause_id": "clause_2829",
+          "title": "লাইসেন্স গ্রহণ",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:213/2024",
+          "document": "20240606_213-AIN_2024_65_Customs",
+          "source_file": "customs_sros_OCR/20240606_213-AIN_2024_65_Customs/20240606_213-AIN_2024_65_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_213-AIN_2024_65_Customs/20240606_213-AIN_2024_65_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.055976158344579405,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 7,
+        "text": "৩। লাইসেন্স গ্রহণ।– সরাসরি রপ্তানিমুখী পোশাক শিল্প প্রতিষ্ঠানকে এই বিধিমালার অধীন প্রদত্ত সুবিধা ভোগ করিবার নিমিত্ত আইনের ধারা ১২ এবং ওয়্যারহাউস লাইসেন্সিং বিধিমালা, ২০২৪ এর আওতায় ওয়্যারহাউস লাইসেন্স প্রাপ্ত হইতে হইবে।",
+        "text_offsets": [
+          0,
+          218
+        ]
+      }
+    ],
+    "context_tokens": 1936,
+    "relationships": [
+      {
+        "id": "relation:41995f7ec06ba7fad8dc6aba",
+        "type": "REPEALS",
+        "from": "sourcepassage:0288b946abaf6195d5ebd96f",
+        "to": "instrumentidentifier:cbcefb64ad3441b5c4d2b112",
+        "event_time": null,
+        "source_id": "20240606_184-AIN_2024_36_Customs_২৯ মে, ২০২৪_clause_2",
+        "target": "sro:124/2021",
+        "scope": "unresolved or partial",
+        "quote": "অভ্যন্তরীণ সম্পদ বিভাগ কর্তৃক ৩ জুন, ২০২১ খ্রিষ্টাব্দ তারিখে জারীকৃত প্রজ্ঞাপন এস.আর.ও. নং ১২৪-আইন/২০২১/১৩/কাস্টমস এতদ্দ্বারা রহিত করা হইল",
+        "target_in_corpus": true
+      },
+      {
+        "id": "relation:ffadb5de3960b2c794ccfdfd",
+        "type": "REPEALS",
+        "from": "sourcepassage:9dc417f39b2e280f1e6464e3",
+        "to": "instrumentidentifier:1e035b83271f9b6285fa18de",
+        "event_time": null,
+        "source_id": "20240606_173-AIN_2024_25_Customs_২৯ মে, ২০২৪_clause_2",
+        "target": "sro:201/2022",
+        "scope": "unresolved or partial",
+        "quote": "২৯ জুন, ২০২২ খ্রিস্টাব্দ তারিখে জারীকৃত প্রজ্ঞাপন এস,আর,ও নং ২০১-আইন/২০২২/১০৯/কাস্টমস এতদ্দ্বারা রহিত করা হইল",
+        "target_in_corpus": true
+      },
+      {
+        "id": "relation:e02e179ae7ecd8f3ddbec1c3",
+        "type": "REPEALS",
+        "from": "sourcepassage:47b99296d36265e83b1fbcb4",
+        "to": "instrumentidentifier:eead87ec05ffc8f54a455241",
+        "event_time": null,
+        "source_id": "20240606_162-AIN_2024_14_Customs_২৯ মে, ২০২৪_clause_2",
+        "target": "sro:118/2022",
+        "scope": "unresolved or partial",
+        "quote": "১ জুন, ২০২২ খ্রিষ্টাব্দ তারিখে জারীকৃত প্রজ্ঞাপন এস,আর,ও নং ১১৮-আইন/২০২২/৬৬/কাস্টমস এতদ্দ্বারা রহিত করা হইল",
+        "target_in_corpus": true
+      },
+      {
+        "id": "relation:6a1141fc087b6fbe6691b7a2",
+        "type": "REPEALS",
+        "from": "sourcepassage:49fe9f3fc435f93ef9e63338",
+        "to": "instrumentidentifier:d02c80a92737fe4cdb44826f",
+        "event_time": null,
+        "source_id": "20240708_236-_2024_78_২৬ জুন, ২০২৪_clause_2",
+        "target": "sro:199/2024",
+        "scope": "unresolved or partial",
+        "quote": "৩০ মে, ২০২৪ খ্রিষ্টাব্দ তারিখ জারীকৃত প্রজ্ঞাপন এস.আর.ও. নং ১৯৯-আইন/২০২৪/৫১/কাস্টমস এতদ্বারা রহিত করা হইল",
+        "target_in_corpus": true
+      },
+      {
+        "id": "relation:b5a4a5e9d897f76f44d76d83",
+        "type": "REPEALS",
+        "from": "sourcepassage:1d36c6406870c73d74955bb5",
+        "to": "instrumentidentifier:6044ffa8b01eaf93f5dcde1f",
+        "event_time": null,
+        "source_id": "20210603_129-AIN_2021_18_Customs_১০ জ্যৈষ্ঠ, ১৪২৮ বঙ্গাব্দ/২৪ মে, ২০২১ খ্রিষ্টাব্দ_clause_2",
+        "target": "sro:124/2020",
+        "scope": "unresolved or partial",
+        "quote": "৩ জুন, ২০২০ খ্রিষ্টাব্দ তারিখে জারীকৃত প্রজ্ঞাপন এস.আর.ও. নং ১২৪-আইন/২০২০/৭৫/ কাস্টমস এতদ্দ্বারা রহিত করা হইল",
+        "target_in_corpus": true
+      },
+      {
+        "id": "relation:3a97cf7a5f110f9cbca3d3b0",
+        "type": "REPEALS",
+        "from": "sourcepassage:68b53a6d8ebcee5c65216fba",
+        "to": "instrumentidentifier:f69c3963e8010e41fd21898a",
+        "event_time": null,
+        "source_id": "20240606_169-AIN_2024_21_Customs_২৯ মে, ২০২৪_clause_5",
+        "target": "sro:120/2021",
+        "scope": "unresolved or partial",
+        "quote": "৩ জুন, ২০২১ খ্রিস্টাব্দ তারিখে জারীকৃত প্রজ্ঞাপন এস.আর.ও. নং- ১২০-আইন/২০২১/০৯/কাস্টমস এতদ্দ্বারা রহিত করা হইল",
+        "target_in_corpus": true
+      }
+    ],
+    "excluded": [],
+    "latency_ms": 291.7,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 36,
+      "sdk_expanded_candidates": 31,
+      "date_windows": [
+        [
+          "2024-06-06",
+          "2024-06-06"
+        ]
+      ],
+      "ranked_candidates": 43,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 291.7,
+  "context_tokens": 1936,
+  "explanation": null,
+  "generation_ms": 3703.68,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2139,
+    "completion_tokens": 83,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 3,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "case_id": "perturbation_detection:37",
+  "task": "perturbation_detection",
+  "system": "temporal_graph_v2",
+  "thread_id": "cluster_00009_t1",
+  "question": {
+    "statement": "Under SRO 210/2015, industrial units in economic zones are required to invest at least 5 million US dollars to qualify for duty and tax exemptions.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The statement mentions SRO 210/2015 and a requirement of at least 5 million US dollars for industrial units in economic zones to qualify for duty and tax exemptions. However, the provided documents do not specify an exact amount of 5 million US dollars. Document 2 specifies a minimum investment of 10 million US dollars or employment of at least 500 workers. Therefore, the statement's specific detail about the investment amount is incorrect.\", \"verdict\": \"INCORRECT\"}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_graph_v2",
+    "query": "Under SRO 210/2015, industrial units in economic zones are required to invest at least 5 million US dollars to qualify for duty and tax exemptions.",
+    "as_of": null,
+    "date_resolution": "date unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "20150701_210-AIN_2015_47-Customs_১ জুলাই, ২০১৫_clause_1",
+          "clause_id": "20150701_210-AIN_2015_47-Customs_১ জুলাই, ২০১৫_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_1561",
+          "title": "এস, আর, ও নং ২১০-আইন/২০১৫/৪৭/কাস্টমস",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:210/2015",
+          "document": "20150701_210-AIN_2015_47-Customs",
+          "source_file": "customs_sros_OCR/20150701_210-AIN_2015_47-Customs/20150701_210-AIN_2015_47-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20150701_210-AIN_2015_47-Customs/20150701_210-AIN_2015_47-Customs_output.json",
+          "ocr_identifier_date": "2015-07-01",
+          "archive_date": "2015-07-01",
+          "publication_date": null,
+          "issuance_date": "2015-07-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.08698275862068965,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "এস, আর, ও নং ২১০-আইন/২০১৫/৪৭/কাস্টমস।- Customs Act, 1969 (Act No. IV of 1969) এর section 19 এর sub-section (1), মূল্য সংযোজন কর আইন, ১৯৯১ (১৯৯১ সনের ২২ নং আইন) এর ধারা ১৪ এর উপ-ধারা (১) এর সহিত পঠিতব্য, এ প্রদত্ত ক্ষমতাবলে সরকার, জাতীয় রাজস্ব বোর্ডের সহিত পরামর্শক্রমে, বাংলাদেশ অর্থনৈতিক অঞ্চল আইন, ২০১০ (২০১০ সনের ৪২ নং আইন) এর ধারা ৪ এর অধীন প্রতিষ্ঠিত ও ধারা ৫ এর অধীন ঘোষিত অর্থনৈতিক অঞ্চলে, ধারা ১১ এ উল্লিখিত শিল্প ইউনিট কর্তৃক আমদানিকৃত যানবাহনের উপর আরোপণীয় সমুদয় আমদানি শুল্ক, রে",
+        "text_offsets": [
+          0,
+          489
+        ]
+      },
+      {
+        "source": {
+          "id": "20150701_213-AIN_2015_50-Customs_১ জুলাই, ২০১৫_clause_1",
+          "clause_id": "20150701_213-AIN_2015_50-Customs_১ জুলাই, ২০১৫_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_1567",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:213/2015",
+          "document": "20150701_213-AIN_2015_50-Customs",
+          "source_file": "customs_sros_OCR/20150701_213-AIN_2015_50-Customs/20150701_213-AIN_2015_50-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20150701_213-AIN_2015_50-Customs/20150701_213-AIN_2015_50-Customs_output.json",
+          "ocr_identifier_date": "2015-07-01",
+          "archive_date": "2015-07-01",
+          "publication_date": null,
+          "issuance_date": "2015-07-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.060476190476190475,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "(১) শিল্প প্রতিষ্ঠানকে কমপক্ষে ১০ মিলিয়ন ইউএস ডলার বা সমপরিমাণ অর্থ বিনিয়োগ করিতে হইবে অথবা সংশ্লিষ্ট শিল্প প্রতিষ্ঠানে কমপক্ষে ৫০০ জনবল কর্মরত থাকিতে হইবে।",
+        "text_offsets": [
+          0,
+          158
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_171-AIN_2024_23_Customs_২৯ মে, ২০২৪_clause_8",
+          "clause_id": "20240606_171-AIN_2024_23_Customs_২৯ মে, ২০২৪_clause_8",
+          "section": "clause_8",
+          "merged_clause_id": "clause_2616",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:171/2024",
+          "document": "20240606_171-AIN_2024_23_Customs",
+          "source_file": "customs_sros_OCR/20240606_171-AIN_2024_23_Customs/20240606_171-AIN_2024_23_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_171-AIN_2024_23_Customs/20240606_171-AIN_2024_23_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05761904761904762,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "(৭) শর্ত (৫) অনুযায়ী প্রদত্ত অঙ্গীকার লঙ্ঘিত হইয়াছে মর্মে প্রমাণিত হইলে, আমদানিকৃত যন্ত্রপাতি ও যন্ত্রাংশের উপর প্রযোজ্য সমুদয় শুল্ক ও কর মাসিক ৫% (পাঁচ শতাংশ) সুদসহ আদায়যোগ্য হইবে।",
+        "text_offsets": [
+          0,
+          181
+        ]
+      },
+      {
+        "source": {
+          "id": "20150701_211-AIN_2015_48-Customs_১ জুলাই, ২০১৫_clause_3",
+          "clause_id": "20150701_211-AIN_2015_48-Customs_১ জুলাই, ২০১৫_clause_3",
+          "section": "clause_3",
+          "merged_clause_id": "clause_1564",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:211/2015",
+          "document": "20150701_211-AIN_2015_48-Customs",
+          "source_file": "customs_sros_OCR/20150701_211-AIN_2015_48-Customs/20150701_211-AIN_2015_48-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20150701_211-AIN_2015_48-Customs/20150701_211-AIN_2015_48-Customs_output.json",
+          "ocr_identifier_date": "2015-07-01",
+          "archive_date": "2015-07-01",
+          "publication_date": null,
+          "issuance_date": "2015-07-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05501976284584981,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "৩। অর্থনৈতিক অঞ্চলে স্থাপিত শিল্প ইউনিট উহার পণ্য উৎপাদনে ব্যবহার্য কাঁচামাল বা উপকরণ আমদানির সময় প্রযোজ্য আমদানি শুল্ক, সম্পূরক শুল্ক ও মূল্য সংযোজন কর পরিশোধ না করিয়া বন্ড ব্যবস্থায় আমদানি করিতে পারিবে।",
+        "text_offsets": [
+          0,
+          204
+        ]
+      },
+      {
+        "source": {
+          "id": "20220609_139-AIN_2022_87_Customs_১ জুন, ২০২২_clause_6",
+          "clause_id": "20220609_139-AIN_2022_87_Customs_১ জুন, ২০২২_clause_6",
+          "section": "clause_6",
+          "merged_clause_id": "clause_2244",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:139/2022",
+          "document": "20220609_139-AIN_2022_87_Customs",
+          "source_file": "customs_sros_OCR/20220609_139-AIN_2022_87_Customs/20220609_139-AIN_2022_87_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20220609_139-AIN_2022_87_Customs/20220609_139-AIN_2022_87_Customs_output.json",
+          "ocr_identifier_date": "2022-06-01",
+          "archive_date": "2022-06-09",
+          "publication_date": null,
+          "issuance_date": "2022-06-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.052644927536231886,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "৫। আমদানিকৃত যন্ত্রাংশ বা উপকরণ দ্বারা মোটরসাইকেল বা যন্ত্রাংশ উৎপাদনের ফলে সৃষ্ট অপচয়জনিত স্ক্র্যাপ সংশ্লিষ্ট বিভাগীয় কর্মকর্তার অনুমোদনক্রমে স্থানীয়ভাবে বিক্রয় করা যাইবে এবং এই ক্ষেত্রে উক্ত স্ক্র্যাপের মূল্যের উপর প্রযোজ্য হারে মূল্য সংযোজন কর বা প্রযোজ্য অন্যান্য শু",
+        "text_offsets": [
+          0,
+          270
+        ]
+      }
+    ],
+    "context_tokens": 2046,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 475.63,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 35,
+      "sdk_expanded_candidates": 62,
+      "date_windows": [],
+      "ranked_candidates": 74,
+      "evidence_top_k": 10,
+      "identified_instruments": [
+        "sro:210/2015"
+      ],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 475.63,
+  "context_tokens": 2046,
+  "explanation": null,
+  "generation_ms": 5017.43,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2232,
+    "completion_tokens": 111,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 11,
+  "gold_evidence_recall": 0.18181818181818182,
+  "gold_evidence_hit": true,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "case_id": "perturbation_detection:431",
+  "task": "perturbation_detection",
+  "system": "vector",
+  "thread_id": "cluster_00773_t0",
+  "question": {
+    "statement": "Under the July 8, 2024 customs instrument, H.S. Code 9403.82.00 was assigned specifically to furniture made of bamboo.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The statement claims that H.S. Code 9403.82.00 was assigned specifically to furniture made of bamboo under the July 8, 2024 customs instrument. According to Document 3, H.S. Code 9403.82.00 is indeed described as 'Furniture of bamboo'. However, the statement does not provide any specific tax rate or additional context that would contradict the document. The document does not provide any conflicting information or suggest that this code is used for anything other than bamboo furniture. Therefore, the statement is accurate based on the provided information.\", \"verdict\": \"CORRECT\"}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": "CORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "vector",
+    "query": "Under the July 8, 2024 customs instrument, H.S. Code 9403.82.00 was assigned specifically to furniture made of bamboo.",
+    "as_of": null,
+    "date_resolution": "unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "20220628_222-_2022_130_২৮ জুন, ২০২২_clause_1",
+          "clause_id": "20220628_222-_2022_130_২৮ জুন, ২০২২_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_2349",
+          "title": "এস,আর,ও নং ২২২-আইন/২০২২/১৩০/কাস্টমস",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:222/2022",
+          "document": "20220628_222-_2022_130",
+          "source_file": "customs_sros_OCR/20220628_222-_2022_130/20220628_222-_2022_130_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20220628_222-_2022_130/20220628_222-_2022_130_output.json",
+          "ocr_identifier_date": "2022-06-28",
+          "archive_date": "2022-06-28",
+          "publication_date": null,
+          "issuance_date": "2022-06-28",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8562116622924805,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": " | 15% |\n|  | 8706.00.37 | Chassis fitted with engines, for the motor vehicles of headings 87.03 of a cylinder capacity exceeding 2000cc but not exceeding 3000cc | 15% |\n|  | 8706.00.38 | Chassis fitted with engines, for the motor vehicles of headings 87.03 of a cylinder capacity exceeding 3000cc but not exceeding 4000cc | 10% |\n|  | 8706.00.39 | Chassis fitted with engines, for the motor vehicles of headings 87.03 of a cylinder capacity exceeding 4000cc | 35% |\n| 87.08 | 8708.70.00 | Road wheels and parts and accessories thereof | 15% |\n| 94.03 | 9403.10.00 | Metal furniture of a kind used in offices | 20% |\n|  | 9403.20.90 | Other metal furniture | 20% |\n|  | 9403.30.00 | Wooden furniture of a kind used in offices | 20% |\n|  | 9403.40.00 | Wooden furniture of a kind used in the kitchen | 20% |\n|  | 9403.50.00 | Wooden furniture of a kind used in the bedroom | 20% |\n|  | 9403.60.90 | Other wooden furniture | 20% |\n|  | 9403.70.00 | Furniture of plastics | 20% |\n|  | 9403.82.00 | Furniture of bamboo | 20% |\n|  | 9403.83.00 | Furniture of rattan | 20% |\n|  | 9403.89.00 | Furniture of other materials | 20% |\n|  | 9403.91.00 | Parts of furniture : Of wood | 20% |\n|  | 9403.",
+        "text_offsets": [
+          24674,
+          25863
+        ]
+      },
+      {
+        "source": {
+          "id": "20220609_130-AIN_2022_78_Customs_১ জুন, ২০২২_clause_1",
+          "clause_id": "20220609_130-AIN_2022_78_Customs_১ জুন, ২০২২_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_2215",
+          "title": "এস,আর,ও নং ১৩০-আইন/২০২২/৭৮/কাস্টমস",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:130/2022",
+          "document": "20220609_130-AIN_2022_78_Customs",
+          "source_file": "customs_sros_OCR/20220609_130-AIN_2022_78_Customs/20220609_130-AIN_2022_78_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20220609_130-AIN_2022_78_Customs/20220609_130-AIN_2022_78_Customs_output.json",
+          "ocr_identifier_date": "2022-06-01",
+          "archive_date": "2022-06-09",
+          "publication_date": null,
+          "issuance_date": "2022-06-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8538050651550293,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "8706.00.36 | Chassis fitted with engines, for the motor vehicles of headings 87.03 of a cylinder capacity exceeding 1600cc but not exceeding 2000cc | 15% |\n|  | 8706.00.37 | Chassis fitted with engines, for the motor vehicles of headings 87.03 of a cylinder capacity exceeding 2000cc but not exceeding 3000cc | 15% |\n|  | 8706.00.38 | Chassis fitted with engines, for the motor vehicles of headings 87.03 of a cylinder capacity exceeding 3000cc but not exceeding 4000cc | 10% |\n|  | 8706.00.39 | Chassis fitted with engines, for the motor vehicles of headings 87.03 of a cylinder capacity exceeding 4000cc | 35% |\n| 87.08 | 8708.70.00 | Road wheels and parts and accessories thereof | 15% |\n| 94.03 | 9403.10.00 | Metal furniture of a kind used in offices | 20% |\n|  | 9403.20.90 | Other metal furniture | 20% |\n|  | 9403.30.00 | Wooden furniture of a kind used in offices | 20% |\n|  | 9403.40.00 | Wooden furniture of a kind used in the kitchen | 20% |\n|  | 9403.50.00 | Wooden furniture of a kind used in the bedroom | 20% |\n|  | 9403.60.90 | Other wooden furniture | 20% |\n|  | 9403.70.00 | Furniture of plastics | 20% |\n|  | 9403.82.00 | Furniture of bamboo | 20% |\n|  | 9403.83.00 | Furniture of rattan | 20% |\n|  | 9403.89.",
+        "text_offsets": [
+          10200,
+          11429
+        ]
+      },
+      {
+        "source": {
+          "id": "20240708_238-_2024_80_২৯ জুন, ২০২৪_clause_1",
+          "clause_id": "20240708_238-_2024_80_২৯ জুন, ২০২৪_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_2947",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:208/2024",
+          "document": "20240708_238-_2024_80",
+          "source_file": "customs_sros_OCR/20240708_238-_2024_80/20240708_238-_2024_80_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240708_238-_2024_80/20240708_238-_2024_80_output.json",
+          "ocr_identifier_date": "2024-06-29",
+          "archive_date": "2024-07-08",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8522124290466309,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "Continuation of previous table: \n| Heading (1) | H.S. Code (2) | Description (3) |\n| --- | --- | --- |\n| 85.27 | 8527.12.00 | Pocket-size radio cassette-players |\n| 85.27 | 8527.21.00 | Combined with sound recording or reproducing apparatus : |\n| 85.27 | 8527.91.00 | Combined with sound recording or reproducing apparatus : |\n| 94.01 | 9401.31.00 | Swivel seats with variable height adjustment : of wood |\n| 94.03 | 9403.82.00 | Furniture of other materials, including cane, osier, bamboo or similar : Of bamboo |\n| 96.02 | 9602.00.10 | Gelatin capsules (empty) l |\n",
+        "text_offsets": [
+          0,
+          567
+        ]
+      },
+      {
+        "source": {
+          "id": "20220525_._._._২৭ জুন, ২০২১_clause_1",
+          "clause_id": "20220525_._._._২৭ জুন, ২০২১_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_2166",
+          "title": "এস.আর.ও. নং ২৩৪-আইন/২০২১/৪২/কাস্টমস",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:234/2021",
+          "document": "20220525_._._.",
+          "source_file": "customs_sros_OCR/20220525_._._./20220525_._._._output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20220525_._._./20220525_._._._output.json",
+          "ocr_identifier_date": "2021-06-27",
+          "archive_date": "2022-05-25",
+          "publication_date": null,
+          "issuance_date": "2021-06-27",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8506585359573364,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": ".10.00 | Metal furniture of a kind used in offices | 20% |\n|  | 9403.20.90 | Other metal furniture | 20% |\n|  | 9403.30.00 | Wooden furniture of a kind used in offices | 20% |\n|  | 9403.40.00 | Wooden furniture of a kind used in the kitchen | 20% |\n|  | 9403.50.00 | Wooden furniture of a kind used in the bedroom | 20% |\n|  | 9403.60.90 | Other wooden furniture | 20% |\n|  | 9403.70.00 | Furniture of plastics | 20% |\n|  | 9403.82.00 | Furniture of bamboo | 20% |\n|  | 9403.83.00 | Furniture of rattan | 20% |\n",
+        "text_offsets": [
+          23500,
+          24011
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 42.67,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 42.67,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 20944.54,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2260,
+    "completion_tokens": 140,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 2,
+  "gold_evidence_recall": 0.5,
+  "gold_evidence_hit": true,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

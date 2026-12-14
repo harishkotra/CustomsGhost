@@ -1,0 +1,252 @@
+{
+  "case_id": "perturbation_detection:246",
+  "task": "perturbation_detection",
+  "system": "temporal_vector_v2",
+  "thread_id": "cluster_00300_t1",
+  "question": {
+    "statement": "The Customs Act, 1969, extends its jurisdiction only to the major port cities of Bangladesh.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"According to clause 1 of the Customs Act, 1969, the Act extends to the whole of Bangladesh, not just the major port cities. The statement incorrectly limits the jurisdiction of the Act to only the major port cities of Bangladesh.\", \"verdict\": \"INCORRECT\"}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_vector_v2",
+    "query": "The Customs Act, 1969, extends its jurisdiction only to the major port cities of Bangladesh.",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_1",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_328",
+          "title": "Short title, extent and commencement",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.07,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "1. Short title, extent and commencement.- (1) This Act may be called the Customs Act, 1969.\n(2) It extends to the whole of 1[Bangladesh].\n(3) It shall come into force on such date2 as the 3[Government] may, by notification in the official Gazette, appoint.",
+        "text_offsets": [
+          0,
+          256
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_24",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_24",
+          "section": "clause_24",
+          "merged_clause_id": "clause_351",
+          "title": "General power to exempt from customs-duties",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.06761904761904762,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "19. General power to exempt from customs-duties.- 1[(1)] 2[If the Government is satisfied, after consultation with the Board, that it is necessary in the public interest to do so, it may, subject to such conditions, limitations or restrictions, if any, as it thinks fit to impose,] by notification in the official Gazette, exempt any goods imported into, or exported from, 3[Bangladesh] or into or from any specified port or station or area therein, from the whole or any part of the customs-duties chargeable thereon 4[:\nProvided that if, in a financial year, exemption under this sub-section is given in respect of any goods the rate of duty cannot be changed more than once in that year so as to increase that rate.]\n5[(2) An exemption granted under sub-section (1) shall be effective from the date mentioned in the notification issued under that sub-section.]",
+        "text_offsets": [
+          0,
+          863
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_2",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_329",
+          "title": "Definitions",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.06545454545454546,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "\" means a bill of export delivered under section 131, and includes an electronically transmitted bill of export in such cases and in such manner containing such particulars as the Board may specify;\n2[(e)\"Board\" means the National Board of Revenue constituted under the National Board of Revenue Order, 1972 (P.O. No. 76 of 1972);]\n(f) \"coastal goods\" means goods transported in a vessel from one port in 3[Bangladesh] to another, but dose not include imported goods on which customs duty has not been paid;\n4[(ff) \"container\" means a receptacle of permanent nature, having an internal volume of one meter or more, full or partially enclosed to constitute a compartment for containing goods and specially designed to facilitate carriage of goods by one or more modes of transport, without intermediate reloading, and ready handling, particularly when transferred from one mode of transport to another and strong enough for repeated use;\n(fff) \"controlling authority\", in relating to any customs-airport, customs-port, customs-inland container depot or customs- station, means the owner or legal occupier thereof or any person having legal control thereof;]\n(g) \"conveyance\" means any means of transport used for carrying goods or passengers such as a vessel, aircraft, vehicle or animal;\n(h) \"customs-airport\" means any airport declared under section 9 to be a customs-airport;\n(i) \"customs-area\" means the limits of the customs-station specified under section 10 and includes any area in which imported goods or goods for export are ordinarily kept before clearance by the customs authorities;\n5[(ii) \"Customs computer system\" means the customs computerized entry processing system established by the Board for the purposes of this Act;]\n6[7[(iii)]\"customs-inland container depot\" means any place declared under section 9 to be a customs-inland container depot;]\n(j) \"customs-port\" means any place declared under section 9 to be a port for the shipment and landing of goods;\n(k) \"customs-station\" means any customs-port, customs-airport or any land customs- station;\n2(kk) \"export manifest\" means an export manifest delivered under section 53, and includes electronically transmitted export manifest in such cases and in such manner containing such particulars as the board may specify;\n(l) \"goods\" means all movable goods and includes-\n(i) conveyances,\n(ii",
+        "text_offsets": [
+          1052,
+          3410
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_9",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_9",
+          "section": "clause_9",
+          "merged_clause_id": "clause_336",
+          "title": "Declaration of customs-ports, customs-airports, etc",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.060000000000000005,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "9. Declaration of customs-ports, customs-airports, etc.- The Board may, by the notification in the official Gazette, declare-\n(a) the ports and airports which alone shall be customs-ports or customs-airports for the unloading of imported goods and loading of goods for export or any class of such goods;\n(b) the places which alone shall be land customs-stations 5[or customs-inland container depot] for the clearance of goods or any class of goods imported or to be exported by land or inland waterways;\n(c) the routes by which alone goods or any class of goods specified in the notification may pass by land or inland waterways into or out of 6[Bangladesh], or to or from any land customs-station or to or from any land frontier;\n(d) the places which alone shall be ports for the carrying on of coastal trade with any specified customs-ports in 6[Bangladesh]; and\n(e) what shall for the purposes of this Act be deemed to be a custom-house and the limits thereof.",
+        "text_offsets": [
+          0,
+          963
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_92",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_92",
+          "section": "clause_92",
+          "merged_clause_id": "clause_419",
+          "title": "Entry for home-consumption or warehousing",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.05846153846153847,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "79. Entry for home-consumption or warehousing.- (1) The owner of any imported goods shall make entry of such goods for home-consumption or warehousing or for any other approved purpose by delivering to the appropriate officer a bill of entry thereof in such form and manner and containing such particulars as the Board may direct:\nProvided that, if the owner makes and subscribes a declaration before the appropriate officer to the effect that he is unable, for want of 3[such information as is essential for submitting a bill of entry], then the said officer shall permit him, previous to the entry thereof, to examine the goods in the presence of an officer of customs or to deposit such goods in a public warehouse appointed under section 12 without warehousing the same, pending the production of such information.\n4[(1A) The Commissioner of Customs may within the period specified in sub-section (2) require the owner who has delivered or transmitted a bill of entry in electronic form to submit to the appropriate officer a paper bill of entry duly signed by the owner or his authorized agent, containing such information and documents as the said Commissioner may specify;]\n5[(2) A bill of entry under sub-section (1) may be presented and the goods be cleared at any time within 20[thirty] days of the date of unloading thereof at a customs-port or a land customs-station or customs-inland container depot or 21[within twenty one days of] the date of unloading thereof at a customs- airport or within such extended period as the 6[Commissioner of Customs] may deem fit:\n7[Provided that the Commissioner of Customs may permit a bill of entry to be presented even before the delivery of the manifest if the vessel or the aircraft by which the goods have been shipped for importation into Bangladesh is expected to arrive within thirty days from the date of such presentation.]\n(3) If the 6[Commissioner of Customs] is satisfied that the rate of customs-duty is not adversely affected and that there was no intention to defraud, he may in exceptional circumstances and for reasons to be recorded in writing permit substitution of a bill of entry for home-consumption for a bill of entry for warehousing or vice versa.",
+        "text_offsets": [
+          0,
+          2221
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_18",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_18",
+          "section": "clause_18",
+          "merged_clause_id": "clause_345",
+          "title": "Goods dutiable",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.05703703703703704,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 6,
+        "text": "6[18. Goods dutiable.- (1) Except as hereinafter provided, customs- duties shall be levied at such rates as are prescribed in the First Schedule 7[* *] or under any other law for the time being in force on-\n(a) goods imported into, or exported from, Bangladesh;\n(b) goods brought from any foreign country to any customs-station, and without payment of duty there, transhipped or transported for, or thence carried to, and imported at, any other customs- station; and\n(c) goods brought in bond from one customs-station to another 1[:\nProvided that no customs duty under this Act or other tax leviable by a customs officer under any other law for the time being in force shall be levied or collected in respect thereof, if-\n(a",
+        "text_offsets": [
+          0,
+          724
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 33.41,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 0,
+      "sdk_expanded_candidates": 0,
+      "date_windows": [
+        [
+          "1969-01-01",
+          "1969-12-31"
+        ]
+      ],
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 33.41,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 11085.03,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2244,
+    "completion_tokens": 65,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 4,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

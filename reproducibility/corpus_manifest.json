@@ -1,0 +1,21 @@
+{
+  "upstream": "5b54d67949571f1aaa6e88c7ee4f496ebd17378f",
+  "input_sha256": "e837c0be87e16dd721df99dee530247eb889388088f77d080a4e5e56ca73c69c",
+  "corpus_sha256": "3b4cb6f24025f14eefe98a02fd6803c65f5fc76213579f7a10017edf791a6177",
+  "documents": 642,
+  "records": 4940,
+  "record_types": {
+    "metadata": 1721,
+    "clause": 3219
+  },
+  "languages": {
+    "bn/en": 1496,
+    "bn": 3016,
+    "en": 427,
+    "und": 1
+  },
+  "explicit_effective_dates": 260,
+  "archive_dated_records": 4274,
+  "empty_records": 0,
+  "characters": 5530602
+}

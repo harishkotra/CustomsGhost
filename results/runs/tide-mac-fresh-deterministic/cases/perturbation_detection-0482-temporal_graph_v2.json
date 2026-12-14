@@ -1,0 +1,278 @@
+{
+  "case_id": "perturbation_detection:482",
+  "task": "perturbation_detection",
+  "system": "temporal_graph_v2",
+  "thread_id": "cluster_00806_t1",
+  "question": {
+    "statement": "The movement of goods to and from India through designated ports is governed by an intergovernmental agreement, which requires transit operators to be licensed.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not explicitly mention an intergovernmental agreement governing the movement of goods to and from India through designated ports. Document 4 mentions a transit route between India and Bangladesh but does not specify an intergovernmental agreement or licensing requirements for transit operators. Therefore, the statement cannot be verified as accurate based on the given documents.\", \"verdict\": \"INCORRECT\"}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_graph_v2",
+    "query": "The movement of goods to and from India through designated ports is governed by an intergovernmental agreement, which requires transit operators to be licensed.",
+    "as_of": null,
+    "date_resolution": "date unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "20250217_2024_1_২৯ মে, ২০২৪_clause_3",
+          "clause_id": "20250217_2024_1_২৯ মে, ২০২৪_clause_3",
+          "section": "clause_3",
+          "merged_clause_id": "clause_1198",
+          "title": "লাইসেন্স",
+          "kind": "clause",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20250217_2024_1",
+          "source_file": "customs_rules_OCR/20250217_2024_1/20250217_2024_1_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20250217_2024_1/20250217_2024_1_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2025-02-17",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.061000000000000006,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "৩। লাইসেন্স।— এক্সপ্রেস সার্ভিস প্রতিষ্ঠানের মাধ্যমে আমদানিকৃত বা রপ্তানিযোগ্য পণ্য ব্যবস্থাপনা ও খালাসের জন্য অন-বোর্ড এক্সপ্রেস সার্ভিস এবং আন্তর্জাতিক এয়ার এক্সপ্রেস সার্ভিস-কে এই বিধিমালার বিধান অনুযায়ী লাইসেন্স গ্রহণ করিতে হইবে।",
+        "text_offsets": [
+          0,
+          233
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_207-AIN_2024_59_Customs_২৯ মে, ২০২৪_clause_3",
+          "clause_id": "20240606_207-AIN_2024_59_Customs_২৯ মে, ২০২৪_clause_3",
+          "section": "clause_3",
+          "merged_clause_id": "clause_2742",
+          "title": "লাইসেন্স",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:207/2024",
+          "document": "20240606_207-AIN_2024_59_Customs",
+          "source_file": "customs_sros_OCR/20240606_207-AIN_2024_59_Customs/20240606_207-AIN_2024_59_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_207-AIN_2024_59_Customs/20240606_207-AIN_2024_59_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05809523809523809,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "৩। লাইসেন্স।— এক্সপ্রেস সার্ভিস প্রতিষ্ঠানের মাধ্যমে আমদানিকৃত বা রপ্তানিযোগ্য পণ্য ব্যবস্থাপনা ও খালাসের জন্য অন-বোর্ড এক্সপ্রেস সার্ভিস এবং আন্তর্জাতিক এয়ার এক্সপ্রেস সার্ভিস-কে এই বিধিমালার বিধান অনুযায়ী লাইসেন্স গ্রহণ করিতে হইবে।",
+        "text_offsets": [
+          0,
+          233
+        ]
+      },
+      {
+        "source": {
+          "id": "20230425_২৪ এপ্রিল, ২০২৩_clause_6",
+          "clause_id": "20230425_২৪ এপ্রিল, ২০২৩_clause_6",
+          "section": "clause_6",
+          "merged_clause_id": "clause_669",
+          "title": "সমন্বয়",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20230425",
+          "source_file": "customs_gos_OCR/20230425/20230425_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20230425/20230425_output.json",
+          "ocr_identifier_date": "2023-04-24",
+          "archive_date": "2023-04-25",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05545454545454546,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "৭। সমন্বয়: ট্রানজিট বা ট্রানশিপমেন্ট পণচালানের কাস্টমস আনুষ্ঠানিকতার কার্যকর ব্যবস্থাপনার লক্ষ্যে প্রবেশ বন্দর এবং প্রস্থান বন্দরের কাস্টমস কর্তৃপক্ষ পরস্পরের সহিত সমন্বয় সাধন করিবে।",
+        "text_offsets": [
+          0,
+          184
+        ]
+      },
+      {
+        "source": {
+          "id": "20230425_২৪ এপ্রিল, ২০২৩_clause_2",
+          "clause_id": "20230425_২৪ এপ্রিল, ২০২৩_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_665",
+          "title": "ট্রানজিট ও ট্রানশিপমেন্ট রুট",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20230425",
+          "source_file": "customs_gos_OCR/20230425/20230425_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20230425/20230425_output.json",
+          "ocr_identifier_date": "2023-04-24",
+          "archive_date": "2023-04-25",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05304347826086957,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "৩। ট্রানজিট ও ট্রানশিপমেন্ট রুট: নির্ধারিত রুট হইবে ভারত ও বাংলাদেশের মধ্যে স্বাক্ষরিত এতদসংশ্লিষ্ট চুক্তিতে অন্তর্ভুক্ত এবং পরিশিষ্ট-৩ এ উল্লিখিত রুট।",
+        "text_offsets": [
+          0,
+          151
+        ]
+      },
+      {
+        "source": {
+          "id": "20130606_150-AIN_2013_2437-Customs_2013-06-06_clause_1",
+          "clause_id": "20130606_150-AIN_2013_2437-Customs_2013-06-06_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_1418",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:150/2013",
+          "document": "20130606_150-AIN_2013_2437-Customs",
+          "source_file": "customs_sros_OCR/20130606_150-AIN_2013_2437-Customs/20130606_150-AIN_2013_2437-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20130606_150-AIN_2013_2437-Customs/20130606_150-AIN_2013_2437-Customs_output.json",
+          "ocr_identifier_date": "2013-06-06",
+          "archive_date": "2013-06-06",
+          "publication_date": null,
+          "issuance_date": "2013-06-06",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05083333333333333,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "(১) আমদানিকারক প্রতিষ্ঠানকে মূল্য সংযোজন কর (মূসক) নিবন্ধিত সমুদ্রগামী অথবা অভ্যন্তরীণ পণ্যবাহী অথবা যাত্রীবাহী জাহাজ অথবা ড্রেজার প্রস্তুতকারী প্রতিষ্ঠান হইতে হইবে।",
+        "text_offsets": [
+          0,
+          165
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_155",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_155",
+          "section": "clause_155",
+          "merged_clause_id": "clause_482",
+          "title": "Transit of goods across Bangladesh to a foreign territory",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.0488,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 6,
+        "text": "129. Transit of goods across 1[Bangladesh] to a foreign territory.- Where any goods are entered for transit across 1[Bangladesh] to a destination outside 1[Bangladesh], the appropriate officer may, subject to the provisions of the rules, allow the goods to be so transited without payment of the duties which would otherwise be chargeable on such goods. 30[]",
+        "text_offsets": [
+          0,
+          358
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_113",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_113",
+          "section": "clause_113",
+          "merged_clause_id": "clause_903",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.04692307692307693,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 7,
+        "text": "২৪. কাস্টমস, এক্সাইজ ও ভ্যাট বিভাগের দায়িত্বপ্রাপ্ত কর্মকর্তা আমদানিকারক বা রপ্তানিকারকের অজ্ঞানে কায়িক পরীক্ষার জন্য মনোনীত যথোপযুক্ত কাস্টমস কর্মকর্তার যাতায়াত ও আনুষঙ্গিক ব্যয় এবং মার্চেন্ডাইজ ও",
+        "text_offsets": [
+          0,
+          197
+        ]
+      }
+    ],
+    "context_tokens": 2046,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 279.48,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 34,
+      "sdk_expanded_candidates": 69,
+      "date_windows": [],
+      "ranked_candidates": 81,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 279.48,
+  "context_tokens": 2046,
+  "explanation": null,
+  "generation_ms": 4066.83,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2233,
+    "completion_tokens": 82,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 2,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

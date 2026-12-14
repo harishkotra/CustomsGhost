@@ -1,0 +1,214 @@
+{
+  "case_id": "perturbation_detection:51",
+  "task": "perturbation_detection",
+  "system": "vector",
+  "thread_id": "cluster_00013_t2",
+  "question": {
+    "statement": "SRO 200-Law/2025, issued on June 2, 2025, provides duty exemptions for industrial molds or dies, provided the import duty exceeds 5% of the value.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The provided statement refers to SRO 200-Law/2025 issued on June 2, 2025, which is not present in the given documents. The documents provided cover dates from 2016 to 2024 and do not mention any SRO from 2025 or specific duty exemptions for molds or dies exceeding 5% import duty. Therefore, the statement cannot be verified as accurate based on the given documents.\", \"verdict\": \"INCORRECT\"}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "vector",
+    "query": "SRO 200-Law/2025, issued on June 2, 2025, provides duty exemptions for industrial molds or dies, provided the import duty exceeds 5% of the value.",
+    "as_of": "2025-06-02",
+    "date_resolution": "single dated reference",
+    "evidence": [
+      {
+        "source": {
+          "id": "20240924_২৩-০৯-২০২৪_clause_2",
+          "clause_id": "20240924_২৩-০৯-২০২৪_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_790",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20240924",
+          "source_file": "customs_gos_OCR/20240924/20240924_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20240924/20240924_output.json",
+          "ocr_identifier_date": null,
+          "archive_date": "2024-09-24",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8503255844116211,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": "২। সাব-কন্ট্রাক্ট বা চুক্তিভিত্তিক পণ্য উৎপাদনপূর্বক রপ্তানি সংক্রান্ত এ আদেশ জনস্বার্থে কাস্টমস আইন ২০২৩ এর ধারা ২৬৬ এ প্রদত্ত ক্ষমতাবলে জারি করা হইলো এবং অবিলম্বে তা কার্যকর হইবে।",
+        "text_offsets": [
+          0,
+          181
+        ]
+      },
+      {
+        "source": {
+          "id": "20230601_121-AIN_2023_165_Customs_২১ মে, ২০২৩_clause_5",
+          "clause_id": "20230601_121-AIN_2023_165_Customs_২১ মে, ২০২৩_clause_5",
+          "section": "clause_5",
+          "merged_clause_id": "clause_2483",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:121/2023",
+          "document": "20230601_121-AIN_2023_165_Customs",
+          "source_file": "customs_sros_OCR/20230601_121-AIN_2023_165_Customs/20230601_121-AIN_2023_165_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20230601_121-AIN_2023_165_Customs/20230601_121-AIN_2023_165_Customs_output.json",
+          "ocr_identifier_date": "2023-05-21",
+          "archive_date": "2023-06-01",
+          "publication_date": null,
+          "issuance_date": "2023-05-21",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8485003709793091,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "(৪) এই প্রজ্ঞাপনে উল্লিখিত উপকরণ ‘‘পরিশিষ্ট’’ অনুযায়ী আমদানি করিয়া অনুমোদিত উপকরণ-উৎপাদ সহগ মোতাবেক মোন্ড (Mould) বা ডাই (Die) উৎপাদন হইতেছে কিনা তাহা নিশ্চিত হওয়ার জন্য সংশ্লিষ্ট ভ্যাট কমিশনারেটের কমিশনার তার অধীনস্থ সংশ্লিষ্ট ভ্যাট বিভাগের বিভাগীয় কর্মকর্তার মাধ্যমে প্রতি ৬ (ছয়) মাস অন্তর সরেজমিনে পরিদর্শন করিয়া নিশ্চিত করিবেন।",
+        "text_offsets": [
+          0,
+          331
+        ]
+      },
+      {
+        "source": {
+          "id": "20160602_155-AIN_2016_17-Customs_২ জুন, ২০১৬_clause_9",
+          "clause_id": "20160602_155-AIN_2016_17-Customs_২ জুন, ২০১৬_clause_9",
+          "section": "clause_9",
+          "merged_clause_id": "clause_1620",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:155/2016",
+          "document": "20160602_155-AIN_2016_17-Customs",
+          "source_file": "customs_sros_OCR/20160602_155-AIN_2016_17-Customs/20160602_155-AIN_2016_17-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20160602_155-AIN_2016_17-Customs/20160602_155-AIN_2016_17-Customs_output.json",
+          "ocr_identifier_date": "2016-06-02",
+          "archive_date": "2016-06-02",
+          "publication_date": null,
+          "issuance_date": "2016-06-02",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8473669290542603,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "৮। শর্ত নং ৩, ৪ ও ৫ এ উল্লিখিত বিবরণীতে প্রদত্ত ঘোষণা ও তাহার অনুমোদনের ভিত্তিতে উল্লিখিত পরিমাণে মোটর সাইকেল উৎপাদন করিবার লক্ষ্যে যে সমস্ত যন্ত্রাংশ স্থানীয়ভাবে উৎপাদন করা হইবে তাহার উপকরণ বা কাঁচামাল আমদানিতে মূল্য সংযোজন কর বিধিমালা, ১৯৯১ এর মূসক-৭ ফরমে ঘোষণা সাপেক্ষে প্রযোজ্য আমদানি শুল্ক যেই পরিমাণ মূল্যভিত্তিক ৫% (পাঁচ শতাংশ) এর অতিরিক্ত হয় সেই পরিমাণ হইতে অব্যাহতি প্রাপ্ত হইবেন।",
+        "text_offsets": [
+          0,
+          389
+        ]
+      },
+      {
+        "source": {
+          "id": "20160602_155-AIN_2016_17-Customs_২ জুন, ২০১৬_clause_8",
+          "clause_id": "20160602_155-AIN_2016_17-Customs_২ জুন, ২০১৬_clause_8",
+          "section": "clause_8",
+          "merged_clause_id": "clause_1619",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:155/2016",
+          "document": "20160602_155-AIN_2016_17-Customs",
+          "source_file": "customs_sros_OCR/20160602_155-AIN_2016_17-Customs/20160602_155-AIN_2016_17-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20160602_155-AIN_2016_17-Customs/20160602_155-AIN_2016_17-Customs_output.json",
+          "ocr_identifier_date": "2016-06-02",
+          "archive_date": "2016-06-02",
+          "publication_date": null,
+          "issuance_date": "2016-06-02",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8450837135314941,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": "৭। জাতীয় রাজস্ব বোর্ডের প্রজ্ঞাপন এসআরও নং-২১৩-আইন/২০১০/৫৬২-মূসক, তারিখ- ১০/০৬/২০১০ তে যাহা কিছুই বলা থাকুক না কেন, এই প্রজ্ঞাপনের আওতায় স্থানীয়ভাবে মোটর সাইকেলের যন্ত্রাংশ উৎপাদনের লক্ষ্যে প্রয়োজনীয় যন্ত্রপাতি ও যন্ত্রাংশ প্রযোজ্য রেয়াতি হারে আমদানি করা যাইবে, তবে তদুদ্দেশে সকল কার্যক্রম যথাসময়ে সম্পন্ন করিতে হইবে।",
+        "text_offsets": [
+          0,
+          317
+        ]
+      },
+      {
+        "source": {
+          "id": "20220609_119-AIN_2022_67_Customs_১ জুন, ২০২২ খ্রিষ্টাব্দ_clause_1",
+          "clause_id": "20220609_119-AIN_2022_67_Customs_১ জুন, ২০২২ খ্রিষ্টাব্দ_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_2174",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:119/2022",
+          "document": "20220609_119-AIN_2022_67_Customs",
+          "source_file": "customs_sros_OCR/20220609_119-AIN_2022_67_Customs/20220609_119-AIN_2022_67_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20220609_119-AIN_2022_67_Customs/20220609_119-AIN_2022_67_Customs_output.json",
+          "ocr_identifier_date": "2022-06-01",
+          "archive_date": "2022-06-09",
+          "publication_date": null,
+          "issuance_date": "2022-06-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8446716070175171,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 5,
+        "text": " sheets and strips imported by Industrial IRC holder VAT compliant LED lamp or electric fan manufacturing industry | 0 | 0 |\n| 7606.92.10 | Other Aluminium alloy plate, sheet and strips imported by Industrial IRC holder VAT compliant LED lamp manufacturing industry | 0 | 0 |\n| 8503.00.30 | Rotor/Motor bush imported by electric fan motor or water pump motor manufacturing industry | 0 | 0 |\n| 8529.90.21 | LED bulb with bar imported by Industrial IRC holder VAT compliant television manufacturing industry | 0 | 0 |\n| 8529.90.22 | Open Cell for use in manufacturing of LCD,LED panel imported by",
+        "text_offsets": [
+          4211,
+          4806
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 28.47,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [
+        "sro:200/2025"
+      ],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 28.47,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 19565.4,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2239,
+    "completion_tokens": 114,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 8,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

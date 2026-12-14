@@ -1,0 +1,270 @@
+{
+  "case_id": "perturbation_detection:348",
+  "task": "perturbation_detection",
+  "system": "temporal_vector_v2",
+  "thread_id": "cluster_00491_t1",
+  "question": {
+    "statement": "As of the 2011-06-09 amendment, licensees with 5 years of satisfactory operational experience are exempt from the educational requirements for obtaining a license.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not contain any information regarding the 2011-06-09 amendment or the specific educational requirements for obtaining a license after 5 years of satisfactory operational experience. The documents focus on customs regulations, authorized economic operator (AEO) applications, and the licensing process for agents, but do not mention the educational requirements or the 2011 amendment.\", \"verdict\": \"INCORRECT\"}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_vector_v2",
+    "query": "As of the 2011-06-09 amendment, licensees with 5 years of satisfactory operational experience are exempt from the educational requirements for obtaining a license.",
+    "as_of": "2011-06-09",
+    "date_resolution": "single dated reference",
+    "evidence": [
+      {
+        "source": {
+          "id": "20250217_2024_2024-06-06_clause_5",
+          "clause_id": "20250217_2024_2024-06-06_clause_5",
+          "section": "clause_5",
+          "merged_clause_id": "clause_1118",
+          "title": "অথরাইজড ইকোনমিক অপারেটর (AEO) হিসাবে আবেদনের যোগ্যতা",
+          "kind": "clause",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20250217_2024",
+          "source_file": "customs_rules_OCR/20250217_2024/20250217_2024_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20250217_2024/20250217_2024_output.json",
+          "ocr_identifier_date": "2024-06-06",
+          "archive_date": "2025-02-17",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.050125628140703524,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "effective date unknown",
+        "rank": 1,
+        "text": "৫। অথরাইজড ইকোনমিক অপারেটর (AEO) হিসাবে আবেদনের যোগ্যতা।—(১) অথরাইজড ইকোনমিক অপারেটরের স্বীকৃতি প্রাপ্তির জন্য আবেদনের সাধারণ শর্তাবলি হইবে নিম্নরূপ, যথা:—\n(ক) আন্তর্জাতিক সরবরাহ শৃঙ্খলে কাস্টমস সংক্রান্ত, তথা আমদানি বা রপ্তানি পণ্য খালাস প্রক্রিয়ার সহিত সরাসরি সম্পৃক্ত কোনো ব্যক্তি বা প্রতিষ্ঠান (যেমন—রপ্তানিকারক, আমদানিকারক, লজিস্টিকস অপারেটর, প্রভৃতি) অথরাইজড ইকোনমিক অপারেটরের স্বীকৃতি সনদ প্রাপ্তির জন্য আবেদন করিতে পারিবে;\n(খ) কাস্টমস সংক্রান্ত তথা পণ্য খালাস প্রক্রিয়ার সাথে সরাসরি সম্প",
+        "text_offsets": [
+          0,
+          495
+        ]
+      },
+      {
+        "source": {
+          "id": "20240605_০৩ জুন ২০২৪_clause_15",
+          "clause_id": "20240605_০৩ জুন ২০২৪_clause_15",
+          "section": "clause_15",
+          "merged_clause_id": "clause_779",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20240605",
+          "source_file": "customs_gos_OCR/20240605/20240605_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20240605/20240605_output.json",
+          "ocr_identifier_date": "2024-06-03",
+          "archive_date": "2024-06-05",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.0477447547214989,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "effective date unknown",
+        "rank": 2,
+        "text": "১৫। এই ধরনের এজেন্টের লাইসেন্সিং কার্যক্রম স্ব স্ব লাইসেন্সিং বিধিমালার প্রযোজ্য শর্তাবলী ও বিধান অনুযায়ী নিষ্পত্তি হইবে;",
+        "text_offsets": [
+          0,
+          121
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_192-AIN_2025_14_Customs_২৯ মে, ২০২৫_clause_6",
+          "clause_id": "20250602_192-AIN_2025_14_Customs_২৯ মে, ২০২৫_clause_6",
+          "section": "clause_6",
+          "merged_clause_id": "clause_3004",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:192/2025",
+          "document": "20250602_192-AIN_2025_14_Customs",
+          "source_file": "customs_sros_OCR/20250602_192-AIN_2025_14_Customs/20250602_192-AIN_2025_14_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_192-AIN_2025_14_Customs/20250602_192-AIN_2025_14_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.04560065883853143,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "effective date unknown",
+        "rank": 3,
+        "text": "৬। কোনো আমদানিকারক এই প্রজ্ঞাপনে প্রদত্ত রেয়াতী সুবিধার অপব্যবহার করিয়াছেন বা করিতেছেন মর্মে অনুচ্ছেদ ৫ এ উল্লিখিত কর্তৃপক্ষ হইতে সুনির্দিষ্ট প্রামাণিক তথ্য সংবলিত অভিযোগ পাওয়া গেলে সংশ্লিষ্ট কাস্টম হাউস বা কাস্টমস স্টেশন কর্তৃপক্ষ উক্ত অভিযোগের নিষ্পত্তি না হওয়া পর্যন্ত উক্ত আমদানিকারকগণকে এই প্রজ্ঞাপনের অধীন রেয়াতী সুবিধা প্রদান স্থগিত রাখিবে।",
+        "text_offsets": [
+          0,
+          347
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_164-AIN_2024_16_Customs_২৯ মে, ২০২৪_clause_6",
+          "clause_id": "20240606_164-AIN_2024_16_Customs_২৯ মে, ২০২৪_clause_6",
+          "section": "clause_6",
+          "merged_clause_id": "clause_2579",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:164/2024",
+          "document": "20240606_164-AIN_2024_16_Customs",
+          "source_file": "customs_sros_OCR/20240606_164-AIN_2024_16_Customs/20240606_164-AIN_2024_16_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_164-AIN_2024_16_Customs/20240606_164-AIN_2024_16_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.04363555952728334,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "effective date unknown",
+        "rank": 4,
+        "text": "৬। কোনো আমদানিকারক এই প্রজ্ঞাপনে প্রদত্ত রেয়াতি সুবিধার অপব্যবহার করিয়াছেন বা করিতেছেন মর্মে দফা (৫) এ উল্লিখিত কর্তৃপক্ষ হইতে সুনির্দিষ্ট প্রামাণিক তথ্য সংবলিত অভিযোগ পাওয়া গেলে সংশ্লিষ্ট কাস্টম হাউস বা কাস্টমস স্টেশন কর্তৃপক্ষ উক্ত অভিযোগের নিষ্পত্তি না হওয়া পর্যন্ত উক্ত আমদানিকারকগণকে এই প্রজ্ঞাপনের অধীন রেয়াতি সুবিধা প্রদান স্থগিত রাখিবে।",
+        "text_offsets": [
+          0,
+          344
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_26",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_26",
+          "section": "clause_26",
+          "merged_clause_id": "clause_816",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.041816846882926174,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "effective date unknown",
+        "rank": 6,
+        "text": "৬. প্রাথমিক যাচাইয়ে বিধিমালার বিধি ৬(৫) অনুসারে কোনো ঘাটতি বা অসম্পূর্ণতা উদঘাটিত হলে এ",
+        "text_offsets": [
+          0,
+          87
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [
+      {
+        "source_id": "20120607_162-AIN_2012_2390-Customs_০৭ জুন, ২০১২_clause_5",
+        "reason": "not yet effective"
+      },
+      {
+        "source_id": "20250602_208-AIN_2025_30_Customs_২৯ মে, ২০২৫_clause_5",
+        "reason": "not yet effective"
+      },
+      {
+        "source_id": "20250602_209-AIN_2025_31_Customs_২৯ মে, ২০২৫_clause_5",
+        "reason": "not yet effective"
+      },
+      {
+        "source_id": "20200611_134-AIN_2019_85_Customs_৩ জুন, ২০২০ খ্রিষ্টাব্দ_clause_4",
+        "reason": "not yet effective"
+      },
+      {
+        "source_id": "20200611_122-AIN_2020_73_Customs_৩ জুন, ২০২০_clause_3",
+        "reason": "not yet effective"
+      },
+      {
+        "source_id": "20200611_124-AIN_2020_75_Customs_৩ জুন, ২০২০ খ্রিস্টাব্দ_clause_3",
+        "reason": "not yet effective"
+      },
+      {
+        "source_id": "20200611_127-AIN_2020_78_Customs_৩ জুন, ২০২০_clause_3",
+        "reason": "not yet effective"
+      },
+      {
+        "source_id": "20200611_129-AIN_2020_80_Customs_৩ জুন, ২০২০ খ্রিস্টাব্দ_clause_3",
+        "reason": "not yet effective"
+      },
+      {
+        "source_id": "20200611_135-AIN_2019_86_Customs_৩ জুন, ২০২০_clause_7",
+        "reason": "not yet effective"
+      },
+      {
+        "source_id": "20200611_121-AIN_2020_72_Customs_৩ জুন, ২০২০ খ্রিষ্টাব্দ_clause_3",
+        "reason": "not yet effective"
+      },
+      {
+        "source_id": "20200611_125-AIN_2020_76_Customs_৩ জুন, ২০২০_clause_3",
+        "reason": "not yet effective"
+      },
+      {
+        "source_id": "20200611_126-AIN_2020_77_Customs_৩ জুন, ২০২০ খ্রিষ্টাব্দ_clause_3",
+        "reason": "not yet effective"
+      }
+    ],
+    "latency_ms": 73.24,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 0,
+      "sdk_expanded_candidates": 0,
+      "date_windows": [
+        [
+          "2011-06-09",
+          "2011-06-09"
+        ]
+      ],
+      "ranked_candidates": 4681,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 259,
+      "comparison_query": true
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 73.24,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 4767.46,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2229,
+    "completion_tokens": 94,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 1,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

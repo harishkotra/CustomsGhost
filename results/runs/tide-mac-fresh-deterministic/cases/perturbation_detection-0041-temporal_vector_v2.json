@@ -1,0 +1,227 @@
+{
+  "case_id": "perturbation_detection:41",
+  "task": "perturbation_detection",
+  "system": "temporal_vector_v2",
+  "thread_id": "cluster_00009_t1",
+  "question": {
+    "statement": "The initial VAT exemption framework was established under the VAT Act 1991 via SRO 176/2010 on June 10, 2010.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The statement mentions the VAT Act 1991 and SRO 176/2010 on June 10, 2010. However, the provided documents indicate that SRO 176/2010 is related to the Customs Act, 1969 and not the VAT Act 1991. The documents do not provide information about VAT exemptions established under SRO 176/2010.\", \"verdict\": \"INCORRECT\"}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_vector_v2",
+    "query": "The initial VAT exemption framework was established under the VAT Act 1991 via SRO 176/2010 on June 10, 2010.",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "20100610_176-AIN_2010_2294-Customs_১০ জুন, ২০১০_clause_1",
+          "clause_id": "20100610_176-AIN_2010_2294-Customs_১০ জুন, ২০১০_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_1242",
+          "title": "এস,আর,ও নং ১৭৬-আইন/২০১০/২২৯৪/শুল্ক",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:176/2010",
+          "document": "20100610_176-AIN_2010_2294-Customs",
+          "source_file": "customs_sros_OCR/20100610_176-AIN_2010_2294-Customs/20100610_176-AIN_2010_2294-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20100610_176-AIN_2010_2294-Customs/20100610_176-AIN_2010_2294-Customs_output.json",
+          "ocr_identifier_date": "2010-06-10",
+          "archive_date": "2010-06-10",
+          "publication_date": null,
+          "issuance_date": "2010-06-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.06179554494828958,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "এস,আর,ও নং ১৭৬-আইন/২০১০/২২৯৪/শুল্ক।— Customs Act, 1969 (Act IV of 1969) এর section 19 Ges g•–j¨ ms‡hvRb Ki AvBb, 1991 (1991 m‡bi 22bs AvBb) Gi aviv 14(1) G cÖ`Ë ¶gZve‡j miKvi, Rb¯^v‡_©, RvZxq ivR¯^ †ev‡W©i mwnZ civgk© ‡g, AÎ wefv‡Mi ২৫ জ্যৈষ্ঠ, ১৪১৩ বাংলা মোতাবেক ৮ জুন, ২০০৬ খ্রিস্টাব্দ তারিখের প্রজ্ঞাপন এস,আর,ও নং ১১৭-আইন/২০০৬/২১০৯/শুল্ক রহিত করিয়া, উক্ত Act এর First Schedule ভুক্ত পণ্যসমূহের মধ্যে নিম্নের TABLE এর কলাম (১) এ বর্ণিত H.S.Code এর আওতাভুক্ত কলাম (২) এ উল্লিখিত যন্ত্রপাতি, যন্ত্রাংশ ও উপকরণকে উহাদের উপর আরোপণীয় সমুদয় আমদানি শুল্ক, মূ",
+        "text_offsets": [
+          0,
+          553
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_228",
+          "clause_id": "metadata_2",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "প্রজ্ঞাপন",
+          "kind": "metadata",
+          "instrument_type": "sros",
+          "instrument": "sro:176/2010",
+          "document": "20100610_176-AIN_2010_2294-Customs",
+          "source_file": "customs_sros_OCR/20100610_176-AIN_2010_2294-Customs/20100610_176-AIN_2010_2294-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20100610_176-AIN_2010_2294-Customs/20100610_176-AIN_2010_2294-Customs_output.json",
+          "ocr_identifier_date": "2010-06-10",
+          "archive_date": "2010-06-10",
+          "publication_date": null,
+          "issuance_date": "2010-06-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.0539673590504451,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "গণপ্রজাতন্ত্রী বাংলাদেশ সরকার\nঅর্থ মন্ত্রণালয়\nঅভ্যন্তরীণ সম্পদ বিভাগ\n\n(শুল্ক ও মূল্য সংযোজন কর)\n\nপ্রজ্ঞাপন\n\nতারিখ : ২৭ জ্যৈষ্ঠ, ১৪১৭ বঙ্গাব্দ/১০ জুন, ২০১০ খ্রিস্টাব্দ।",
+        "text_offsets": [
+          0,
+          167
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_231",
+          "clause_id": "metadata_9",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "স্বাক্ষরকারী কর্তৃপক্ষ",
+          "kind": "metadata",
+          "instrument_type": "sros",
+          "instrument": "sro:176/2010",
+          "document": "20100610_176-AIN_2010_2294-Customs",
+          "source_file": "customs_sros_OCR/20100610_176-AIN_2010_2294-Customs/20100610_176-AIN_2010_2294-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20100610_176-AIN_2010_2294-Customs/20100610_176-AIN_2010_2294-Customs_output.json",
+          "ocr_identifier_date": "2010-06-10",
+          "archive_date": "2010-06-10",
+          "publication_date": null,
+          "issuance_date": "2010-06-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.051488997555012225,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "রাষ্ট্রপতির আদেশক্রমে,\n\nস্বাক্ষরিত/-\n(ড. নাসিরউদ্দীন আহমেদ)\nসচিব।",
+        "text_offsets": [
+          0,
+          65
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_229",
+          "clause_id": "metadata_6",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "পরিশিষ্ট-১ : অঙ্গীকারনামা",
+          "kind": "metadata",
+          "instrument_type": "sros",
+          "instrument": "sro:176/2010",
+          "document": "20100610_176-AIN_2010_2294-Customs",
+          "source_file": "customs_sros_OCR/20100610_176-AIN_2010_2294-Customs/20100610_176-AIN_2010_2294-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20100610_176-AIN_2010_2294-Customs/20100610_176-AIN_2010_2294-Customs_output.json",
+          "ocr_identifier_date": "2010-06-10",
+          "archive_date": "2010-06-10",
+          "publication_date": null,
+          "issuance_date": "2010-06-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.051330906684315024,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "নং------------------ তারিখ : ----------------- বি এল/এয়ারওয়ে বিল/ট্রাক রিসিট নং ---------------------- তারিখ : ----------------- এর মাধ্যমে আমদানিকৃত যন্ত্রপাতি, যন্ত্রাংশ ও উপকরণ উল্লিখিত হাঁস-মুরগির খামারে স্থাপন/প্রতিস্থাপন/ সুষমকরণ/আধুনিকীকরণ/সম্প্রসারণ (বিএমআরই)-এর কাজে ব্যবহার করিব এবং উহার কোন ব্যত্যয় হইলে আমদানিকৃত উক্ত পণ্যের উপর প্রযোজ্য হারে শুল্ক ও কর পরিশোধ ছাড়াও Customs Act, 1969 এর অধীনে শুল্ক কর্তৃপক্ষ কর্তৃক গৃহীত অন্য যে কোনো শাস্তি মানিয়া নিতে বাধ্য থাকিব।\n\nস্বাক্ষর : ........................................................\nতারিখ : মালিক/ব্যবস্থাপনা পরিচালকের নাম : ......................\nপ্রতিষ্ঠানের নাম ও ঠিকানা : .................................\n...................................................................",
+        "text_offsets": [
+          343,
+          1086
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_230",
+          "clause_id": "metadata_8",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "পরিশিষ্ট-২ : প্রত্যয়ন পত্র",
+          "kind": "metadata",
+          "instrument_type": "sros",
+          "instrument": "sro:176/2010",
+          "document": "20100610_176-AIN_2010_2294-Customs",
+          "source_file": "customs_sros_OCR/20100610_176-AIN_2010_2294-Customs/20100610_176-AIN_2010_2294-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20100610_176-AIN_2010_2294-Customs/20100610_176-AIN_2010_2294-Customs_output.json",
+          "ocr_identifier_date": "2010-06-10",
+          "archive_date": "2010-06-10",
+          "publication_date": null,
+          "issuance_date": "2010-06-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.051225784601490174,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "পরিশিষ্ট-২\nপ্রত্যয়ন পত্র\n[শর্ত (৩) দ্রষ্টব্য]\n\nএই মর্মে প্রত্যয়ন করা যাইতেছে যে, মেসার্স -----------------------------------------\n---------------------------------------------------------------------------- (সম্পূর্ণ ঠিকানা দিতে হইবে) বিনিয়োগ বোর্ড বা পশু সম্পদ অধিদপ্তর কর্তৃক নিবন্ধিত একটি হাঁস-মুরগির খাম",
+        "text_offsets": [
+          0,
+          308
+        ]
+      }
+    ],
+    "context_tokens": 2046,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 31.89,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 0,
+      "sdk_expanded_candidates": 0,
+      "date_windows": [
+        [
+          "1991-01-01",
+          "1991-12-31"
+        ],
+        [
+          "2010-06-10",
+          "2010-06-10"
+        ]
+      ],
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [
+        "sro:176/2010"
+      ],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 31.89,
+  "context_tokens": 2046,
+  "explanation": null,
+  "generation_ms": 19715.41,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2238,
+    "completion_tokens": 114,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 5,
+  "gold_evidence_recall": 0.2,
+  "gold_evidence_hit": true,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

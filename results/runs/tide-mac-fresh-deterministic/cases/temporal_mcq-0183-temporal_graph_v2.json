@@ -1,0 +1,172 @@
+{
+  "case_id": "temporal_mcq:183",
+  "task": "temporal_mcq",
+  "system": "temporal_graph_v2",
+  "thread_id": "cluster_00330_t1",
+  "question": {
+    "question": "Which document refined the category definitions for refrigerator and freezer vendors?",
+    "options": [
+      "SRO 2017-06-01",
+      "SRO 2022-06-09",
+      "SRO 2022-06-28",
+      "The 2022-06-09 motorcycle manufacturing regulation"
+    ]
+  },
+  "answer": "{\"reasoning\": \"The documents provided contain definitions for vendors and parts related to refrigerators and freezers, with the most recent date being 2022-06-28. However, the definitions for vendors and parts are also present in the 2022-06-09 document, which is the most recent date before 2022-06-28 and directly related to customs regulations. The 2022-06-09 document is the most likely to refine the category definitions for refrigerator and freezer vendors.\", \"choice_index\": 1}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": 1,
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_graph_v2",
+    "query": "Which document refined the category definitions for refrigerator and freezer vendors?",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "20220628_199-_2022_107_২৮ জুন, ২০২২ খ্রিষ্টাব্দ_clause_2",
+          "clause_id": "20220628_199-_2022_107_২৮ জুন, ২০২২ খ্রিষ্টাব্দ_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_2296",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:199/2022",
+          "document": "20220628_199-_2022_107",
+          "source_file": "customs_sros_OCR/20220628_199-_2022_107/20220628_199-_2022_107_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20220628_199-_2022_107/20220628_199-_2022_107_output.json",
+          "ocr_identifier_date": "2022-06-28",
+          "archive_date": "2022-06-28",
+          "publication_date": null,
+          "issuance_date": "2022-06-28",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.08145454545454546,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": " Cabinet উৎপাদনের সক্ষমতা নিশ্চিত না হইলে উক্ত প্রতিষ্ঠান এই প্রজ্ঞাপনের আওতায় রেয়াতি সুবিধা প্রাপ্ত হইবে না;\n(আ) “ভেন্ডর” অর্থ মূসক নিবন্ধিত উৎপাদনকারী প্রতিষ্ঠান যাহারা স্থানীয়ভাবে সংগৃহীত অথবা আমদানিকৃত কাঁচামাল দ্বারা রেফ্রিজারেটর ও ফ্রিজার এর যন্ত্রাংশ প্রস্তুতপূর্বক রেফ্রিজারেটর ও ফ্রিজার উৎপাদনকারী প্রতিষ্ঠানকে সুনির্দিষ্ট বিক্রয় চুক্তির আওতায় অথবা স্থানীয়ভাবে সরবরাহ করিয়া থাকে;\n(ই) (i) “প্রধান অংশ” অর্থ Body Cabinet, Door ও Gasket;\n(ii) “গুরুত্বপূর্ণ অংশ” অর্থ Compressor, Evaporator, Printed Circuit Board (PCB), ABS (Acrylonitrile-butadiene-Styrene) sheet, Shrinkable Tube ও Temperature Sensor (Thermostat);",
+        "text_offsets": [
+          2092,
+          2713
+        ]
+      },
+      {
+        "source": {
+          "id": "20220609_120-AIN_2022_68_Customs_১ জুন, ২০২২_clause_2",
+          "clause_id": "20220609_120-AIN_2022_68_Customs_১ জুন, ২০২২_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_2178",
+          "title": "১। (ক) আমদানিকারক প্রতিষ্ঠানকে...",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:120/2022",
+          "document": "20220609_120-AIN_2022_68_Customs",
+          "source_file": "customs_sros_OCR/20220609_120-AIN_2022_68_Customs/20220609_120-AIN_2022_68_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20220609_120-AIN_2022_68_Customs/20220609_120-AIN_2022_68_Customs_output.json",
+          "ocr_identifier_date": "2022-06-01",
+          "archive_date": "2022-06-09",
+          "publication_date": null,
+          "issuance_date": "2022-06-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.08021303258145364,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "াহারা ইহার আওতাভুক্ত হইবে না;\n\n(আ) ‘‘ভেন্ডর’’ অর্থ মূসক নিবন্ধিত উৎপাদনকারী প্রতিষ্ঠান যাহারা স্থানীয়ভাবে সংগৃহীত অথবা আমদানিকৃত কাঁচামাল দ্বারা রেফ্রিজারেটর ও ফ্রিজার এর যন্ত্রাংশ প্রস্তুতপূর্বক রেফ্রিজারেটর ও ফ্রিজার উৎপাদনকারী প্রতিষ্ঠানকে সুনির্দিষ্ট বিক্রয় চুক্তির আওতায় অথবা স্থানীয়ভাবে সরবরাহ করিয়া থাকে;\n\n(ই) (i) ‘‘প্রধান অংশ (Main Part)’’ অর্থ Body Cabinet, Door ও Gasket।\n(ii) ‘‘গুরুত্বপূর্ণ অংশ’’ অর্থ Compressor, Evaporator, Printed Circuit Board (PCB), ABS (Acrylonitrile-butadiene-Styrene) sheet, Shrinkable Tube ও Temperature Sensor (Thermostat)।\n\n(খ) এই প্রজ্ঞাপনের আওতায় পণ্য আমদানি ও খালাসের লক্ষ্যে প্রতিষ্ঠ",
+        "text_offsets": [
+          1519,
+          2145
+        ]
+      },
+      {
+        "source": {
+          "id": "20220609_120-AIN_2022_68_Customs_১ জুন, ২০২২_clause_1",
+          "clause_id": "20220609_120-AIN_2022_68_Customs_১ জুন, ২০২২_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_2177",
+          "title": "এস,আর,ও নং ১২০-আইন/২০২২/৬৮/কাস্টমস।—",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:120/2022",
+          "document": "20220609_120-AIN_2022_68_Customs",
+          "source_file": "customs_sros_OCR/20220609_120-AIN_2022_68_Customs/20220609_120-AIN_2022_68_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20220609_120-AIN_2022_68_Customs/20220609_120-AIN_2022_68_Customs_output.json",
+          "ocr_identifier_date": "2022-06-01",
+          "archive_date": "2022-06-09",
+          "publication_date": null,
+          "issuance_date": "2022-06-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.07140350877192982,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": " | 4016.93.00 | Gaskets, washers and other seals |\n|  | 4016.99.90 | Other articles of vulcanized rubber |\n| 7210 | 7210.49.10 | Otherwise plated or coated with zinc other than corrugated of a thickness of 0.4 mm or more |\n|  | 7210.69.10 | Plated or coated with aluminium other than aluminium-zinc alloys of a thickness of 0.4 mm or more |\n| 7304 | 7304.39.00 | Tubes, pipes and hollow profiles |\n| 7307 | 7307.99.10 | Lock ring |\n| 7318 | 7318.15.90 | Screws and Bolts |\n|  | 7318.16.00 | Nuts |\n|  | 7318.23.90 | Rivets |\n| 7607 | 7607.20.99 | Aluminium foil |\n| 8302 | 8302.10.00 | Hinges |\n| 8418 | 8418.99.00 | Dryer |\n|  | 8418.99.00 | Evaporator for Freezer |\n|  | 8418.99.00 | Evaporator for Refrigerator |\n|  | 8418.99.00 | PCB Inverter |\n|  | 8418.99.00 | PCB Main |\n| 8505 | 8505.19.00 | Electro Magnets |\n| 8536 | 8531.20.00 | Indicator Panels Incorporating Liquid Crystal devices or LED |\n| 8536 | 8536.50.00 | Switch |\n| 8544 | 8544.42.00 | Power Cord |\n| 9032 | 9032.10.00 | Temperature Sensor |\n| 84.14 | 8414",
+        "text_offsets": [
+          3248,
+          4274
+        ]
+      }
+    ],
+    "context_tokens": 1980,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 301.33,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 35,
+      "sdk_expanded_candidates": 64,
+      "date_windows": [
+        [
+          "2017-06-01",
+          "2017-06-01"
+        ],
+        [
+          "2022-06-09",
+          "2022-06-09"
+        ],
+        [
+          "2022-06-28",
+          "2022-06-28"
+        ]
+      ],
+      "ranked_candidates": 76,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 301.33,
+  "context_tokens": 1980,
+  "explanation": null,
+  "generation_ms": 5694.12,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2179,
+    "completion_tokens": 127,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 5,
+  "gold_evidence_recall": 0.4,
+  "gold_evidence_hit": true,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

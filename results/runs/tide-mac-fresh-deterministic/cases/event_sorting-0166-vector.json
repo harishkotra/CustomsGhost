@@ -1,0 +1,192 @@
+{
+  "case_id": "event_sorting:166",
+  "task": "event_sorting",
+  "system": "vector",
+  "thread_id": "cluster_00559_t0",
+  "question": {
+    "question": "Arrange these events in chronological order (earliest first).",
+    "events_shuffled": [
+      "A procedural requirement is established mandating that a certified copy of the inspection-based approval must be attached to the Bill of Entry for every individual consignment during customs clearance.",
+      "The committee composition for inspecting industrial establishments is explicitly expanded to include the First Secretary of Customs Policy at the National Board of Revenue.",
+      "The National Board of Revenue mandates that a committee comprising representatives from the VAT office and the Ministry of Industry must inspect the applicant institution and submit a report to the Chairman of the National Board of Revenue to qualify for import duty concessions."
+    ]
+  },
+  "answer": "{\"ordered_indices\": [2, 1, 0]}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": [
+      2,
+      1,
+      0
+    ],
+    "method": "json_indices",
+    "format_failure": false,
+    "kendall_tau": 1.0,
+    "pairwise_accuracy": 1.0
+  },
+  "trace": {
+    "system": "vector",
+    "query": "A procedural requirement is established mandating that a certified copy of the inspection-based approval must be attached to the Bill of Entry for every individual consignment during customs clearance.\nThe committee composition for inspecting industrial establishments is explicitly expanded to include the First Secretary of Customs Policy at the National Board of Revenue.\nThe National Board of Revenue mandates that a committee comprising representatives from the VAT office and the Ministry of Industry must inspect the applicant institution and submit a report to the Chairman of the National Board of Revenue to qualify for import duty concessions.",
+    "as_of": null,
+    "date_resolution": "unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "20250602_193-AIN_2025_15_Customs_২৯ মে, ২০২৫_clause_5",
+          "clause_id": "20250602_193-AIN_2025_15_Customs_২৯ মে, ২০২৫_clause_5",
+          "section": "clause_5",
+          "merged_clause_id": "clause_3013",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:193/2025",
+          "document": "20250602_193-AIN_2025_15_Customs",
+          "source_file": "customs_sros_OCR/20250602_193-AIN_2025_15_Customs/20250602_193-AIN_2025_15_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_193-AIN_2025_15_Customs/20250602_193-AIN_2025_15_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.875583827495575,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": "৪। অনুচ্ছেদ-৩ এর মাধ্যমে গঠিত কমিটি সংশ্লিষ্ট প্রতিষ্ঠান সরেজমিন যাচাইপূর্বক চেয়ারম্যান, জাতীয় রাজস্ব বোর্ড বরাবর পরিশিষ্ট-১ অনুযায়ী একটি প্রতিবেদন দাখিল করিবেন এবং উক্ত প্রতিবেদন অনুযায়ী প্রতিষ্ঠানের শিল্প স্থাপন সংক্রান্ত কার্যক্রম সন্তোষজনক বিবেচিত হইলে আবেদনকারী প্রতিষ্ঠানকে এই প্রজ্ঞাপনের অধীন রেয়াতি হারে পণ্য আমদানির অনুমোদন প্রদান করা হইবে; উক্ত অনুমোদনপত্রের সত্যায়িত ফটোকপি প্রতিটি পণ্যচালান শুল্কায়নের সময় বিল অব এন্ট্রির সহিত দাখিল করিতে হইবে।",
+        "text_offsets": [
+          0,
+          456
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_194-AIN_2025_16_Customs_২৯ মে, ২০২৫_clause_4",
+          "clause_id": "20250602_194-AIN_2025_16_Customs_২৯ মে, ২০২৫_clause_4",
+          "section": "clause_4",
+          "merged_clause_id": "clause_3021",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:194/2025",
+          "document": "20250602_194-AIN_2025_16_Customs",
+          "source_file": "customs_sros_OCR/20250602_194-AIN_2025_16_Customs/20250602_194-AIN_2025_16_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_194-AIN_2025_16_Customs/20250602_194-AIN_2025_16_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8745769262313843,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "৪। অনুচ্ছেদ-৩ এর মাধ্যমে গঠিত কমিটি আবেদনিত প্রতিষ্ঠান সরেজমিন যাচাইপূর্বক চেয়ারম্যান, জাতীয় রাজস্ব বোর্ড বরাবর পরিশিষ্ট-১ অনুযায়ী একটি প্রতিবেদন দাখিল করিবেন এবং উক্ত প্রতিবেদন অনুযায়ী প্রতিষ্ঠানের শিল্প স্থাপন সংক্রান্ত কার্যক্রম সন্তোষজনক বিবেচিত হইলে আবেদনকারী প্রতিষ্ঠানকে এই প্রজ্ঞাপনের অধীন রেয়াতি হারে পণ্য আমদানির অনুমোদন প্রদান করা হইবে এবং উক্ত অনুমোদনপত্রের সত্যায়িত ফটোকপি প্রতিটি পণ্যচালান শুল্কায়নের সময় বিল অব এন্ট্রির সহিত দাখিল করিতে হইবে।",
+        "text_offsets": [
+          0,
+          457
+        ]
+      },
+      {
+        "source": {
+          "id": "20250929_২৫ সেপ্টেম্বর, ২০২৫_clause_7",
+          "clause_id": "20250929_২৫ সেপ্টেম্বর, ২০২৫_clause_7",
+          "section": "clause_7",
+          "merged_clause_id": "clause_3210",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:384/2025",
+          "document": "20250929",
+          "source_file": "customs_sros_OCR/20250929/20250929_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250929/20250929_output.json",
+          "ocr_identifier_date": "2025-09-25",
+          "archive_date": "2025-09-29",
+          "publication_date": null,
+          "issuance_date": "2025-09-25",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8664439916610718,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "৭। পণ্য উৎপাদনের আগে বা পরে রপ্তানি আদেশ বাতিল হইবার পর যদি নতুন নতুন রপ্তানি আদেশ পাওয়া যায় এবং এরূপ রপ্তানি আদেশের পণ্য ইতিমধ্যে এই প্রজ্ঞাপনের আওতায় আমদানিকৃত উপকরণ দ্বারা উৎপাদন করা সম্ভব হইলে কমিশনার, কাস্টমস, এক্সাইজ ও ভ্যাট কমিশনারেট-কে সকল দলিলসহ লিখিতভাবে অবহিত করিতে হইবে এবং অনুচ্ছেদ-২ তে বর্ণিত সময়ের মধ্যে রপ্তানি সম্পন্ন করিতে হইবে, তবে অধিকতর সময়ের প্রয়োজন হইলে শিল্প প্রতিষ্ঠানের আবেদনের প্রেক্ষিতে ও কাস্টমস, এক্সাইজ ও ভ্যাট কমিশনারেট এর কমিশনার এর মতামতের ভিত্তিতে জাতীয়",
+        "text_offsets": [
+          0,
+          488
+        ]
+      },
+      {
+        "source": {
+          "id": "20190530_159-AIN_2019_28_Customs_৩০ মে, ২০১৯_clause_4",
+          "clause_id": "20190530_159-AIN_2019_28_Customs_৩০ মে, ২০১৯_clause_4",
+          "section": "clause_4",
+          "merged_clause_id": "clause_1945",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:159/2019",
+          "document": "20190530_159-AIN_2019_28_Customs",
+          "source_file": "customs_sros_OCR/20190530_159-AIN_2019_28_Customs/20190530_159-AIN_2019_28_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20190530_159-AIN_2019_28_Customs/20190530_159-AIN_2019_28_Customs_output.json",
+          "ocr_identifier_date": "2019-05-30",
+          "archive_date": "2019-05-30",
+          "publication_date": null,
+          "issuance_date": "2019-05-30",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8630292415618896,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": "৩। উৎপাদনকারী শিল্প প্রতিষ্ঠান কর্তৃক এই প্রজ্ঞাপনের অধীন রেয়াতি সুবিধায় উপ",
+        "text_offsets": [
+          0,
+          75
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 23.13,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 23.13,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 14155.47,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2248,
+    "completion_tokens": 14,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 3,
+  "gold_evidence_recall": 0.3333333333333333,
+  "gold_evidence_hit": true,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

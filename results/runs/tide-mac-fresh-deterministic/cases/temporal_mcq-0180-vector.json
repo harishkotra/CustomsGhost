@@ -1,0 +1,186 @@
+{
+  "case_id": "temporal_mcq:180",
+  "task": "temporal_mcq",
+  "system": "vector",
+  "thread_id": "cluster_00330_t1",
+  "question": {
+    "question": "Prior to the 2022 regulatory changes, how was a 'vendor' defined in the context of motorcycle production according to the 2017 SRO?",
+    "options": [
+      "A strictly defined Industrial IRC holder with VAT compliance",
+      "A participant in motorcycle production",
+      "A Category-1 refrigerator manufacturing entity",
+      "An entity approved by a committee of VAT and Industry officials"
+    ]
+  },
+  "answer": "{\"reasoning\": \"The 2017 SRO clause indicates that a vendor must be a motorcycle manufacturer or a parts manufacturer, and must be registered under the Value Added Tax (VAT) as a producer. This aligns with the description of a participant in motorcycle production rather than a strictly defined IRC holder or a refrigerator manufacturing entity.\", \"choice_index\": 1}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": 1,
+    "format_failure": false
+  },
+  "trace": {
+    "system": "vector",
+    "query": "Prior to the 2022 regulatory changes, how was a 'vendor' defined in the context of motorcycle production according to the 2017 SRO?",
+    "as_of": null,
+    "date_resolution": "unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "20170601_155-AIN__1 June, 2017_clause_2",
+          "clause_id": "20170601_155-AIN__1 June, 2017_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_1799",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:155/2017",
+          "document": "20170601_155-AIN_",
+          "source_file": "customs_sros_OCR/20170601_155-AIN_/20170601_155-AIN__output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20170601_155-AIN_/20170601_155-AIN__output.json",
+          "ocr_identifier_date": "2017-06-01",
+          "archive_date": "2017-06-01",
+          "publication_date": null,
+          "issuance_date": "2017-06-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8312622308731079,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": "১। আমদানিকারক প্রতিষ্ঠানকে অবশ্যই মোটরসাইকেল উৎপাদনকারী অথবা মোটরসাইকেলের পার্টস উৎপাদনকারী, অতঃপর ভেন্ডর নামে অভিহিত, হিসাবে মূল্য সংযোজন কর আইনের অধীনে উৎপাদক হিসাবে নিবন্ধিত হইতে হইবে।",
+        "text_offsets": [
+          0,
+          187
+        ]
+      },
+      {
+        "source": {
+          "id": "20180607_148-AIN_2018_14_Customs_2018-05-29_clause_1",
+          "clause_id": "20180607_148-AIN_2018_14_Customs_2018-05-29_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_1836",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:148/2018",
+          "document": "20180607_148-AIN_2018_14_Customs",
+          "source_file": "customs_sros_OCR/20180607_148-AIN_2018_14_Customs/20180607_148-AIN_2018_14_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20180607_148-AIN_2018_14_Customs/20180607_148-AIN_2018_14_Customs_output.json",
+          "ocr_identifier_date": "2018-05-29",
+          "archive_date": "2018-06-07",
+          "publication_date": null,
+          "issuance_date": "2018-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8257811069488525,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": " painted, varnished or coated with plastics of a thickness of 0.3 mm or more imported by VAT registered refrigerator or air conditioner manufacturing industry | 5 | 0 |\n| 7211.19.10 | Hot rolled steel sheet imported by VAT registered compressor manufacturers | 5 | 0 |\n| 7212.20.10 | Flat rolled products of iron or non-alloy steel electrolytically plated or coated with zinc imported by VAT registered refrigerator or air conditioner manufacturing industries | 5 | 0 |\n| 7212.40.10 | Flat rolled products of iron or non-alloy steel painted, varnished or coated with plastics imported by VAT registered refrigerator or air conditioner manufacturing industries | 5 | 0 |\n| 7213.91.10 | Other bars and rods, hot-rolled, in irregularly wound coils, of iron or non-alloy steel of circular cross-section measuring less than 14 mm in diameter imported by VAT registered electrode manufacturing and wire drawing industries | 5 | 0 |\n| 7213.91.20 | Wire rod imported by VAT registered bicycle parts/components manufacturers | 5 | 0 |\n| 7213.91.30 | Wire rod imported by VAT registered electric cable clip manufacturing industry | 5 | 0 |\n| 7214.91.10 | Other bars and rods of iron or non-alloy steel, not further worked than forged, hot-rolled, hot drawn or hot-extruded, but including those twisted after rolling of rectangular (other than square) cross-section imported by VAT registered leaf spring manufacturing industries | 5 | 0 |\n| 7225.30.10 | Flat-rolled products of other alloy steel, of a width of 600 mm or more other than silicon-electrical steel not further worked than hot-rolled, in coils imported by VAT registered alloy steel manufacturers | 5 | 0 |\n| 7226.99.10 | Silicon crystal steel sheet (Amorphos) imported by VAT registered transformer manufacturing industry | 5 | 0 |\n| 7304.39.10 | Tubes, pipes and hollow profiles, seamless of circular cross-section, of iron or non-alloy steel imported by VAT registered motorcycle manufacturing industries | 5 | 0 |\n| 7",
+        "text_offsets": [
+          12011,
+          13985
+        ]
+      },
+      {
+        "source": {
+          "id": "20210603_128-AIN_2021_17_Customs_২৪ মে, ২০২১_clause_1",
+          "clause_id": "20210603_128-AIN_2021_17_Customs_২৪ মে, ২০২১_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_2117",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:128/2021",
+          "document": "20210603_128-AIN_2021_17_Customs",
+          "source_file": "customs_sros_OCR/20210603_128-AIN_2021_17_Customs/20210603_128-AIN_2021_17_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20210603_128-AIN_2021_17_Customs/20210603_128-AIN_2021_17_Customs_output.json",
+          "ocr_identifier_date": "2021-05-24",
+          "archive_date": "2021-06-03",
+          "publication_date": null,
+          "issuance_date": "2021-05-24",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8240369558334351,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "6.01 | 7601.20.00 | Aluminium alloy |\n| 76.04 | 7604.29.00 | Bar, rods, and profile of alumimium alloy |\n| 78.01 | 7801.10.00 | Refined lead |\n| 81.10 | 8110.10.00 | Antimony ingot |\n| 83.11 | 8311.30.00 | Coated rod & cored wire |\n| 84.09 | 8409.99.90 | Carburetor |\n| 87.14 | 8714.10.90 | Bottom plate for seat |\n\n\n\n| Heading (1) | H.S. Code (2) | Description (3) |\n| --- | --- | --- |\n| 32.08 | 3208.20.10 | Paints and varnishes |\n|  | 3208.90.90 | Pre treatment chemicals for painting operations |\n| 39.19 | 3919.90.99 | Adhesive sticker |\n| 39.21 | 3921.90.99 | Sticker |\n| 40.16 | 4016.93.00 | Gaskets, washers and other seals |\n|  | 4016.99.90 | Other articles of vulcanised rubber |\n| 59.03 | 5903.90.90 | Other textile fabrics, impregnated, coated, covered or laminated with plastics |\n| 70.07 | 7007.29.00 | Wind shield |\n| 70.09 | 7009.10.00 | Mirror |\n| 72.28 | 7228.70.00 | Angles, shapes and sections |\n| 73.01 | 7301.20.00 | Welded angles, shapes and sections |\n| 73.04 | 7304.39.00 | Tubes,",
+        "text_offsets": [
+          3427,
+          4433
+        ]
+      },
+      {
+        "source": {
+          "id": "20220609_139-AIN_2022_87_Customs_১ জুন, ২০২২_clause_2",
+          "clause_id": "20220609_139-AIN_2022_87_Customs_১ জুন, ২০২২_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_2240",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:139/2022",
+          "document": "20220609_139-AIN_2022_87_Customs",
+          "source_file": "customs_sros_OCR/20220609_139-AIN_2022_87_Customs/20220609_139-AIN_2022_87_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20220609_139-AIN_2022_87_Customs/20220609_139-AIN_2022_87_Customs_output.json",
+          "ocr_identifier_date": "2022-06-01",
+          "archive_date": "2022-06-09",
+          "publication_date": null,
+          "issuance_date": "2022-06-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.819261372089386,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": "শর্তাবলি:\n\n১। (ক) আমদানিদারক প্রতিষ্ঠানকে অবশ্যই Industrial IRC holder VAT compliant মোটরসাইকেল উৎপাদনকারী প্রতিষ্ঠান অথবা ভেন্ডর হইতে হইবে।\n\nব্যাখ্যা।- এই প্রজ্ঞাপনের উদ্দেশ্য পূরণকল্পে-\n\n(অ) “Industrial IRC holder VAT compliant মোটরসাইকেল উৎপাদনকারী প্রতিষ্ঠান” অর্থ ‘‘মোটরসাইকেল উৎপাদনকারী ক্যাটাগরি-১’’ ও ‘‘মোটরসাইকেল উৎপাদনকারী ক্যাটাগরি-২’’;\n\n(i) ‘‘মোটরসাইকেল উৎপাদনকারী ক্যাটাগরি-১’’ অর্থ মূল্য সংযোজন কর নিবন্ধিত উৎপাদনকারী প্রত",
+        "text_offsets": [
+          0,
+          436
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 35.92,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 35.92,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 18458.97,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2271,
+    "completion_tokens": 78,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 5,
+  "gold_evidence_recall": 0.2,
+  "gold_evidence_hit": true,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

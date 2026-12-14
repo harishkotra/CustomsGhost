@@ -1,0 +1,186 @@
+{
+  "case_id": "temporal_mcq:142",
+  "task": "temporal_mcq",
+  "system": "vector",
+  "thread_id": "cluster_00145_t1",
+  "question": {
+    "question": "What is a primary responsibility of the Authorized Economic Operator (AEO) committee established on 13 June 2024?",
+    "options": [
+      "Drafting the national budget",
+      "Licensing all freight forwarders in Bangladesh",
+      "Submitting an annual report on program activities to the head of the National Board of Revenue",
+      "Directly managing warehouse operations"
+    ]
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not specify the exact responsibilities of the AEO committee established on 13 June 2024. However, based on the context of the documents, the most plausible responsibility would be related to the oversight and regulation of AEO programs, which aligns with submitting an annual report to the head of the National Board of Revenue.\", \"choice_index\": 2}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": 2,
+    "format_failure": false
+  },
+  "trace": {
+    "system": "vector",
+    "query": "What is a primary responsibility of the Authorized Economic Operator (AEO) committee established on 13 June 2024?",
+    "as_of": "2024-06-13",
+    "date_resolution": "single dated reference",
+    "evidence": [
+      {
+        "source": {
+          "id": "metadata_96",
+          "clause_id": "metadata_11",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "অধ্যায়-৭ অথরাইজড ইকোনমিক অপারেটর (AEO)",
+          "kind": "metadata",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20230927",
+          "source_file": "customs_gos_OCR/20230927/20230927_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20230927/20230927_output.json",
+          "ocr_identifier_date": "2023-10-10",
+          "archive_date": "2023-09-27",
+          "publication_date": null,
+          "issuance_date": "2023-09-27",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8630895018577576,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": "কাস্টমস পোস্ট ক্লিয়ারেন্স অডিট ম্যানুয়াল, ২০২৩\nঅধ্যায়-৭\nঅথরাইজড ইকোনমিক অপারেটর (AEO)",
+        "text_offsets": [
+          0,
+          88
+        ]
+      },
+      {
+        "source": {
+          "id": "20180628_214-AIN_2018_37_Customs_28 June, 2018_clause_3",
+          "clause_id": "20180628_214-AIN_2018_37_Customs_28 June, 2018_clause_3",
+          "section": "clause_3",
+          "merged_clause_id": "clause_1879",
+          "title": "অথরাইজড ইকোনমিক অপারেটর (AEO) কমিটি",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:214/2018",
+          "document": "20180628_214-AIN_2018_37_Customs",
+          "source_file": "customs_sros_OCR/20180628_214-AIN_2018_37_Customs/20180628_214-AIN_2018_37_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20180628_214-AIN_2018_37_Customs/20180628_214-AIN_2018_37_Customs_output.json",
+          "ocr_identifier_date": "2018-06-28",
+          "archive_date": "2018-06-28",
+          "publication_date": null,
+          "issuance_date": "2018-06-28",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8502154350280762,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "৩। অথরাইজড ইকোনমিক অপারেটর (AEO) কমিটি।— (১) নিম্নবর্ণিত সদস্য সমন্বয়ে অথরাইজড ইকোনমিক অপারেটর (AEO) কমিটি নামে একটি কমিটি থাকিবে, যথা:—\n(ক) কমিশনার, যিনি ইহার সভাপতি হইবেন;\n(খ) অথরাইজড ইকোনমিক অপারেটর (AEO) সংশ্লিষ্ট বোর্ডের প্রথম সচিব;\n(গ) কমিশনার কর্তৃক মনোনীত কাস্টমস মূল্যায়ন ও অভ্যন্তরীণ নিরীক্ষা কমিশনারেটের একজন অতিরিক্ত বা যুগ্ম-কমিশনার;\n(ঘ) মহাপরিচালক, কাস্টমস গোয়েন্দা ও তদন্ত অধিদপ্তর কর্তৃক মনোনীত উহার একজন অতিরিক্ত মহাপরিচালক বা যুগ্ম-পরিচালক; এবং\n(ঙ) কমিশনার কর্তৃক মনোনীত কাস",
+        "text_offsets": [
+          0,
+          495
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_19",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_19",
+          "section": "clause_19",
+          "merged_clause_id": "clause_809",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8465129137039185,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "১. অথরাইজড ইকোনমিক অপারেটর-এর স্বীকৃতির লক্ষ্যে আবেদন দাখিলের পূর্বে আবেদন দাখিলে ইচ্ছুক কোন ব্যক্তি বা প্রতিষ্ঠানের বা AEO সেন্টার ও কাস্টমস স্টেশনে কর্মরতদের অথরাইজড ইকোনমিক অপারেটর (স্বীকৃতি প্রদান ও পরিচালনা) বিধিমালা, ২০২৪ এর বিধি ৫-এ বর্ণিত বিষয়সমূহ সম্পর্কে সুস্পষ্ট ধারণা থাকতে হবে এবং আবেদন দাখিল ও প্রক্রিয়াকরণের ক্ষেত্রে উক্ত বিষয়সমূহ যথাযথভাবে অনুসরণ করতে হবে।",
+        "text_offsets": [
+          0,
+          372
+        ]
+      },
+      {
+        "source": {
+          "id": "20250217_2024_2024-06-06_clause_59",
+          "clause_id": "20250217_2024_2024-06-06_clause_59",
+          "section": "clause_59",
+          "merged_clause_id": "clause_1172",
+          "title": "অথরাইজড ইকোনমিক অপারেটর (AEO) এর আবেদন প্রাপ্তি স্বীকারপত্র",
+          "kind": "clause",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20250217_2024",
+          "source_file": "customs_rules_OCR/20250217_2024/20250217_2024_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20250217_2024/20250217_2024_output.json",
+          "ocr_identifier_date": "2024-06-06",
+          "archive_date": "2025-02-17",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.846083402633667,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": "ফরম-খ\n[বিধি ৬(৩) দ্রষ্টব্য]\n\nগণপ্রজাতন্ত্রী বাংলাদেশ সরকার\nঅথরাইজড ইকোনমিক অপারেটর সেন্টার\n\nঅথরাইজড ইকোনমিক অপারেটর (AEO) এর আবেদন প্রাপ্তি স্বীকারপত্র\n\nআবেদন নম্বর: (নম্বর/সাল; যেমন, ০১/২০২৪)\nতারিখ: --------------------\n\nএই মর্মে প্রাপ্তি স্বীকার করা যাইতেছে যে, জাতীয় রাজস্ব বোর্ড কর্তৃক জারীকৃত অথরাইজড ইকোনমিক অপারেটর (স্বীকৃতি প্রদান ও পরিচালনা) বিধিমালা, ২০২৪ এর বিধি ৬(১) এর অধীন আপনার আবেদনপত্র এ দপ্তর কর্তৃক গ্রহণ করা হইয়াছে।\n\nমহাপরিচালক/দায়িত্বপ্রাপ্ত কর্মকর্তা\nঅথরাইজড ইকোনমিক অপারেটর (AEO) সেন্টার",
+        "text_offsets": [
+          0,
+          510
+        ]
+      }
+    ],
+    "context_tokens": 2007,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 15.5,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 15.5,
+  "context_tokens": 2007,
+  "explanation": null,
+  "generation_ms": 17869.64,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2213,
+    "completion_tokens": 84,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 1,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

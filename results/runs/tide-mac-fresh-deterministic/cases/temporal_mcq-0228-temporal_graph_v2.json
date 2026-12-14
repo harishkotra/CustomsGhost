@@ -1,0 +1,207 @@
+{
+  "case_id": "temporal_mcq:228",
+  "task": "temporal_mcq",
+  "system": "temporal_graph_v2",
+  "thread_id": "cluster_00451_t0",
+  "question": {
+    "question": "When was the requirement for establishing an Authorized Economic Operator (AEO) team first introduced for Customs Houses or Commissionerates?",
+    "options": [
+      "2019-01-21",
+      "2021-08-29",
+      "2025-01-21",
+      "2025-06-02"
+    ]
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not specify the exact date when the requirement for establishing an Authorized Economic Operator (AEO) team was first introduced. However, the most recent document provided is from 2025-01-21, which suggests that the requirement might have been introduced or updated around that time. Given the options, 2025-01-21 is the most plausible date.\", \"choice_index\": 2}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": 2,
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_graph_v2",
+    "query": "When was the requirement for establishing an Authorized Economic Operator (AEO) team first introduced for Customs Houses or Commissionerates?",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_9",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_9",
+          "section": "clause_9",
+          "merged_clause_id": "clause_799",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.06262601626016259,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "১. AEO সংক্রান্ত কার্যাবলি সুষ্ঠু নির্বাহের জন্য জাতীয় রাজস্ব বোর্ডের AEO সংশ্লিষ্ট শাখা বিধিমালার বিধি ৪ এর আলোকে অথরাইজড ইকোনমিক অপারেটর কমিটি গঠন করতে হবে।",
+        "text_offsets": [
+          0,
+          158
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_39",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_39",
+          "section": "clause_39",
+          "merged_clause_id": "clause_366",
+          "title": "Abatement of duty on damaged, deteriorated, lost, or destroyed goods",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.06050907439595371,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "1[27. Abatement of duty on damaged, deteriorated, lost, or destroyed goods.- 14(1)Where, at the time of first examination, of any imported goods, it is shown by the owner in writing to the satisfaction of an officer not below the rank of an 2[Assistant Commissioner of Customs]-\n(a) that the goods had been damaged or had deteriorated at any time before or during their landing; or\n(b) that the goods 3[* *] had been damaged, at any time after landing but before such examination, by accident and not due to any wilful act, negligence or default of the importer or his agents;\nthe value of such goods shall, on a written application made by the owner of the goods, be appraised by an appropriate officer of Customs, and the owner shall be allowed abatement of duty in proportion to the diminution in value of the gods as so appraised.\n(2) Where it is shown, in writing by the owner of any imported goods to the satisfaction of the 4[Commissioner of Customs] that the goods have been 5[damaged, deteriorated, lost or destroyed] by an accident or force majeure, after importation but before clearance thereof for home consumption, the Commissioner may, on an application made by the owner, furnishing all particulars necessary to establish the fact of such 6[damage, deterioration, loss or destruction], remit or repay any duty chargeable or paid on such goods.\nExplanation.-For the purpose of this sub-section \"force majeure\" means an act of god.]\n7[(3) Where it is shown to the satisfaction of the 4[Commissioner of Customs] that any warehoused goods had been damaged at any time before clearance for home-consumption by an accident or force majeure, the 4[Commissioner of Customs] may, on an application from the owner of the goods furnishing all particulars necessary to establish the fact of such damage, allow the value of such goods to be appraised by an appropriate officer of customs and the owner of the goods shall be allowed abatement of duty in proportion to the diminution in value of the goods as so appraised.]",
+        "text_offsets": [
+          0,
+          2024
+        ]
+      },
+      {
+        "source": {
+          "id": "20180628_214-AIN_2018_37_Customs_28 June, 2018_clause_2",
+          "clause_id": "20180628_214-AIN_2018_37_Customs_28 June, 2018_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_1878",
+          "title": "সংজ্ঞা",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:214/2018",
+          "document": "20180628_214-AIN_2018_37_Customs",
+          "source_file": "customs_sros_OCR/20180628_214-AIN_2018_37_Customs/20180628_214-AIN_2018_37_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20180628_214-AIN_2018_37_Customs/20180628_214-AIN_2018_37_Customs_output.json",
+          "ocr_identifier_date": "2018-06-28",
+          "archive_date": "2018-06-28",
+          "publication_date": null,
+          "issuance_date": "2018-06-28",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.05861910241657078,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "২। সংজ্ঞা।— (১) বিষয় বা প্রসঙ্গের পরিপন্থী কিছু না থাকিলে, এই বিধিমালাতে,—\n(ক) “অথরাইজড ইকোনমিক অপারেটর (AEO)” অর্থ বিধি ৮ এর অধীন কমিশনারের নিকট হইতে স্বীকৃতি সনদপ্রাপ্ত কোন অথরাইজড ইকোনমিক অপারেটর (AEO);\n(খ) “আইন” অর্থ Customs Act, 1969 (Act No. IV of 1969);\n(গ) “আবেদন” অর্থ বিধি ৬ এর অধীন ফরম-ক মোতাবেক দাখিলকৃত কোন আবেদন;\n(ঘ) “আবেদনকারী” অর্থ আইনের আওতায় কাস্টমস সংশ্লিষ্ট কার্যক্রম পরিচালনাকারী এমন কোন ইকোনমিক অপারেটর যিনি অথরাইজড ইকোনমিক অপারেটর (AEO) হিসাবে স্বীকৃতি সনদ প্রাপ্তির লক্ষ্যে বিধি ৬ এর অধীন আবেদ",
+        "text_offsets": [
+          0,
+          519
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_116",
+          "clause_id": "metadata_4",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "ভূমিকা",
+          "kind": "metadata",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.058160930621163925,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "ভূমিকা\nঅথরাইজড ইকোনমিক অপারেটর (AEO) ব্যবস্থা হলো কাস্টমস এবং ব্যবসায়ের মধ্যে একটি সহযোগিতামূলক অংশীদারিত্ব যেখানে দীর্ঘদিন ধরে উত্তমচর্চাকারী ও বিশ্বস্ত প্রতিষ্ঠানের আমদানি ও রপ্তানি পণ্যচালান খালাস ও ছাড়ের ক্ষেত্রে বিশেষ সুবিধা প্রদান করা হয়ে থাকে। World Customs Organization প্রণীত SAFE Framework of Standard এর Pillar II: Customs to Business হলো অথরাইজড ইকোনমিক অপারেটর ব্যবস্থার মূল ভিত্তি। এছাড়া, World Trade Organization-Trade Facilitation Agreement (TFA) এর Article 7.7: Authorized Operator-এ উক্ত ব্যবস্থার আওতায় প্রযোজ্য পরিচালন শর্তাবলি, সুবিধাদি ও অন্যান্য বিষয়াদি বর্ণনা করা হয়েছে। বাংলাদেশ উক্ত আন্তর্জাতিক দলিল (instrument",
+        "text_offsets": [
+          0,
+          637
+        ]
+      }
+    ],
+    "context_tokens": 2010,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 396.64,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 34,
+      "sdk_expanded_candidates": 69,
+      "date_windows": [
+        [
+          "2019-01-21",
+          "2019-01-21"
+        ],
+        [
+          "2021-08-29",
+          "2021-08-29"
+        ],
+        [
+          "2025-01-21",
+          "2025-01-21"
+        ],
+        [
+          "2025-06-02",
+          "2025-06-02"
+        ]
+      ],
+      "ranked_candidates": 81,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 396.64,
+  "context_tokens": 2010,
+  "explanation": null,
+  "generation_ms": 4353.89,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2221,
+    "completion_tokens": 97,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 4,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

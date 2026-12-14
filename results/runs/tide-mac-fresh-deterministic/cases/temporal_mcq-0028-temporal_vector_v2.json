@@ -1,0 +1,238 @@
+{
+  "case_id": "temporal_mcq:28",
+  "task": "temporal_mcq",
+  "system": "temporal_vector_v2",
+  "thread_id": "cluster_00018_t2",
+  "question": {
+    "question": "When were System Based Audits (SBA) and risk-based selection criteria formally introduced for Authorized Economic Operators (AEOs) in the customs audit framework?",
+    "options": [
+      "2024-06-13",
+      "2023-09-27",
+      "2025-01-21",
+      "2022-12-01"
+    ]
+  },
+  "answer": "{\"reasoning\": \"The documents provided do not specify an exact date for the introduction of System Based Audits (SBA) and risk-based selection criteria for AEOs. However, the most recent document mentioning AEOs is from 2025-02-16, which suggests that the framework was likely established or updated after 2023-09-27. Given the options, 2024-06-13 is the most recent and plausible date for such an introduction.\", \"choice_index\": 0}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": 0,
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_vector_v2",
+    "query": "When were System Based Audits (SBA) and risk-based selection criteria formally introduced for Authorized Economic Operators (AEOs) in the customs audit framework?",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "metadata_133",
+          "clause_id": "metadata_21",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "শব্দ সংক্ষেপ (List of Abbreviations)",
+          "kind": "metadata",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.06829268292682927,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "শব্দ সংক্ষেপ (List of Abbreviations)\n\nAEO= Authorized Economic Operator\nAEO-LO= Authorized Economic Operator-Logistics Operator\nAIN= Agent Identification Number\nBCT= Bangladesh Customs Tariff\nBIN= Business Identification Number\nCEN= Customs Enforcement Network\nCIC= Central Intelligence Cell\nCIID= Customs Intelligence and Investigation Directorate\nCPC= Customs Procedure Code\nCRMC= Customs Risk Management Commissionerate\nCVIAC= Customs Valuation and Internal Audit Commissionerate\nERP= Enterprise Resources Planning\nESPIN= Express Service Provider Identification Number\nFCL= Full Container Load\nFOB= Free on Board\nGAAP= Generally Accepted Accounting Principle\nICIS= Independent Commodity Intelligence Services\nIFRS= International Financial Reporting Standard\nIVAS= Integrated VAT Administration System\nLCL= Less-than-Container Load\nMIS= Management Information Systems\nMOT= Merchandise Overtime\nMRA= Mutual Recognition Agreement\nSOP= Standard Operating Procedure\nPCA= Post Clerance Audit\nRILO= Regional Intelligence Liaison Office\nRJSC= Registrar of Joint Stock Companies and Firms\nSAP= System Analysis Program (Development)\nSAQ= Self-Assessment Questionnaire\nTIN= Tax Identification Number\nUD= Utilization Declaration\nUP= Utilization Permission",
+        "text_offsets": [
+          0,
+          1246
+        ]
+      },
+      {
+        "source": {
+          "id": "20230927_১০ অক্টোবর, ২০২৩_clause_22",
+          "clause_id": "20230927_১০ অক্টোবর, ২০২৩_clause_22",
+          "section": "clause_22",
+          "merged_clause_id": "clause_693",
+          "title": "৩.৩ সিস্টেম বেইজড অডিট (SBA)",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20230927",
+          "source_file": "customs_gos_OCR/20230927/20230927_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20230927/20230927_output.json",
+          "ocr_identifier_date": "2023-10-10",
+          "archive_date": "2023-09-27",
+          "publication_date": null,
+          "issuance_date": "2023-09-27",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.065,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "৩.৩ সিস্টেম বেইজড অডিট (SBA)—কোন প্রতিষ্ঠান/ব্যক্তির কাস্টমস সংক্রান্ত কার্যক্রমের পূর্ণাঙ্গ অডিট হলো সিস্টেম বেইজড অডিট পদ্ধতি। এই পদ্ধতিতে অডিটের অধীন প্রতিষ্ঠান/ব্যক্তির ব্যবসা পরিচালনা, কর্মপদ্ধতি, দলিলাদি প্রস্তুতকরণ প্রক্রিয়া, দলিলাদি সংরক্ষণ ও ট্র্যানজ্যাকশন পরীক্ষা করা হয়। অতঃপর প্রাপ্ত ফলাফলের ভিত্তিতে উক্ত প্রতিষ্ঠান/ব্যক্তি কাস্টমস সংশ্লিষ্ট কার্যক্রম কীভাবে পরিচালনা করে সে বিষয়ে নিশ্চিত হওয়া যায়। একইভাবে, AEO (Authorized Economic Operator) প্রতিষ্ঠানের ক্ষেত্রেও SBA প্রয়োগ করা যায়।",
+        "text_offsets": [
+          0,
+          505
+        ]
+      },
+      {
+        "source": {
+          "id": "20250216_SRO-217-Ain-2024-67-Customs_৬ জুন, ২০২৪_clause_5",
+          "clause_id": "20250216_SRO-217-Ain-2024-67-Customs_৬ জুন, ২০২৪_clause_5",
+          "section": "clause_5",
+          "merged_clause_id": "clause_1070",
+          "title": "অথরাইজড ইকোনোমিক অপারেটর (AEO) হিসাবে আবেদনের যোগ্যতা",
+          "kind": "clause",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20250216_SRO-217-Ain-2024-67-Customs",
+          "source_file": "customs_rules_OCR/20250216_SRO-217-Ain-2024-67-Customs/20250216_SRO-217-Ain-2024-67-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20250216_SRO-217-Ain-2024-67-Customs/20250216_SRO-217-Ain-2024-67-Customs_output.json",
+          "ocr_identifier_date": "2024-06-06",
+          "archive_date": "2025-02-16",
+          "publication_date": null,
+          "issuance_date": "2024-06-04",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.06468531468531469,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": " been detected in respect of the EO, in the last three years? If so, they should be briefly described by the EO with reference to the following factors:— Minor infringements / repeated infringements / serious infringements. (a) How were the infringements notified by the EO, to customs / tax authority / relevant governmental agencies? (b) What quality assurance measures were introduced by the EO to avoid a recurrence of such infringements? (c) Are notes kept by the EO of these quality assurance measures? (d) Are there written procedures in place to cater for (a), (b) and (c)? If Yes, a brief description of the procedures should be provided by the EO or a reference to the name(s) / number(s) of the related documents should be provided by the EO. If No, what arrangements has the EO put in place to deal with the matter of infringements? | Yes / No |\n| 2.1.2 | Has the EO been convicted of any serious infringement(s) of criminal laws related to its business activities? If Yes, describe the infringement(s) and when committed. Reference should also be made to any court sentence. | Yes / No |\n| 2.2.1 | Does the applicant has previous record of refusal / revocation / suspension of AEO status? | Yes / No |\n| 3.1.1 | Does the accounting system facilitate a full audit trail of customs activities or tax-relevant movement of goods? If Yes, describe the essential features of this audit trail. If No, the application for AEO recognition might be rejected by customs. | Yes / No |\n| 3.2.1 | (a) What computer system (hardware/software) is used for the EO’s business activities and customs matters in particular? (b) Information on the following should be provided by the EO in relation to the extent of— - separation of functions between development, testing and operation, - separation of functions between users, - access controls (which ones/to whom), - traceability between business system and the customs declaration system. |  |\n| 3.2.2 | Can the logistical system of the EO distinguish between different categories of goods, for example, duty paid and duty suspended, and indicate their locations? If Yes, details should be provided by the EO. If No, how does the EO distinguish between the different categories of goods and indicate their locations? | Yes / No |\n| 3.2.3 (a) | At",
+        "text_offsets": [
+          25158,
+          27450
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_96",
+          "clause_id": "metadata_11",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "অধ্যায়-৭ অথরাইজড ইকোনমিক অপারেটর (AEO)",
+          "kind": "metadata",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20230927",
+          "source_file": "customs_gos_OCR/20230927/20230927_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20230927/20230927_output.json",
+          "ocr_identifier_date": "2023-10-10",
+          "archive_date": "2023-09-27",
+          "publication_date": null,
+          "issuance_date": "2023-09-27",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.06346153846153846,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "কাস্টমস পোস্ট ক্লিয়ারেন্স অডিট ম্যানুয়াল, ২০২৩\nঅধ্যায়-৭\nঅথরাইজড ইকোনমিক অপারেটর (AEO)",
+        "text_offsets": [
+          0,
+          88
+        ]
+      },
+      {
+        "source": {
+          "id": "20240613_217-_2024_67_০৪ জুন, ২০২৪_clause_23",
+          "clause_id": "20240613_217-_2024_67_০৪ জুন, ২০২৪_clause_23",
+          "section": "clause_23",
+          "merged_clause_id": "clause_2889",
+          "title": "Self-Assessment Questionnaire (SAQ)",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": null,
+          "document": "20240613_217-_2024_67",
+          "source_file": "customs_sros_OCR/20240613_217-_2024_67/20240613_217-_2024_67_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240613_217-_2024_67/20240613_217-_2024_67_output.json",
+          "ocr_identifier_date": "2024-06-04",
+          "archive_date": "2024-06-13",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.063003663003663,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "? Yes No\nSub-section 3.3: Internal Control System\n3.3.1 (a) Are there in-house guidelines for the internal control system of the EO, in accounts / buying / sales / customs departments, in addition to production, material and merchandise management and logistics?\n(b) If Yes, they should be described briefly by the",
+        "text_offsets": [
+          663,
+          977
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 61.49,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 0,
+      "sdk_expanded_candidates": 0,
+      "date_windows": [
+        [
+          "2022-12-01",
+          "2022-12-01"
+        ],
+        [
+          "2023-09-27",
+          "2023-09-27"
+        ],
+        [
+          "2024-06-13",
+          "2024-06-13"
+        ],
+        [
+          "2025-01-21",
+          "2025-01-21"
+        ]
+      ],
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 61.49,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 18400.47,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2280,
+    "completion_tokens": 118,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 18,
+  "gold_evidence_recall": 0.05555555555555555,
+  "gold_evidence_hit": true,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

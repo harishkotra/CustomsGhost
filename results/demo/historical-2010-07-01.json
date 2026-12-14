@@ -1,0 +1,99 @@
+{
+  "system": "temporal_graph",
+  "query": "When does SRO 182-AIN/2010 take effect under the baggage rules?",
+  "as_of": "2010-07-01",
+  "date_resolution": "requested",
+  "evidence": [
+    {
+      "source": {
+        "id": "20100610_182-AIN_2010_2300-Customs_১০ জুন, ২০১০_clause_1",
+        "clause_id": "20100610_182-AIN_2010_2300-Customs_১০ জুন, ২০১০_clause_1",
+        "section": "clause_1",
+        "merged_clause_id": "clause_1248",
+        "title": "সংক্ষিপ্ত শিরোনাম ও প্রবর্তন",
+        "kind": "clause",
+        "instrument_type": "sros",
+        "instrument": "sro:182/2010",
+        "document": "20100610_182-AIN_2010_2300-Customs",
+        "source_file": "customs_sros_OCR/20100610_182-AIN_2010_2300-Customs/20100610_182-AIN_2010_2300-Customs_output.json",
+        "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20100610_182-AIN_2010_2300-Customs/20100610_182-AIN_2010_2300-Customs_output.json",
+        "ocr_identifier_date": "2010-06-10",
+        "archive_date": "2010-06-10",
+        "publication_date": null,
+        "issuance_date": "2010-06-10",
+        "effective_date": "2010-07-01",
+        "end_date": null,
+        "language": "bn"
+      },
+      "score": 0.06771428571428571,
+      "retrieval_path": "SelfGraph lexical seed",
+      "applicability": "explicit commencement reached; continued validity unresolved",
+      "rank": 1,
+      "text": "১। সংক্ষিপ্ত শিরোনাম ও প্রবর্তন।— (১) এই বিধিমালা ট্রানশিপমেন্ট ও ট্রানজিট পণ্যের কাস্টমস্ ব্যবস্থাপনা বিধিমালা, ২০১০ নামে অভিহিত হইবে।\n(২) এই বিধিমালা ",
+      "text_offsets": [
+        0,
+        152
+      ]
+    },
+    {
+      "source": {
+        "id": "metadata_248",
+        "clause_id": "metadata_3",
+        "section": "document",
+        "merged_clause_id": null,
+        "title": "এস.আর.ও নং ১৮২-আইন/২০১০/২৩০০/শুল্ক",
+        "kind": "metadata",
+        "instrument_type": "sros",
+        "instrument": "sro:182/2010",
+        "document": "20100610_182-AIN_2010_2300-Customs",
+        "source_file": "customs_sros_OCR/20100610_182-AIN_2010_2300-Customs/20100610_182-AIN_2010_2300-Customs_output.json",
+        "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20100610_182-AIN_2010_2300-Customs/20100610_182-AIN_2010_2300-Customs_output.json",
+        "ocr_identifier_date": "2010-06-10",
+        "archive_date": "2010-06-10",
+        "publication_date": null,
+        "issuance_date": "2010-06-10",
+        "effective_date": null,
+        "end_date": null,
+        "language": "bn/en"
+      },
+      "score": 0.06126943005181347,
+      "retrieval_path": "SelfGraph traversal from sro:182/2010",
+      "applicability": "effective date unknown",
+      "rank": 2,
+      "text": "এস.আর.ও নং ১৮২-আইন/২০১০/২৩০০/শুল্ক।— Customs Act, 1969 (Act IV of 1969) এর section 125 এবং section 129A এর উদ্দেশ্য পূরণকল্পে এবং section 219 এ প্রদত্ত ক্ষমতাবলে জাতীয় রাজস্ব বোর",
+      "text_offsets": [
+        0,
+        178
+      ]
+    }
+  ],
+  "context_tokens": 622,
+  "relationships": [],
+  "excluded": [
+    {
+      "source_id": "20120607_172-AIN_2012_2400-Customs_০৭ জুন, ২০১২_clause_1",
+      "reason": "not yet effective"
+    },
+    {
+      "source_id": "20160408_BAGGAGE_RULES2016_০৭ জুন, ২০১২_clause_1",
+      "reason": "not yet effective"
+    }
+  ],
+  "latency_ms": 768.31,
+  "answerability": "source evidence available; legal applicability may be unresolved",
+  "diagnostics": {
+    "sdk_seed_count": 24,
+    "sdk_reason": null,
+    "instrument_anchors": [
+      "sro:182/2010"
+    ],
+    "native_passages": 3,
+    "ranked_candidates": 87,
+    "evidence_top_k": 10,
+    "identified_instruments": [
+      "sro:182/2010"
+    ],
+    "excluded_count": 2,
+    "comparison_query": false
+  }
+}

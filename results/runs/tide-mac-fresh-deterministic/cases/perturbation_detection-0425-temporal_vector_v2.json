@@ -1,0 +1,314 @@
+{
+  "case_id": "perturbation_detection:425",
+  "task": "perturbation_detection",
+  "system": "temporal_vector_v2",
+  "thread_id": "cluster_00771_t1",
+  "question": {
+    "statement": "Section 205 of the Customs Act, 1969, allows for the amendment of documents at a customs house, provided that the applicant pays a fee as determined by the National Board of Revenue.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The statement refers to Section 205 of the Customs Act, 1969, which according to the provided document (DOCUMENT 1), allows an officer of customs not below the rank of an Assistant Commissioner of Customs to authorize the amendment of a document after it has been presented at the customs house, upon payment of a fee as determined by the Board. The statement accurately reflects this regulation, but it does not specify the exact authority (National Board of Revenue) mentioned in the statement, which is not directly referenced in the provided document. However, the National Board of Revenue is typically the Board referred to in such contexts in Bangladesh. Therefore, the statement is factually accurate based on the provided document and common understanding.\", \"verdict\": \"CORRECT\"}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": "CORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_vector_v2",
+    "query": "Section 205 of the Customs Act, 1969, allows for the amendment of documents at a customs house, provided that the applicant pays a fee as determined by the National Board of Revenue.",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_261",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_261",
+          "section": "clause_261",
+          "merged_clause_id": "clause_588",
+          "title": "Amendment of documents",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.07,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "44[205. Amendment of documents.- Except in the case provided for by sections 29, 45, 53 and 88, an officer of customs not below the rank of an Assistant Commissioner of Customs may, in his discretion, on payment of such fee as the Board may determined for this purpose, authorize any document, after it has been presented at the customs house, to be amended.]",
+        "text_offsets": [
+          0,
+          359
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_280",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_280",
+          "section": "clause_280",
+          "merged_clause_id": "clause_607",
+          "title": "Power to make customs rulings",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.06545454545454546,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "4[219A. Power to make customs rulings.- (1) On an application by any person or on a reference by an officer of customs not below the rank of Commissioner or of its own motion, the Board may make customs rulings in respect of any matter specified in the application or reference, as the case may be, if the point raised in the application or reference relates to application of any provision of this Act or the rules to a specific situation or if such point relates to any tariff classification or duty rates or valuation of any goods for customs assessment purpose.\n(2) A customs ruling may be made within thirty working days of the receipt of the application or the reference, as the case may be.\n(3) The Board may decline to make a customs ruling on the ground of insufficient information furnished or in the absence of conclusive evidence provided in support of the contentions in the application or the reference.\n(4) The rulings made by the Board shall be binding upon the concerned persons and officers.\n(5) The Board may from time to time review and amend a customs ruling to correct any error contained in that ruling.]",
+        "text_offsets": [
+          0,
+          1127
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_272",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_272",
+          "section": "clause_272",
+          "merged_clause_id": "clause_599",
+          "title": "Supply of information and copy of decisions",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.05703703703703704,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "3[215A. Supply of information and copy of decisions.- (1) Upon an application of a person directly interested in a decision taken by a customs officer under this Act, the Commissioner of Customs or an officer authorised by him shall, subject to payment by the applicant of a fee specified by the Board, deliver within 15 (fifteen) days of the application, a true copy of that decision with a certificate that it is a true copy :\n\nProvided that a copy or other copy or reproduction of the certified copy shall not be admissible as evidence or otherwise accepted in any court of law.\n\n(2) Upon an application of a person directly interested in a decision taken or omitted to have been taken by a customs officer, the Commissioner of Customs shall inform that person in writing within a period of 60 days of the application the reasons for such decision or omission.]",
+        "text_offsets": [
+          0,
+          864
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_236",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_236",
+          "section": "clause_236",
+          "merged_clause_id": "clause_563",
+          "title": "Power of the Board to call for and examine records, etc.",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.05448275862068966,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "195. Power of the Board to call for and examine records, etc.- (1) The Board may of its own motion call for and examine the records of any proceedings under this Act for the purpose of satisfying itself as to the legality or propriety of any decision or order passed therein by an officer subordinate to it and may pass such orders as it thinks fit:\nProvided that no order confiscating goods of greater value, or enhancing any fine in lieu of confiscation, or imposing or enhancing any penalty, or requiring payment of any duty not levied or short-levied shall be passed unless the person affected thereby has been given any opportunity of showing cause against it and of being heard in person or through a counsel or other person duly authorised by him.\n(2) No record of any proceedings relating to any decision or order passed by an officer of customs shall be called for and examined under sub-section(1) after the expiry of two years from the date of such decision or order.",
+        "text_offsets": [
+          0,
+          978
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_260",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_260",
+          "section": "clause_260",
+          "merged_clause_id": "clause_587",
+          "title": "Supply of information pertaining to customs law, etc",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.052258064516129035,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "1[204A. Supply of information pertaining to customs law, etc.- On an application by any interested person the Board may, within a reasonable period and on payment of such fee as the Board may determine for this purpose, provide him with information pertaining to including in electronic form of uptodate Customs Laws including Rules, notifications, circulars, orders and other instruments issued for general use under this Act.]",
+        "text_offsets": [
+          0,
+          428
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_104",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_104",
+          "section": "clause_104",
+          "merged_clause_id": "clause_431",
+          "title": "Clearance for home-consumption",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.05030303030303031,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 6,
+        "text": "83. Clearance for home-consumption.- 3[1] When the owner of any goods entered for home-consumption and assessed under section 80 has paid the import duty and other charges, if any in respect of the same, the appropriate officer, if he is satisfied that the import of the goods is not prohibited or in breach of any restrictions or conditions applying to the importer of such goods, may make an order for the clearance of the same.\n3[(2) Notwithstanding anything contained in sub-section (1) the importer or a class of importers for any goods, notified under section 80(3), shall be allowed clearance without any formal order under sub-section(1) of this section and such goods shall be deemed to have been duly allowed to pass.]\n25[(3) The Board may, by special order, in the public interest, allow any government or semi-government organization or statutory public authority to take clearance of goods without paying the import duty and other charges on submission of a guarantee that such duty and charges shall be paid within specific period to be determined by the Board.]",
+        "text_offsets": [
+          0,
+          1076
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_107",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_107",
+          "section": "clause_107",
+          "merged_clause_id": "clause_434",
+          "title": "Audit or examination of records",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.04777777777777778,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 7,
+        "text": "83C. Audit or examination of records.- (1) An officer of Customs may at any time enter any premises or place where records are kept pursuant to section 211 of this Act and audit and examine those records either in relation to specific transactions or to the adequacy or integrity of the manual or electronic system or systems by which such records are created and stored.\n(2) For the purposes of sub-section (1) of this section, an officer of Custom shall have full and free access to all lands, buildings and places and to all books, records and documents, whether in the custody or under the control of the licensee, importer, exporter or any other person, for the purpose of inspecting any books, records, and documents and any property, process, or matter that the officer considers.-\n(a) necessary or relevant for the purpose of collecting any duty under the Act or for the purpose of carrying out any other function lawfully conferred on the officer, or\n(b) likely to provide any information otherwise required for the purposes of this Act or for the discharge of any functions under this Act.\n(3) The officer of Customs may make extracts from or copies of any such books, documents or records.\n(4) Notwithstanding sub-section (2) and (3) of this section, an officer of Customs shall not enter any private dwelling except with the consent of an occupier or owner thereof or pursuant to a warrant issued under this Act.]",
+        "text_offsets": [
+          0,
+          1425
+        ]
+      },
+      {
+        "source": {
+          "id": "20220609_149-AIN_2022_97_Customs_১ জুন, ২০২২_clause_1",
+          "clause_id": "20220609_149-AIN_2022_97_Customs_১ জুন, ২০২২_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_2283",
+          "title": "এস,আর,ও নং ১৪৯-আইন/২০২২/৯৭/কাস্টমস",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:149/2022",
+          "document": "20220609_149-AIN_2022_97_Customs",
+          "source_file": "customs_sros_OCR/20220609_149-AIN_2022_97_Customs/20220609_149-AIN_2022_97_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20220609_149-AIN_2022_97_Customs/20220609_149-AIN_2022_97_Customs_output.json",
+          "ocr_identifier_date": "2022-06-01",
+          "archive_date": "2022-06-09",
+          "publication_date": null,
+          "issuance_date": "2022-06-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.04765816104799155,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 8,
+        "text": "- Customs Act, 1969 (Act IV of 1969), অত:পর উক্ত Act বলিয়া উল্লিখিত, এর section 19 এর sub-section (1) এবং মূল্য সংযোজন কর ও",
+        "text_offsets": [
+          35,
+          158
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 34.27,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 0,
+      "sdk_expanded_candidates": 0,
+      "date_windows": [
+        [
+          "1969-01-01",
+          "1969-12-31"
+        ]
+      ],
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": true
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 34.27,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 21570.28,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2263,
+    "completion_tokens": 160,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 3,
+  "gold_evidence_recall": 0.6666666666666666,
+  "gold_evidence_hit": true,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

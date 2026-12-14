@@ -1,0 +1,252 @@
+{
+  "case_id": "perturbation_detection:308",
+  "task": "perturbation_detection",
+  "system": "temporal_vector_v2",
+  "thread_id": "cluster_00389_t1",
+  "question": {
+    "statement": "Under the 2024-03-14 Customs Business Process Rules, Customs Houses are authorized to issue office orders to specify the appropriate authority for the submission of import manifests.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The statement refers to the 2024-03-14 Customs Business Process Rules, which according to Document 1, authorize Customs Houses to issue office orders to specify the appropriate authority for the submission of import manifests. The document confirms that Customs Houses or Commissioners can issue office orders to designate the appropriate authority for business processes, including the submission of import manifests. Therefore, the statement is accurate based on the provided document.\", \"verdict\": \"CORRECT\"}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": "CORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_vector_v2",
+    "query": "Under the 2024-03-14 Customs Business Process Rules, Customs Houses are authorized to issue office orders to specify the appropriate authority for the submission of import manifests.",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "20240314_._১৪ মার্চ, ২০২৪_clause_6",
+          "clause_id": "20240314_._১৪ মার্চ, ২০২৪_clause_6",
+          "section": "clause_6",
+          "merged_clause_id": "clause_2549",
+          "title": "বিজনেস প্রসেস জারি সংক্রান্ত বিধান",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:54/2024",
+          "document": "20240314_.",
+          "source_file": "customs_sros_OCR/20240314_./20240314_._output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240314_./20240314_._output.json",
+          "ocr_identifier_date": "2024-03-14",
+          "archive_date": "2024-03-14",
+          "publication_date": null,
+          "issuance_date": "2024-03-14",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.06847826086956521,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "৭। বিজনেস প্রসেস জারি সংক্রান্ত বিধান।—এই বিধিমালার সহিত সংগতি রাখিয়া কাস্টম হাউস বা কমিশনারেটসমূহ প্রয়োজনীয় অফিস আদেশ দ্বারা আমদানি ম্যানিফেস্ট দাখিলে উপযুক্ত কর্তৃপক্ষ নির্ধারণ ও সহায়ক বিজনেস প্রসেস জারি করিতে পারিবে।",
+        "text_offsets": [
+          0,
+          219
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_58",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_58",
+          "section": "clause_58",
+          "merged_clause_id": "clause_385",
+          "title": "Signature and contents of import manifest and amendment thereof",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.05002981366459627,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "45. Signature and contents of import manifest and amendment thereof.- (1) Every manifest delivered under section 43 or section 44 shall be signed by the person-in-charge of the conveyance or his duly authorised agent and shall specify all goods imported in such conveyance showing separately all goods, if any, intended to be landed, transhipped, transited or taken on to another customs-station or to a destination outside 1[Bangladesh] and stores intended for consumption at the customs-station or in the outward voyage or journey, and shall be made out in such form and contain such further particulars as the Board may from time to time direct 2[:]\n3[Provided that the manifest transmitted to the Customs computer system by a registered user shall be deemed to have been signed by him.]\n(2) The appropriate officer shall permit the person-in-charge of a conveyance or his duly authorised agent to correct any obvious error in the import manifest or to supply any omission which in the opinion of such officer results from accident or inadvertence, by furnishing an amended or supplementary import manifest and shall levy thereon such fees as the Board from time to time directs.\n4[(3) Notwithstanding anything contained in sub-section (2), the Board may specify, by special Order, the manner, conditions, limitations or restrictions under which the appropriate officer shall permit the person-in-charge of a conveyance, or his duly authorised agent, to submit an amended or supplementary import manifest in special circumstances and shall levy thereon such fees as the Board may direct.]",
+        "text_offsets": [
+          0,
+          1591
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_213-AIN_2024_65_Customs_২৯ মে, ২০২৪_clause_3",
+          "clause_id": "20240606_213-AIN_2024_65_Customs_২৯ মে, ২০২৪_clause_3",
+          "section": "clause_3",
+          "merged_clause_id": "clause_2829",
+          "title": "লাইসেন্স গ্রহণ",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:213/2024",
+          "document": "20240606_213-AIN_2024_65_Customs",
+          "source_file": "customs_sros_OCR/20240606_213-AIN_2024_65_Customs/20240606_213-AIN_2024_65_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_213-AIN_2024_65_Customs/20240606_213-AIN_2024_65_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.04874213836477987,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "৩। লাইসেন্স গ্রহণ।– সরাসরি রপ্তানিমুখী পোশাক শিল্প প্রতিষ্ঠানকে এই বিধিমালার অধীন প্রদত্ত সুবিধা ভোগ করিবার নিমিত্ত আইনের ধারা ১২ এবং ওয়্যারহাউস লাইসেন্সিং বিধিমালা, ২০২৪ এর আওতায় ওয়্যারহাউস লাইসেন্স প্রাপ্ত হইতে হইবে।",
+        "text_offsets": [
+          0,
+          218
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_280",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_280",
+          "section": "clause_280",
+          "merged_clause_id": "clause_607",
+          "title": "Power to make customs rulings",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.04764886128364389,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "4[219A. Power to make customs rulings.- (1) On an application by any person or on a reference by an officer of customs not below the rank of Commissioner or of its own motion, the Board may make customs rulings in respect of any matter specified in the application or reference, as the case may be, if the point raised in the application or reference relates to application of any provision of this Act or the rules to a specific situation or if such point relates to any tariff classification or duty rates or valuation of any goods for customs assessment purpose.\n(2) A customs ruling may be made within thirty working days of the receipt of the application or the reference, as the case may be.\n(3) The Board may decline to make a customs ruling on the ground of insufficient information furnished or in the absence of conclusive evidence provided in support of the contentions in the application or the reference.\n(4) The rulings made by the Board shall be binding upon the concerned persons and officers.\n(5) The Board may from time to time review and amend a customs ruling to correct any error contained in that ruling.]",
+        "text_offsets": [
+          0,
+          1127
+        ]
+      },
+      {
+        "source": {
+          "id": "20211220_২০ ডিসেম্বর, ২০২১_clause_31",
+          "clause_id": "20211220_২০ ডিসেম্বর, ২০২১_clause_31",
+          "section": "clause_31",
+          "merged_clause_id": "clause_657",
+          "title": "অফিস আদেশ জারী করার ক্ষমতা",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20211220",
+          "source_file": "customs_gos_OCR/20211220/20211220_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20211220/20211220_output.json",
+          "ocr_identifier_date": "2021-12-20",
+          "archive_date": "2021-12-20",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.04616460462614309,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "৩১ । অফিস আদেশ জারী করার ক্ষমতা:\n\nকমিশনারেট/কাস্টম হাউসমূহ এই আদেশের সাথে সংগতিপূর্ণ প্রয়োজনীয় অফিস আদেশ জারি করতে পারবে।",
+        "text_offsets": [
+          0,
+          123
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_164-AIN_2024_16_Customs_২৯ মে, ২০২৪_clause_4",
+          "clause_id": "20240606_164-AIN_2024_16_Customs_২৯ মে, ২০২৪_clause_4",
+          "section": "clause_4",
+          "merged_clause_id": "clause_2577",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:164/2024",
+          "document": "20240606_164-AIN_2024_16_Customs",
+          "source_file": "customs_sros_OCR/20240606_164-AIN_2024_16_Customs/20240606_164-AIN_2024_16_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_164-AIN_2024_16_Customs/20240606_164-AIN_2024_16_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.04040880503144654,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 6,
+        "text": "৪। প্রত্যেক মূসক কমিশনার কাস্টম হাউস বা কাস্টমস স্টেশন কর্তৃপক্ষ অথবা জাতীয় রাজস্ব বোর্ডের Customs Information System (CIS) সেলের সহিত নিয়মিত যোগাযোগ রাখিয়া তাহার প্রশাসনিক এলাকাধীন রেয়াত সুবিধা ভোগকারী আমদানিকারক-উৎপাদকদের একটি হালনাগাদ তালিকা প্রণয়নপূর্বক প্রত্যে",
+        "text_offsets": [
+          0,
+          265
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 29.81,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 0,
+      "sdk_expanded_candidates": 0,
+      "date_windows": [
+        [
+          "2024-03-14",
+          "2024-03-14"
+        ]
+      ],
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 29.81,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 18965.23,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2236,
+    "completion_tokens": 101,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 1,
+  "gold_evidence_recall": 1.0,
+  "gold_evidence_hit": true,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

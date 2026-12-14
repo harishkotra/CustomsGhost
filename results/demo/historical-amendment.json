@@ -1,0 +1,303 @@
+{
+  "task": null,
+  "question": {
+    "question": "Which earlier notification does S.R.O. 128-AIN/2017 repeal, and what customs duty concession does it introduce?"
+  },
+  "results": [
+    {
+      "system": "vector",
+      "trace": {
+        "system": "vector",
+        "query": "Which earlier notification does S.R.O. 128-AIN/2017 repeal, and what customs duty concession does it introduce?",
+        "as_of": "2017-07-01",
+        "date_resolution": "requested",
+        "evidence": [
+          {
+            "source": {
+              "id": "customs-act-1969-english_8th March, 1969_clause_103",
+              "clause_id": "customs-act-1969-english_8th March, 1969_clause_103",
+              "section": "clause_103",
+              "merged_clause_id": "clause_430",
+              "title": "Procedure in case of goods not assessed or out-passed by Customs after presentation of the related bill of entry within a specified period",
+              "kind": "clause",
+              "instrument_type": "acts",
+              "instrument": null,
+              "document": "customs-act-1969-english",
+              "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+              "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+              "ocr_identifier_date": "1969-03-08",
+              "archive_date": null,
+              "publication_date": null,
+              "issuance_date": null,
+              "effective_date": null,
+              "end_date": null,
+              "language": "en"
+            },
+            "score": 0.8364725708961487,
+            "retrieval_path": "cosine similarity",
+            "applicability": "unchecked",
+            "rank": 1,
+            "text": "82A. Procedure in case of goods not assessed or out-passed by Customs after presentation of the related bill of entry within a specified period.- If any goods, other than goods detained, seized, confiscated, under adjudication or appeal under the provisions of this Act, for which a bill of entry has duly been presented, are not assessed and out-passed within seven working days the owner of such goods may serve a notice upon the Commissioner to finalize the Customs formalities within three working days enabling him to pay duty and taxes and clear the goods, and the said Commissioner or any officer authorized on his behalf shall do so, if the import is in order, or issue a show cause notice if the import is not in order.\nExplanation.- For the purpose of this section \"detained goods\"",
+            "text_offsets": [
+              0,
+              791
+            ]
+          },
+          {
+            "source": {
+              "id": "20200611_123-AIN_2020_74_Customs_৩ জুন, ২০২০_clause_2",
+              "clause_id": "20200611_123-AIN_2020_74_Customs_৩ জুন, ২০২০_clause_2",
+              "section": "clause_2",
+              "merged_clause_id": "clause_1991",
+              "title": "",
+              "kind": "clause",
+              "instrument_type": "sros",
+              "instrument": "sro:123/2020",
+              "document": "20200611_123-AIN_2020_74_Customs",
+              "source_file": "customs_sros_OCR/20200611_123-AIN_2020_74_Customs/20200611_123-AIN_2020_74_Customs_output.json",
+              "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20200611_123-AIN_2020_74_Customs/20200611_123-AIN_2020_74_Customs_output.json",
+              "ocr_identifier_date": "2020-06-03",
+              "archive_date": "2020-06-11",
+              "publication_date": null,
+              "issuance_date": "2020-06-03",
+              "effective_date": null,
+              "end_date": null,
+              "language": "bn"
+            },
+            "score": 0.833845853805542,
+            "retrieval_path": "cosine similarity",
+            "applicability": "unchecked",
+            "rank": 2,
+            "text": "২। ১ জুন, ২০১৭ খ্রিস্টাব্দ তারিখে জারীকৃত প্রজ্ঞাপন এস.আর.ও নং ১৩২-আইন/২০১৭/১৮/কাস্টমস এতদ্বারা রহিত করা হইল।",
+            "text_offsets": [
+              0,
+              109
+            ]
+          },
+          {
+            "source": {
+              "id": "metadata_817",
+              "clause_id": "metadata_2",
+              "section": "document",
+              "merged_clause_id": null,
+              "title": "এস.আর.ও. নং ১৪৭-আইন/২০১৭/৩৩/কাস্টমস",
+              "kind": "metadata",
+              "instrument_type": "sros",
+              "instrument": "sro:147/2017",
+              "document": "20170601_147-AIN_",
+              "source_file": "customs_sros_OCR/20170601_147-AIN_/20170601_147-AIN__output.json",
+              "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20170601_147-AIN_/20170601_147-AIN__output.json",
+              "ocr_identifier_date": "2017-06-01",
+              "archive_date": "2017-06-01",
+              "publication_date": null,
+              "issuance_date": "2017-06-01",
+              "effective_date": null,
+              "end_date": null,
+              "language": "bn/en"
+            },
+            "score": 0.832737386226654,
+            "retrieval_path": "cosine similarity",
+            "applicability": "unchecked",
+            "rank": 4,
+            "text": "৩৩/কাস্টমস।- Customs Act, 1969",
+            "text_offsets": [
+              25,
+              55
+            ]
+          }
+        ],
+        "context_tokens": 637,
+        "relationships": [],
+        "excluded": [],
+        "latency_ms": 178.77,
+        "answerability": "source evidence available; legal applicability may be unresolved",
+        "diagnostics": {
+          "ranked_candidates": 4940,
+          "evidence_top_k": 10,
+          "identified_instruments": [
+            "sro:128/2017"
+          ],
+          "excluded_count": 0,
+          "comparison_query": false
+        }
+      },
+      "answer": null,
+      "generation_ms": null,
+      "status": "retrieval only"
+    },
+    {
+      "system": "temporal_graph",
+      "trace": {
+        "system": "temporal_graph",
+        "query": "Which earlier notification does S.R.O. 128-AIN/2017 repeal, and what customs duty concession does it introduce?",
+        "as_of": "2017-07-01",
+        "date_resolution": "requested",
+        "evidence": [
+          {
+            "source": {
+              "id": "20170601_128-AIN__১ জুন, ২০১৭_clause_1",
+              "clause_id": "20170601_128-AIN__১ জুন, ২০১৭_clause_1",
+              "section": "clause_1",
+              "merged_clause_id": "clause_1713",
+              "title": "এস.আর.ও. নং ১২৮-আইন/২০১৭/১৪/কাস্টমস",
+              "kind": "clause",
+              "instrument_type": "sros",
+              "instrument": "sro:128/2017",
+              "document": "20170601_128-AIN_",
+              "source_file": "customs_sros_OCR/20170601_128-AIN_/20170601_128-AIN__output.json",
+              "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20170601_128-AIN_/20170601_128-AIN__output.json",
+              "ocr_identifier_date": "2017-06-01",
+              "archive_date": "2017-06-01",
+              "publication_date": null,
+              "issuance_date": "2017-06-01",
+              "effective_date": null,
+              "end_date": null,
+              "language": "bn/en"
+            },
+            "score": 0.07500000000000001,
+            "retrieval_path": "SelfGraph lexical seed",
+            "applicability": "effective date unknown",
+            "rank": 1,
+            "text": "এস.আর.ও. নং ১২৮-আইন/২০১৭/১৪/কাস্টমস ।- Customs Act, 1969 (Act No. IV of 1969), অতঃপর উক্ত Act বলিয়া উল্লিখিত, এর section 19 এর sub-section (1) Ges মূল্য সংযোজন কর আইন, ১৯৯১ (১৯৯১ সন",
+            "text_offsets": [
+              0,
+              181
+            ]
+          },
+          {
+            "source": {
+              "id": "20170601_128-AIN__১ জুন, ২০১৭_clause_4",
+              "clause_id": "20170601_128-AIN__১ জুন, ২০১৭_clause_4",
+              "section": "clause_4",
+              "merged_clause_id": "clause_1716",
+              "title": "ব্যাখ্যা",
+              "kind": "clause",
+              "instrument_type": "sros",
+              "instrument": "sro:128/2017",
+              "document": "20170601_128-AIN_",
+              "source_file": "customs_sros_OCR/20170601_128-AIN_/20170601_128-AIN__output.json",
+              "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20170601_128-AIN_/20170601_128-AIN__output.json",
+              "ocr_identifier_date": "2017-06-01",
+              "archive_date": "2017-06-01",
+              "publication_date": null,
+              "issuance_date": "2017-06-01",
+              "effective_date": null,
+              "end_date": null,
+              "language": "bn/en"
+            },
+            "score": 0.05234375,
+            "retrieval_path": "SelfGraph traversal from sro:128/2017",
+            "applicability": "effective date unknown",
+            "rank": 2,
+            "text": "ব্যাখ্যা।- \"যন্ত্রাংশ\" বলিতে নিম্নবর্ণিত TABLE এ অন্তর্ভুক্ত পণ্যাদি বুঝাইবে, যথা:-\n\n(অ) Heading 39.23 হইতে Heading 82.09 এর পণ্য;\nএবং\n(আ) উক্ত Act এর FIRST SCHEDULE এ Parts হিসাবে উল্লিখিত Heading 84.01 হই",
+            "text_offsets": [
+              0,
+              206
+            ]
+          }
+        ],
+        "context_tokens": 578,
+        "relationships": [
+          {
+            "id": "relation:270dd9727b05ffe57c5077a1",
+            "type": "REPEALS",
+            "from": "sourcepassage:534c7cdc28faa319dbf14da9",
+            "to": "instrumentidentifier:38f559d082612e8aebf22c0e",
+            "event_time": null,
+            "source_id": "20170601_128-AIN__১ জুন, ২০১৭_clause_1",
+            "target": "sro:135/2012",
+            "scope": "unresolved or partial",
+            "quote": "ারা ১৪ এর উপ-ধারা (১) এ প্রদত্ত ক্ষমতাবলে সরকার, জনস্বার্থে, জাতীয় রাজস্ব বোর্ডের সহিত পরামর্শক্রমে, এই বিভাগের ২১ জ্যৈষ্ঠ, ১৪১৯ বঙ্গাব্দ মোতাবেক ৪ জুন, ২০১২ খ্রিস্টাব্দ তারিখের প্রজ্ঞাপন এস,আর,ও, নং ১৩৫-আইন/২০১২/১৫/কাস্টমস রহিত করিয়া, উক্ত Act এর FIRST SCHEDULE ভুক্ত Heading এবং নিম্নবর্ণিত TABLE এর কলাম (১) এ উল্লিখিত Heading এবং কলাম (২) এ উল্লিখিত H. S. Code এর অধীন যন্ত্রপাতি বা যন্ত্রাংশের বা উভয়ের উপর আরোপনীয় আমদানি শুল্ক, যেই পরিমাণে মূল্যভিত্তিক ১% (এক শতাংশ) এর অতিরিক্ত হয় সেই পরিমাণ, এবং সমুদয় মূল্য সংযোজন কর, সম্পূরক শুল্ক (যদি থাকে), নিম্নবর্ণ",
+            "target_in_corpus": false
+          },
+          {
+            "id": "relation:3a181307d0f9324fc4a7af03",
+            "type": "CITES_HS_CODE",
+            "from": "sourcepassage:513dcc738012f9eae8a781fa",
+            "to": "hscode:502ecd03db5eb046705612ee",
+            "event_time": null,
+            "source_id": "20170601_128-AIN__১ জুন, ২০১৭_clause_4",
+            "target": null,
+            "scope": null,
+            "quote": "H.S. Code 8479.60.00",
+            "target_in_corpus": null
+          },
+          {
+            "id": "relation:7fcfc2b67558513caf361530",
+            "type": "CITES_HS_CODE",
+            "from": "sourcepassage:513dcc738012f9eae8a781fa",
+            "to": "hscode:031db7be85c2026f3a8c2ab2",
+            "event_time": null,
+            "source_id": "20170601_128-AIN__১ জুন, ২০১৭_clause_4",
+            "target": null,
+            "scope": null,
+            "quote": "H.S. Code 8526.91.10",
+            "target_in_corpus": null
+          },
+          {
+            "id": "relation:47da8c82301dc661e2760d24",
+            "type": "CITES_HS_CODE",
+            "from": "sourcepassage:513dcc738012f9eae8a781fa",
+            "to": "hscode:e912b5a03002df9f7382e163",
+            "event_time": null,
+            "source_id": "20170601_128-AIN__১ জুন, ২০১৭_clause_4",
+            "target": null,
+            "scope": null,
+            "quote": "H.S. Code 8501.10.10",
+            "target_in_corpus": null
+          },
+          {
+            "id": "relation:0383478ae7af05852e02ef7e",
+            "type": "CITES_HS_CODE",
+            "from": "sourcepassage:513dcc738012f9eae8a781fa",
+            "to": "hscode:cdf1134a79f9fb9d85cfdd12",
+            "event_time": null,
+            "source_id": "20170601_128-AIN__১ জুন, ২০১৭_clause_4",
+            "target": null,
+            "scope": null,
+            "quote": "H.S.Code 8448.20.10",
+            "target_in_corpus": null
+          },
+          {
+            "id": "relation:b49d92cf288e94ec419ecf59",
+            "type": "CITES_HS_CODE",
+            "from": "sourcepassage:513dcc738012f9eae8a781fa",
+            "to": "hscode:825c0e2e912ce00265d43dee",
+            "event_time": null,
+            "source_id": "20170601_128-AIN__১ জুন, ২০১৭_clause_4",
+            "target": null,
+            "scope": null,
+            "quote": "H.S.Code 8451.21.00",
+            "target_in_corpus": null
+          }
+        ],
+        "excluded": [
+          {
+            "source_id": "20180607_145-AIN_2018_11_Customs_২৯ মে, ২০১৮_clause_2",
+            "reason": "not yet effective"
+          }
+        ],
+        "latency_ms": 1502.73,
+        "answerability": "source evidence available; legal applicability may be unresolved",
+        "diagnostics": {
+          "sdk_seed_count": 24,
+          "sdk_reason": null,
+          "instrument_anchors": [
+            "sro:128/2017"
+          ],
+          "native_passages": 1,
+          "ranked_candidates": 41,
+          "evidence_top_k": 10,
+          "identified_instruments": [
+            "sro:128/2017"
+          ],
+          "excluded_count": 1,
+          "comparison_query": false
+        }
+      },
+      "answer": null,
+      "generation_ms": null,
+      "status": "retrieval only"
+    }
+  ]
+}

@@ -1,0 +1,301 @@
+{
+  "case_id": "temporal_mcq:62",
+  "task": "temporal_mcq",
+  "system": "temporal_graph_v2",
+  "thread_id": "cluster_00052_t2",
+  "question": {
+    "question": "What was the procedural status of duty drawback and clearance systems prior to the implementation of SRO 2025?",
+    "options": [
+      "Fully automated digital declarations since 1969",
+      "Manual documentation processes",
+      "Exclusively paperless since 2021",
+      "No duty drawback procedures existed"
+    ]
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not specify the procedural status of duty drawback and clearance systems prior to SRO 2025. However, given the context of customs regulations and the gradual shift towards digitalization in such systems, it is reasonable to infer that manual documentation processes were likely in place before the implementation of more recent digital or automated systems.\", \"choice_index\": 1}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": 1,
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_graph_v2",
+    "query": "What was the procedural status of duty drawback and clearance systems prior to the implementation of SRO 2025?",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "20250602_203-AIN_2025_25_Customs_২৯ মে, ২০২৫_clause_2",
+          "clause_id": "20250602_203-AIN_2025_25_Customs_২৯ মে, ২০২৫_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_3048",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:203/2025",
+          "document": "20250602_203-AIN_2025_25_Customs",
+          "source_file": "customs_sros_OCR/20250602_203-AIN_2025_25_Customs/20250602_203-AIN_2025_25_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_203-AIN_2025_25_Customs/20250602_203-AIN_2025_25_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.0836190476190476,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "২। ৩ জুন, ২০২০ খ্রিস্টাব্দে জারীকৃত প্রজ্ঞাপন এস.আর.ও. নং- ১২৮-আইন/২০২০/৭৯/কাস্টমস এতদ্দ্বারা রহিত করা হইল।",
+        "text_offsets": [
+          0,
+          107
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_115",
+          "clause_id": "metadata_3",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "বিষয়: অথরাইজড ইকোনমিক অপারেটর (স্বীকৃতি প্রদান ও পরিচালনা) বিধিমালা, ২০২৪ এর উদ্দেশ্য বাস্তবায়নকল্পে বিস্তারিত কার্যপদ্ধতি সংক্রান্ত স্ট্যান্ডার্ড অপারেটিং প্রসিডিউর (Standard Operating Procedure) জারীকরণ।",
+          "kind": "metadata",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.07895445134575568,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "বিষয়: অথরাইজড ইকোনমিক অপারেটর (স্বীকৃতি প্রদান ও পরিচালনা) বিধিমালা, ২০২৪ এর উদ্দেশ্য বাস্তবায়নকল্পে বিস্তারিত কার্যপদ্ধতি সংক্রান্ত স্ট্যান্ডার্ড অপারেটিং প্রসিডিউর (Standard Operating Procedure) জারীকরণ।",
+        "text_offsets": [
+          0,
+          207
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_1718",
+          "clause_id": "metadata_2",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "বাংলাদেশ গেজেট",
+          "kind": "metadata",
+          "instrument_type": "sros",
+          "instrument": "sro:384/2025",
+          "document": "20250929",
+          "source_file": "customs_sros_OCR/20250929/20250929_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250929/20250929_output.json",
+          "ocr_identifier_date": "2025-09-25",
+          "archive_date": "2025-09-29",
+          "publication_date": null,
+          "issuance_date": "2025-09-25",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.06530303030303031,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "বাংলাদেশ গেজেট\nঅতিরিক্ত সংখ্যা\nকর্তৃপক্ষ কর্তৃক প্রকাশিত\nবৃহস্পতিবার, সেপ্টেম্বর ২৫, ২০২৫",
+        "text_offsets": [
+          0,
+          89
+        ]
+      },
+      {
+        "source": {
+          "id": "20180607_Nothi_০৫/০৬/২০১৮ খ্রিঃ_clause_1",
+          "clause_id": "20180607_Nothi_০৫/০৬/২০১৮ খ্রিঃ_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_1860",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": null,
+          "document": "20180607_Nothi",
+          "source_file": "customs_sros_OCR/20180607_Nothi/20180607_Nothi_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20180607_Nothi/20180607_Nothi_output.json",
+          "ocr_identifier_date": null,
+          "archive_date": "2018-06-07",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05973497047772411,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "উপর্যুক্ত বিষয়ে সূত্রের পত্রের কার্যকারিতা আগামী ৩০ জুন ২০১৯ খ্রিঃ পর্যন্ত স্থগিত করা হলো।",
+        "text_offsets": [
+          0,
+          91
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_232-AIN_2025_54_Customs_২৯ মে, ২০২৫_clause_1",
+          "clause_id": "20250602_232-AIN_2025_54_Customs_২৯ মে, ২০২৫_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_3158",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:232/2025",
+          "document": "20250602_232-AIN_2025_54_Customs",
+          "source_file": "customs_sros_OCR/20250602_232-AIN_2025_54_Customs/20250602_232-AIN_2025_54_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_232-AIN_2025_54_Customs/20250602_232-AIN_2025_54_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05797619047619047,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "এস.আর.ও. নং ২৩২-আইন/২০২৫/৫৪/কাস্টমস।— সরকার, কাস্টমস আইন, ২০২৩ (২০২৩ সনের ৫৭ নং আইন) এর ধারা ২৬৩, ধারা ১০৯ এর সহিত পঠিতব্য, এ প্রদত্ত ক্ষমতাবলে, জাতীয় রাজস্ব বোর্ডের সহিত পরামর্শক্রমে, সাধারণ বন্ড বিধিমালা, ২০২৪ এর নিম্নরূপ সংশোধন করিল, যথা:—\n\nউপরিউক্ত বিধিমালার বিধি ৫ এর—\n\n(ক) উপ-বিধি (২) এর পরিবর্তে নিম্নরূপ উপ-বিধি (২) প্রতিস্থাপিত হইবে, যথা:—\n“(২) উপ-বিধি (১) এর অধীন প্রদত্ত আবেদন পর্যালোচনাপূর্বক সরাসরি রপ্তানিমুখী ও প্রচ্ছন্ন রপ্তানিমুখী (পোশাক শিল্প ব্যতীত)",
+        "text_offsets": [
+          0,
+          468
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_95",
+          "clause_id": "metadata_10",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "অধ্যায়-৬ সিস্টেম বেইজড অডিট কৌশল ও ব্যবস্থাপনা",
+          "kind": "metadata",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20230927",
+          "source_file": "customs_gos_OCR/20230927/20230927_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20230927/20230927_output.json",
+          "ocr_identifier_date": "2023-10-10",
+          "archive_date": "2023-09-27",
+          "publication_date": null,
+          "issuance_date": "2023-09-27",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.0557789356984479,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 6,
+        "text": "কাস্টমস পোস্ট ক্লিয়ারেন্স অডিট ম্যানুয়াল, ২০২৩\nঅধ্যায়-৬\nসিস্টেম বেইজড অডিট কৌশল ও ব্যবস্থাপনা",
+        "text_offsets": [
+          0,
+          96
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_116",
+          "clause_id": "metadata_4",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "ভূমিকা",
+          "kind": "metadata",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.05473813420621931,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 7,
+        "text": "ক্ষেত্রে বিশেষ সুবিধা প্রদান করা হয়ে থাকে। World Customs Organization প্রণীত SAFE Framework of Standard এর Pillar II: Customs to Business হলো অথরাইজড ইকো",
+        "text_offsets": [
+          208,
+          361
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [
+      {
+        "id": "relation:017fc39b2460b1ab0e336d4f",
+        "type": "REPEALS",
+        "from": "sourcepassage:036a326f3fec3afd1ccc9154",
+        "to": "instrumentidentifier:e849a876b29c78440a6f28fc",
+        "event_time": null,
+        "source_id": "20250602_203-AIN_2025_25_Customs_২৯ মে, ২০২৫_clause_2",
+        "target": "sro:128/2020",
+        "scope": "unresolved or partial",
+        "quote": "৩ জুন, ২০২০ খ্রিস্টাব্দে জারীকৃত প্রজ্ঞাপন এস.আর.ও. নং- ১২৮-আইন/২০২০/৭৯/কাস্টমস এতদ্দ্বারা রহিত করা হইল",
+        "target_in_corpus": true
+      }
+    ],
+    "excluded": [],
+    "latency_ms": 356.82,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 35,
+      "sdk_expanded_candidates": 60,
+      "date_windows": [
+        [
+          "2025-01-01",
+          "2025-12-31"
+        ]
+      ],
+      "ranked_candidates": 72,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 356.82,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 3761.42,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2253,
+    "completion_tokens": 81,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 5,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

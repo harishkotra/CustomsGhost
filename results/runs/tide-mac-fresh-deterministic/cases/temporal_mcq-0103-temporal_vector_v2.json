@@ -1,0 +1,257 @@
+{
+  "case_id": "temporal_mcq:103",
+  "task": "temporal_mcq",
+  "system": "temporal_vector_v2",
+  "thread_id": "cluster_00076_t1",
+  "question": {
+    "question": "According to the 2013 Amendment to Rules, what was the required timeframe for an inspection agency to amend a certificate of inspection?",
+    "options": [
+      "10 working days",
+      "30 working days",
+      "60 working days",
+      "90 working days"
+    ]
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not contain specific information about the timeframe for an inspection agency to amend a certificate of inspection under the 2013 Amendment to Rules. However, based on standard customs practices, a timeframe of 30 working days is a common period for such administrative actions.\", \"choice_index\": 1}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": 1,
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_vector_v2",
+    "query": "According to the 2013 Amendment to Rules, what was the required timeframe for an inspection agency to amend a certificate of inspection?",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "metadata_445",
+          "clause_id": "metadata_2",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "এস.আর.ও. নং- ১৬৩-আইন/২০১৩/২৪৫০/কাস্টমস",
+          "kind": "metadata",
+          "instrument_type": "sros",
+          "instrument": "sro:163/2013",
+          "document": "20130606_163-AIN_2013_2450-Customs",
+          "source_file": "customs_sros_OCR/20130606_163-AIN_2013_2450-Customs/20130606_163-AIN_2013_2450-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20130606_163-AIN_2013_2450-Customs/20130606_163-AIN_2013_2450-Customs_output.json",
+          "ocr_identifier_date": "2013-06-06",
+          "archive_date": "2013-06-06",
+          "publication_date": null,
+          "issuance_date": "2013-06-06",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.05131578947368421,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "এস.আর.ও. নং- ১৬৩-আইন/২০১৩/২৪৫০/কাস্টমস।- Customs Act, 1969 (Act IV of 1969) এর section 219, উক্ত Act এর THIRD SCHEDULE এর item 17 এর সহিত পঠিতব্য, এ প্রদত্ত ক্ষমতাবলে জাতীয় রাজস্ব বোর্ড, ট্রান্সফার অফ রেসিডেন্স (Transfer of Residence) ব্যাগেজ (আমদানি) বিধিমালা, ২০০০ এর নিম্নরূপ সংশোধন করিল, যথা:-",
+        "text_offsets": [
+          0,
+          297
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_106",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_106",
+          "section": "clause_106",
+          "merged_clause_id": "clause_433",
+          "title": "Limitation of time for amendment assessments",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.05003741814780169,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "83B. Limitation of time for amendment assessments.- (1) Where an assessment of duty has been made under this Act, the officer of Customs is not entitled to increase the amount of the assessment after the expiration of three years from the date on which the original assessment was made.\n(2) Notwithstanding sub-section (1) of this section, in any case where the entry or any declaration made in relation to the goods was fraudulent or willfully misleading, the officer of Customs may amend the assessment at any time 26[***] so as to increase the amount of the assessment.",
+        "text_offsets": [
+          0,
+          572
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_442",
+          "clause_id": "metadata_2",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "এস.আর.ও. নং- ১৬২-আইন/২০১৩/২৪৪৯/কাস্টমস",
+          "kind": "metadata",
+          "instrument_type": "sros",
+          "instrument": "sro:162/2013",
+          "document": "20130606_162-AIN_2013_2449-Customs",
+          "source_file": "customs_sros_OCR/20130606_162-AIN_2013_2449-Customs/20130606_162-AIN_2013_2449-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20130606_162-AIN_2013_2449-Customs/20130606_162-AIN_2013_2449-Customs_output.json",
+          "ocr_identifier_date": "2013-06-06",
+          "archive_date": "2013-06-06",
+          "publication_date": null,
+          "issuance_date": "2013-06-06",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.04825581395348837,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "এস.আর.ও. নং- ১৬২-আইন/২০১৩/২৪৪৯/কাস্টমস।- Customs Act, 1969 (Act IV of 1969) এর section 219, উক্ত Act এর THIRD SCHEDULE এর item 17 এর সহিত পঠিতব্য, এ প্রদত্ত ক্ষমতাবলে জাতীয় রাজস্ব বোর্ড, Tourists Baggage (Import) Rules, 1981 এর নিম্নরূপ অধিকতর সংশোধন করিল, যথা:-",
+        "text_offsets": [
+          0,
+          262
+        ]
+      },
+      {
+        "source": {
+          "id": "20130701_217-AIN_2013_2457-Customs_১ জুলাই, ২০১৩_clause_1",
+          "clause_id": "20130701_217-AIN_2013_2457-Customs_১ জুলাই, ২০১৩_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_1459",
+          "title": "এস.আর.ও. নং- ২১৭-আইন/২০১৩/২৪৫৭/কাস্টমস",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:217/2013",
+          "document": "20130701_217-AIN_2013_2457-Customs",
+          "source_file": "customs_sros_OCR/20130701_217-AIN_2013_2457-Customs/20130701_217-AIN_2013_2457-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20130701_217-AIN_2013_2457-Customs/20130701_217-AIN_2013_2457-Customs_output.json",
+          "ocr_identifier_date": "2013-07-01",
+          "archive_date": "2013-07-01",
+          "publication_date": null,
+          "issuance_date": "2013-07-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.04772727272727273,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "এস.আর.ও. নং- ২১৭-আইন/২০১৩/২৪৫৭/কাস্টমস।- Customs Act, 1969 (Act IV of 1969) এর section 25 এর sub-section (3) এ প্রদত্ত ক্ষমতাবলে সরকার, অত্র বিভাগের ২৩ জ্যৈষ্ঠ, ১৪২০ বঙ্গাব্দ মোতাবেক ০৬ জুন, ২০১৩ খ্রিস্টাব্দ তারিখের প্রজ্ঞাপন এস.আর.ও. নং- ১৪৯-আইন/২০১৩/২৪৩৬/কাস্টমস এর নিম্নরূপ সংশোধন করিল, যথা :-\n\nউপরি-উক্ত প্রজ্ঞাপনের -\n\n(ক) শর্ত ১ এর পর নিম্নবর্ণিত ব্যাখ্যা সন্নিবেশিত হইবে, যথা :\n\n“ব্যাখ্যা :- সংশ্লিষ্ট মোটর গাড়ির প্রথম রেজিস্ট্রেশনের তারিখ উল্লেখ না থাকিলে যে মাসে গাড়িটি প্রথম রেজিস্ট্রেশন করা হইয়াছিল",
+        "text_offsets": [
+          0,
+          508
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_31",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_31",
+          "section": "clause_31",
+          "merged_clause_id": "clause_358",
+          "title": "Pre-shipment inspection agencies and assessment on the basis of their certificates",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.0476564657668493,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "4[25A. Pre-shipment inspection agencies and assessment on the basis of their certificates.-\n5[(1) For the purposes of this Act, the Government may, by notification in the official gazette -\n(a) appoint pre-shipment inspection agencies and audit agencies, and\n(b) determine the scope and manner of certification, and also the scope and manner of audit, and any matter related to such certification and audit.]\n13[\"(2) The Government may, by notification in the official gazette, declare that the quality, quantity, price, description and customs classification of any goods verified and certified in the prescribed manner by a pre-shipment inspection agency shall be accepted as the basis for assessment, unless otherwise prescribed.\"]\n(3) For the purposes of this section, \"price\" means value of the goods determined in accordance with sub-sections (1) and (2) of section 25.\";]",
+        "text_offsets": [
+          0,
+          878
+        ]
+      },
+      {
+        "source": {
+          "id": "20221018_259-Act_2022_134_Customs_August 4, 2022_clause_15",
+          "clause_id": "20221018_259-Act_2022_134_Customs_August 4, 2022_clause_15",
+          "section": "clause_15",
+          "merged_clause_id": "clause_2443",
+          "title": "Exhibitions",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:259/2022",
+          "document": "20221018_259-Act_2022_134_Customs",
+          "source_file": "customs_sros_OCR/20221018_259-Act_2022_134_Customs/20221018_259-Act_2022_134_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20221018_259-Act_2022_134_Customs/20221018_259-Act_2022_134_Customs_output.json",
+          "ocr_identifier_date": "2022-08-04",
+          "archive_date": "2022-10-18",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.045643939393939396,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 6,
+        "text": " sold or otherwise disposed off by that exporter to a person in the party where the exhibition was held;\n\n(c) the products have been consigned during the exhibition or immediately thereafter in the Party in which they were sent for exhibition; and\n\n(d) the products have not, since they were consigned",
+        "text_offsets": [
+          433,
+          734
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 29.19,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 0,
+      "sdk_expanded_candidates": 0,
+      "date_windows": [
+        [
+          "2013-01-01",
+          "2013-12-31"
+        ]
+      ],
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": true
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 29.19,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 17612.43,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2244,
+    "completion_tokens": 70,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 1,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

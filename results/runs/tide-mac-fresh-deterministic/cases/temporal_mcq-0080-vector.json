@@ -1,0 +1,248 @@
+{
+  "case_id": "temporal_mcq:80",
+  "task": "temporal_mcq",
+  "system": "vector",
+  "thread_id": "cluster_00059_t0",
+  "question": {
+    "question": "What was the scope of the definition of 'documents' established in the 2025-03-10 Customs Rules?",
+    "options": [
+      "Only physical paper-based records",
+      "Only electronic signatures and digital records",
+      "Any information stored in physical, electronic, or other media",
+      "Only records related to financial transactions"
+    ]
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not specify the exact definition of 'documents' as of 2025-03-10 Customs Rules. However, the Customs Act of 1969, as detailed in the documents, suggests a broad interpretation of documents, including physical and electronic records. Given the trend towards digitalization and the inclusion of electronic records in modern regulations, the most likely option is that 'documents' encompass any information stored in various media.\", \"choice_index\": 2}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": 2,
+    "format_failure": false
+  },
+  "trace": {
+    "system": "vector",
+    "query": "What was the scope of the definition of 'documents' established in the 2025-03-10 Customs Rules?",
+    "as_of": null,
+    "date_resolution": "unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_38",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_38",
+          "section": "clause_38",
+          "merged_clause_id": "clause_365",
+          "title": "Retention of documents and goods obtained during search",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8421416282653809,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": "26D. Retention of documents and goods obtained during search.- Where an officer of Customs or an authorized person carries out any lawful search, inspection, audit, or examination under this Act, and has reasonable cause to believe that any document or goods coming into his possession during such search, inspection, audit, or examination are evidence of the commission of an offence under this Act, or are intended to be used for the purpose of committing any offence under this Act, the officer or his authorized person may take possession of and retain the documents or goods, as the case may be.\n(2) Where an officer of Customs or his authorized person takes possession of a document under sub-section (1) of this section, he shall, at the request of the person otherwise entitled to the document, provide that person with a copy of the document certified by or on behalf of the Custom officer under the seal of the Customs as a true copy.\n(3) Every copy so certified shall be admissible in evidence in Courts as if it were the original.]",
+        "text_offsets": [
+          0,
+          1043
+        ]
+      },
+      {
+        "source": {
+          "id": "20100610_189-AIN_2010_2307-Custom_১০ জুন, ২০১০_clause_1",
+          "clause_id": "20100610_189-AIN_2010_2307-Custom_১০ জুন, ২০১০_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_1265",
+          "title": "এস,আর,ও নং ১৮৯-আইন/২০১০/২৩০৭/শুল্ক",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:189/2010",
+          "document": "20100610_189-AIN_2010_2307-Custom",
+          "source_file": "customs_sros_OCR/20100610_189-AIN_2010_2307-Custom/20100610_189-AIN_2010_2307-Custom_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20100610_189-AIN_2010_2307-Custom/20100610_189-AIN_2010_2307-Custom_output.json",
+          "ocr_identifier_date": "2010-06-10",
+          "archive_date": "2010-06-10",
+          "publication_date": null,
+          "issuance_date": "2010-06-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8361096382141113,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "এস,আর,ও নং ১৮৯-আইন/২০১০/২৩০৭/শুল্ক।- Customs Act, 1969 (Act IV of 1969) এর section 19(1) এ প্রদত্ত ক্ষমতাবলে সরকার, জনস্বার্থে, জাতীয় রাজস্ব বোর্ডের সহিত পরামর্শক্রমে, অত্র বিভাগের ১১ই কার্তিক, ১৪০৭ বাংলা মোতাবেক ২৬শে অক্টোবর, ২০০০ খ্রিঃ তারিখের প্রজ্ঞাপন এস,আর,ও নং ৩২৫-আইন/২০০০/১৮৭২/শুল্ক এর নিম্নরূপ অধিকতর সংশোধন করিল, যথা :-\n\nউপরি-উক্ত প্রজ্ঞাপনের শর্ত নং (খ) এ উল্লেখিত “৩০ জুন, ২০১০ তারিখের” সংখ্যাগুলি, শব্দগুলি ও কম্মার পরিবর্তে “৩০ জুন, ২০১১ তারিখের” সংখ্যাগুলি, শব",
+        "text_offsets": [
+          0,
+          476
+        ]
+      },
+      {
+        "source": {
+          "id": "20230601_133-AIN_2023_177_Customs_২১ মে, ২০২৩_clause_1",
+          "clause_id": "20230601_133-AIN_2023_177_Customs_২১ মে, ২০২৩_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_2520",
+          "title": "এস.আর.ও. নং ১৩৩-আইন/২০২৩/১৭৭/কাস্টমস",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:133/2023",
+          "document": "20230601_133-AIN_2023_177_Customs",
+          "source_file": "customs_sros_OCR/20230601_133-AIN_2023_177_Customs/20230601_133-AIN_2023_177_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20230601_133-AIN_2023_177_Customs/20230601_133-AIN_2023_177_Customs_output.json",
+          "ocr_identifier_date": "2023-05-21",
+          "archive_date": "2023-06-01",
+          "publication_date": null,
+          "issuance_date": "2023-05-21",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8355638980865479,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "এস.আর.ও. নং ১৩৩-আইন/২০২৩/১৭৭/কাস্টমস।- Customs Act, 1969 (Act No. IV of 1969) এর section 219, উক্ত Act এর THIRD SCHEDULE এর Item 17 এর সহিত পঠিতব্য, এ প্রদত্ত ক্ষমতাবলে জাতীয় রাজস্ব বোর্ড, Pilgrims Baggage (Import) Rules, 1977 এতদ্দ্বারা রহিত করিল।",
+        "text_offsets": [
+          0,
+          248
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_445",
+          "clause_id": "metadata_2",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "এস.আর.ও. নং- ১৬৩-আইন/২০১৩/২৪৫০/কাস্টমস",
+          "kind": "metadata",
+          "instrument_type": "sros",
+          "instrument": "sro:163/2013",
+          "document": "20130606_163-AIN_2013_2450-Customs",
+          "source_file": "customs_sros_OCR/20130606_163-AIN_2013_2450-Customs/20130606_163-AIN_2013_2450-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20130606_163-AIN_2013_2450-Customs/20130606_163-AIN_2013_2450-Customs_output.json",
+          "ocr_identifier_date": "2013-06-06",
+          "archive_date": "2013-06-06",
+          "publication_date": null,
+          "issuance_date": "2013-06-06",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8336182236671448,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": "এস.আর.ও. নং- ১৬৩-আইন/২০১৩/২৪৫০/কাস্টমস।- Customs Act, 1969 (Act IV of 1969) এর section 219, উক্ত Act এর THIRD SCHEDULE এর item 17 এর সহিত পঠিতব্য, এ প্রদত্ত ক্ষমতাবলে জাতীয় রাজস্ব বোর্ড, ট্রান্সফার অফ রেসিডেন্স (Transfer of Residence) ব্যাগেজ (আমদানি) বিধিমালা, ২০০০ এর নিম্নরূপ সংশোধন করিল, যথা:-",
+        "text_offsets": [
+          0,
+          297
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_35",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_35",
+          "section": "clause_35",
+          "merged_clause_id": "clause_362",
+          "title": "Further powers in relation to documents",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8326305747032166,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 5,
+        "text": "26A. Further powers in relation to documents.- An officer of Customs not below the rank of Joint Commissioner may, by notice in writing, require any person (including any officer employed in or in connection with any Government department, Corporation, or local authority, or any officer employed in or in connection with any bank), as and when required to-\n(a) produce for inspection by an officer of Customs any documents or records that the Joint Commissioner considers necessary or relevant to an investigation or audit under this Act;\n(b) allow the officer of Customs to make copies of or extracts from any such documents or records;\n(c) appear before the Joint Commissioner of Customs and answer all questions put to him concerning any goods or any transactions relating to those goods that are the subject of any such investigation, or concerning the documents or records that are relevant to any such investigation.",
+        "text_offsets": [
+          0,
+          923
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_1",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_328",
+          "title": "Short title, extent and commencement",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8284841179847717,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 8,
+        "text": "1. Short title, extent and commencement.- (1) This Act may be called the Customs Act, 1969",
+        "text_offsets": [
+          0,
+          90
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 56.04,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 56.04,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 19782.85,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2256,
+    "completion_tokens": 106,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 2,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "case_id": "event_sorting:134",
+  "task": "event_sorting",
+  "system": "temporal_graph_v2",
+  "thread_id": "cluster_00389_t1",
+  "question": {
+    "question": "Arrange these events in chronological order (earliest first).",
+    "events_shuffled": [
+      "Customs stations, VAT commissionerates, and intelligence units are mandated to input risk-related information for cargo consignments and outcomes of preventive actions into the ARMS software.",
+      "Customs houses and commissionerates are empowered to issue office orders to determine the appropriate authorities for import manifest submission and to establish supporting business processes.",
+      "Audit teams are required to prepare and submit a detailed report to the audit supervisor after incorporating responses and objections from the auditee entity regarding post-clearance audit findings."
+    ]
+  },
+  "answer": "{\"ordered_indices\": [1, 0, 2]}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": [
+      1,
+      0,
+      2
+    ],
+    "method": "json_indices",
+    "format_failure": false,
+    "kendall_tau": -0.33333333333333337,
+    "pairwise_accuracy": 0.3333333333333333
+  },
+  "trace": {
+    "system": "temporal_graph_v2",
+    "query": "Customs stations, VAT commissionerates, and intelligence units are mandated to input risk-related information for cargo consignments and outcomes of preventive actions into the ARMS software.\nCustoms houses and commissionerates are empowered to issue office orders to determine the appropriate authorities for import manifest submission and to establish supporting business processes.\nAudit teams are required to prepare and submit a detailed report to the audit supervisor after incorporating responses and objections from the auditee entity regarding post-clearance audit findings.",
+    "as_of": null,
+    "date_resolution": "date unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_113",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_113",
+          "section": "clause_113",
+          "merged_clause_id": "clause_903",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.061000000000000006,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "২৪. কাস্টমস, এক্সাইজ ও ভ্যাট বিভাগের দায়িত্বপ্রাপ্ত কর্মকর্তা আমদানিকারক বা রপ্তানিকারকের অজ্ঞানে কায়িক পরীক্ষার জন্য মনোনীত যথোপযুক্ত কাস্টমস কর্মকর্তার যাতায়াত ও আনুষঙ্গিক ব্যয় এবং মার্চেন্ডাইজ ওভারটাইম (MOT) ক্ষেত্রমতো, আমদানিকারক বা রপ্তানিকারক কর্তৃক বহনের জন্য নির্দেশনা প্রদান করতে পারবে।",
+        "text_offsets": [
+          0,
+          295
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_192-AIN_2025_14_Customs_২৯ মে, ২০২৫_clause_4",
+          "clause_id": "20250602_192-AIN_2025_14_Customs_২৯ মে, ২০২৫_clause_4",
+          "section": "clause_4",
+          "merged_clause_id": "clause_3002",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:192/2025",
+          "document": "20250602_192-AIN_2025_14_Customs",
+          "source_file": "customs_sros_OCR/20250602_192-AIN_2025_14_Customs/20250602_192-AIN_2025_14_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_192-AIN_2025_14_Customs/20250602_192-AIN_2025_14_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.061000000000000006,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "৪। প্রত্যেক মূসক কমিশনার কাস্টম হাউস বা কাস্টমস স্টেশন কর্তৃপক্ষ অথবা জাতীয় রাজস্ব বোর্ডের Customs Information System (CIS) সেলের সহিত নিয়মিত যোগাযোগ রাখিয়া তাহার প্রশাসনিক এলাকাধীন রেয়াতী সুবিধা ভোগকারী আমদানিকারক-উৎপাদকদের একটি হালনাগাদ তালিকা প্রণয়নপূর্বক প্রত্যেকের আমদানি তথ্য সংগ্রহ ও যাচাই করিবে।",
+        "text_offsets": [
+          0,
+          303
+        ]
+      },
+      {
+        "source": {
+          "id": "20250223_General_১০ অক্টোবর, ২০২৪_clause_4",
+          "clause_id": "20250223_General_১০ অক্টোবর, ২০২৪_clause_4",
+          "section": "clause_4",
+          "merged_clause_id": "clause_978",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250223_General",
+          "source_file": "customs_gos_OCR/20250223_General/20250223_General_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250223_General/20250223_General_output.json",
+          "ocr_identifier_date": "2024-10-10",
+          "archive_date": "2025-02-23",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.061000000000000006,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "প্রতিনিধি | ফ্রেট ফরওয়ার্ডার্স অ্যাসোসিয়েশন/ ট্রান্সপোর্ট অ্যাসোসিয়েশন (যে ক্ষেত্রে যেটি প্রযোজ্য) | সদস্য |\n| ১৭. | প্রতিনিধি | শিপিং এজেন্ট অ্যাসোসিয়েশন (প্রযোজ্য ক্ষেত্রে) | সদস্য |\n| ১৮. | প্রতিনিধি | কুরিয়ার সার্ভিস অ্যাসোসিয়েশন (প্রযোজ্য ক্ষেত্রে) | সদস্য |\n| ১৯ | প্রতিনিধি | Bangladesh Inland Container Depots Association (BICDA) (প্রযোজ্য ক্ষেত্রে) | সদস্য |\n| ২০. | প্রতিনিধি | স্থানীয় পুলিশ কর্তৃক (মেট্রোপলিটন/থানা/ট্রাফিক/ এপিবিএ",
+        "text_offsets": [
+          2053,
+          2497
+        ]
+      },
+      {
+        "source": {
+          "id": "20250310_Customs_Risk_Management_Rules_2025_০৪ মার্চ, ২০২৫_clause_9",
+          "clause_id": "20250310_Customs_Risk_Management_Rules_2025_০৪ মার্চ, ২০২৫_clause_9",
+          "section": "clause_9",
+          "merged_clause_id": "clause_1231",
+          "title": "সিলেক্টভিটি নির্ণায়ক",
+          "kind": "clause",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20250310_Customs_Risk_Management_Rules_2025",
+          "source_file": "customs_rules_OCR/20250310_Customs_Risk_Management_Rules_2025/20250310_Customs_Risk_Management_Rules_2025_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20250310_Customs_Risk_Management_Rules_2025/20250310_Customs_Risk_Management_Rules_2025_output.json",
+          "ocr_identifier_date": "2025-03-04",
+          "archive_date": "2025-03-10",
+          "publication_date": null,
+          "issuance_date": "2025-03-04",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.05809523809523809,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "৯। সিলেক্টভিটি নির্ণায়ক।—কাস্টমস কম্পিউটার সিস্টেম নিম্নরূপ সিলেক্টভিটি নির্ণায়ক ব্যবহার করিবে, যথা:—\n(ক) এক বা একাধিক নির্ধারিত ঝুঁকি নির্দেশকের বিপরীতে ঘোষণার উপাত্তসমূহ এবং তৎসংশ্লিষ্ট অন্যান্য উপাত্তসমূহ তুলনা করিয়া সম্ভাব্য ঝুঁকি নিরূপণের লক্ষ্যে একটি স্বয়ংক্রিয় ঝুঁকি ব্যবস্থাপনা পদ্ধতি প্রতিষ্ঠা করা হইবে;\n(খ) ঝুঁকি ব্যবস্থাপনার মাধ্যমে ঝুঁকি নিরসনের লক্ষ্যে পণ্যচালান কাস",
+        "text_offsets": [
+          0,
+          381
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_164-AIN_2024_16_Customs_২৯ মে, ২০২৪_clause_4",
+          "clause_id": "20240606_164-AIN_2024_16_Customs_২৯ মে, ২০২৪_clause_4",
+          "section": "clause_4",
+          "merged_clause_id": "clause_2577",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:164/2024",
+          "document": "20240606_164-AIN_2024_16_Customs",
+          "source_file": "customs_sros_OCR/20240606_164-AIN_2024_16_Customs/20240606_164-AIN_2024_16_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_164-AIN_2024_16_Customs/20240606_164-AIN_2024_16_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.05809523809523809,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "পক্ষ অথবা জাতীয় রাজস্ব বোর্ডের Customs Information System (CIS) স",
+        "text_offsets": [
+          60,
+          125
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 925.85,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 3,
+      "sdk_seed_count": 106,
+      "sdk_expanded_candidates": 205,
+      "date_windows": [],
+      "ranked_candidates": 211,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 925.85,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 649.06,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2247,
+    "completion_tokens": 14,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 3,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

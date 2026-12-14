@@ -1,0 +1,318 @@
+{
+  "case_id": "perturbation_detection:52",
+  "task": "perturbation_detection",
+  "system": "temporal_vector_v2",
+  "thread_id": "cluster_00013_t2",
+  "question": {
+    "statement": "The Customs Act 2023 serves as the foundational legal authority for the issuance of tax concessions for medical equipment imports under the June 2, 2025 orders.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not mention the Customs Act 2023 or any tax concessions for medical equipment imports. The documents only refer to the revocation of a previous SRO and the effective dates of new orders without mentioning the Customs Act 2023 or tax concessions for medical equipment.\", \"verdict\": \"INCORRECT\"}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_vector_v2",
+    "query": "The Customs Act 2023 serves as the foundational legal authority for the issuance of tax concessions for medical equipment imports under the June 2, 2025 orders.",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "20250602_200-AIN_2025_22_Customs_২৯ মে, ২০২৫_clause_3",
+          "clause_id": "20250602_200-AIN_2025_22_Customs_২৯ মে, ২০২৫_clause_3",
+          "section": "clause_3",
+          "merged_clause_id": "clause_3041",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:200/2025",
+          "document": "20250602_200-AIN_2025_22_Customs",
+          "source_file": "customs_sros_OCR/20250602_200-AIN_2025_22_Customs/20250602_200-AIN_2025_22_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_200-AIN_2025_22_Customs/20250602_200-AIN_2025_22_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.06372549019607843,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "৩। এই প্রজ্ঞাপন ২ জুন, ২০২৫ খ্রিষ্টাব্দে কার্যকর হইবে এবং ইহা ৩০ জুন, ২০৩০ খ্রিষ্টাব্দ পর্যন্ত বলবৎ থাকিবে।",
+        "text_offsets": [
+          0,
+          107
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_200-AIN_2025_22_Customs_২৯ মে, ২০২৫_clause_2",
+          "clause_id": "20250602_200-AIN_2025_22_Customs_২৯ মে, ২০২৫_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_3040",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:200/2025",
+          "document": "20250602_200-AIN_2025_22_Customs",
+          "source_file": "customs_sros_OCR/20250602_200-AIN_2025_22_Customs/20250602_200-AIN_2025_22_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_200-AIN_2025_22_Customs/20250602_200-AIN_2025_22_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.062058823529411763,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "২। ২১ মে, ২০২৩ খ্রিষ্টাব্দে জারীকৃত প্রজ্ঞাপন এস.আর.ও. নং ১২১-আইন/২০২৩/১৬৫/কাস্টমস এতদ্দ্বারা রহিত করা হইল।",
+        "text_offsets": [
+          0,
+          107
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_91",
+          "clause_id": "metadata_6",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "অধ্যায়-৩ অডিট কার্যক্রমের ধরণ",
+          "kind": "metadata",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20230927",
+          "source_file": "customs_gos_OCR/20230927/20230927_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20230927/20230927_output.json",
+          "ocr_identifier_date": "2023-10-10",
+          "archive_date": "2023-09-27",
+          "publication_date": null,
+          "issuance_date": "2023-09-27",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.062037037037037036,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "কাস্টমস পোস্ট ক্লিয়ারেন্স অডিট ম্যানুয়াল, ২০২৩\nঅধ্যায়-৩\nঅডিট কার্যক্রমের ধরণ",
+        "text_offsets": [
+          0,
+          79
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_210-AIN_2025_32_Customs_২৯ মে, ২০২৫_clause_3",
+          "clause_id": "20250602_210-AIN_2025_32_Customs_২৯ মে, ২০২৫_clause_3",
+          "section": "clause_3",
+          "merged_clause_id": "clause_3073",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:210/2025",
+          "document": "20250602_210-AIN_2025_32_Customs",
+          "source_file": "customs_sros_OCR/20250602_210-AIN_2025_32_Customs/20250602_210-AIN_2025_32_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_210-AIN_2025_32_Customs/20250602_210-AIN_2025_32_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.06052036199095023,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "৩। এই প্রজ্ঞাপন ২ জুন, ২০২৫ খ্রিষ্টাব্দে তারিখে কার্যকর হইবে এবং ইহা ৩০ জুন, ২০৩০ খ্রিষ্টাব্দ তারিখ পর্যন্ত বলবৎ থাকিবে।",
+        "text_offsets": [
+          0,
+          120
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_199-AIN_2025_21_Customs_২৯ মে, ২০২৫_clause_4",
+          "clause_id": "20250602_199-AIN_2025_21_Customs_২৯ মে, ২০২৫_clause_4",
+          "section": "clause_4",
+          "merged_clause_id": "clause_3038",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:199/2025",
+          "document": "20250602_199-AIN_2025_21_Customs",
+          "source_file": "customs_sros_OCR/20250602_199-AIN_2025_21_Customs/20250602_199-AIN_2025_21_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_199-AIN_2025_21_Customs/20250602_199-AIN_2025_21_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05777310924369748,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "৩। এই প্রজ্ঞাপন ২ জুন, ২০২৫ খ্রিষ্টাব্দে কার্যকর হইবে এবং ইহা ৩০ জুন, ২০৩০ খ্রিষ্টাব্দ তারিখ পর্যন্ত বলবৎ থাকিবে।",
+        "text_offsets": [
+          0,
+          113
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_201-AIN_2025_23_Customs_২৯ মে, ২০২৫_clause_3",
+          "clause_id": "20250602_201-AIN_2025_23_Customs_২৯ মে, ২০২৫_clause_3",
+          "section": "clause_3",
+          "merged_clause_id": "clause_3044",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:201/2025",
+          "document": "20250602_201-AIN_2025_23_Customs",
+          "source_file": "customs_sros_OCR/20250602_201-AIN_2025_23_Customs/20250602_201-AIN_2025_23_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_201-AIN_2025_23_Customs/20250602_201-AIN_2025_23_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.056541582150101424,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 6,
+        "text": "৩। এই প্রজ্ঞাপন ২ জুন, ২০২৫ খ্রিষ্টাব্দে কার্যকর হইবে এবং ইহা ৩০ জুন, ২০৩০ খ্রিষ্টাব্দ তারিখ পর্যন্ত বলবৎ থাকিবে।",
+        "text_offsets": [
+          0,
+          113
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_93",
+          "clause_id": "metadata_8",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "অধ্যায়-৪ রিস্ক ম্যানেজমেন্ট এর ভিত্তিতে অডিটের জন্য ব্যক্তি/প্রতিষ্ঠান নির্বাচন কৌশল",
+          "kind": "metadata",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20230927",
+          "source_file": "customs_gos_OCR/20230927/20230927_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20230927/20230927_output.json",
+          "ocr_identifier_date": "2023-10-10",
+          "archive_date": "2023-09-27",
+          "publication_date": null,
+          "issuance_date": "2023-09-27",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05625,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 7,
+        "text": "কাস্টমস পোস্ট ক্লিয়ারেন্স অডিট ম্যানুয়াল, ২০২৩\nঅধ্যায়-৪\nরিস্ক ম্যানেজমেন্ট এর ভিত্তিতে অডিটের জন্য ব্যক্তি/প্রতিষ্ঠান নির্বাচন কৌশল",
+        "text_offsets": [
+          0,
+          134
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_204-AIN_2025_26_Customs_২৯ মে, ২০২৫ খ্রিষ্টাব্দ_clause_3",
+          "clause_id": "20250602_204-AIN_2025_26_Customs_২৯ মে, ২০২৫ খ্রিষ্টাব্দ_clause_3",
+          "section": "clause_3",
+          "merged_clause_id": "clause_3052",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:204/2025",
+          "document": "20250602_204-AIN_2025_26_Customs",
+          "source_file": "customs_sros_OCR/20250602_204-AIN_2025_26_Customs/20250602_204-AIN_2025_26_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_204-AIN_2025_26_Customs/20250602_204-AIN_2025_26_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.055392156862745096,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 8,
+        "text": "৩। এই প্রজ্ঞাপন ২ জুন, ২০২৫ খ্রিষ্টাব্দে কার্যকর হইবে এবং ইহা ৩০ জুন, ২০৩০ খ্রিষ্টাব্দ তারিখ পর্যন্ত বলবৎ থাকিবে।",
+        "text_offsets": [
+          0,
+          113
+        ]
+      }
+    ],
+    "context_tokens": 1957,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 30.43,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 0,
+      "sdk_expanded_candidates": 0,
+      "date_windows": [
+        [
+          "2023-01-01",
+          "2023-12-31"
+        ],
+        [
+          "2025-06-02",
+          "2025-06-02"
+        ]
+      ],
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 30.43,
+  "context_tokens": 1957,
+  "explanation": null,
+  "generation_ms": 17818.57,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2171,
+    "completion_tokens": 75,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 8,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

@@ -1,0 +1,314 @@
+{
+  "case_id": "perturbation_detection:62",
+  "task": "perturbation_detection",
+  "system": "temporal_graph_v2",
+  "thread_id": "cluster_00023_t0",
+  "question": {
+    "statement": "The Customs Act 1969 mandates that records of digital transmissions between the customs authority and a registered user must be retained for a mandatory period of three years.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"According to clause 99 of the Customs Act 1969, the Customs must keep a record of every transmission sent to or received from a registered user using a Customs computer system for a period of five years, not three years as stated in the given statement.\", \"verdict\": \"INCORRECT\"}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_graph_v2",
+    "query": "The Customs Act 1969 mandates that records of digital transmissions between the customs authority and a registered user must be retained for a mandatory period of three years.",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_99",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_99",
+          "section": "clause_99",
+          "merged_clause_id": "clause_426",
+          "title": "Customs to keep records of transmission",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.081,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "79G. Customs to keep records of transmission.- (1) The Customs must keep a record of every transmission sent to or received from a registered user using a 1[Customs computer] system.\n(2) The record described in sub-section (1) of this section must be kept for a period of five years from the date of the sending of or the receipt of the transmission, or for such other period as may be prescribed.",
+        "text_offsets": [
+          0,
+          397
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_267",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_267",
+          "section": "clause_267",
+          "merged_clause_id": "clause_594",
+          "title": "Keeping of business record",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.07809523809523809,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "1[211. Keeping of business record.- 2[(1)] Every licensee, importer, exporter or their agents shall keep or cause to be kept such records as may be specified by the Board, for a period of three years.]\n(2) Every such person must, as and when required by an officer of Customs.-\n(a) make the records and accounts available to Customs;\n(b) provide copies of the records and accounts as required; and\n(c) answer any question relevant to the matters arising under this Act asked by any officer of Customs in respect of them.\n(3) Where for the purpose of complying with sub-section (2) of this section, information is recorded or stored by means of an electronic or other device, the licensee, importer, exporter, or its agent, shall, at the request of an officer of Customs, operate the device, or cause it to be operated, to fulfil the requirements of sub-sections (2).]\n3[(4) For the purposes of sub-section (2) and (3) the audit agencies appointed by the Government under section 25A and an employee of that agency shall be deemed to be the officers of Customs.]",
+        "text_offsets": [
+          0,
+          1061
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_182",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_182",
+          "section": "clause_182",
+          "merged_clause_id": "clause_509",
+          "title": "Punishment for offences",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.07545454545454545,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "angladesh], | such goods shall be liable to confiscation and any person concerned in theoffence shall be liable to a penalty not exceeding ten times the value of the goods; and upon conviction by a Magistrate he shall further be liable to imprisonment for a term not exceeding six years and to fine not exceed-ing ten times the value of such goods, 4* *. | General |\n| 9 (i) If any goods, not being goods referred to in clause 8, are imported into or exported from 3[Bangladesh] evading payment of leviable customs-duties or in violation of any prohibition or restriction on the importation or exportation of such goods imposed by or under this Act or any other law; or (ii) if any attempt be made so to import or export any such goods; or (iii) if any goods be found in any package produced before any officer of customs as containing no such goods; or (iv) if any such goods be found either before or after landing or shipment to have been concealed in any manner on board any conveyance within the limits of any seaport, airport, railway station or other place where railway station or other place where conveyances are ordinarily loaded or unloaded; or (v) if any such goods, the exportation of which is prohibited or restricted as aforesaid be brought within a customs-area or to a wharf, with the intention of loading them on a conveyance for exportation in violation of such prohibition or restriction. | such goods shall be liable to confiscation; and any person concerned in the offence shall also be liable to a penalty not exceeding two times the value of the goods. | 15&16 |\n| 10. If, upon an application to pass any goods through the customs-house, any person not being the owner of such goods, and not having proper and sufficient authority from the owner, subscribes or attests any document relating to any goods on behalf of such owner, | such person shall be liable to a penalty not exceeding 1[fifty thousand taka]. | General |\n| 10A If any person contravenes the conditions, limitations or restrictions, if any, imposed under section 19 or section 20 in respect of any goods which have been exempted from the payment of the customs-duties, under that section, | such person shall be liable to a penalty not exceeding [two times] the duty chargeable on such goods; and such goods shall also",
+        "text_offsets": [
+          5444,
+          7753
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_38",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_38",
+          "section": "clause_38",
+          "merged_clause_id": "clause_365",
+          "title": "Retention of documents and goods obtained during search",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.07304347826086957,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "26D. Retention of documents and goods obtained during search.- Where an officer of Customs or an authorized person carries out any lawful search, inspection, audit, or examination under this Act, and has reasonable cause to believe that any document or goods coming into his possession during such search, inspection, audit, or examination are evidence of the commission of an offence under this Act, or are intended to be used for the purpose of committing any offence under this Act, the officer or his authorized person may take possession of and retain the documents or goods, as the case may be.\n(2) Where an officer of Customs or his authorized person takes possession of a document under sub-section (1) of this section, he shall, at the request of the person otherwise entitled to the document, provide that person with a copy of the document certified by or on behalf of the Custom officer under the seal of the Customs as a true copy.\n(3) Every copy so certified shall be admissible in evidence in Courts as if it were the original.]",
+        "text_offsets": [
+          0,
+          1043
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_36",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_36",
+          "section": "clause_36",
+          "merged_clause_id": "clause_363",
+          "title": "A Customs officer may take possession of and retain documents and records",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.06916666666666667,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "26B. A Customs officer may take possession of and retain documents and records.- (1) A Customs officer may take possession of and retain any document or record presented in connection with any entry or required to be produced under this Act.\n(2) Where the Customs officer takes possession of a document or record under sub-section (1) of this section, the said officer shall, at the request of the person otherwise entitled to the document or record, provide that person with a copy of the document certified by him or on his behalf under the seal of the Customs as a true copy.\n(3) Every copy so certified shall be admissible as evidence in all Courts as if it were the original.",
+        "text_offsets": [
+          0,
+          680
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_94",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_94",
+          "section": "clause_94",
+          "merged_clause_id": "clause_421",
+          "title": "Access to Customs computer systems",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.06213333333333334,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 6,
+        "text": "79B. Access to 3[Customs computer] systems.- No person shall transmit to, or receive information from, a 3[Customs computer] system unless that person is registered by the Commissioner of Customs as a user of that 3[Customs computer] system.",
+        "text_offsets": [
+          0,
+          241
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_97",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_97",
+          "section": "clause_97",
+          "merged_clause_id": "clause_424",
+          "title": "Use of unique user identifier",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.05971153846153847,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 7,
+        "text": "79E. Use of unique user identifier.- (1) Where information is transmitted to a 3[Customs computer] system using a unique user identifier issued to a registered user by the Commissioner of Customs for that purpose, the transmission of that information shall, in the absence of proof to the contrary, be sufficient evidence that the registered user to whom the unique user identifier has been issued has transmitted that information.\n(2) Where a unique user identifier is used by an individual who is not entitled to use it, sub-section (1) of this section does not apply if the registered user to whom the unique user identifier was issued has, prior to the unauthorized use of the unique user identifier, notified the Commissioner of Customs in writing that the unique user identifier is no longer secure.",
+        "text_offsets": [
+          0,
+          805
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_59",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_59",
+          "section": "clause_59",
+          "merged_clause_id": "clause_386",
+          "title": "Duty of person receiving import manifest",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.058451178451178455,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 8,
+        "text": " thereon such particulars as the 5[Commissioner of Customs] from time to time directs6[, and where the import manifest is transmitted electronically to the Customs computer system by a registered user, the import manifest shall be deemed to have been countersigned by the person authorised to receive such transmission and that person shall comply with the direction of that Commissioner, if any, in this regard].",
+        "text_offsets": [
+          154,
+          567
+        ]
+      }
+    ],
+    "context_tokens": 2044,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 240.64,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 30,
+      "sdk_expanded_candidates": 78,
+      "date_windows": [
+        [
+          "1969-01-01",
+          "1969-12-31"
+        ]
+      ],
+      "ranked_candidates": 90,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 240.64,
+  "context_tokens": 2044,
+  "explanation": null,
+  "generation_ms": 3132.65,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2254,
+    "completion_tokens": 70,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 16,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

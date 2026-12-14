@@ -1,0 +1,314 @@
+{
+  "case_id": "perturbation_detection:426",
+  "task": "perturbation_detection",
+  "system": "temporal_vector_v2",
+  "thread_id": "cluster_00771_t1",
+  "question": {
+    "statement": "The Customs Act, 1969, stipulates that a reproduction of a certified copy of a customs decision is admissible as evidence in a court of law.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"According to clause 215A of the Customs Act, 1969, a copy or reproduction of the certified copy of a decision taken by a customs officer is not admissible as evidence in any court of law. The statement incorrectly claims that such reproductions are admissible.\", \"verdict\": \"INCORRECT\"}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_vector_v2",
+    "query": "The Customs Act, 1969, stipulates that a reproduction of a certified copy of a customs decision is admissible as evidence in a court of law.",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_272",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_272",
+          "section": "clause_272",
+          "merged_clause_id": "clause_599",
+          "title": "Supply of information and copy of decisions",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.07,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "3[215A. Supply of information and copy of decisions.- (1) Upon an application of a person directly interested in a decision taken by a customs officer under this Act, the Commissioner of Customs or an officer authorised by him shall, subject to payment by the applicant of a fee specified by the Board, deliver within 15 (fifteen) days of the application, a true copy of that decision with a certificate that it is a true copy :\n\nProvided that a copy or other copy or reproduction of the certified copy shall not be admissible as evidence or otherwise accepted in any court of law.\n\n(2) Upon an application of a person directly interested in a decision taken or omitted to have been taken by a customs officer, the Commissioner of Customs shall inform that person in writing within a period of 60 days of the application the reasons for such decision or omission.]",
+        "text_offsets": [
+          0,
+          864
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_38",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_38",
+          "section": "clause_38",
+          "merged_clause_id": "clause_365",
+          "title": "Retention of documents and goods obtained during search",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.06347826086956522,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "26D. Retention of documents and goods obtained during search.- Where an officer of Customs or an authorized person carries out any lawful search, inspection, audit, or examination under this Act, and has reasonable cause to believe that any document or goods coming into his possession during such search, inspection, audit, or examination are evidence of the commission of an offence under this Act, or are intended to be used for the purpose of committing any offence under this Act, the officer or his authorized person may take possession of and retain the documents or goods, as the case may be.\n(2) Where an officer of Customs or his authorized person takes possession of a document under sub-section (1) of this section, he shall, at the request of the person otherwise entitled to the document, provide that person with a copy of the document certified by or on behalf of the Custom officer under the seal of the Customs as a true copy.\n(3) Every copy so certified shall be admissible in evidence in Courts as if it were the original.]",
+        "text_offsets": [
+          0,
+          1043
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_36",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_36",
+          "section": "clause_36",
+          "merged_clause_id": "clause_363",
+          "title": "A Customs officer may take possession of and retain documents and records",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.05030303030303031,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "26B. A Customs officer may take possession of and retain documents and records.- (1) A Customs officer may take possession of and retain any document or record presented in connection with any entry or required to be produced under this Act.\n(2) Where the Customs officer takes possession of a document or record under sub-section (1) of this section, the said officer shall, at the request of the person otherwise entitled to the document or record, provide that person with a copy of the document certified by him or on his behalf under the seal of the Customs as a true copy.\n(3) Every copy so certified shall be admissible as evidence in all Courts as if it were the original.",
+        "text_offsets": [
+          0,
+          680
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_28",
+          "clause_id": "metadata_1",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "ACT No. IV OF 1969",
+          "kind": "metadata",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.049411764705882356,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "ACT No. IV OF 1969\n[8th March, 1969]\nAn Act to consolidate and amend the law relating to customs\nWHEREAS it is expedient to consolidate and amend the law relating to the levy and collection of customs-duties and to provide for other allied matters;\nIt is hereby enacted as follows: -",
+        "text_offsets": [
+          0,
+          283
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_37",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_37",
+          "section": "clause_37",
+          "merged_clause_id": "clause_364",
+          "title": "Copying of documents obtained during search",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.04857142857142857,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "26C. Copying of documents obtained during search.- (1) Where an officer of Customs or an authorized person carries out any lawful search, inspection, audit, or examination under this Act, and has reasonable cause to believe that documents coming into his possession during such search, inspection, audit, or examination are evidence of the commission of an offence under this Act, he may remove the documents for the purpose of making copies.\n(2) The documents or records so removed must, as soon as practicable after copies thereof have been made, be returned to the person otherwise entitled to them.",
+        "text_offsets": [
+          0,
+          602
+        ]
+      },
+      {
+        "source": {
+          "id": "20170601_133-AIN__২০১৭-০৬-০১_clause_7",
+          "clause_id": "20170601_133-AIN__২০১৭-০৬-০১_clause_7",
+          "section": "clause_7",
+          "merged_clause_id": "clause_1758",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:133/2017",
+          "document": "20170601_133-AIN_",
+          "source_file": "customs_sros_OCR/20170601_133-AIN_/20170601_133-AIN__output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20170601_133-AIN_/20170601_133-AIN__output.json",
+          "ocr_identifier_date": "2017-06-01",
+          "archive_date": "2017-06-01",
+          "publication_date": null,
+          "issuance_date": "2017-06-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.04766227777640539,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 6,
+        "text": "৬। কোন উৎপাদনকারী এই প্রজ্ঞাপনের শর্ত লঙ্ঘন করিলে এবং উক্ত লঙ্ঘনজনিত কারণে রাজস্ব ক্ষতি হইলে সেইক্ষেত্রে তাহার বিরুদ্ধে Customs Act, 1969 ও মূল্য সংযোজন কর আইন, ১৯৯১ এর বিধান অনুযায়ী ও প্রযোজ্য ক্ষেত্রে সংশ্লিষ্ট অন্যান্য আইন মোতাবেক প্রয়োজনীয় ব্যবস্থা গ্রহণ করা হইবে।",
+        "text_offsets": [
+          0,
+          268
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_193",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_193",
+          "section": "clause_193",
+          "merged_clause_id": "clause_520",
+          "title": "Power to summon persons to give evidence and produce documents or things",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.04702702702702703,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 7,
+        "text": "166. Power to summon persons to give evidence and produce documents or things.- (1) Any gazetted officer of customs shall have power to summon any person whose attendance he considers necessary either to give evidence or to produce a document or any other thing in any inquiry which such officer is making in connection with the smuggling of any goods.\n(2) A summon to produce documents or other things may be for the production of certain specified documents or things or for the production of all documents or things of a certain description in the possession or under the control of the person summoned.\n(3) All persons so summoned shall be bound to attend either in person or by an authorised agent, as such officer may direct; and all persons so summoned shall be bound to state the truth upon any subject respecting which they are examined or make statement and produce such documents and other things as may be required :\nProvided that the exemption under section 132 of the Code of Civil Procedure, 1908 (Act V of 1908), shall be applicable to any requisition for attendance under this section.\n(4) Every such inquiry as aforesaid shall be deemed to be judicial proceeding within the meaning of section 193 and section 228 of the 1[Penal Code], (Act XLV of 1860).",
+        "text_offsets": [
+          0,
+          1271
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_280",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_280",
+          "section": "clause_280",
+          "merged_clause_id": "clause_607",
+          "title": "Power to make customs rulings",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.045641025641025644,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 8,
+        "text": " respect of any matter specified in the application or reference, as the case may be, if the point raised in the application or reference relates to application of any provision of this Act or the rules to a specific situation or if such point relates to any tariff classification or duty rates or valuation of any goods for customs assessment purpose.\n(2) A customs ruling may be made within thirty working days of the receipt of the application or the reference, as the case may be.\n(3) The Board may decline to make a customs ruling on the ground of insufficient information furnished or in the absence of conclusive evidence provided in support of the contentions in the application or the reference.\n(4) The rulings made by the Board shall be binding upon the concerned persons and officers.\n(5) The Board may from time to time review and amend a customs ruling to correct any error contained in that ruling.]",
+        "text_offsets": [
+          213,
+          1127
+        ]
+      }
+    ],
+    "context_tokens": 2044,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 31.67,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 0,
+      "sdk_expanded_candidates": 0,
+      "date_windows": [
+        [
+          "1969-01-01",
+          "1969-12-31"
+        ]
+      ],
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 31.67,
+  "context_tokens": 2044,
+  "explanation": null,
+  "generation_ms": 16513.3,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2249,
+    "completion_tokens": 74,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 3,
+  "gold_evidence_recall": 0.3333333333333333,
+  "gold_evidence_hit": true,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "case_id": "perturbation_detection:38",
+  "task": "perturbation_detection",
+  "system": "temporal_vector_v2",
+  "thread_id": "cluster_00009_t1",
+  "question": {
+    "statement": "SRO 124/2020/75/Customs grants customs duty concessions for fire safety equipment provided the import duty does not exceed 10 percent of the ad-valorem rate.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not contain specific information about SRO 124/2020/75/Customs granting customs duty concessions for fire safety equipment with an import duty cap of 10 percent of the ad-valorem rate. The documents list various items and their HS codes but do not specify any duty concessions or percentages.\", \"verdict\": \"INCORRECT\"}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_vector_v2",
+    "query": "SRO 124/2020/75/Customs grants customs duty concessions for fire safety equipment provided the import duty does not exceed 10 percent of the ad-valorem rate.",
+    "as_of": null,
+    "date_resolution": "date unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "20200611_124-AIN_2020_75_Customs_৩ জুন, ২০২০ খ্রিস্টাব্দ_clause_1",
+          "clause_id": "20200611_124-AIN_2020_75_Customs_৩ জুন, ২০২০ খ্রিস্টাব্দ_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_1993",
+          "title": "এস.আর.ও. নং ১২৪-আইন/২০২০/৭৫/কাস্টমস",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:124/2020",
+          "document": "20200611_124-AIN_2020_75_Customs",
+          "source_file": "customs_sros_OCR/20200611_124-AIN_2020_75_Customs/20200611_124-AIN_2020_75_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20200611_124-AIN_2020_75_Customs/20200611_124-AIN_2020_75_Customs_output.json",
+          "ocr_identifier_date": "2020-06-03",
+          "archive_date": "2020-06-11",
+          "publication_date": null,
+          "issuance_date": "2020-06-03",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.05187301587301587,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "|  | 7318.29.90 | Nipple |\n| 73.26 | 7326.90.90 | Hose rack, hose cabinet, single/double door cabinet hanger and Empty CE stainless water fire extinguisher |\n| 83.03 | 8303.00.00 | Armoured or reinforced safes, strong-boxes and doors and safe deposit lockers for strong-rooms, cash or deed boxes and the like, of base metal. |\n| 84.24 | 8424.10.00 | Cold Fire tactical loop, Tactical loop hole can |\n|  | 8424.20.30 | Sprinkler system and equipments |\n| 84.81 | 8481.10.19 | Pressure Reducing Valves |\n|  | 8481.20.10 | Valves for oleo hydraulic or pneumatic transmissions of inner diameter not exceeding 1 inch |\n|  | 8481.30.19 | Check/non return valves of inner diameter not exceeding 1 inch |\n|  | 8481.40.19 | Safety or relief valves of inner diameter not exceeding 1 inch |\n|  | 8481.80.21 | Hand diaphragm valve |\n|  | 8481.80.29 | Air release valve |\n|  | 8481.80.90 | Ball valve, butterfly valve, gate valve, piller hydrant, Y-strainer |\n|  | 8481.90.10 | Parts of taps and cocks |\n| 85.28 | 8528.69.00 | Video conference device |\n| 85.31 | 8531.20.00 | Indicator panels incorporating liquid crystal devices (LCD) or light emitting diodes (LED) |\n|  | 8531.80.00 | Other apparatus |\n| 85.37 | 8537.10.19 | Control Panel, Console |\n| 85.39 | 8539.50.00 | LED lamps, bulbs and tubes without fittings. |\n",
+        "text_offsets": [
+          3060,
+          4370
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_208-AIN_2024_60_Customs_২৯ মে, ২০২৪_clause_2",
+          "clause_id": "20240606_208-AIN_2024_60_Customs_২৯ মে, ২০২৪_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_2768",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:208/2024",
+          "document": "20240606_208-AIN_2024_60_Customs",
+          "source_file": "customs_sros_OCR/20240606_208-AIN_2024_60_Customs/20240606_208-AIN_2024_60_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_208-AIN_2024_60_Customs/20240606_208-AIN_2024_60_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "২। এই প্রজ্ঞাপনের অধীন রেয়াতী সুবিধায় তফসিলে বর্ণিত পণ্য আমদানিরোগ্য হইবে না।",
+        "text_offsets": [
+          0,
+          77
+        ]
+      },
+      {
+        "source": {
+          "id": "20160602_152-AIN_2016_14-Customs_২ জুন, ২০১৬_clause_4",
+          "clause_id": "20160602_152-AIN_2016_14-Customs_২ জুন, ২০১৬_clause_4",
+          "section": "clause_4",
+          "merged_clause_id": "clause_1606",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:152/2016",
+          "document": "20160602_152-AIN_2016_14-Customs",
+          "source_file": "customs_sros_OCR/20160602_152-AIN_2016_14-Customs/20160602_152-AIN_2016_14-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20160602_152-AIN_2016_14-Customs/20160602_152-AIN_2016_14-Customs_output.json",
+          "ocr_identifier_date": "2016-06-02",
+          "archive_date": "2016-06-02",
+          "publication_date": null,
+          "issuance_date": "2016-06-02",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.047619047619047616,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "(৩) আমদানিকৃত উপকরণ নিজস্ব শিল্প ব্যতীত অন্য কোথাও ব্যবহার করা হইবে না এবং আমদানিকৃত উপকরণ অনভিধ কাজে ব্যবহার বা হস্তান্তর করা হইলে আরোপণীয় শুল্ক-কর পরিশোধসহ Customs Act, 1969 এর অধীনে যে কোনো আইনানুগ শাস্তি মানিয়া নিতে বাধ্য থাকিবেন মর্মে আমদানিকারক কর্তৃক যথাযথ মূল্যমানের নন-জুডিশিয়াল স্ট্যাম্পে পরিশিষ্ট-২ অনুযায়ী একটি অঙ্গীকারনামা সংশ্লিষ্ট কাস্টমস কর্তৃপক্ষের নিকট দাখিল করিতে হইবে।",
+        "text_offsets": [
+          0,
+          390
+        ]
+      },
+      {
+        "source": {
+          "id": "20240912_১২-০৯-২০২৪_clause_2",
+          "clause_id": "20240912_১২-০৯-২০২৪_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_784",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20240912",
+          "source_file": "customs_gos_OCR/20240912/20240912_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20240912/20240912_output.json",
+          "ocr_identifier_date": null,
+          "archive_date": "2024-09-12",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.045454545454545456,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "২। এই আদেশের অধীনে পরিশিষ্ট-২ এ বর্ণিত তালিকার পণ্য শুল্কমুক্তভাবে ওয়্যারহাউস সুবিধায় আমদানিরযোগ্য হবে না।",
+        "text_offsets": [
+          0,
+          108
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_213-AIN_2024_65_Customs_২৯ মে, ২০২৪_clause_16",
+          "clause_id": "20240606_213-AIN_2024_65_Customs_২৯ মে, ২০২৪_clause_16",
+          "section": "clause_16",
+          "merged_clause_id": "clause_2842",
+          "title": "শুল্কমুক্ত ডামি আমদানি",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:213/2024",
+          "document": "20240606_213-AIN_2024_65_Customs",
+          "source_file": "customs_sros_OCR/20240606_213-AIN_2024_65_Customs/20240606_213-AIN_2024_65_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_213-AIN_2024_65_Customs/20240606_213-AIN_2024_65_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.043478260869565216,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "১৬। শুল্কমুক্ত ডামি আমদানি।– শতভাগ রপ্তানিমুখী পোশাক শিল্প প্রতিষ্ঠান কর্তৃক নিম্নবর্ণিত শর্ত প্রতিপালন সাপেক্ষে এইচ এস হেডিং ৯৬.১৮ ভুক্ত টেইলার্স ডামি (মেল ও ফিমেল বডি) শুল্কমুক্তভাবে ওয়্যারহাউসিং সুবিধায় আমদানি করিতে পারিবে:\n(ক) বাংলাদেশ গার্মেন্টস ম্যানুফ্যাকচারার্স এন্ড",
+        "text_offsets": [
+          0,
+          274
+        ]
+      }
+    ],
+    "context_tokens": 2046,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 27.46,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 0,
+      "sdk_expanded_candidates": 0,
+      "date_windows": [],
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [
+        "sro:124/2020"
+      ],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 27.46,
+  "context_tokens": 2046,
+  "explanation": null,
+  "generation_ms": 18718.72,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2254,
+    "completion_tokens": 85,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 15,
+  "gold_evidence_recall": 0.06666666666666667,
+  "gold_evidence_hit": true,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

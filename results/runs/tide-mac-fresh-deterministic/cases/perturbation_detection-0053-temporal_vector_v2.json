@@ -1,0 +1,252 @@
+{
+  "case_id": "perturbation_detection:53",
+  "task": "perturbation_detection",
+  "system": "temporal_vector_v2",
+  "thread_id": "cluster_00013_t2",
+  "question": {
+    "statement": "Under the Customs Act 1969, any person misusing warehouse facilities to evade duties is liable to a penalty equal to three times the amount of the evaded taxes.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not contain specific information about penalties for misusing warehouse facilities to evade duties being three times the amount of the evaded taxes. The documents cover various aspects of customs regulations but do not specify such a penalty structure.\", \"verdict\": \"INCORRECT\"}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_vector_v2",
+    "query": "Under the Customs Act 1969, any person misusing warehouse facilities to evade duties is liable to a penalty equal to three times the amount of the evaded taxes.",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_39",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_39",
+          "section": "clause_39",
+          "merged_clause_id": "clause_366",
+          "title": "Abatement of duty on damaged, deteriorated, lost, or destroyed goods",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.05846153846153847,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "1[27. Abatement of duty on damaged, deteriorated, lost, or destroyed goods.- 14(1)Where, at the time of first examination, of any imported goods, it is shown by the owner in writing to the satisfaction of an officer not below the rank of an 2[Assistant Commissioner of Customs]-\n(a) that the goods had been damaged or had deteriorated at any time before or during their landing; or\n(b) that the goods 3[* *] had been damaged, at any time after landing but before such examination, by accident and not due to any wilful act, negligence or default of the importer or his agents;\nthe value of such goods shall, on a written application made by the owner of the goods, be appraised by an appropriate officer of Customs, and the owner shall be allowed abatement of duty in proportion to the diminution in value of the gods as so appraised.\n(2) Where it is shown, in writing by the owner of any imported goods to the satisfaction of the 4[Commissioner of Customs] that the goods have been 5[damaged, deteriorated, lost or destroyed] by an accident or force majeure, after importation but before clearance thereof for home consumption, the Commissioner may, on an application made by the owner, furnishing all particulars necessary to establish the fact of such 6[damage, deterioration, loss or destruction], remit or repay any duty chargeable or paid on such goods.\nExplanation.-For the purpose of this sub-section \"force majeure\" means an act of god.]\n7[(3) Where it is shown to the satisfaction of the 4[Commissioner of Customs] that any warehoused goods had been damaged at any time before clearance for home-consumption by an accident or force majeure, the 4[Commissioner of Customs] may, on an application from the owner of the goods furnishing all particulars necessary to establish the fact of such damage, allow the value of such goods to be appraised by an appropriate officer of customs and the owner of the goods shall be allowed abatement of duty in proportion to the diminution in value of the goods as so appraised.]",
+        "text_offsets": [
+          0,
+          2024
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_276",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_276",
+          "section": "clause_276",
+          "merged_clause_id": "clause_603",
+          "title": "Reward for detection etc. of evasion of duties or violation of laws",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.055714285714285716,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "3[217A. Reward for detection etc. of evasion of duties or violation of laws.- Notwithstanding anything contained to the contrary in this Act or any other law for time being in force, the Board may, in such manner and in such circumstances and to such extent as may be prescribed by rules, grant reward to the following persons :-\n(a) a person giving information to Customs Authorities with regard to evasion or attempted evasion of customs duties or violation of any provision of this Act or any other law for the time being in force under which a customs officer is authorised to collect tax or other revenue;\n(b) 45[an officer or employee of Customs] or an officer or employee of any other government agency or of a local authority who detects or unearths the evasion or attempted evasion of customs duties or violation of this Act or that other law;\n\nif such supply of information, the act of detection of or unearthing the evasion or attempted evasion of customs duty or violation of law leads to :-\n(i) the seizure and confiscation of goods or other things in relation to which the evasion or attempted evasion or violation takes place; or\n(ii) the realisation of customs duty or other revenue leviable under this Act or that other law for the time being in force or the realisation of a penalty or fine imposed under the relevant law; or\n(iii) conviction of and sentence imposed on the person liable for such evasion, attempted evasion or violation.]",
+        "text_offsets": [
+          0,
+          1456
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_126",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_126",
+          "section": "clause_126",
+          "merged_clause_id": "clause_453",
+          "title": "Power to remove goods from one warehouse to another in the same customs-station",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.052258064516129035,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "99. Power to remove goods from one warehouse to another in the same customs-station.- (1) Any owner of goods warehoused under this Act may, within the period of their warehousing under section 98, and with the permission of the 2[Commissioner of Customs (Bond) or any other Commissioner of Customs authorised by the Board] 3[or any officer authorised for the purpose by the 2[Commissioner of Customs (Bond) or any other Commissioner of Customs authorised by the Board],] on such conditions and after giving such security, if any, as 4[that commissioner] directs, remove goods from one warehouse to another warehouse in the same warehousing station.\n(2) When any owner desires to remove any goods, he shall apply for permission to do so in such form as the Board may prescribe.",
+        "text_offsets": [
+          0,
+          776
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_121",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_121",
+          "section": "clause_121",
+          "merged_clause_id": "clause_448",
+          "title": "Manufacture and other operations in relation to goods in a warehouse",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.05030303030303031,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "95. Manufacture and other operations in relation to goods in a warehouse.- (1) Subject to rules, the owner of any warehoused goods may, 1[by giving fifteen days prior notice in writing to the 2[Commissioner of Customs (Bond) or any other Commissioner of Customs authorised by the Board]], carry on any manufacturing process or other operations in the warehouse in relation to such goods.\n(2) Where in the course of any such operation or process there is any waste or refuse the following provisions shall apply, namely:-\n(a) If the whole or any part of the goods produced by such operation or process are exported, no duty shall be charged on the quantity of the warehoused goods wasted or turned into refuse in the course of the operation or processing carried on in relation to the goods exported:\nProvided that such waste or refuse is either destroyed or duty is paid on such waste or refuse as if it had been imported into 1[Bangladesh] in that form.\n2[(b) If the whole or any part of the goods produced by such operation or process are cleared from the warehouse for home- consumption, duty and other taxes shall be charged on the quantity of such goods cleared for home-consumption and also on the warehoused goods wasted or turned into refuse in the course of the operation or processing carried on the relation to such goods cleared for home-consumption in a manner to be prescribed by rules:\nProvided that the value for assessment purposes under this clause shall, notwithstanding any other provisions of this Act, be determined by the 3[Commissioner of Customs (Bond) or any other Commissioner of Customs authorised by the Board].]",
+        "text_offsets": [
+          0,
+          1641
+        ]
+      },
+      {
+        "source": {
+          "id": "20160602_155-AIN_2016_17-Customs_২ জুন, ২০১৬_clause_14",
+          "clause_id": "20160602_155-AIN_2016_17-Customs_২ জুন, ২০১৬_clause_14",
+          "section": "clause_14",
+          "merged_clause_id": "clause_1625",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:155/2016",
+          "document": "20160602_155-AIN_2016_17-Customs",
+          "source_file": "customs_sros_OCR/20160602_155-AIN_2016_17-Customs/20160602_155-AIN_2016_17-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20160602_155-AIN_2016_17-Customs/20160602_155-AIN_2016_17-Customs_output.json",
+          "ocr_identifier_date": "2016-06-02",
+          "archive_date": "2016-06-02",
+          "publication_date": null,
+          "issuance_date": "2016-06-02",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.05004415660877245,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "১৩। কোন আমদানিকারক-উৎপাদক এই প্রজ্ঞাপনের শর্ত লঙ্ঘন করিলে এবং উক্ত লঙ্ঘনজনিত কারণে রাজস্ব ক্ষতি হইলে সেইক্ষেত্রে তাহার বিরুদ্ধে আইনানুগ ব্যবস্থার পাশাপাশি Customs Act, 1969 এর section 156 এর sub-section (1) এর Table এর item 10A এর বিধান অনুযায়ী প্রয়োজনীয় ব্যবস্থা গ্রহণ করা হইবে।",
+        "text_offsets": [
+          0,
+          279
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_13",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_13",
+          "section": "clause_13",
+          "merged_clause_id": "clause_340",
+          "title": "Licensing of private warehouses",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.049411764705882356,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 6,
+        "text": ") or any other Commissioner of Customs authorized by the Board may, license private warehouses",
+        "text_offsets": [
+          134,
+          228
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 34.17,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 0,
+      "sdk_expanded_candidates": 0,
+      "date_windows": [
+        [
+          "1969-01-01",
+          "1969-12-31"
+        ]
+      ],
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 34.17,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 17607.87,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2252,
+    "completion_tokens": 61,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 8,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

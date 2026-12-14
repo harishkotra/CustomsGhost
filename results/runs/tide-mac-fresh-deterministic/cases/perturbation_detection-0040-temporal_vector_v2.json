@@ -1,0 +1,218 @@
+{
+  "case_id": "perturbation_detection:40",
+  "task": "perturbation_detection",
+  "system": "temporal_vector_v2",
+  "thread_id": "cluster_00009_t1",
+  "question": {
+    "statement": "High-tech park industrial factories are permitted under SRO 214/2015 to import raw materials under a bonded warehouse system, which allows for the immediate payment of all duties and taxes.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The statement claims that high-tech park industrial factories are permitted under SRO 214/2015 to import raw materials under a bonded warehouse system, which allows for the immediate payment of all duties and taxes. However, according to the provided document (clause 3 of SRO 214/2015), factories in high-tech parks are allowed to import raw materials or components without paying customs duties, supplementary duties, and value-added tax, implying a bonded warehouse system where duties and taxes are not immediately paid. The statement incorrectly suggests that duties and taxes are paid immediately, which contradicts the actual regulation.\", \"verdict\": \"INCORRECT\"}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_vector_v2",
+    "query": "High-tech park industrial factories are permitted under SRO 214/2015 to import raw materials under a bonded warehouse system, which allows for the immediate payment of all duties and taxes.",
+    "as_of": null,
+    "date_resolution": "date unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "20150701_214-AIN_2015_51-Customs_১ জুলাই, ২০১৫_clause_3",
+          "clause_id": "20150701_214-AIN_2015_51-Customs_১ জুলাই, ২০১৫_clause_3",
+          "section": "clause_3",
+          "merged_clause_id": "clause_1576",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:214/2015",
+          "document": "20150701_214-AIN_2015_51-Customs",
+          "source_file": "customs_sros_OCR/20150701_214-AIN_2015_51-Customs/20150701_214-AIN_2015_51-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20150701_214-AIN_2015_51-Customs/20150701_214-AIN_2015_51-Customs_output.json",
+          "ocr_identifier_date": "2015-07-01",
+          "archive_date": "2015-07-01",
+          "publication_date": null,
+          "issuance_date": "2015-07-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.086,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "৩। হাই-টেক পার্কে স্থাপিত শিল্প কারখানা উহার পণ্য উৎপাদনে ব্যবহার্য কাঁচামাল বা উপকরণ আমদানির সময় প্রযোজ্য আমদানি শুল্ক, সম্পূরক শুল্ক ও মূল্য সংযোজন কর পরিশোধ না করিয়া বন্ড ব্যবস্থায় আমদানি করিতে পারিবে।",
+        "text_offsets": [
+          0,
+          204
+        ]
+      },
+      {
+        "source": {
+          "id": "20150701_214-AIN_2015_51-Customs_১ জুলাই, ২০১৫_clause_2",
+          "clause_id": "20150701_214-AIN_2015_51-Customs_১ জুলাই, ২০১৫_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_1575",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:214/2015",
+          "document": "20150701_214-AIN_2015_51-Customs",
+          "source_file": "customs_sros_OCR/20150701_214-AIN_2015_51-Customs/20150701_214-AIN_2015_51-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20150701_214-AIN_2015_51-Customs/20150701_214-AIN_2015_51-Customs_output.json",
+          "ocr_identifier_date": "2015-07-01",
+          "archive_date": "2015-07-01",
+          "publication_date": null,
+          "issuance_date": "2015-07-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.058727272727272725,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "২। উক্ত আইনের বিধান অনুসারে হাই-টেক পার্কে প্রতিষ্ঠিত প্রতিটি হাই-টেক পার্ক একটি ওয়্যারহাউজিং স্টেশন (Warehousing station) হিসাবে বিবেচিত হইবে।",
+        "text_offsets": [
+          0,
+          143
+        ]
+      },
+      {
+        "source": {
+          "id": "20150701_214-AIN_2015_51-Customs_১ জুলাই, ২০১৫_clause_4",
+          "clause_id": "20150701_214-AIN_2015_51-Customs_১ জুলাই, ২০১৫_clause_4",
+          "section": "clause_4",
+          "merged_clause_id": "clause_1577",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:214/2015",
+          "document": "20150701_214-AIN_2015_51-Customs",
+          "source_file": "customs_sros_OCR/20150701_214-AIN_2015_51-Customs/20150701_214-AIN_2015_51-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20150701_214-AIN_2015_51-Customs/20150701_214-AIN_2015_51-Customs_output.json",
+          "ocr_identifier_date": "2015-07-01",
+          "archive_date": "2015-07-01",
+          "publication_date": null,
+          "issuance_date": "2015-07-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.049888888888888885,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "৪। কোন শিল্প কারখানা কর্তৃক উৎপাদিত পণ্য হাই-টেক পার্ক এর বাহিরে দেশের অভ্যন্তরে ভোগের (Home Consumption) জন্য বিক্রয় বা হস্তান্তর করিলে উহা আমদানি হিসাবে বিবেচিত হইবে এবং উক্ত পণ্যের উপর প্রযোজ্য যাবতীয় শুল্ক-কর আরোপিত হইবে :\n\nতবে শর্ত থাকে যে, শতভাগ রপ্তানিমুখী শিল্প প্রতিষ্ঠান জাতীয় রাজস্ব বোর্ড কর্তৃক নির্ধারিত পরিমাণের অতিরিক্ত উৎপাদিত পণ্য দেশের অভ্যন্তরে ভোগের জন্য বিক্রয় করিতে পারিবে না।",
+        "text_offsets": [
+          0,
+          398
+        ]
+      },
+      {
+        "source": {
+          "id": "20150701_211-AIN_2015_48-Customs_১ জুলাই, ২০১৫_clause_3",
+          "clause_id": "20150701_211-AIN_2015_48-Customs_১ জুলাই, ২০১৫_clause_3",
+          "section": "clause_3",
+          "merged_clause_id": "clause_1564",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:211/2015",
+          "document": "20150701_211-AIN_2015_48-Customs",
+          "source_file": "customs_sros_OCR/20150701_211-AIN_2015_48-Customs/20150701_211-AIN_2015_48-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20150701_211-AIN_2015_48-Customs/20150701_211-AIN_2015_48-Customs_output.json",
+          "ocr_identifier_date": "2015-07-01",
+          "archive_date": "2015-07-01",
+          "publication_date": null,
+          "issuance_date": "2015-07-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.047619047619047616,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "৩। অর্থনৈতিক অঞ্চলে স্থাপিত শিল্প ইউনিট উহার পণ্য উৎপাদনে ব্যবহার্য কাঁচামাল বা উপকরণ আমদানির সময় প্রযোজ্য আমদানি শুল্ক, সম্পূরক শুল্ক ও মূল্য সংযোজন কর পরিশোধ না করিয়া বন্ড ব্যবস্থায় আমদানি করিতে পারিবে।",
+        "text_offsets": [
+          0,
+          204
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_210-AIN_2024_62_Customs_২৯ মে, ২০২৪ খ্রিষ্টাব্দ_clause_4",
+          "clause_id": "20240606_210-AIN_2024_62_Customs_২৯ মে, ২০২৪ খ্রিষ্টাব্দ_clause_4",
+          "section": "clause_4",
+          "merged_clause_id": "clause_2803",
+          "title": "প্রয়োগ",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:210/2024",
+          "document": "20240606_210-AIN_2024_62_Customs",
+          "source_file": "customs_sros_OCR/20240606_210-AIN_2024_62_Customs/20240606_210-AIN_2024_62_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_210-AIN_2024_62_Customs/20240606_210-AIN_2024_62_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.045454545454545456,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "৪। প্রয়োগ।— এই বিধিমালার অধীনে ওয়ারহাউস লাইসেন্স প্রাপ্তির পর নিম্নবর্ণিত প্রতিষ্ঠানের ক্ষেত্রে সাধারণ বন্ড প্রযোজ্য হইবে, যথা:—\n(ক) সরাসরি রপ্তানিমুখী শিল্প প্রতিষ্ঠান;\n(খ) প্রচ্ছন্ন রপ্তানিমুখী শিল্প প্রতিষ্ঠান;\n(গ) ডিপ্লোমেটিক বন্ড প্রতিষ্ঠান, ডিউটি ফ্রি বন্ড প্রতিষ্ঠান, ডিউটি পেইড বন্ড প্রতিষ্ঠান এবং কমিশনারিয়েট;\n(ঘ) সরকারি ও বেসরকারি রপ্তানি প্রক্রিয়াকরণ অঞ্চলে অবস্থিত সরাসরি ও প্রচ্ছন্ন রপ্তানিমুখী শিল্প প্রতিষ্ঠান",
+        "text_offsets": [
+          0,
+          424
+        ]
+      }
+    ],
+    "context_tokens": 2046,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 62.08,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 0,
+      "sdk_expanded_candidates": 0,
+      "date_windows": [],
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [
+        "sro:214/2015"
+      ],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 62.08,
+  "context_tokens": 2046,
+  "explanation": null,
+  "generation_ms": 19756.01,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2232,
+    "completion_tokens": 143,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 11,
+  "gold_evidence_recall": 0.18181818181818182,
+  "gold_evidence_hit": true,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

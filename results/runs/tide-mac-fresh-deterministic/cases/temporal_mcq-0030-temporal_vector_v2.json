@@ -1,0 +1,207 @@
+{
+  "case_id": "temporal_mcq:30",
+  "task": "temporal_mcq",
+  "system": "temporal_vector_v2",
+  "thread_id": "cluster_00018_t2",
+  "question": {
+    "question": "According to the evolution of the framework, when was the requirement for annual onsite performance evaluations for AEOs first established?",
+    "options": [
+      "2023-09-27",
+      "2025-01-21",
+      "2024-06-13",
+      "2024-01-01"
+    ]
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not specify the exact date when the requirement for annual onsite performance evaluations for AEOs was first established. However, the most recent document mentioning this requirement is dated 2024-06-06, which suggests that the requirement might have been established or updated around that time. The other dates provided do not have direct evidence in the documents.\", \"choice_index\": 2}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": 2,
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_vector_v2",
+    "query": "According to the evolution of the framework, when was the requirement for annual onsite performance evaluations for AEOs first established?",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "metadata_96",
+          "clause_id": "metadata_11",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "অধ্যায়-৭ অথরাইজড ইকোনমিক অপারেটর (AEO)",
+          "kind": "metadata",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20230927",
+          "source_file": "customs_gos_OCR/20230927/20230927_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20230927/20230927_output.json",
+          "ocr_identifier_date": "2023-10-10",
+          "archive_date": "2023-09-27",
+          "publication_date": null,
+          "issuance_date": "2023-09-27",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.07261904761904761,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "কাস্টমস পোস্ট ক্লিয়ারেন্স অডিট ম্যানুয়াল, ২০২৩\nঅধ্যায়-৭\nঅথরাইজড ইকোনমিক অপারেটর (AEO)",
+        "text_offsets": [
+          0,
+          88
+        ]
+      },
+      {
+        "source": {
+          "id": "20250216_SRO-217-Ain-2024-67-Customs_৬ জুন, ২০২৪_clause_23",
+          "clause_id": "20250216_SRO-217-Ain-2024-67-Customs_৬ জুন, ২০২৪_clause_23",
+          "section": "clause_23",
+          "merged_clause_id": "clause_1088",
+          "title": "Self-Assessment Questionnaire (SAQ)",
+          "kind": "clause",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20250216_SRO-217-Ain-2024-67-Customs",
+          "source_file": "customs_rules_OCR/20250216_SRO-217-Ain-2024-67-Customs/20250216_SRO-217-Ain-2024-67-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20250216_SRO-217-Ain-2024-67-Customs/20250216_SRO-217-Ain-2024-67-Customs_output.json",
+          "ocr_identifier_date": "2024-06-06",
+          "archive_date": "2025-02-16",
+          "publication_date": null,
+          "issuance_date": "2024-06-04",
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.06468531468531469,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": " Insolvency\n4.1.1 Have any bankruptcy or insolvency proceedings been initiated in respect of the assets of the EO in the last three years?\nIf Yes, please provide details.\nYes / No\n\nSub-section 4.2: Financial Standing\n4.2.1 Has the EO had a consistently good financial standing sufficient to meet financial commitments, over the last three years?\nIf Yes,—\n- evidence should be provided by the EO, such as a letter from the auditors or audited report, a copy of finalized accounts (including management accounts), etc.\n- if the accounts have not been audited, evidence should be provided by the EO from the related bank or financial institution.\nIf No, full details should be provided by the EO.\nYes / No\n4.2.2 If a newly established business, all records and information in relation to the financial status should be provided, for example, latest cash flow, balance sheet, profit and loss forecasts, approved by the directors / partners / sole proprietor.\n4.2.3 Is there anything that could impact on the financial solvency of the EO’s business in the foreseeable future?\nIf Yes, details should be provided by the EO.\nYes / No\n\nSection 5: Safety and Security Requirements\nSub-section 5.1: General Information on Safety and Security\n5.1.1 The name and the position of the person, within the EO’s business, responsible for dealing with all aspects of security and safety, should be provided by the EO.\n5.1.2 (a) Has a risk and threat assessment for the business activities of the EO been carried out?\nIf Yes, the related report should be made available for the information of customs or a reference to its name / number should be provided, by the EO.\nYes / No\n(b) Is there a security plan in place for each location of the EO’s business activities?\nIf Yes, how often is the report [see (a)] and/or plan [see (b)] reviewed and updated by the EO?\nIf Yes, the plan should be made available for the information of customs or a reference to its name/number should be provided, by the EO.\nYes / No\nIf the answer is No to either (a) or (b), the application for AEO recognition might be rejected by customs.\n5.1.3 The identified security risks (within the business activities of the EO or in the EO’s business dealings with customers, suppliers and external service providers), should be",
+        "text_offsets": [
+          4470,
+          6746
+        ]
+      },
+      {
+        "source": {
+          "id": "20250216_SRO-217-Ain-2024-67-Customs_৬ জুন, ২০২৪_clause_14",
+          "clause_id": "20250216_SRO-217-Ain-2024-67-Customs_৬ জুন, ২০২৪_clause_14",
+          "section": "clause_14",
+          "merged_clause_id": "clause_1079",
+          "title": "অথরাইজড ইকোনোমিক অপারেটর (AEO) এর কার্যক্রম মূল্যায়ন",
+          "kind": "clause",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20250216_SRO-217-Ain-2024-67-Customs",
+          "source_file": "customs_rules_OCR/20250216_SRO-217-Ain-2024-67-Customs/20250216_SRO-217-Ain-2024-67-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20250216_SRO-217-Ain-2024-67-Customs/20250216_SRO-217-Ain-2024-67-Customs_output.json",
+          "ocr_identifier_date": "2024-06-06",
+          "archive_date": "2025-02-16",
+          "publication_date": null,
+          "issuance_date": "2024-06-04",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.06270903010033445,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "১৪। অথরাইজড ইকোনোমিক অপারেটর (AEO) এর কার্যক্রম মূল্যায়ন।— (১) সাধারণভাবে সেন্টার কর্তৃক অথরাইজড ইকোনোমিক অপারেটর সনদপ্রাপ্ত প্রতিষ্ঠানের ক্ষেত্রে ১ (এক) বৎসর অন্তর এর সার্বিক কার্যক্রম মূল্যায়নের লক্ষ্যে অনসাইট খালাসোত্তর নিরীক্ষা করা হইবে।\n(২) উপ-বিধি (১) বা এই বিধিমালার অন্যত্র যাহা কিছুই থাকুক না কেন কোনো অথরাইজড ইকোনোমিক অপারেটর এর ক্ষেত্রে শুল্ক বা কর ফাঁকি বা চোরাচালান বা অন্য কোনো সুনির্দিষ্ট গুরুতর অভিযোগ বা সুনির্দিষ্ট কোনো গোয়েন্দা তথ্য পাওয়া গেলে সেন্টার বা ক্ষ",
+        "text_offsets": [
+          0,
+          480
+        ]
+      },
+      {
+        "source": {
+          "id": "20250217_2024_2024-06-06_clause_14",
+          "clause_id": "20250217_2024_2024-06-06_clause_14",
+          "section": "clause_14",
+          "merged_clause_id": "clause_1127",
+          "title": "অথরাইজড ইকোনমিক অপারেটর (AEO) এর কার্যক্রম মূল্যায়ন",
+          "kind": "clause",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20250217_2024",
+          "source_file": "customs_rules_OCR/20250217_2024/20250217_2024_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20250217_2024/20250217_2024_output.json",
+          "ocr_identifier_date": "2024-06-06",
+          "archive_date": "2025-02-17",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.05788288288288288,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "১৪। অথরাইজড ইকোনমিক অপারেটর (AEO) এর কার্যক্রম মূল্যায়ন।—(১) সাধারণভাবে সেন্টার কর্তৃক অথরাইজড ইকোনমিক অপারেটর সনদপ্রাপ্ত প্রতিষ্ঠানের ক্ষেত্রে ১ (এক) বৎসর অন্তর এর সার্বিক কার্যক্রম মূল্যায়নের লক্ষ্যে অনসাইট খালাসোত্তর নিরীক্ষা করা হইবে।\n(২) উপ-বিধি (১) বা এই বিধিমালার অন্যত্র যাহা কিছুই থাকুক না কেন অথরাইজড ইকোনমিক অপারেটরের সনদপ্রাপ্ত কোনো প্রতিষ",
+        "text_offsets": [
+          0,
+          352
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 40.95,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 0,
+      "sdk_expanded_candidates": 0,
+      "date_windows": [
+        [
+          "2023-09-27",
+          "2023-09-27"
+        ],
+        [
+          "2024-01-01",
+          "2024-01-01"
+        ],
+        [
+          "2024-06-13",
+          "2024-06-13"
+        ],
+        [
+          "2025-01-21",
+          "2025-01-21"
+        ]
+      ],
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 40.95,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 18773.27,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2268,
+    "completion_tokens": 89,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 18,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

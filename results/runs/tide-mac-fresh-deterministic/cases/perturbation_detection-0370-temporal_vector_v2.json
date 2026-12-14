@@ -1,0 +1,318 @@
+{
+  "case_id": "perturbation_detection:370",
+  "task": "perturbation_detection",
+  "system": "temporal_vector_v2",
+  "thread_id": "cluster_00513_t0",
+  "question": {
+    "statement": "According to the AEO Rules 2024, the initial establishment of administrative forms for application deficiency, suspension, and cancellation occurred on 2025-06-13.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not contain any information related to the AEO Rules 2024 or the establishment of administrative forms for application deficiency, suspension, and cancellation on 2025-06-13. The documents provided are related to customs regulations and the revocation of certain SROs (Statutory Regulatory Orders) on specific dates, but none of them mention the AEO Rules or the specific date mentioned in the statement.\", \"verdict\": \"INCORRECT\"}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_vector_v2",
+    "query": "According to the AEO Rules 2024, the initial establishment of administrative forms for application deficiency, suspension, and cancellation occurred on 2025-06-13.",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "20250602_226-AIN_2025_48_Customs_২৯ মে, ২০২৫_clause_3",
+          "clause_id": "20250602_226-AIN_2025_48_Customs_২৯ মে, ২০২৫_clause_3",
+          "section": "clause_3",
+          "merged_clause_id": "clause_3112",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:226/2025",
+          "document": "20250602_226-AIN_2025_48_Customs",
+          "source_file": "customs_sros_OCR/20250602_226-AIN_2025_48_Customs/20250602_226-AIN_2025_48_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_226-AIN_2025_48_Customs/20250602_226-AIN_2025_48_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.06428571428571428,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "৩। ২৯ মে, ২০২৪ তারিখে জারীকৃত প্রজ্ঞাপন এস.আর.ও. নং ২০২-আইন/২০২৪/৫৪/কাস্টমস এতদ্দ্বারা রহিত করা হইল।",
+        "text_offsets": [
+          0,
+          100
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_209-AIN_2025_31_Customs_২৯ মে, ২০২৫_clause_4",
+          "clause_id": "20250602_209-AIN_2025_31_Customs_২৯ মে, ২০২৫_clause_4",
+          "section": "clause_4",
+          "merged_clause_id": "clause_3069",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:209/2025",
+          "document": "20250602_209-AIN_2025_31_Customs",
+          "source_file": "customs_sros_OCR/20250602_209-AIN_2025_31_Customs/20250602_209-AIN_2025_31_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_209-AIN_2025_31_Customs/20250602_209-AIN_2025_31_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.06212121212121212,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "৪। ২৯ মে, ২০২৪ তারিখে জারীকৃত এস.আর.ও. নং ১৭৯-আইন/২০২৪/৩১/কাস্টমস এতদ্দ্বারা রহিত করা হইল।",
+        "text_offsets": [
+          0,
+          90
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_225-AIN_2025_47_Customs_২৯ মে, ২০২৫_clause_2",
+          "clause_id": "20250602_225-AIN_2025_47_Customs_২৯ মে, ২০২৫_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_3108",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:225/2025",
+          "document": "20250602_225-AIN_2025_47_Customs",
+          "source_file": "customs_sros_OCR/20250602_225-AIN_2025_47_Customs/20250602_225-AIN_2025_47_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_225-AIN_2025_47_Customs/20250602_225-AIN_2025_47_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05666666666666667,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "২। এই বিভাগের ২৬ জুন, ২০২৪ তারিখে জারীকৃত প্রজ্ঞাপন এস.আর.ও. নং ২৩৭-আইন/২০২৪/৭৯/কাস্টমস এতদ্দ্বারা রহিত করা হইল।",
+        "text_offsets": [
+          0,
+          112
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_164-AIN_2024_16_Customs_২৯ মে, ২০২৪_clause_10",
+          "clause_id": "20240606_164-AIN_2024_16_Customs_২৯ মে, ২০২৪_clause_10",
+          "section": "clause_10",
+          "merged_clause_id": "clause_2583",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:164/2024",
+          "document": "20240606_164-AIN_2024_16_Customs",
+          "source_file": "customs_sros_OCR/20240606_164-AIN_2024_16_Customs/20240606_164-AIN_2024_16_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_164-AIN_2024_16_Customs/20240606_164-AIN_2024_16_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05472826086956522,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "১০। এই প্রজ্ঞাপন ৬ জুন, ২০২৪ খ্রিষ্টাব্দ তারিখে কার্যকর হইবে এবং ৩০ জুন, ২০২৫ খ্রিষ্টাব্দ তারিখ পর্যন্ত বলবৎ থাকিবে।",
+        "text_offsets": [
+          0,
+          116
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_207-AIN_2025_29_Customs_২৯ মে, ২০২৫_clause_2",
+          "clause_id": "20250602_207-AIN_2025_29_Customs_২৯ মে, ২০২৫_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_3059",
+          "title": "২৯ মে, ২০২৪ খ্রিষ্টাব্দে জারীকৃত প্রজ্ঞাপন রহিতকরণ",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:207/2025",
+          "document": "20250602_207-AIN_2025_29_Customs",
+          "source_file": "customs_sros_OCR/20250602_207-AIN_2025_29_Customs/20250602_207-AIN_2025_29_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_207-AIN_2025_29_Customs/20250602_207-AIN_2025_29_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.0537037037037037,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "২। ২৯ মে, ২০২৪ খ্রিষ্টাব্দে জারীকৃত প্রজ্ঞাপন এস,আর,ও নং- ১৭৫-আইন/২০২৪/২৭/কাস্টমস এতদ্দ্বারা রহিত করা হইল।",
+        "text_offsets": [
+          0,
+          106
+        ]
+      },
+      {
+        "source": {
+          "id": "20240708_236-_2024_78_২৬ জুন, ২০২৪_clause_2",
+          "clause_id": "20240708_236-_2024_78_২৬ জুন, ২০২৪_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_2943",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:236/2024",
+          "document": "20240708_236-_2024_78",
+          "source_file": "customs_sros_OCR/20240708_236-_2024_78/20240708_236-_2024_78_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240708_236-_2024_78/20240708_236-_2024_78_output.json",
+          "ocr_identifier_date": "2024-06-26",
+          "archive_date": "2024-07-08",
+          "publication_date": null,
+          "issuance_date": "2024-06-26",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05291666666666667,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 6,
+        "text": "২। ৩০ মে, ২০২৪ খ্রিষ্টাব্দ তারিখ জারীকৃত প্রজ্ঞাপন এস.আর.ও. নং ১৯৯-আইন/২০২৪/৫১/কাস্টমস এতদ্বারা রহিত করা হইল।",
+        "text_offsets": [
+          0,
+          109
+        ]
+      },
+      {
+        "source": {
+          "id": "20180607_Nothi_০৫/০৬/২০১৮ খ্রিঃ_clause_1",
+          "clause_id": "20180607_Nothi_০৫/০৬/২০১৮ খ্রিঃ_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_1860",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": null,
+          "document": "20180607_Nothi",
+          "source_file": "customs_sros_OCR/20180607_Nothi/20180607_Nothi_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20180607_Nothi/20180607_Nothi_output.json",
+          "ocr_identifier_date": null,
+          "archive_date": "2018-06-07",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05015908214423448,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 7,
+        "text": "উপর্যুক্ত বিষয়ে সূত্রের পত্রের কার্যকারিতা আগামী ৩০ জুন ২০১৯ খ্রিঃ পর্যন্ত স্থগিত করা হলো।",
+        "text_offsets": [
+          0,
+          91
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_162-AIN_2024_14_Customs_২৯ মে, ২০২৪_clause_3",
+          "clause_id": "20240606_162-AIN_2024_14_Customs_২৯ মে, ২০২৪_clause_3",
+          "section": "clause_3",
+          "merged_clause_id": "clause_2573",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:162/2024",
+          "document": "20240606_162-AIN_2024_14_Customs",
+          "source_file": "customs_sros_OCR/20240606_162-AIN_2024_14_Customs/20240606_162-AIN_2024_14_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_162-AIN_2024_14_Customs/20240606_162-AIN_2024_14_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.04971153846153847,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 8,
+        "text": "৩। এই প্রজ্ঞাপন ৬ জুন, ২০২৪ খ্রিষ্টাব্দ তারিখে কার্যকর হইবে এবং ৩০ জুন, ২০২৫ খ্রিষ্টাব্দ তারিখ পর্যন্ত বলবৎ থাকিবে।",
+        "text_offsets": [
+          0,
+          115
+        ]
+      }
+    ],
+    "context_tokens": 1940,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 28.36,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 0,
+      "sdk_expanded_candidates": 0,
+      "date_windows": [
+        [
+          "2024-01-01",
+          "2024-12-31"
+        ],
+        [
+          "2025-06-13",
+          "2025-06-13"
+        ]
+      ],
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 28.36,
+  "context_tokens": 1940,
+  "explanation": null,
+  "generation_ms": 18900.72,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2157,
+    "completion_tokens": 106,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 10,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

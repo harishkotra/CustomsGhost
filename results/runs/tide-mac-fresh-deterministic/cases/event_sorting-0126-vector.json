@@ -1,0 +1,223 @@
+{
+  "case_id": "event_sorting:126",
+  "task": "event_sorting",
+  "system": "vector",
+  "thread_id": "cluster_00357_t0",
+  "question": {
+    "question": "Arrange these events in chronological order (earliest first).",
+    "events_shuffled": [
+      "Standardized digital forms like Form-G are introduced for cargo declaration amendments, and route-based definitions for declarants are established.",
+      "Formal authorization via Form-B is mandated for appointing an agent to submit declarations for conveyance and cargo.",
+      "The master or person in charge of sea or river vessels is mandated to electronically submit cargo declarations to the customs computerized system."
+    ]
+  },
+  "answer": "{\"ordered_indices\": [2, 1, 0]}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": [
+      2,
+      1,
+      0
+    ],
+    "method": "json_indices",
+    "format_failure": false,
+    "kendall_tau": 0.33333333333333337,
+    "pairwise_accuracy": 0.6666666666666666
+  },
+  "trace": {
+    "system": "vector",
+    "query": "Standardized digital forms like Form-G are introduced for cargo declaration amendments, and route-based definitions for declarants are established.\nFormal authorization via Form-B is mandated for appointing an agent to submit declarations for conveyance and cargo.\nThe master or person in charge of sea or river vessels is mandated to electronically submit cargo declarations to the customs computerized system.",
+    "as_of": null,
+    "date_resolution": "unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "20240605_০৩ জুন ২০২৪_clause_2",
+          "clause_id": "20240605_০৩ জুন ২০২৪_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_766",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20240605",
+          "source_file": "customs_gos_OCR/20240605/20240605_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20240605/20240605_output.json",
+          "ocr_identifier_date": "2024-06-03",
+          "archive_date": "2024-06-05",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8711048364639282,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": "২। অনুচ্ছেদ-১ অনুযায়ী সমুদ্র/নৌ বন্দরে জাহাজের মাধ্যমে আগমনী কার্গোর ক্ষেত্রে উক্ত জাহাজের মাস্টার বা ভারপ্রাপ্ত ব্যক্তি (person-in-charge) অথবা তাহার পক্ষে উক্ত জাহাজের মালিক বা পরিচালনাকারী বা তাহার মনোনীত শিপিং এজেন্ট কর্তৃক ইলেকট্রনিকভাবে কাস্টমস কম্পিউটার সিস্টেমে কার্গো ঘোষণা দাখিল করিতে হইবে;",
+        "text_offsets": [
+          0,
+          300
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_58",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_58",
+          "section": "clause_58",
+          "merged_clause_id": "clause_385",
+          "title": "Signature and contents of import manifest and amendment thereof",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8506239056587219,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "45. Signature and contents of import manifest and amendment thereof.- (1) Every manifest delivered under section 43 or section 44 shall be signed by the person-in-charge of the conveyance or his duly authorised agent and shall specify all goods imported in such conveyance showing separately all goods, if any, intended to be landed, transhipped, transited or taken on to another customs-station or to a destination outside 1[Bangladesh] and stores intended for consumption at the customs-station or in the outward voyage or journey, and shall be made out in such form and contain such further particulars as the Board may from time to time direct 2[:]\n3[Provided that the manifest transmitted to the Customs computer system by a registered user shall be deemed to have been signed by him.]\n(2) The appropriate officer shall permit the person-in-charge of a conveyance or his duly authorised agent to correct any obvious error in the import manifest or to supply any omission which in the opinion of such officer results from accident or inadvertence, by furnishing an amended or supplementary import manifest and shall levy thereon such fees as the Board from time to time directs.\n4[(3) Notwithstanding anything contained in sub-section (2), the Board may specify, by special Order, the manner, conditions, limitations or restrictions under which the appropriate officer shall permit the person-in-charge of a conveyance, or his duly authorised agent, to submit an amended or supplementary import manifest in special circumstances and shall levy thereon such fees as the Board may direct.]",
+        "text_offsets": [
+          0,
+          1591
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_1673",
+          "clause_id": "metadata_7",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "‘ফরম-খ’ [বিধি ৬(২) দ্রষ্টব্য]",
+          "kind": "metadata",
+          "instrument_type": "sros",
+          "instrument": "sro:230/2025",
+          "document": "20250602_230-AIN_2025_52_Customs",
+          "source_file": "customs_sros_OCR/20250602_230-AIN_2025_52_Customs/20250602_230-AIN_2025_52_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_230-AIN_2025_52_Customs/20250602_230-AIN_2025_52_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.850330114364624,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "‘ফরম-খ’ \n[বিধি ৬(২) দ্রষ্টব্য]\nAuthorization for Appointing Agent \n\nRecord no: \nDate:\n\nTo \nCommissioner of Customs/ Customs Station Chief \n………….. Customs House/Customs Station \n\nAs per rule 6(2) of the Conveyance and Cargo declaration, and Pre-arrival Processing Rule 2025, I am authorizing (Name of the Agent, AIN, Carrier Code, if any, Address) the following person for submitting declaration of the following conveyance and/or cargo on behalf of me: \n\n(a) Lorry/Truck receipt No. and Date: \n(b) Lorry/Truck No. (can be submitted in attachment if not covered here): \n(c) Invoice No.: \n(d) L/C No., L/C opening date, Bank Name and branch: \n(e) Description of goods: \n(f) Quantity of goods: Weight: …... kg, No. of Packages: …..., Unit: …... \n(g) Consignor/ Exporter’s Name and Address: \n(h) Consignee/ Importer’s Name and Address: \n(i) Car pass (Should be attached with the authorization): \n(j) Any other relevant information, if any: \n\nCopy to: Agent (Name and Address) \n\nPerson in-charge/ Owner/Operator/Agent on behalf of the conveyance \n(Signature, Name, address, contract number and email, if any)",
+        "text_offsets": [
+          0,
+          1103
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_113",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_113",
+          "section": "clause_113",
+          "merged_clause_id": "clause_903",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8482857942581177,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": "২৪. কাস্টমস, এক্সাইজ ও ভ্যাট বিভাগের দায়িত্বপ্রাপ্ত কর্মকর্তা আমদানিকারক বা রপ্তানিকারকের অজ্ঞানে কায়িক পরীক্ষার জন্য মনোনীত যথোপযুক্ত কাস্টমস কর্মকর্তার যাতায়াত ও আনুষঙ্গিক ব্যয় এবং মার্চেন্ডাইজ ওভারটাইম (MOT) ক্ষেত্রমতো, আমদানিকারক বা রপ্তানিকারক কর্তৃক বহনের জন্য নির্দেশনা প্রদান করতে পারবে।",
+        "text_offsets": [
+          0,
+          295
+        ]
+      },
+      {
+        "source": {
+          "id": "20240605_০৩ জুন ২০২৪_clause_5",
+          "clause_id": "20240605_০৩ জুন ২০২৪_clause_5",
+          "section": "clause_5",
+          "merged_clause_id": "clause_769",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20240605",
+          "source_file": "customs_gos_OCR/20240605/20240605_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20240605/20240605_output.json",
+          "ocr_identifier_date": "2024-06-03",
+          "archive_date": "2024-06-05",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8440755605697632,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 5,
+        "text": "খ) General Information:\n  o Voyage number;\n  o Date of departure/Sail;\n  o BL/AWB/TR/RR Ref No;\n  o BL/AWB/TR/RR Type;\n  o Nature;\n  o Last discharge;\n  o Line number;\n  o ETA(Estimated Date and Time of Arrival);\n  o DG status;\n  o Port of Origin;\n  o Consolidated;\n  o Place of unloading;\n(গ) Carrier/Shipping Agent:\n  o Code;\n  o Name;\n  o Address;\n(ঘ) Consignor/Exporter:\n  o Code;\n  o Name;\n  o Address;\n(ঙ) Shipping agent:\n  o Code;\n  o Name;\n(চ) Transport:\n  o Mode of transport;\n  o Vessel/Transport name;\n  o Nationality;\n(ছ) Notify:\n  o Code;\n  o Name;\n  o Address;\n(জ) Importer/Consignee:\n  o Code;\n  o Name;\n  o Address;\n(ঝ) Goods Details:\n  o Total Containers;\n  o Package Codes;\n  o Category;\n  o Marks & Numbers;\n  o Specific Circumstance Indicator;\n  o Manifested packages;\n  o Manifested gross weight;\n  o Volume (CBM);\n  o Description of Goods;\n  o Location;\n(ঞ) Declared Values and Seals Details:\n  o P/C Ind;\n  o Freight amount and currency;\n  o Value for customs and currency;\n  o Value for transport and currency;\n  o Value for insurance and currency;\n  o Seals number;\n  o Marks;\n  o Party;\n  o Remarks;",
+        "text_offsets": [
+          118,
+          1243
+        ]
+      }
+    ],
+    "context_tokens": 2044,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 24.38,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": true
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 24.38,
+  "context_tokens": 2044,
+  "explanation": null,
+  "generation_ms": 14199.78,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2251,
+    "completion_tokens": 14,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 3,
+  "gold_evidence_recall": 0.6666666666666666,
+  "gold_evidence_hit": true,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

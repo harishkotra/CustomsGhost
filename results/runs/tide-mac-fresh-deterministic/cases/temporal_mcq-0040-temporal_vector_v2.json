@@ -1,0 +1,176 @@
+{
+  "case_id": "temporal_mcq:40",
+  "task": "temporal_mcq",
+  "system": "temporal_vector_v2",
+  "thread_id": "cluster_00035_t0",
+  "question": {
+    "question": "When was the Business Identification Number (BIN) first explicitly required in the context of advance ruling applications?",
+    "options": [
+      "2022-06-09",
+      "2016-06-05",
+      "2024-06-06",
+      "2025-06-02"
+    ]
+  },
+  "answer": "{\"reasoning\": \"The provided documents show that the Business Identification Number (BIN) is mentioned in the context of advance ruling applications in both 2016 and 2025. Since the question asks for the first explicit requirement, and there is no indication of a requirement before 2016 in the given documents, the earliest date provided is the most likely answer.\", \"choice_index\": 1}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": 1,
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_vector_v2",
+    "query": "When was the Business Identification Number (BIN) first explicitly required in the context of advance ruling applications?",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "metadata_1665",
+          "clause_id": "metadata_9",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "ফরম ক - পণ্যের শ্রেণিবিন্যাস বিষয়ে অগ্রিম রুলিং এর জন্য আবেদন",
+          "kind": "metadata",
+          "instrument_type": "sros",
+          "instrument": "sro:229/2025",
+          "document": "20250602_229-AIN_2025_51_Customs",
+          "source_file": "customs_sros_OCR/20250602_229-AIN_2025_51_Customs/20250602_229-AIN_2025_51_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_229-AIN_2025_51_Customs/20250602_229-AIN_2025_51_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.07205882352941177,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "ল করিতে হইবে (সরাসরি/ডাক/কুরিয়ার/ই-মেইল/ফ্যাক্সযোগে)।\n\nদাপ্তরিক ব্যবহারের জন্য\nঅগ্রিম রুলিং আবেদন নং: \tআবেদন গ্রহণের তারিখ:\nরিসিট নং: \tফি পরিশোধের তারিখ:\n\nসেকশন ১ : আবেদনকারীর বিবরণ\nআবেদনকারীর ধরণ: \n[ ] আমদানিকারক \t[ ] রপ্তানিকারক \t[ ] অন্যান্য\n\nফার্ম/কোম্পানি/ব্যক্তির নাম: \tBusiness Identification Number (BIN) (প্রযোজ্য ক্ষেত্রে):\nফার্ম/কোম্পানি/ব্যক্তির ঠিকানা:\nকনটাক্ট পারসন: \tপদবি:\nজাতীয় পরিচয়পত্র/পাসপোর্ট/জন্মসনদ নম্বর (ব্যক্তির ক্ষেত্রে): \tই-মেইল:\nটেলিফোন নং (মোবাইলসহ): \tফ্যাক্স নং:\n\nসেকশন ২ : পণ্যের পূর্ণ বর্ণনা\nপণ্যের জেনেরিক, ব",
+        "text_offsets": [
+          757,
+          1301
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_746",
+          "clause_id": "metadata_2",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "ফরম: পণ্যের শ্রেণিবিন্যাস বিষয়ে অগ্রিম রুলিং এর জন্য আবেদন",
+          "kind": "metadata",
+          "instrument_type": "sros",
+          "instrument": "sro:188/2016",
+          "document": "20160602_188-AIN_2016_37-Customs",
+          "source_file": "customs_sros_OCR/20160602_188-AIN_2016_37-Customs/20160602_188-AIN_2016_37-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20160602_188-AIN_2016_37-Customs/20160602_188-AIN_2016_37-Customs_output.json",
+          "ocr_identifier_date": "2016-06-02",
+          "archive_date": "2016-06-02",
+          "publication_date": null,
+          "issuance_date": "2016-06-02",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.07034632034632035,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "খিল করিতে হইবে (সরাসরি/ডাকযোগে/কুরিয়ারযোগে/ই-মেইল যোগে/ফ্যাক্সযোগে)।\n\nদাপ্তরিক ব্যবহারের জন্য\nঅগ্রিম রুলিং আবেদন নং: \tআবেদন গ্রহণের তারিখ:\nরিসিট নং: \tফি পরিশোধের তারিখ:\n\nসেকশন ১ : আবেদনকারীর বিবরণ\nআবেদনকারীর ধরণ:\n[ ] আমদানিকারক \t[ ] রপ্তানিকারক \t[ ] অন্যান্য\nফার্ম/কোম্পানি/ব্যক্তির নাম: \tBusiness Identification Number (BIN) (প্রযোজ্য ক্ষেত্রে):\nফার্ম/কোম্পানি/ব্যক্তির ঠিকানা:\nকনটাক্ট পারসন: \tপদবি:\nজাতীয় পরিচয় পত্র/পাসপোর্ট/জন্মসনদ নম্বর (ব্যক্তির ক্ষেত্রে):\nই-মেইল: \tটেলিফোন নং (মোবাইলসহ): \tফ্যাক্স নং:\n\nসেকশন ২ : পণ্যের পূর্ণ বর্ণন",
+        "text_offsets": [
+          747,
+          1286
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_1666",
+          "clause_id": "metadata_13",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "ফরম খ - আমদানি পণ্যের অরিজন বা উৎসদেশ বিষয়ে অগ্রিম রুলিং এর জন্য আবেদন",
+          "kind": "metadata",
+          "instrument_type": "sros",
+          "instrument": "sro:229/2025",
+          "document": "20250602_229-AIN_2025_51_Customs",
+          "source_file": "customs_sros_OCR/20250602_229-AIN_2025_51_Customs/20250602_229-AIN_2025_51_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_229-AIN_2025_51_Customs/20250602_229-AIN_2025_51_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.06372549019607843,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": " অরিজন বা উৎসদেশের (কান্ট্রি অব অরিজন) জন্য প্রযোজ্য। যে অগ্রিম রুলিং জারি করা হইবে উহা বাংলাদেশে ব্যবহারের জন্য প্রযোজ্য।\nফরমটি পূরণের পর উহা প্রয়োজনীয় সকল দলিলসহ অগ্রিম রুলিং ইউনিটের নিকট দাখিল করিতে হইবে (সরাসরি/ডাক/কুরিয়ার/ই-মেইল/ফ্যাক্সযোগে)।\n\nদাপ্তরিক ব্যবহারের জন্য\nঅগ্রিম রুলিং আবেদন নং: \tআবেদন গ্রহণের তারিখ:\nরিসিট নং: \tফি পরিশোধের তারিখ:\n\nসেকশন ১ : আবেদনকারীর বিবরণ\nআবেদনকারীর ধরণ: \n[ ] আমদানিকারক \t[ ] রপ্তানিকারক \t[ ] অন্যান্য\n\nফার্ম/কোম্পানি/ব্যক্তির নাম: \tBusiness Identification Number (BIN) (প্রযোজ্য ক্ষেত্রে):\nফার্ম",
+        "text_offsets": [
+          243,
+          779
+        ]
+      }
+    ],
+    "context_tokens": 1970,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 56.33,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 0,
+      "sdk_expanded_candidates": 0,
+      "date_windows": [
+        [
+          "2016-06-05",
+          "2016-06-05"
+        ],
+        [
+          "2022-06-09",
+          "2022-06-09"
+        ],
+        [
+          "2024-06-06",
+          "2024-06-06"
+        ],
+        [
+          "2025-06-02",
+          "2025-06-02"
+        ]
+      ],
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 56.33,
+  "context_tokens": 1970,
+  "explanation": null,
+  "generation_ms": 9690.16,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2191,
+    "completion_tokens": 87,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 12,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

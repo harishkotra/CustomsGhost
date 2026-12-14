@@ -1,0 +1,17 @@
+{
+  "corpus_sha256": "3b4cb6f24025f14eefe98a02fd6803c65f5fc76213579f7a10017edf791a6177",
+  "model": "Xenova/multilingual-e5-small@761b726dd34fb83930e26aab4e9ac3899aa1fa78",
+  "base_url": "",
+  "model_sha256": "f80102d3f2a1229f387d3c81909990d8945513e347b0eab049f7de3c6f98c193",
+  "tokenizer_sha256": "0b44a9d7b51c3c62626640cda0e2c2f70fdacdc25bbbd68038369d14ebdf4c39",
+  "chunk_tokens": 448,
+  "overlap_tokens": 56,
+  "batch": 24,
+  "source_records": 4940,
+  "vectors": 8408,
+  "embedding_tokens_estimate": 2256930,
+  "seconds": 836.62,
+  "embedding_calls_this_run": 0,
+  "estimated_api_usd": 0,
+  "metadata_reconciled_from": "667c4223f381a1e554229370e4aa2c854ba8d4bb218efdfb47646e810a0d5839"
+}

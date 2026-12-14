@@ -1,0 +1,155 @@
+{
+  "case_id": "temporal_mcq:41",
+  "task": "temporal_mcq",
+  "system": "vector",
+  "thread_id": "cluster_00035_t0",
+  "question": {
+    "question": "Which instrument introduced mandatory electronic verification of the BIN by customs officials to prevent processing delays?",
+    "options": [
+      "Advance Ruling Rules, 2016",
+      "Cargo Declaration Rules, 2025",
+      "Customs SROs, 2022",
+      "Bonded Warehouse Rules, 2024"
+    ]
+  },
+  "answer": "{\"reasoning\": \"The provided document mentions the requirement for customs officials to verify the accuracy of BIN numbers through electronic means to prevent delays. This requirement is detailed in a document dated 2023, which aligns with the Customs SROs, 2022 option as it is the most recent and relevant regulatory order.\", \"choice_index\": 2}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": 2,
+    "format_failure": false
+  },
+  "trace": {
+    "system": "vector",
+    "query": "Which instrument introduced mandatory electronic verification of the BIN by customs officials to prevent processing delays?",
+    "as_of": null,
+    "date_resolution": "unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "20230601_120-AIN_2023_164_Customs_২১ মে, ২০২৩_clause_1",
+          "clause_id": "20230601_120-AIN_2023_164_Customs_২১ মে, ২০২৩_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_2475",
+          "title": "এস.আর.ও. নং ১২০-আইন/২০২৩/১৬৪/কাস্টমস",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:120/2023",
+          "document": "20230601_120-AIN_2023_164_Customs",
+          "source_file": "customs_sros_OCR/20230601_120-AIN_2023_164_Customs/20230601_120-AIN_2023_164_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20230601_120-AIN_2023_164_Customs/20230601_120-AIN_2023_164_Customs_output.json",
+          "ocr_identifier_date": "2023-05-21",
+          "archive_date": "2023-06-01",
+          "publication_date": null,
+          "issuance_date": "2023-05-21",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8171561360359192,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": "লিষ্ট ডেপুটি কমিশনার বা সহকারী কমিশনার শুল্কায়নে বিলম্ব পরিহারের লক্ষ্যে কাস্টমস কম্পিউটার সিস্টেমে বা ভ্যাট অনলাইন সিস্টেম বা জাতীয় রাজস্ব বোর্ড এর ওয়েবসাইট বা ভ্যাট কমিশনারেট এর ওয়েবসাইট হইতে মূসক নিবন্ধন সনদের (BIN) সঠিকতা যাচাই করিবেন।\n\n(৭) কোনো উৎপাদনকারী এই প্রজ্ঞাপনের শর্ত লঙ্ঘন করিলে এবং উক্ত লঙ্ঘনজনিত কারণে রাজস্ব ক্ষতি হইলে সেইক্ষেত্রে তাহার বিরুদ্ধে Customs Act, 1969 এবং মূল্য সংযোজন কর ও সম্পূরক শুল্ক আইন, ২০১২ এর সংশ্লিষ্ট বিধান অনুযায়ী ও প্রযোজ্য ক্ষেত্রে সংশ্লিষ্ট অন্য",
+        "text_offsets": [
+          5149,
+          5637
+        ]
+      },
+      {
+        "source": {
+          "id": "20230927_১০ অক্টোবর, ২০২৩_clause_73",
+          "clause_id": "20230927_১০ অক্টোবর, ২০২৩_clause_73",
+          "section": "clause_73",
+          "merged_clause_id": "clause_744",
+          "title": "অডিট পত্রের বিজ্ঞপ্তি (SYSTEM BASED AUDIT)",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20230927",
+          "source_file": "customs_gos_OCR/20230927/20230927_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20230927/20230927_output.json",
+          "ocr_identifier_date": "2023-10-10",
+          "archive_date": "2023-09-27",
+          "publication_date": null,
+          "issuance_date": "2023-09-27",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8146790266036987,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "পরিশিষ্ট-৩: অডিট পত্রের বিজ্ঞপ্তি (SYSTEM BASED AUDIT)\n\nকাস্টম হাউস, --------। বা কাস্টমস মূল্যায়ন ও অভ্যন্তরীণ অডিট কমিশনারেট, .....।\n\nনথি নং -----------------------------------------------। তারিখঃ--------------------।\n\nবিষয়ঃ Customs Act- 1969 এর Section 83(C) মোতাবেক অডিট এবং পরীক্ষণ করার জন্য নোটিশ প্রদান।\n\n১. প্রতিষ্ঠানের বিবরণ\n(ক) প্রতিষ্ঠানের নাম ও ঠিকানা (হেড অফিসের ঠিকানা ও টেলিফোন নম্বরসহ)\n(খ) ভাট নিবন্ধন নম্বর ও তারিখ\n(গ) স্থানীয় মুসক কার্যালয়/বিভাগ\n(ঘ) ব্যবসায়ের ধরন (প্রাইভেট লিঃ/পাবলিক লিঃ/প্রোপরাইটরশিপ/অন্যান্য)\n(ঙ) হালনাগাদ IRC\n(চ) IRC এর ধরন (শিল্প প্রতিষ্ঠান/বাণিজ্যিক আমদানিকারক/অন্যান্য)\n(",
+        "text_offsets": [
+          0,
+          618
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_213-AIN_2024_65_Customs_২৯ মে, ২০২৪_clause_13",
+          "clause_id": "20240606_213-AIN_2024_65_Customs_২৯ মে, ২০২৪_clause_13",
+          "section": "clause_13",
+          "merged_clause_id": "clause_2839",
+          "title": "সাব-কন্ট্রাক্ট",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:213/2024",
+          "document": "20240606_213-AIN_2024_65_Customs",
+          "source_file": "customs_sros_OCR/20240606_213-AIN_2024_65_Customs/20240606_213-AIN_2024_65_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_213-AIN_2024_65_Customs/20240606_213-AIN_2024_65_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.813555896282196,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "১৩। সাব-কন্ট্রাক্ট।– (১) কাঁচামালের বন্ডিং মেয়াদ থাকা সাপেক্ষে রপ্তানি প্রক্রিয়াকরণ অঞ্চল, অর্থনৈতিক অঞ্চল এবং স্থানীয় ট্যারিফ এলাকার যে কোনো স্থানে অবস্থিত দুইটি বন্ড লাইসেন্সধারী প্রতিষ্ঠানের মধ্যে পারস্পরিক চুক্তির ভিত্তিতে (সাব-কন্ট্রাক্ট) নিম্নবর্ণিত শর্ত পূরণ সাপেক্ষে কাঁচামালের আন্তঃবন্ড স্থানান্তর অনুমোদন করা যাইবে, যথা:-\n(ক) আমদানিকৃত উপকরণের মূল স্বত্বাধিকারী এবং চুক্তিবদ্ধ উৎপাদনকারীর মধ্যে সম্পাদিত চুক্তি দেশে বলবৎ The Contract Act, 1872 (Act No. IX OF 1872) এর বিধি বিধান অনুসরণপূর্বক সম্প",
+        "text_offsets": [
+          0,
+          506
+        ]
+      }
+    ],
+    "context_tokens": 1959,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 23.26,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 23.26,
+  "context_tokens": 1959,
+  "explanation": null,
+  "generation_ms": 17715.61,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2158,
+    "completion_tokens": 77,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 12,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

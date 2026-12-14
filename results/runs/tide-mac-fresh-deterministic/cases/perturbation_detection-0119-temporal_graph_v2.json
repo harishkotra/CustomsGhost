@@ -1,0 +1,190 @@
+{
+  "case_id": "perturbation_detection:119",
+  "task": "perturbation_detection",
+  "system": "temporal_graph_v2",
+  "thread_id": "cluster_00079_t0",
+  "question": {
+    "statement": "The 2025-03-10 Customs Rules define 'economic risk' to include money laundering, terror financing, and evasion of customs duties and taxes.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not explicitly define 'economic risk' to include money laundering, terror financing, and evasion of customs duties and taxes. The documents mention risk management and detection of evasion of duties or violation of laws but do not provide a comprehensive definition of 'economic risk' as stated in the question. The closest document, 20250310_Customs_Risk_Management_Rules_2025, discusses risk management and the use of a computer system to assess risk but does not specify the exact elements of 'economic risk' as mentioned in the statement.\", \"verdict\": \"INCORRECT\"}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_graph_v2",
+    "query": "The 2025-03-10 Customs Rules define 'economic risk' to include money laundering, terror financing, and evasion of customs duties and taxes.",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "20220609_124-AIN_2022_72_Customs_১ জুন, ২০২২_clause_1",
+          "clause_id": "20220609_124-AIN_2022_72_Customs_১ জুন, ২০২২_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_2200",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:124/2022",
+          "document": "20220609_124-AIN_2022_72_Customs",
+          "source_file": "customs_sros_OCR/20220609_124-AIN_2022_72_Customs/20220609_124-AIN_2022_72_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20220609_124-AIN_2022_72_Customs/20220609_124-AIN_2022_72_Customs_output.json",
+          "ocr_identifier_date": "2022-06-01",
+          "archive_date": "2022-06-09",
+          "publication_date": null,
+          "issuance_date": "2022-06-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.06171907957813998,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "20 | 3920.49.10 | Printed PVC Sheet |\n| 39.26 | 3926.90.99 | A- cover; B- cover; C- cover; D- cover;Back Cover; Side Cover-Left; Side Cover- Right;[For Computer Monitor, Laptop Monitor, Tab, Keyboard, Camera & Mouse |\n| 58.06 | 5806.32.90 | SYNTHETIC CLOTH |\n| 71.11 | 7111.00.00 | Dome3-PCB Assy shield cover, SUN Shield |\n| 72.12 | 7212.20.90 | FRAME |\n| 72.26 | 7226.99.90 | Processed plain metal- Alloy Sheet for NBR/DVR Housing; Decoration Steel Sheet for making NBR/DVR Body Casing |\n| 73.18 | 7318.15.90 | Screw |\n| 74.08 | 7408.11.00 | COIL |\n| 84.62 | 8462.90.00 | Turret5-Front Dome-JF, C-2190 466X352X278 Turret 3 1(36), Turret5-Fixing Ring-(STD), Turret5-Rear Dome(3.6mm/6mm)-JF, Back Box (Steel/Plastic), IR board, Front Box, C-3889 111x111x84 dome camera gift, Turret5-Fixing Shell, Enclosure |\n| 84.70 | 8470.10.00 | Calculating machines and pocket-size data recording, reproducing and displaying machines with calculating functions; accounting machines, postage-franking machines, ticket issuing machines and similar machines, incorporating a calculating device, cash registers |\n| 84.73 | 8473.30.00 | CCD LENS Module; |\n|  | 8473.40.00 | ATM parts (Includes EPP/Midbox etc) |\n| 85.05 | ",
+        "text_offsets": [
+          1443,
+          2647
+        ]
+      },
+      {
+        "source": {
+          "id": "20240605_০৩ জুন ২০২৪_clause_17",
+          "clause_id": "20240605_০৩ জুন ২০২৪_clause_17",
+          "section": "clause_17",
+          "merged_clause_id": "clause_781",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20240605",
+          "source_file": "customs_gos_OCR/20240605/20240605_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20240605/20240605_output.json",
+          "ocr_identifier_date": "2024-06-03",
+          "archive_date": "2024-06-05",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.06003072196620583,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "১৭। এই ধরনের এজেন্টের মাধ্যমে সরকারের রাজস্ব ঝুঁকি বা রাজস্ব ফাঁকির জন্য বা সিস্টেমে অনধিকার প্রবেশের মাধ্যমে কৃতকর্মের জন্য সংগঠিত অপরাধের বিচার কাস্টমস আইন, ২০২৩ এবং স্ব স্ব লাইসেন্সিং বিধিমালা অনুযায়ী নিষ্পত্তি হইবে;",
+        "text_offsets": [
+          0,
+          219
+        ]
+      },
+      {
+        "source": {
+          "id": "20250310_Customs_Risk_Management_Rules_2025_০৪ মার্চ, ২০২৫_clause_9",
+          "clause_id": "20250310_Customs_Risk_Management_Rules_2025_০৪ মার্চ, ২০২৫_clause_9",
+          "section": "clause_9",
+          "merged_clause_id": "clause_1231",
+          "title": "সিলেক্টভিটি নির্ণায়ক",
+          "kind": "clause",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20250310_Customs_Risk_Management_Rules_2025",
+          "source_file": "customs_rules_OCR/20250310_Customs_Risk_Management_Rules_2025/20250310_Customs_Risk_Management_Rules_2025_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20250310_Customs_Risk_Management_Rules_2025/20250310_Customs_Risk_Management_Rules_2025_output.json",
+          "ocr_identifier_date": "2025-03-04",
+          "archive_date": "2025-03-10",
+          "publication_date": null,
+          "issuance_date": "2025-03-04",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.05647435897435898,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "৯। সিলেক্টভিটি নির্ণায়ক।—কাস্টমস কম্পিউটার সিস্টেম নিম্নরূপ সিলেক্টভিটি নির্ণায়ক ব্যবহার করিবে, যথা:—\n(ক) এক বা একাধিক নির্ধারিত ঝুঁকি নির্দেশকের বিপরীতে ঘোষণার উপাত্তসমূহ এবং তৎসংশ্লিষ্ট অন্যান্য উপাত্তসমূহ তুলনা করিয়া সম্ভাব্য ঝুঁকি নিরূপণের লক্ষ্যে একটি স্বয়ংক্রিয় ঝুঁকি ব্যবস্থাপনা পদ্ধতি প্রতিষ্ঠা করা হইবে;\n(খ) ঝুঁকি ব্যবস্থাপনার মাধ্যমে ঝুঁকি নিরসনের লক্ষ্যে পণ্যচালান কাস্টমস কম্পিউটার সিস্টেমে রেড লেন, ইয়েলো লেন, ব্লু লেন ও গ্রিন লেন হিসেবে চিহ্নিত হইবে এবং আগত যাত্র",
+        "text_offsets": [
+          0,
+          480
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_276",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_276",
+          "section": "clause_276",
+          "merged_clause_id": "clause_603",
+          "title": "Reward for detection etc. of evasion of duties or violation of laws",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.05504905114029479,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "3[217A. Reward for detection etc. of evasion of duties or violation of laws.- Notwithstanding anything contained to the contrary in this Act or any other law for time being in force, the Board may, in such manner and in such circumstances and to such extent as may be prescribed by rules, grant reward to the following persons :-\n(a) a person giving information to Customs Authorities with regard to evasion or attempted evasion of customs duties or violation of any provision of this Act or any other law for the time being in force under which a customs officer is authorised to collect tax or other revenue;\n(b) 45[an officer or employee of Customs] or an officer or employee of any other government agency or of a local authority who detects or unearths the evasion or attempted evasion of customs duties or violation of this Act or that other law;\n\nif such supply of information, the act of detection of or unearthing the evasion or attempted evasion of customs duty or violation of law leads to :-\n(i) the seizure and confiscation of goods or other things in relation to which the evasion or attempted evasion or violation takes place; or\n(ii) the realisation of customs duty or other revenue leviable under this Act or that other law for the time being in force or the realisation of a penalty or fine imposed under the relevant law; or\n(iii) conviction of and sentence imposed on the person liable for such evasion, attempted evasion or violation.]",
+        "text_offsets": [
+          0,
+          1456
+        ]
+      }
+    ],
+    "context_tokens": 1978,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 419.73,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 34,
+      "sdk_expanded_candidates": 22,
+      "date_windows": [
+        [
+          "2025-03-10",
+          "2025-03-10"
+        ]
+      ],
+      "ranked_candidates": 34,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 419.73,
+  "context_tokens": 1978,
+  "explanation": null,
+  "generation_ms": 6735.1,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2180,
+    "completion_tokens": 133,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 2,
+  "gold_evidence_recall": 0.5,
+  "gold_evidence_hit": true,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

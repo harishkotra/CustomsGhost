@@ -1,0 +1,192 @@
+{
+  "case_id": "perturbation_detection:429",
+  "task": "perturbation_detection",
+  "system": "temporal_vector_v2",
+  "thread_id": "cluster_00773_t0",
+  "question": {
+    "statement": "SRO 237-AIN/2024/79/CUSTOMS, issued on July 8, 2024, introduced specific H.S. Codes such as 94.01 and 94.03 to move furniture from generic descriptions to precise tariff-based classification.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not contain any information about H.S. Codes 94.01 and 94.03 or any specific details regarding furniture classification. The documents provided are related to tariff rates for various products such as soap, lubricating oils, adhesives, and machinery, but do not mention the introduction of specific H.S. Codes for furniture classification as stated in the question. The statement is not supported by the given documents.\", \"verdict\": \"INCORRECT\"}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_vector_v2",
+    "query": "SRO 237-AIN/2024/79/CUSTOMS, issued on July 8, 2024, introduced specific H.S. Codes such as 94.01 and 94.03 to move furniture from generic descriptions to precise tariff-based classification.",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "20240708_237-_2024_79_২৬ জুন, ২০২৪_clause_1",
+          "clause_id": "20240708_237-_2024_79_২৬ জুন, ২০২৪_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_2945",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:237/2024",
+          "document": "20240708_237-_2024_79",
+          "source_file": "customs_sros_OCR/20240708_237-_2024_79/20240708_237-_2024_79_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240708_237-_2024_79/20240708_237-_2024_79_output.json",
+          "ocr_identifier_date": "2024-06-26",
+          "archive_date": "2024-07-08",
+          "publication_date": null,
+          "issuance_date": "2024-06-26",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.05906547619047619,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": ", prepared room deodorisers, whether or not perfumed or having disinfectant properties. | 20% |\n| 34.01 | All H.S Codes | Soap; organic surface-active products and preparations for use as soap, in the form of bars, cakes, moulded pieces or shapes, whether or not containing soap; organic surface-active products and preparations for washing the skin, in the from of liquid or cream and put up for retail sale, whether or not containing soap; paper, wadding, felt and nonwovens, impregnated, coated or covered with soap or detergent. | 20% |\n| 34.03 | 3403.99.20 | Semi-synthetic lubricating oil | 5% |\n|  | 3403.99.30 | Synthetic lubricating oil | 5% |\n| 35.05 | 3505.10.00 | Dextrin and other modified starches | 15% |\n|  | 3505.20.00 | Glues | 15% |\n| 35.06 | 3506.10.00 | Products suitable for use as glues or adhesives, put up for retail sale as glues or adhesives, not exceeding a net weight of 1 kg | 15% |\n|  | 3506.91.10 | Elastic/construction glue imported by Industrial IRC holder VAT compliant hygienic products manufacturing industry | 15% |\n|  | 3506.91.90 | Other Adhesives based on polymers | 15% |\n|  | 3506.99.00 | Other Adhesives based on polymers | 15% |\n| 37.07 | 3707.10.00 | Sensitising emulsions | 10% |\n| 38.24 | 3824.60.00 | Sorbitol | 15% |\n| 39.09 | 3909.10.00 | Urea resins; thiourea resins | 5% |\n| 39.17 | 3917.1",
+        "text_offsets": [
+          7970,
+          9312
+        ]
+      },
+      {
+        "source": {
+          "id": "20240708_237-_2024_79_২৬ জুন, ২০২৪_clause_2",
+          "clause_id": "20240708_237-_2024_79_২৬ জুন, ২০২৪_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_2946",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:237/2024",
+          "document": "20240708_237-_2024_79",
+          "source_file": "customs_sros_OCR/20240708_237-_2024_79/20240708_237-_2024_79_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240708_237-_2024_79/20240708_237-_2024_79_output.json",
+          "ocr_identifier_date": "2024-06-26",
+          "archive_date": "2024-07-08",
+          "publication_date": null,
+          "issuance_date": "2024-06-26",
+          "effective_date": "2024-07-01",
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.057988483328689513,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "২। এই প্রজ্ঞাপন ১ জুলাই, ২০২৪ খ্রিস্টাব্দ তারিখে কার্যকর হইবে।",
+        "text_offsets": [
+          0,
+          62
+        ]
+      },
+      {
+        "source": {
+          "id": "20110609_158-AIN_2011_2344-Customs_০৯ জুন, ২০১১_clause_1",
+          "clause_id": "20110609_158-AIN_2011_2344-Customs_০৯ জুন, ২০১১_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_1298",
+          "title": "এস,আর,ও নং ১৫৮-আইন/২০১১/২৩৪৪/কাস্টমস্",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:158/2011",
+          "document": "20110609_158-AIN_2011_2344-Customs",
+          "source_file": "customs_sros_OCR/20110609_158-AIN_2011_2344-Customs/20110609_158-AIN_2011_2344-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20110609_158-AIN_2011_2344-Customs/20110609_158-AIN_2011_2344-Customs_output.json",
+          "ocr_identifier_date": "2011-06-09",
+          "archive_date": "2011-06-09",
+          "publication_date": null,
+          "issuance_date": "2011-06-09",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.05015599001663894,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "-driven fan and elements for changing the temperature and humidity, including those machines in which the humidity cannot be separately regulated. |\n| 84.18 | All H.S. Codes | Refrigerators, freezers and other refrigerating or freezing equipment, electric or other, heat pumps other than air conditioning machines of heading 84.15 |\n| 84.19 | All H.S. Codes | Machinery, plant or laboratory equipment, whether or not electrically heated, (excluding furnaces, ovens and other equipment of heading 85.14) for the treatment of materials by a process involving a change of temperature such as heating, cooking, roasting, distilling, rectifying, sterilising, pasteurising, steaming, drying, evaporating, vaporising, condensing or cooling, other than machinery or plant of a kind used for domestic purposes; instantaneous or storage water heaters, non-electric. |\n| 84.23 | All H.S. Codes | Weighing machinery (excluding balances of a sensitivity of 5 cg or better), including weight operated counting or checking machines; weighing machine weights of all kinds. |\n| 84.24 | All H.S. Codes | Mechanical appliances (whether or not hand-operated) for projecting, dispersing or spraying liquids or powders; fire extinguishers, whether or not charged; spray guns and similar appliances; steam or sand blasting machines and similar jet projecting machines. |\n| 84.37 | All H.S. Codes | Machines for cleaning, sorting or grading seed, grain or dried leguminous vegetables; machinery used in the milling industry or for the working of cereals or dried leguminous vegetables, other than farm-type machinery. |\n| 84.43 | All H.S. Codes | Printing machinery used for printing by means of plates, cylinders and other printing components of heading 84.42; other printers, copying machines and facsimile machines, whether or not combined; parts and accessories thereof. |\n| 84.50 | All H.S. Codes | Household or laundry-type washing machines, including machines which both wash and dry. |\n| 84.52 | All H.S. Codes | Sewing machines, other than book-sewing machines of heading 84.40; furniture, bases and covers specially designed for sewing machines; sewing machine needles. |\n| 84.67 | All H.S",
+        "text_offsets": [
+          10184,
+          12359
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_210-AIN_2025_32_Customs_২৯ মে, ২০২৫_clause_1",
+          "clause_id": "20250602_210-AIN_2025_32_Customs_২৯ মে, ২০২৫_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_3071",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:210/2025",
+          "document": "20250602_210-AIN_2025_32_Customs",
+          "source_file": "customs_sros_OCR/20250602_210-AIN_2025_32_Customs/20250602_210-AIN_2025_32_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_210-AIN_2025_32_Customs/20250602_210-AIN_2025_32_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.04973172367538564,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "04 | 7304.39.00 | Seamless Steel pipe |\n| 73.06 | 7306.61.00 | Metal Duct GI Steel |\n| 73.07 | 7307.99.90 | Flexible Joint |\n| 73.08 | 7308.30.00 | Fire Doors, Automated Hermetic OT Door, Hermetic Door |\n| 73.11 | 7311.00.90 | Storage tank |\n| 73.26 | 7326.90.90 | Anti-Vortex Plate |\n| 73.26 | 7326.90.90 | Y- Strainer, Fire Hose Cabinet |\n| 84.13 | 8413.70.00 | Diesel Driver Fire Pump, Horizontal Multistage Jockey Pump |\n| 84.13 | 8413.81.00 | Electric Driver Fire Pump |\n| 84.14 | 8414.10.00 | Universal Suction Pumps, Aspiration Pump, Vacuum Pump, Vacuumed System Installation with pipe & Outlet etc. |\n| 84.15 | 8415.82.10 | HVAC / Central Air Condition with Standard Accessories. |\n| 84.16 | 8416.20.00 | Full automatic burnout furnace, Fully automatic porcelain furnace, Incinerator for medical wastes. |\n| 84.17 | 8417.80.00 | Industrial or Laboratory Ovens |\n| 84.18 | 8418.50.00 | Blood Bank Refrigerator (Fixed temp.), Embryo Freezer, Mortuary Freezer, Low Temperature Freezer",
+        "text_offsets": [
+          1657,
+          2646
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 101.17,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 0,
+      "sdk_expanded_candidates": 0,
+      "date_windows": [
+        [
+          "2024-07-08",
+          "2024-07-08"
+        ]
+      ],
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [
+        "sro:237/2024"
+      ],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 101.17,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 19965.74,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2287,
+    "completion_tokens": 106,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 2,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

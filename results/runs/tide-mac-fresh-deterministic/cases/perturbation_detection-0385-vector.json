@@ -1,0 +1,212 @@
+{
+  "case_id": "perturbation_detection:385",
+  "task": "perturbation_detection",
+  "system": "vector",
+  "thread_id": "cluster_00559_t0",
+  "question": {
+    "statement": "According to the procedural mandate introduced in SRO 2025, the inspection report must be submitted to the Ministry of Finance rather than the Chairman of the National Board of Revenue.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The statement claims that the inspection report must be submitted to the Ministry of Finance according to SRO 2025. However, the provided documents do not mention SRO 2025 and do not specify that the report should be submitted to the Ministry of Finance. Instead, Document 3 mentions that the report should be submitted to the Chairman of the National Board of Revenue. Therefore, the statement is not supported by the given documents.\", \"verdict\": \"INCORRECT\"}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "vector",
+    "query": "According to the procedural mandate introduced in SRO 2025, the inspection report must be submitted to the Ministry of Finance rather than the Chairman of the National Board of Revenue.",
+    "as_of": null,
+    "date_resolution": "unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "20230927_১০ অক্টোবর, ২০২৩_clause_3",
+          "clause_id": "20230927_১০ অক্টোবর, ২০২৩_clause_3",
+          "section": "clause_3",
+          "merged_clause_id": "clause_674",
+          "title": "কার্যপদ্ধতি অনুসরণে শৈথিল্য প্রদর্শন রোধ",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20230927",
+          "source_file": "customs_gos_OCR/20230927/20230927_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20230927/20230927_output.json",
+          "ocr_identifier_date": "2023-10-10",
+          "archive_date": "2023-09-27",
+          "publication_date": null,
+          "issuance_date": "2023-09-27",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.867713987827301,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": "৩। এখানে আরও উল্লেখ্য যে, ম্যানুয়ালে বর্ণিত কার্যপদ্ধতি অনুসরণের ক্ষেত্রে কোনো প্রকার শৈথিল্য যেন প্রদর্শন করা না হয় তা নিশ্চিতকল্পে সংশ্লিষ্ট কমিশনারগণ প্রয়োজনীয় পদক্ষেপ গ্রহণ করবেন। উপরন্তু, এ বিষয়ে জাতীয় রাজস্ব বোর্ডের সংশ্লিষ্ট শাখায় মাসিক প্রতিবেদন দাখিল করবেন।",
+        "text_offsets": [
+          0,
+          273
+        ]
+      },
+      {
+        "source": {
+          "id": "20220602_২৬ মে, ২০২২_clause_2",
+          "clause_id": "20220602_২৬ মে, ২০২২_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_661",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20220602",
+          "source_file": "customs_gos_OCR/20220602/20220602_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20220602/20220602_output.json",
+          "ocr_identifier_date": "2022-05-26",
+          "archive_date": "2022-06-02",
+          "publication_date": null,
+          "issuance_date": "2022-05-26",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8494983911514282,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "০২। জাতীয় রাজস্ব বোর্ডের প্রজ্ঞাপন নং-০৩৬/২০১৯/শুল্ক/৯৩, তারিখ: ২৪/০২/২০১৯ খ্রি: এতদ্দ্বারা রহিত করা হলো।",
+        "text_offsets": [
+          0,
+          106
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_193-AIN_2025_15_Customs_২৯ মে, ২০২৫_clause_5",
+          "clause_id": "20250602_193-AIN_2025_15_Customs_২৯ মে, ২০২৫_clause_5",
+          "section": "clause_5",
+          "merged_clause_id": "clause_3013",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:193/2025",
+          "document": "20250602_193-AIN_2025_15_Customs",
+          "source_file": "customs_sros_OCR/20250602_193-AIN_2025_15_Customs/20250602_193-AIN_2025_15_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_193-AIN_2025_15_Customs/20250602_193-AIN_2025_15_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.846335768699646,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "৪। অনুচ্ছেদ-৩ এর মাধ্যমে গঠিত কমিটি সংশ্লিষ্ট প্রতিষ্ঠান সরেজমিন যাচাইপূর্বক চেয়ারম্যান, জাতীয় রাজস্ব বোর্ড বরাবর পরিশিষ্ট-১ অনুযায়ী একটি প্রতিবেদন দাখিল করিবেন এবং উক্ত প্রতিবেদন অনুযায়ী প্রতিষ্ঠানের শিল্প স্থাপন সংক্রান্ত কার্যক্রম সন্তোষজনক বিবেচিত হইলে আবেদনকারী প্রতিষ্ঠানকে এই প্রজ্ঞাপনের অধীন রেয়াতি হারে পণ্য আমদানির অনুমোদন প্রদান করা হইবে; উক্ত অনুমোদনপত্রের সত্যায়িত ফটোকপি প্রতিটি পণ্যচালান শুল্কায়নের সময় বিল অব এন্ট্রির সহিত দাখিল করিতে হইবে।",
+        "text_offsets": [
+          0,
+          456
+        ]
+      },
+      {
+        "source": {
+          "id": "20160602_155-AIN_2016_17-Customs_২ জুন, ২০১৬_clause_12",
+          "clause_id": "20160602_155-AIN_2016_17-Customs_২ জুন, ২০১৬_clause_12",
+          "section": "clause_12",
+          "merged_clause_id": "clause_1623",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:155/2016",
+          "document": "20160602_155-AIN_2016_17-Customs",
+          "source_file": "customs_sros_OCR/20160602_155-AIN_2016_17-Customs/20160602_155-AIN_2016_17-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20160602_155-AIN_2016_17-Customs/20160602_155-AIN_2016_17-Customs_output.json",
+          "ocr_identifier_date": "2016-06-02",
+          "archive_date": "2016-06-02",
+          "publication_date": null,
+          "issuance_date": "2016-06-02",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8456408381462097,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": "১১। এই প্রজ্ঞাপনের আওতায় রেয়াতি সুবিধায় যন্ত্রাংশ ও উপকরণ আমদানি করিয়া উহার দ্বারা প্রজ্ঞাপনের আওতায় মোটর সাইকেল উৎপাদন করা হইতেছে কিনা তাহা স্থানীয় মূল্য সংযোজন কর কমিশনারেটের কমিশনার তাহার অধীনস্থ যুগ্ম-কমিশনারের নিম্নে নহেন এইরূপ কোন কর্মকর্তা কর্তৃক প্রতি ৩ (তিন) মাস অন্তর সরেজমিনে পরিদর্শন করিয়া নিশ্চিত করিবেন এবং অতঃপর প্রকৃত পরিস্থিতি সদস্য (কাস্টমস: নীতি), জাতীয় রাজস্ব বোর্ডকে অবহিত করিবেন।",
+        "text_offsets": [
+          0,
+          401
+        ]
+      },
+      {
+        "source": {
+          "id": "20160602_155-AIN_2016_17-Customs_২ জুন, ২০১৬_clause_8",
+          "clause_id": "20160602_155-AIN_2016_17-Customs_২ জুন, ২০১৬_clause_8",
+          "section": "clause_8",
+          "merged_clause_id": "clause_1619",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:155/2016",
+          "document": "20160602_155-AIN_2016_17-Customs",
+          "source_file": "customs_sros_OCR/20160602_155-AIN_2016_17-Customs/20160602_155-AIN_2016_17-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20160602_155-AIN_2016_17-Customs/20160602_155-AIN_2016_17-Customs_output.json",
+          "ocr_identifier_date": "2016-06-02",
+          "archive_date": "2016-06-02",
+          "publication_date": null,
+          "issuance_date": "2016-06-02",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8448166847229004,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 5,
+        "text": "৭। জাতীয় রাজস্ব বোর্ডের প্রজ্ঞাপন এসআরও নং-২১৩-আইন/২০১০/৫৬২-মূসক, তারিখ- ১০/০৬/২০১০",
+        "text_offsets": [
+          0,
+          83
+        ]
+      }
+    ],
+    "context_tokens": 2046,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 17.32,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 17.32,
+  "context_tokens": 2046,
+  "explanation": null,
+  "generation_ms": 19511.7,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2226,
+    "completion_tokens": 105,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 1,
+  "gold_evidence_recall": 1.0,
+  "gold_evidence_hit": true,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "case_id": "perturbation_detection:385",
+  "task": "perturbation_detection",
+  "system": "temporal_graph_v2",
+  "thread_id": "cluster_00559_t0",
+  "question": {
+    "statement": "According to the procedural mandate introduced in SRO 2025, the inspection report must be submitted to the Ministry of Finance rather than the Chairman of the National Board of Revenue.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not mention the Ministry of Finance as the recipient of the inspection report. Instead, they indicate that the report is to be submitted to the Chairman of the National Board of Revenue. The statement incorrectly identifies the recipient authority.\", \"verdict\": \"INCORRECT\"}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_graph_v2",
+    "query": "According to the procedural mandate introduced in SRO 2025, the inspection report must be submitted to the Ministry of Finance rather than the Chairman of the National Board of Revenue.",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "20250602_193-AIN_2025_15_Customs_২৯ মে, ২০২৫_clause_5",
+          "clause_id": "20250602_193-AIN_2025_15_Customs_২৯ মে, ২০২৫_clause_5",
+          "section": "clause_5",
+          "merged_clause_id": "clause_3013",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:193/2025",
+          "document": "20250602_193-AIN_2025_15_Customs",
+          "source_file": "customs_sros_OCR/20250602_193-AIN_2025_15_Customs/20250602_193-AIN_2025_15_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_193-AIN_2025_15_Customs/20250602_193-AIN_2025_15_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.08145454545454546,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "৪। অনুচ্ছেদ-৩ এর মাধ্যমে গঠিত কমিটি সংশ্লিষ্ট প্রতিষ্ঠান সরেজমিন যাচাইপূর্বক চেয়ারম্যান, জাতীয় রাজস্ব বোর্ড বরাবর পরিশিষ্ট-১ অনুযায়ী একটি প্রতিবেদন দাখিল করিবেন এবং উক্ত প্রতিবেদন অনুযায়ী প্রতিষ্ঠানের শিল্প স্থাপন সংক্রান্ত কার্যক্রম সন্তোষজনক বিবেচিত হইলে আবেদনকারী প্রতিষ্ঠানকে এই প্রজ্ঞাপনের অধীন রেয়াতি হারে পণ্য আমদানির অনুমোদন প্রদান করা হইবে; উক্ত অনুমোদনপত্রের সত্যায়িত ফটোকপি প্রতিটি পণ্যচালান শুল্কায়নের সময় বিল অব এন্ট্রির সহিত দাখিল করিতে হইবে।",
+        "text_offsets": [
+          0,
+          456
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_194-AIN_2025_16_Customs_২৯ মে, ২০২৫_clause_4",
+          "clause_id": "20250602_194-AIN_2025_16_Customs_২৯ মে, ২০২৫_clause_4",
+          "section": "clause_4",
+          "merged_clause_id": "clause_3021",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:194/2025",
+          "document": "20250602_194-AIN_2025_16_Customs",
+          "source_file": "customs_sros_OCR/20250602_194-AIN_2025_16_Customs/20250602_194-AIN_2025_16_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_194-AIN_2025_16_Customs/20250602_194-AIN_2025_16_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.07047619047619048,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "৪। অনুচ্ছেদ-৩ এর মাধ্যমে গঠিত কমিটি আবেদনিত প্রতিষ্ঠান সরেজমিন যাচাইপূর্বক চেয়ারম্যান, জাতীয় রাজস্ব বোর্ড বরাবর পরিশিষ্ট-১ অনুযায়ী একটি প্রতিবেদন দাখিল করিবেন এবং উক্ত প্রতিবেদন অনুযায়ী প্রতিষ্ঠানের শিল্প স্থাপন সংক্রান্ত কার্যক্রম সন্তোষজনক বিবেচিত হইলে আবেদনকারী প্রতিষ্ঠানকে এই প্রজ্ঞাপনের অধীন রেয়াতি হারে পণ্য আমদানির অনুমোদন প্রদান করা হইবে এবং উক্ত অনুমোদনপত্রের সত্যায়িত ফটোকপি প্রতিটি পণ্যচালান শুল্কায়নের সময় বিল অব এন্ট্রির সহিত দাখিল করিতে হইবে।",
+        "text_offsets": [
+          0,
+          457
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_193-AIN_2025_15_Customs_২৯ মে, ২০২৫_clause_8",
+          "clause_id": "20250602_193-AIN_2025_15_Customs_২৯ মে, ২০২৫_clause_8",
+          "section": "clause_8",
+          "merged_clause_id": "clause_3016",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:193/2025",
+          "document": "20250602_193-AIN_2025_15_Customs",
+          "source_file": "customs_sros_OCR/20250602_193-AIN_2025_15_Customs/20250602_193-AIN_2025_15_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_193-AIN_2025_15_Customs/20250602_193-AIN_2025_15_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.06725806451612903,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "৭। অনুচ্ছেদ ৬ এর অধীন মূল্য সংযোজন কর কমিশনার কর্তৃক যাচাইকালে যদি তাহার নিকট প্রতীয়মান হয় যে, উক্ত প্রতিষ্ঠান এই প্রজ্ঞাপনের শর্ত লঙ্ঘন করিতেছে, তাহা হইলে উহার বিরুদ্ধে মূল্য সংযোজন কর ও সম্পূরক শুল্ক আইন, ২০১২ ও কাস্টমস আইন, ২০২৩ এর বিধান অনুযায়ী প্রয়োজনীয় ব্যবস্থা গ্রহণ করা যাইবে এবং বোর্ড মূল্য সংযোজন কর অব্যাহতির সুবিধা বাতিল করিতে পারিবে।",
+        "text_offsets": [
+          0,
+          346
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_12",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_12",
+          "section": "clause_12",
+          "merged_clause_id": "clause_802",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.06581521739130435,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "৪. মনোনীত প্রতিনিধি উক্ত দপ্তর হতে বদলি হলে বা কর্মত্যাগ করলে সংশ্লিষ্ট দপ্তর ০৩ (তিন) কার্যদিবসের মধ্যে উক্ত মনোনীত কর্মকর্তার পরিবর্তে অন্য কোনো কর্মকর্তাকে প্রতিনিধি হিসেবে মনোনয়ন প্রদান করব",
+        "text_offsets": [
+          0,
+          193
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 413.16,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 36,
+      "sdk_expanded_candidates": 59,
+      "date_windows": [
+        [
+          "2025-01-01",
+          "2025-12-31"
+        ]
+      ],
+      "ranked_candidates": 71,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 413.16,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 3070.81,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2213,
+    "completion_tokens": 62,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 1,
+  "gold_evidence_recall": 1.0,
+  "gold_evidence_hit": true,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

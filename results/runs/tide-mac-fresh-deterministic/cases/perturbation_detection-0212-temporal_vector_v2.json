@@ -1,0 +1,247 @@
+{
+  "case_id": "perturbation_detection:212",
+  "task": "perturbation_detection",
+  "system": "temporal_vector_v2",
+  "thread_id": "cluster_00234_t1",
+  "question": {
+    "statement": "When a private warehouse license is cancelled, the owner of the stored goods has thirty days to remove the goods or clear them for home-consumption or export.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"According to the provided documents, specifically clause 125 of the Customs Act 1969, the owner of goods stored in a private warehouse has ten days, not thirty days, to remove the goods or clear them for home-consumption or exportation after the license is cancelled. The statement incorrectly specifies thirty days instead of the ten days mentioned in the regulation.\", \"verdict\": \"INCORRECT\"}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_vector_v2",
+    "query": "When a private warehouse license is cancelled, the owner of the stored goods has thirty days to remove the goods or clear them for home-consumption or export.",
+    "as_of": null,
+    "date_resolution": "date unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_125",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_125",
+          "section": "clause_125",
+          "merged_clause_id": "clause_452",
+          "title": "Goods to be removed if licence is cancelled",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.05,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "98A. Goods to be removed if licence is cancelled.- When the licence of any private warehouse is cancelled, the owner of any goods warehoused therein shall, within ten days of the date on which notice of such cancellation is given or within such extended period as the appropriate officer may allow, remove the goods from that warehouse to another warehouse or clear them for home-consumption or exportation.]",
+        "text_offsets": [
+          0,
+          408
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_13",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_13",
+          "section": "clause_13",
+          "merged_clause_id": "clause_340",
+          "title": "Licensing of private warehouses",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.047619047619047616,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "2[\"13. Licensing of private warehouses.- (1) Subject to sub-section (2), at any warehousing station, the Commissioner of Customs (Bond) or any other Commissioner of Customs authorized by the Board may, license private warehouses wherein dutiable goods imported by or on behalf of the licensee, or any other imported goods in respect of which facilities for deposit in a public warehouse are not available, may be deposited.\n(2) The Board may, from time to time, by notification in the official Gazette, impose conditions, limitations or restrictions-\n(a) on granting licence for private warehouse;\n(b) on goods to be warehoused; and\n(c) on import entitlement of the warehouse.\n(3) The Commissioner of Customs (Bond) or any other Commissioner of Customs authorized by the Board may, suspend or cancel a licence granted under sub-section (1)-\n(a) if the licensee contravenes any provision of this Act or the rules made thereunder or commits breach of any of the conditions of the licence; or\n(b) in the case where, he deems fit, a license to be suspended or cancelled in the public interest:\nProvided that in case of cancellation of any licence, the licensee shall be served with a show cause notice of thirty days, and be given a reasonable opportunity of being heard. \"]",
+        "text_offsets": [
+          0,
+          1270
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_171-AIN_2024_23_Customs_২৯ মে, ২০২৪_clause_7",
+          "clause_id": "20240606_171-AIN_2024_23_Customs_২৯ মে, ২০২৪_clause_7",
+          "section": "clause_7",
+          "merged_clause_id": "clause_2615",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:171/2024",
+          "document": "20240606_171-AIN_2024_23_Customs",
+          "source_file": "customs_sros_OCR/20240606_171-AIN_2024_23_Customs/20240606_171-AIN_2024_23_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_171-AIN_2024_23_Customs/20240606_171-AIN_2024_23_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.045454545454545456,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "(৬) পণ্য খালাস হওয়ার ৩০ (ত্রিশ) দিনের মধ্যে স্থানীয় কাস্টমস, এক্সাইজ ও ভ্যাট বিভাগ হইতে পরিশিষ্ট-৪ অনুযায়ী একটি প্রত্যয়নপত্র সংশ্লিষ্ট কমিশনার অব কাস্টমস বরাবরে দাখিল করিতে হইবে;",
+        "text_offsets": [
+          0,
+          178
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-bangla_৮ই মার্চ, ১৯৬৯_clause_125",
+          "clause_id": "customs-act-1969-bangla_৮ই মার্চ, ১৯৬৯_clause_125",
+          "section": "clause_125",
+          "merged_clause_id": "clause_129",
+          "title": "লাইসেন্স বাতিল হইয়া গেলে পণ্য অপসারণ করিতে হইবে",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-bangla",
+          "source_file": "customs_acts_OCR/customs-act-1969-bangla/customs-act-1969-bangla_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-bangla/customs-act-1969-bangla_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.043478260869565216,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "৯৮ক। লাইসেন্স বাতিল হইয়া গেলে পণ্য অপসারণ করিতে হইবে।— যখন কোন বেসরকারি ওয়্যারহাউস লাইসেন্স বাতিল করা হয় তখন উহার অভ্যন্তরে ওয়্যারহাউসকৃত কোন পণ্যের মালিক উক্ত বাতিলকরণের নোটিশ প্রদানের তারিখ হইতে দশ দিবসের মধ্যে অথবা যথাযথ কর্মকর্তা কর্তৃক অনুমোদিত কোন বর্ধিত সময়ের মধ্যে ওয়্যারহাউস হইতে পণ্য অন্য কোন ওয়্যারহাউসে অপসারণ করিবেন অথবা উহা দেশীয় ভোগের জন্য অথবা রপ্তানির জন্য খালাস করিবেন।",
+        "text_offsets": [
+          0,
+          395
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_131",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_131",
+          "section": "clause_131",
+          "merged_clause_id": "clause_458",
+          "title": "Clearance of bonded goods for home-consumption",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.041666666666666664,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "104. Clearance of bonded goods for home-consumption.- Any owner of warehoused goods may, at any time within the period of their warehousing under section 98, clear such goods for home-consumption by paying-\n(a) the duty assessed on such goods under the provisions of this Act; and\n(b) all rent, penalties, interest and other charges payable in respect of such goods6[:\nProvided that necessary permission will have to be taken from 1[Commissioner of Customs (Bond) or any other Commissioner of Customs authorised by the Board] fifteen days in advance in case of Special Bonded Warehouse for special purposes to be determined by the 1[Commissioner of Customs (Bond) or any other Commissioner of Customs authorised by the Board].]",
+        "text_offsets": [
+          0,
+          727
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_102",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_102",
+          "section": "clause_102",
+          "merged_clause_id": "clause_429",
+          "title": "Procedure in case of goods not cleared or warehoused or transhipped after unloading within a specified period",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.04,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 6,
+        "text": "82. Procedure in case of goods not cleared or warehoused or transhipped after unloading within a specified period.- 6[(1)] If any goods are not entered and cleared for home-consumption or warehoused or transhipped within 22[thirty] days of the date of unloading thereof at a customs-port or a land customs-station 23[or customs-inland container depot], or within 24[twenty one] days of the date of unloading thereof at a customs-airport or within such extended period as the appropriate officer may allow, such goods may, after due notice given to the owner, if his address could be ascertained, or published in the newspaper, if his address could not be ascertained, be sold under the orders of the appropriate officer:\nProvided that -\n(a) animals and perishable and hazardous goods may, with the permission of the appropriate officer, be sold at any time;\n(b) arms, ammunition or military stores may be sold or otherwise disposed of at such time and place and in such manner as the Board may, with the approval of the Government, direct:\nProvided further that nothing in this section shall authorise removal for home-consumption of any dutiable goods without payment of customs-duties thereon.]\n1[(2) Where any goods are sold under sub-section (1) pending adjudication, appeal, revision or decision of a court, the proceeds of such sale shall be deposited into the Government treasury; and, if on such adjudication or in such appeal or revision it is found or if the court finds that the goods so sold are not liable to confiscation, the proceeds of the sale shall, after necessary deduction of dues, taxes or duties as provided in section 201, be refunded to the owner.]",
+        "text_offsets": [
+          0,
+          1673
+        ]
+      }
+    ],
+    "context_tokens": 2041,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 24.3,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 0,
+      "sdk_expanded_candidates": 0,
+      "date_windows": [],
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 24.3,
+  "context_tokens": 2041,
+  "explanation": null,
+  "generation_ms": 4270.81,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2242,
+    "completion_tokens": 91,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 15,
+  "gold_evidence_recall": 0.06666666666666667,
+  "gold_evidence_hit": true,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

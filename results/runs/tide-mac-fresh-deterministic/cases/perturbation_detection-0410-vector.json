@@ -1,0 +1,212 @@
+{
+  "case_id": "perturbation_detection:410",
+  "task": "perturbation_detection",
+  "system": "vector",
+  "thread_id": "cluster_00749_t1",
+  "question": {
+    "statement": "The Authorized Economic Operator (Recognition) Rules 2018 were established to align with international standards set by the World Customs Organization and the World Trade Organization, specifically following the 2019 Trade Facilitation Agreement.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The statement mentions the Authorized Economic Operator (Recognition) Rules 2018, but the provided documents do not specify the exact year of the rules. The documents mention the Authorized Economic Operator (Recognition) Rules 2018 and the Authorized Economic Operator (Recognition and Operation) Rules 2024. Additionally, the statement refers to the 2019 Trade Facilitation Agreement, but the documents do not specify this exact year or agreement. The documents do mention the World Customs Organization's SAFE Framework of Standards and the World Trade Organization's Trade Facilitation Agreement, but the specific year is not mentioned. Therefore, the statement contains an error regarding the specific year of the Trade Facilitation Agreement and the exact rules mentioned.\", \"verdict\": \"INCORRECT\"}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "vector",
+    "query": "The Authorized Economic Operator (Recognition) Rules 2018 were established to align with international standards set by the World Customs Organization and the World Trade Organization, specifically following the 2019 Trade Facilitation Agreement.",
+    "as_of": null,
+    "date_resolution": "unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_150",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_150",
+          "section": "clause_150",
+          "merged_clause_id": "clause_940",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8615981340408325,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": "১. অথরাইজড ইকোনমিক অপারেটর (স্বীকৃতি প্রদান) বিধিমালা, ২০১৮ এর আওতায় স্বীকৃতি সনদপ্রাপ্ত অথরাইজড ইকোনমিক অপারেটরগণের প্রতিষ্ঠান ও সুবিধা নতুন অথরাইজড ইকোনমিক অপারেটর (স্বীকৃতি প্রদান ও পরিচালনা) বিধিমালা, ২০২৪ এর বিধি ২০ অনুসারে ব্যবস্থিত হবে।",
+        "text_offsets": [
+          0,
+          243
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_116",
+          "clause_id": "metadata_4",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "ভূমিকা",
+          "kind": "metadata",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8539814352989197,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "ভূমিকা\nঅথরাইজড ইকোনমিক অপারেটর (AEO) ব্যবস্থা হলো কাস্টমস এবং ব্যবসায়ের মধ্যে একটি সহযোগিতামূলক অংশীদারিত্ব যেখানে দীর্ঘদিন ধরে উত্তমচর্চাকারী ও বিশ্বস্ত প্রতিষ্ঠানের আমদানি ও রপ্তানি পণ্যচালান খালাস ও ছাড়ের ক্ষেত্রে বিশেষ সুবিধা প্রদান করা হয়ে থাকে। World Customs Organization প্রণীত SAFE Framework of Standard এর Pillar II: Customs to Business হলো অথরাইজড ইকোনমিক অপারেটর ব্যবস্থার মূল ভিত্তি। এছাড়া, World Trade Organization-Trade Facilitation Agreement (TFA) এর Article 7.7: Authorized Operator-এ উক্ত ব্যবস্থার আওতায় প্রযোজ্য পরিচালন শর্তাবলি, সুবিধাদি ও অন্যান্য বিষয়াদি বর্ণনা করা হয়েছে। বাংলাদেশ উক্ত আন্তর্জাতিক দলিল (instrument",
+        "text_offsets": [
+          0,
+          637
+        ]
+      },
+      {
+        "source": {
+          "id": "20160602_148-AIN_2016_10-Customs_২ জুন, ২০১৬_clause_2",
+          "clause_id": "20160602_148-AIN_2016_10-Customs_২ জুন, ২০১৬_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_1591",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:148/2016",
+          "document": "20160602_148-AIN_2016_10-Customs",
+          "source_file": "customs_sros_OCR/20160602_148-AIN_2016_10-Customs/20160602_148-AIN_2016_10-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20160602_148-AIN_2016_10-Customs/20160602_148-AIN_2016_10-Customs_output.json",
+          "ocr_identifier_date": "2016-06-02",
+          "archive_date": "2016-06-02",
+          "publication_date": null,
+          "issuance_date": "2016-06-02",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8488301634788513,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "(১) সংশ্লিষ্ট আমদানিকারককে মূল্যসংযোজন কর আইন, ১৯৯১ (মূসক আইন) ও মূল্যসংযোজন কর বিধিমালা, ১৯৯১ (মূসক বিধিমালা) এর অধীনে আমদানিকারক-উৎপাদক (Importer-Manufacturer) হিসাবে নিবন্ধিত হইতে হইবে।",
+        "text_offsets": [
+          0,
+          188
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_115",
+          "clause_id": "metadata_3",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "বিষয়: অথরাইজড ইকোনমিক অপারেটর (স্বীকৃতি প্রদান ও পরিচালনা) বিধিমালা, ২০২৪ এর উদ্দেশ্য বাস্তবায়নকল্পে বিস্তারিত কার্যপদ্ধতি সংক্রান্ত স্ট্যান্ডার্ড অপারেটিং প্রসিডিউর (Standard Operating Procedure) জারীকরণ।",
+          "kind": "metadata",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8480420112609863,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": "বিষয়: অথরাইজড ইকোনমিক অপারেটর (স্বীকৃতি প্রদান ও পরিচালনা) বিধিমালা, ২০২৪ এর উদ্দেশ্য বাস্তবায়নকল্পে বিস্তারিত কার্যপদ্ধতি সংক্রান্ত স্ট্যান্ডার্ড অপারেটিং প্রসিডিউর (Standard Operating Procedure) জারীকরণ।",
+        "text_offsets": [
+          0,
+          207
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_19",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_19",
+          "section": "clause_19",
+          "merged_clause_id": "clause_809",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8442568182945251,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 5,
+        "text": "১. অথরাইজড ইকোনমিক অপারেটর-এর স্বীকৃতির লক্ষ্যে আবেদন দাখিলের পূর্বে আবেদন দাখিলে ইচ্ছুক কোন ব্যক্তি বা প্রতিষ্ঠানের বা AEO সেন্টার ও কাস্টমস স্টেশনে কর্মরতদের অথরাইজড ইকোনমিক অপারেটর (স্বীকৃতি প্রদান ও পরিচালনা) বিধিমালা, ২০২৪ এর বিধি ৫-এ ব",
+        "text_offsets": [
+          0,
+          241
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 54.76,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 54.76,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 21746.75,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2249,
+    "completion_tokens": 163,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 3,
+  "gold_evidence_recall": 0.6666666666666666,
+  "gold_evidence_hit": true,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

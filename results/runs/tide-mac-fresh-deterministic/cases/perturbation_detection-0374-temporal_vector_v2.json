@@ -1,0 +1,247 @@
+{
+  "case_id": "perturbation_detection:374",
+  "task": "perturbation_detection",
+  "system": "temporal_vector_v2",
+  "thread_id": "cluster_00513_t0",
+  "question": {
+    "statement": "When an AEO entity is promoted from Tier-1 to Tier-2, the existing Tier-1 certificate remains valid alongside the new Tier-2 certificate.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"According to the provided documents, when a certificate of an Authorized Economic Operator (AEO) is upgraded or downgraded, the previous certificate is revoked and a new certificate is issued. Specifically, Document 2 states that if a Tier change occurs, the previous Tier certificate is invalidated and a new certificate is issued. This contradicts the statement that the existing Tier-1 certificate remains valid alongside the new Tier-2 certificate.\", \"verdict\": \"INCORRECT\"}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_vector_v2",
+    "query": "When an AEO entity is promoted from Tier-1 to Tier-2, the existing Tier-1 certificate remains valid alongside the new Tier-2 certificate.",
+    "as_of": null,
+    "date_resolution": "date unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_151",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_151",
+          "section": "clause_151",
+          "merged_clause_id": "clause_941",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "২. সেন্টার পুরাতন বিধিমালার আওতায় স্বীকৃতিপ্রাপ্ত প্রতিষ্ঠানকে অথরাইজড ইকোনমিক অপারেটর (স্বীকৃতি প্রদান ও পরিচালনা) বিধিমালা, ২০২৪ এর আওতায় শ্রেণি-১ হিসাবে গণ্য করে পুরাতন সনদ বাতিলক্রমে নতুন স্বীকৃতি সনদ নম্বর ও সনদ প্রদান করবে এবং",
+        "text_offsets": [
+          0,
+          232
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_56",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_56",
+          "section": "clause_56",
+          "merged_clause_id": "clause_846",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.047619047619047616,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "১১. কোনো স্বীকৃতি সনদপ্রাপ্ত প্রতিষ্ঠানের শ্রেণি (Tier) উন্নয়ন বা অবনমন ঘটলে বিধিমালার বিধি ৯(১১) অনুসারে পুরাতন শ্রেণি (Tier)-এর স্বীকৃতি সনদ কর্তৃক বাতিল করতে হবে এবং নতুন সনদ জারি করতে হবে।",
+        "text_offsets": [
+          0,
+          192
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_19",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_19",
+          "section": "clause_19",
+          "merged_clause_id": "clause_809",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.045454545454545456,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "১. অথরাইজড ইকোনমিক অপারেটর-এর স্বীকৃতির লক্ষ্যে আবেদন দাখিলের পূর্বে আবেদন দাখিলে ইচ্ছুক কোন ব্যক্তি বা প্রতিষ্ঠানের বা AEO সেন্টার ও কাস্টমস স্টেশনে কর্মরতদের অথরাইজড ইকোনমিক অপারেটর (স্বীকৃতি প্রদান ও পরিচালনা) বিধিমালা, ২০২৪ এর বিধি ৫-এ বর্ণিত বিষয়সমূহ সম্পর্কে সুস্পষ্ট ধারণা থাকতে হবে এবং আবেদন দাখিল ও প্রক্রিয়াকরণের ক্ষেত্রে উক্ত বিষয়সমূহ যথাযথভাবে অনুসরণ করতে হবে।",
+        "text_offsets": [
+          0,
+          372
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_150",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_150",
+          "section": "clause_150",
+          "merged_clause_id": "clause_940",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.043478260869565216,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "১. অথরাইজড ইকোনমিক অপারেটর (স্বীকৃতি প্রদান) বিধিমালা, ২০১৮ এর আওতায় স্বীকৃতি সনদপ্রাপ্ত অথরাইজড ইকোনমিক অপারেটরগণের প্রতিষ্ঠান ও সুবিধা নতুন অথরাইজড ইকোনমিক অপারেটর (স্বীকৃতি প্রদান ও পরিচালনা) বিধিমালা, ২০২৪ এর বিধি ২০ অনুসারে ব্যবস্থিত হবে।",
+        "text_offsets": [
+          0,
+          243
+        ]
+      },
+      {
+        "source": {
+          "id": "20170601_134-AIN__১ জুন, ২০১৭_clause_3",
+          "clause_id": "20170601_134-AIN__১ জুন, ২০১৭_clause_3",
+          "section": "clause_3",
+          "merged_clause_id": "clause_1762",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:134/2017",
+          "document": "20170601_134-AIN_",
+          "source_file": "customs_sros_OCR/20170601_134-AIN_/20170601_134-AIN__output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20170601_134-AIN_/20170601_134-AIN__output.json",
+          "ocr_identifier_date": "2017-06-01",
+          "archive_date": "2017-06-01",
+          "publication_date": null,
+          "issuance_date": "2017-06-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.041666666666666664,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "২। সংশ্লিষ্ট প্রতিষ্ঠানকে মূল্য সংযোজন কর আইন, ১৯৯১ এর অধীন উৎপাদক বা সংযোজনকারী হিসাবে নিবন্ধিত হইতে হইবে।",
+        "text_offsets": [
+          0,
+          107
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_47",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_47",
+          "section": "clause_47",
+          "merged_clause_id": "clause_837",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.04,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 6,
+        "text": "২. বিধিমালা বর্ণিত শর্ত ও যোগ্যতা সাপেক্ষে শ্রেণি-১ ও শ্রেণি-২ এর স্বীকৃতি সনদপ্রাপ্ত প্রতিষ্ঠান যথাক্রমে শ্রেণি-২ ও শ্রেণি-৩ এর প্রতিষ্ঠান হিসেবে স্বীকৃতি প্রাপ্তির জন্য মহাপরিচালক, সেন্টার বরাবর আবেদন করলে সে",
+        "text_offsets": [
+          0,
+          210
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 20.98,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 0,
+      "sdk_expanded_candidates": 0,
+      "date_windows": [],
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 20.98,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 4630.02,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2230,
+    "completion_tokens": 99,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 10,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

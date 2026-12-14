@@ -1,0 +1,252 @@
+{
+  "case_id": "perturbation_detection:211",
+  "task": "perturbation_detection",
+  "system": "temporal_graph_v2",
+  "thread_id": "cluster_00234_t1",
+  "question": {
+    "statement": "The Government of Bangladesh holds the legal authority under the Customs Act 1969 to prohibit or regulate the import and export of specific goods via air, sea, or land routes through notifications in the official gazette.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The statement accurately reflects the provisions of the Customs Act 1969 as stated in Clause 16 of the Act. The clause explicitly mentions that the Government of Bangladesh can prohibit or restrict the importation and exportation of goods via air, sea, or land through notifications in the official Gazette. The statement does not contain any specific values, percentages, dates, names, or requirements that are not supported by the provided document.\", \"verdict\": \"CORRECT\"}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": "CORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_graph_v2",
+    "query": "The Government of Bangladesh holds the legal authority under the Customs Act 1969 to prohibit or regulate the import and export of specific goods via air, sea, or land routes through notifications in the official gazette.",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_16",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_16",
+          "section": "clause_16",
+          "merged_clause_id": "clause_343",
+          "title": "Power to prohibit or restrict importation and exportation of goods",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.081,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "16. Power to prohibit or restrict importation and exportation of goods.- The 2[Government] may, from time to time, by notification in the official Gazette, prohibit or restrict the bringing into or taking out of 3[Bangladesh] of any goods of specified description by air, sea or land.",
+        "text_offsets": [
+          0,
+          284
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_9",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_9",
+          "section": "clause_9",
+          "merged_clause_id": "clause_336",
+          "title": "Declaration of customs-ports, customs-airports, etc",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.07809523809523809,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "9. Declaration of customs-ports, customs-airports, etc.- The Board may, by the notification in the official Gazette, declare-\n(a) the ports and airports which alone shall be customs-ports or customs-airports for the unloading of imported goods and loading of goods for export or any class of such goods;\n(b) the places which alone shall be land customs-stations 5[or customs-inland container depot] for the clearance of goods or any class of goods imported or to be exported by land or inland waterways;\n(c) the routes by which alone goods or any class of goods specified in the notification may pass by land or inland waterways into or out of 6[Bangladesh], or to or from any land customs-station or to or from any land frontier;\n(d) the places which alone shall be ports for the carrying on of coastal trade with any specified customs-ports in 6[Bangladesh]; and\n(e) what shall for the purposes of this Act be deemed to be a custom-house and the limits thereof.",
+        "text_offsets": [
+          0,
+          963
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_24",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_24",
+          "section": "clause_24",
+          "merged_clause_id": "clause_351",
+          "title": "General power to exempt from customs-duties",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.07545454545454545,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "19. General power to exempt from customs-duties.- 1[(1)] 2[If the Government is satisfied, after consultation with the Board, that it is necessary in the public interest to do so, it may, subject to such conditions, limitations or restrictions, if any, as it thinks fit to impose,] by notification in the official Gazette, exempt any goods imported into, or exported from, 3[Bangladesh] or into or from any specified port or station or area therein, from the whole or any part of the customs-duties chargeable thereon 4[:\nProvided that if, in a financial year, exemption under this sub-section is given in respect of any goods the rate of duty cannot be changed more than once in that year so as to increase that rate.]\n5[(2) An exemption granted under sub-section (1) shall be effective from the date mentioned in the notification issued under that sub-section.]",
+        "text_offsets": [
+          0,
+          863
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-bangla_৮ই মার্চ, ১৯৬৯_clause_16",
+          "clause_id": "customs-act-1969-bangla_৮ই মার্চ, ১৯৬৯_clause_16",
+          "section": "clause_16",
+          "merged_clause_id": "clause_20",
+          "title": "পণ্য আমদানি এবং রপ্তানি নিষিদ্ধ অথবা নিয়ন্ত্রণ করার ক্ষমতা",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-bangla",
+          "source_file": "customs_acts_OCR/customs-act-1969-bangla/customs-act-1969-bangla_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-bangla/customs-act-1969-bangla_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.07304347826086957,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "১৬। পণ্য আমদানি এবং রপ্তানি নিষিদ্ধ অথবা নিয়ন্ত্রণ করার ক্ষমতা।— সরকার, সময়ে সময়ে, সরকারী গেজেটে প্রজ্ঞাপন দ্বারা, কোন নির্দিষ্ট বর্ণনার পণ্য বিমান, সমুদ্র অথবা স্থলপথে বাংলাদেশের অভ্যন্তরে আনা অথবা বাংলাদেশের বাহিরে নেওয়া নিষিদ্ধ অথবা নিয়ন্ত্রণ করিতে পারিবে।",
+        "text_offsets": [
+          0,
+          259
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_30",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_30",
+          "section": "clause_30",
+          "merged_clause_id": "clause_357",
+          "title": "Value of goods for assessment purposes",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.07083333333333333,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "3[25. 3[Value of goods for assessment purposes.-] (1) 4[Whenever customs duty is leviable on any goods by reference to their value, the actual price, that is, the price actually paid or payable, or the nearest ascertainable equivalent of such price, at which such or like goods are ordinarily sold, or offered for sale, for delivery at the time and place of importation or exportation, as the case may be, in course of international trade under fully competitive conditions, where the seller and the buyer have no interest in the business of each other and the price is the sole consideration for sale or offer for sale, shall be the value.]\n5[Explanation.- For the purposes of this sub-section, the expression -\n6[(a) \"the time of importation\" means the date on which a bill of entry is delivered under section 79;]\n(b) \"the time of exportation\" means the time when the bill of export is delivered under section 131, or when export of the goods is allowed 7[under that section] without a bill of export or in anticipation of the presentation of a bill of export, the time when the goods is taken to the customs port or customs airport or customs station for the purpose of export;\n(c)(i) \"the place of importation\" means the customs port or customs airport or the customs station at which the bill of entry is first submitted; and\n(ii) \"place of exportation\" means the customs port or the station at which the bill of export is submitted.]\n(2) Subject to the provision of sub-section (1), the price referred to in that sub-section in respect of imported goods shall be determined in accordance with the rules made in this behalf.\n(3) Notwithstanding anything contained in this section, the Government may, by notification in the official Gazette, fix, for the purpose of levying customs duties, tariff values 8[or minimum values] for any goods imported or exported as chargeable with customs duty ad valorem:\nProvided that any imported or exported goods, the declared value of which is higher than its tariff value fixed under this sub-section, shall be chargeable with customs duties on the basis of its declared value.\n1[(4) The average rate of exchange prevailing during the thirty days preceding the last working day of the third week of the month preceding the month during which the bill of entry or the bill of export is delivered under sections 79 or ",
+        "text_offsets": [
+          0,
+          2360
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_184",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_184",
+          "section": "clause_184",
+          "merged_clause_id": "clause_511",
+          "title": "Power to search on reasonable ground",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.06726153846153847,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 6,
+        "text": "158. Power to search on reasonable ground.- (1) The appropriate officer, if he has reason to believe that any person is carrying about himself goods liable to confiscation or any documents relating thereto, may search such person, if he has landed from or is on board or is about to board a vessel within the 3[Bangladesh] customs-waters, or if he has alighted from or is about to get into or is in any other conveyance arriving in or proceeding from 3[Bangladesh] or if he is entering or about to leave 3[Bangladesh] or if he is within the limits of any customs-area.\n(2) Without prejudice to the provisions of sub-section (1) the appropriate officer may search a person, if he has reason to believe that such person is carrying about himself smuggled Platinum, any radio active mineral, gold, silver, precious stones, manufactures of Platinum, any radio active mineral, gold, silver or precious stones, or currency, or any other goods or class of goods notified by the 4[Government] in the official Gazette, or any documents relating to any one or more of the aforementioned goods.",
+        "text_offsets": [
+          0,
+          1083
+        ]
+      }
+    ],
+    "context_tokens": 2001,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 331.7,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 30,
+      "sdk_expanded_candidates": 23,
+      "date_windows": [
+        [
+          "1969-01-01",
+          "1969-12-31"
+        ]
+      ],
+      "ranked_candidates": 35,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 331.7,
+  "context_tokens": 2001,
+  "explanation": null,
+  "generation_ms": 5240.67,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2210,
+    "completion_tokens": 101,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 15,
+  "gold_evidence_recall": 0.13333333333333333,
+  "gold_evidence_hit": true,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

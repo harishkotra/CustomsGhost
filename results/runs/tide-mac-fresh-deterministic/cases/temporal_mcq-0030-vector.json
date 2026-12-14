@@ -1,0 +1,186 @@
+{
+  "case_id": "temporal_mcq:30",
+  "task": "temporal_mcq",
+  "system": "vector",
+  "thread_id": "cluster_00018_t2",
+  "question": {
+    "question": "According to the evolution of the framework, when was the requirement for annual onsite performance evaluations for AEOs first established?",
+    "options": [
+      "2023-09-27",
+      "2025-01-21",
+      "2024-06-13",
+      "2024-01-01"
+    ]
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not specify the exact date when the requirement for annual onsite performance evaluations for AEOs was first established. However, the most recent document (DOCUMENT 4) with the archive date of 2025-02-16 refers to the evaluation process, suggesting that the requirement might have been established before this date. Among the given options, 2024-06-13 is the closest to the document's date and seems the most plausible.\", \"choice_index\": 2}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": 2,
+    "format_failure": false
+  },
+  "trace": {
+    "system": "vector",
+    "query": "According to the evolution of the framework, when was the requirement for annual onsite performance evaluations for AEOs first established?",
+    "as_of": null,
+    "date_resolution": "unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "20180628_214-AIN_2018_37_Customs_28 June, 2018_clause_6",
+          "clause_id": "20180628_214-AIN_2018_37_Customs_28 June, 2018_clause_6",
+          "section": "clause_6",
+          "merged_clause_id": "clause_1882",
+          "title": "আবেদন দাখিল ও আনুষঙ্গিক বিষয়াদি",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:214/2018",
+          "document": "20180628_214-AIN_2018_37_Customs",
+          "source_file": "customs_sros_OCR/20180628_214-AIN_2018_37_Customs/20180628_214-AIN_2018_37_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20180628_214-AIN_2018_37_Customs/20180628_214-AIN_2018_37_Customs_output.json",
+          "ocr_identifier_date": "2018-06-28",
+          "archive_date": "2018-06-28",
+          "publication_date": null,
+          "issuance_date": "2018-06-28",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8098733425140381,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": ", etc. is organized should be provided by the EO? b) Are there any written instructions on how the process is organized? [Yes / No] If Yes, the instructions should be briefly described or a reference made to their name / number given by the EO. If No, how is the arrangement organized and controlled by the EO? |\n| 5.9.2 | a) Are outgoing goods or vehicles sealed? [Yes / No] If Yes, how, by whom and what sort of seals are used? If No, why are the goods or vehicles not sealed? b) Are any seal numbers mentioned in documents accompanying the goods? [Yes / No] c) How are records kept of the seals by the EO? d) Are there written instructions in relation to a), b) and c)? [Yes / No] If Yes, the instructions should be briefly described by the EO or a reference made to their name / number. If No, the arrangements in place for dealing with such outgoing goods should be described by the EO. |\n| 5.9.3 | a) Is there an arrangement by the EO for guaranteeing compliance with customers' security requirements for loading? [Yes / No] b) Is there a written procedure in place dealing with a)? [Yes / No] If Yes, the procedure should be briefly described by the EO or a reference made to its name / number If No, how does the EO guarantee compliance with customers’ security requirements for loading? |\n| 5.9.4 | Is there a procedure in place by the EO that ensure that goods to be loaded and the loading process itself are not left unsupervised? [Yes / No] If Yes, the procedure should be briefly described by the EO or a reference made to its name / number. If No, how is it ensured that goods to be loaded and the loading process itself are properly supervised by the EO? |\n| 5.9.5 | Are the outgoing goods checked for completeness, for example, counted, weighed? [Yes / No] If Yes, the procedure should be briefly described by the EO or a reference made to its name / number. If No, how is it ensured that outgoing goods are checked for completeness by the EO? |\n| 5.9.6 | Is there a procedure for dealing with how, when and by whom departing goods checked against orders and loading lists and recorded out of stock records? [Yes / No] If Yes, the procedure should be briefly described by",
+        "text_offsets": [
+          30275,
+          32462
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_96",
+          "clause_id": "metadata_11",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "অধ্যায়-৭ অথরাইজড ইকোনমিক অপারেটর (AEO)",
+          "kind": "metadata",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20230927",
+          "source_file": "customs_gos_OCR/20230927/20230927_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20230927/20230927_output.json",
+          "ocr_identifier_date": "2023-10-10",
+          "archive_date": "2023-09-27",
+          "publication_date": null,
+          "issuance_date": "2023-09-27",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.809385359287262,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "কাস্টমস পোস্ট ক্লিয়ারেন্স অডিট ম্যানুয়াল, ২০২৩\nঅধ্যায়-৭\nঅথরাইজড ইকোনমিক অপারেটর (AEO)",
+        "text_offsets": [
+          0,
+          88
+        ]
+      },
+      {
+        "source": {
+          "id": "20250216_SRO-217-Ain-2024-67-Customs_৬ জুন, ২০২৪_clause_23",
+          "clause_id": "20250216_SRO-217-Ain-2024-67-Customs_৬ জুন, ২০২৪_clause_23",
+          "section": "clause_23",
+          "merged_clause_id": "clause_1088",
+          "title": "Self-Assessment Questionnaire (SAQ)",
+          "kind": "clause",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20250216_SRO-217-Ain-2024-67-Customs",
+          "source_file": "customs_rules_OCR/20250216_SRO-217-Ain-2024-67-Customs/20250216_SRO-217-Ain-2024-67-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20250216_SRO-217-Ain-2024-67-Customs/20250216_SRO-217-Ain-2024-67-Customs_output.json",
+          "ocr_identifier_date": "2024-06-06",
+          "archive_date": "2025-02-16",
+          "publication_date": null,
+          "issuance_date": "2024-06-04",
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.807498574256897,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": " Insolvency\n4.1.1 Have any bankruptcy or insolvency proceedings been initiated in respect of the assets of the EO in the last three years?\nIf Yes, please provide details.\nYes / No\n\nSub-section 4.2: Financial Standing\n4.2.1 Has the EO had a consistently good financial standing sufficient to meet financial commitments, over the last three years?\nIf Yes,—\n- evidence should be provided by the EO, such as a letter from the auditors or audited report, a copy of finalized accounts (including management accounts), etc.\n- if the accounts have not been audited, evidence should be provided by the EO from the related bank or financial institution.\nIf No, full details should be provided by the EO.\nYes / No\n4.2.2 If a newly established business, all records and information in relation to the financial status should be provided, for example, latest cash flow, balance sheet, profit and loss forecasts, approved by the directors / partners / sole proprietor.\n4.2.3 Is there anything that could impact on the financial solvency of the EO’s business in the foreseeable future?\nIf Yes, details should be provided by the EO.\nYes / No\n\nSection 5: Safety and Security Requirements\nSub-section 5.1: General Information on Safety and Security\n5.1.1 The name and the position of the person, within the EO’s business, responsible for dealing with all aspects of security and safety, should be provided by the EO.\n5.1.2 (a) Has a risk and threat assessment for the business activities of the EO been carried out?\nIf Yes, the related report should be made available for the information of customs or a reference to its name / number should be provided, by the EO.\nYes / No\n(b) Is there a security plan in place for each location of the EO’s business activities?\nIf Yes, how often is the report [see (a)] and/or plan [see (b)] reviewed and updated by the EO?\nIf Yes, the plan should be made available for the information of customs or a reference to its name/number should be provided, by the EO.\nYes / No\nIf the answer is No to either (a) or (b), the application for AEO recognition might be rejected by customs.\n5.1.3 The identified security risks (within the business activities of the EO or in the EO’s business dealings with customers, suppliers and external service providers), should be",
+        "text_offsets": [
+          4470,
+          6746
+        ]
+      },
+      {
+        "source": {
+          "id": "20250216_SRO-217-Ain-2024-67-Customs_৬ জুন, ২০২৪_clause_14",
+          "clause_id": "20250216_SRO-217-Ain-2024-67-Customs_৬ জুন, ২০২৪_clause_14",
+          "section": "clause_14",
+          "merged_clause_id": "clause_1079",
+          "title": "অথরাইজড ইকোনোমিক অপারেটর (AEO) এর কার্যক্রম মূল্যায়ন",
+          "kind": "clause",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20250216_SRO-217-Ain-2024-67-Customs",
+          "source_file": "customs_rules_OCR/20250216_SRO-217-Ain-2024-67-Customs/20250216_SRO-217-Ain-2024-67-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20250216_SRO-217-Ain-2024-67-Customs/20250216_SRO-217-Ain-2024-67-Customs_output.json",
+          "ocr_identifier_date": "2024-06-06",
+          "archive_date": "2025-02-16",
+          "publication_date": null,
+          "issuance_date": "2024-06-04",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8065719604492188,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": "১৪। অথরাইজড ইকোনোমিক অপারেটর (AEO) এর কার্যক্রম মূল্যায়ন।— (১) সাধারণভাবে সেন্টার কর্তৃক অথরাইজড ইকোনোমিক অপারেটর সনদপ্রাপ্ত প্রতিষ্ঠানের ক্ষেত্রে ১ (এক) বৎসর অন্তর এর সার্বিক কার্যক্রম মূল্যায়নের লক্ষ্যে অনসাইট খালাসোত্তর নিরীক্ষা করা হইবে।\n(২) উপ-বিধি (১) বা এই বিধিমালার অন্যত্র যাহা কিছুই থাকুক না কেন কোনো অথরাইজড ইকোনোমিক অপারেটর এর ক্ষেত্রে শ",
+        "text_offsets": [
+          0,
+          350
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 35.65,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 35.65,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 19806.49,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2270,
+    "completion_tokens": 113,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 18,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

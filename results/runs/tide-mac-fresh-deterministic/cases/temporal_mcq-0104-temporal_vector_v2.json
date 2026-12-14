@@ -1,0 +1,265 @@
+{
+  "case_id": "temporal_mcq:104",
+  "task": "temporal_mcq",
+  "system": "temporal_vector_v2",
+  "thread_id": "cluster_00076_t1",
+  "question": {
+    "question": "Which instrument established the 60-day window for filing and disposing of administrative review applications for advance rulings?",
+    "options": [
+      "2013 Amendment to Rules",
+      "Customs Ruling (Advance) Rules, 2025",
+      "Administrative Review Act, 2024",
+      "Certificate Inspection Protocol, 2025"
+    ]
+  },
+  "answer": "{\"reasoning\": \"None of the provided documents mention a 60-day window for filing and disposing of administrative review applications for advance rulings. The documents provided are related to customs regulations, audit processes, and self-assessment questionnaires but do not specify the exact instrument or timeframe mentioned in the question. Given the options, none seem to directly match the requirement based on the provided documents.\", \"choice_index\": -1}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": null,
+    "format_failure": true
+  },
+  "trace": {
+    "system": "temporal_vector_v2",
+    "query": "Which instrument established the 60-day window for filing and disposing of administrative review applications for advance rulings?",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_123",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_123",
+          "section": "clause_123",
+          "merged_clause_id": "clause_913",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.062037037037037036,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "৮. দায়িত্বপ্রাপ্ত অডিট টিম দায়িত্ব প্রাপ্ত ৪৫ (পঁয়তাল্লিশ) দিনের মধ্যে প্রয়োজনীয় অনসাইট খালাসোত্তর নিরীক্ষা (সিস্টেমস বেইজড) সম্পন্ন করবে এবং পরিশিষ্ট- ৮ মোতাবেক অডিট প্রতিবেদন প্রস্তুতপূর্বক নিরীক্ষা তত্ত্বাবধানকারী কর্মকর্তার বরাবর দাখিল করবে।",
+        "text_offsets": [
+          0,
+          245
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_224",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_224",
+          "section": "clause_224",
+          "merged_clause_id": "clause_551",
+          "title": "Application for ADR",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.05003741814780169,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "192 E. Application for ADR.- For seeking Alternative Resolution of a dispute, referred to in section 192C, the concerned importer, or exporter [or Pre-shipment Inspection Agency], as the case may be, shall apply to the following authorities:\n(a) for a dispute which was created and not already been adjudicated or settled before the commencement of the ADR System, the application is to be submitted in such form and manner as may be prescribed in the rules, to the concerned Customs Commissioner or Adjudicating officer or Appellate authorities, as the case may be;\n(b) for a dispute which arises after the commencement of the ADR System, the application is to be made before seeking or trying for settlement of the said dispute under sections 179, 193 or 196 as the case may be, of this Act, to the concerned customs commissioner or Adjudicating officer, as the case may be, in the manner prescribed in the rules, within ten working days from the date of issue of the concerned show cause notice or assessment order, or demand notice, as the case may be.\n(c) for an application on a matter suitable for ADR which is pending before the Supreme Court of Bangladesh, the concerned petitioner, if he so desires, may apply to the concerned Customs Commissioner for Alternative Resolution, after obtaining permission from the said court, and upon granting of such permission by the court the matter shall remain in abeyance for the duration of the ADR process:\nProvided that, if the court disposes any such Writ Petition with directions to any of the above authorities to settle the matter through ADR, therefore the authority shall settle the case accordingly, if not otherwise barred by law.",
+        "text_offsets": [
+          0,
+          1689
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_225",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_225",
+          "section": "clause_225",
+          "merged_clause_id": "clause_552",
+          "title": "Processing and Disposal of Applications for ADR",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.0476564657668493,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "192 F. Processing and Disposal of Applications for ADR.- Applications received from the aggrieved or disputant importer or exporter [or Pre-shipment Inspection Agency] for ADR within this chapter, is to be processed and disposed of, according to the rules.",
+        "text_offsets": [
+          0,
+          256
+        ]
+      },
+      {
+        "source": {
+          "id": "20250216_SRO-217-Ain-2024-67-Customs_৬ জুন, ২০২৪_clause_23",
+          "clause_id": "20250216_SRO-217-Ain-2024-67-Customs_৬ জুন, ২০২৪_clause_23",
+          "section": "clause_23",
+          "merged_clause_id": "clause_1088",
+          "title": "Self-Assessment Questionnaire (SAQ)",
+          "kind": "clause",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20250216_SRO-217-Ain-2024-67-Customs",
+          "source_file": "customs_rules_OCR/20250216_SRO-217-Ain-2024-67-Customs/20250216_SRO-217-Ain-2024-67-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20250216_SRO-217-Ain-2024-67-Customs/20250216_SRO-217-Ain-2024-67-Customs_output.json",
+          "ocr_identifier_date": "2024-06-06",
+          "archive_date": "2025-02-16",
+          "publication_date": null,
+          "issuance_date": "2024-06-04",
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.04708333333333334,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": " Insolvency\n4.1.1 Have any bankruptcy or insolvency proceedings been initiated in respect of the assets of the EO in the last three years?\nIf Yes, please provide details.\nYes / No\n\nSub-section 4.2: Financial Standing\n4.2.1 Has the EO had a consistently good financial standing sufficient to meet financial commitments, over the last three years?\nIf Yes,—\n- evidence should be provided by the EO, such as a letter from the auditors or audited report, a copy of finalized accounts (including management accounts), etc.\n- if the accounts have not been audited, evidence should be provided by the EO from the related bank or financial institution.\nIf No, full details should be provided by the EO.\nYes / No\n4.2.2 If a newly established business, all records and information in relation to the financial status should be provided, for example, latest cash flow, balance sheet, profit and loss forecasts, approved by the directors / partners / sole proprietor.\n4.2.3 Is there anything that could impact on the financial solvency of the EO’s business in the foreseeable future?\nIf Yes, details should be provided by the EO.\nYes / No\n\nSection 5: Safety and Security Requirements\nSub-section 5.1: General Information on Safety and Security\n5.1.1 The name and the position of the person, within the EO’s business, responsible for dealing with all aspects of security and safety, should be provided by the EO.\n5.1.2 (a) Has a risk and threat assessment for the business activities of the EO been carried out?\nIf Yes, the related report should be made available for the information of customs or a reference to its name / number should be provided, by the EO.\nYes / No\n(b) Is there a security plan in place for each location of the EO’s business activities?\nIf Yes, how often is the report [see (a)] and/or plan [see (b)] reviewed and updated by the EO?\nIf Yes, the plan should be made available for the information of customs or a reference to its name/number should be provided, by the EO.\nYes / No\nIf the answer is No to either (a) or (b), the application for AEO recognition might be rejected by customs.\n5.1.3 The identified security risks (within the business activities of the EO or in the EO’s business dealings with customers, suppliers and external service providers), should be",
+        "text_offsets": [
+          4470,
+          6746
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_125",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_125",
+          "section": "clause_125",
+          "merged_clause_id": "clause_915",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.04583333333333334,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "১০. অডিট টিম কর্তৃক দাখিলকৃত নিরীক্ষা প্রতিবেদন অনুসারে প্রতিষ্ঠানের সার্বিক মূল্যায়নে যথাযথ প্রাপ্তি সাপেক্ষে মহাপরিচালক ৪ (চার) দিনের মধ্যে তা অনুমোদন এবং প্রতিষ্ঠানের স্বীকৃতি সনদ নবায়নের সিদ্ধান্ত প্রদান করবে।",
+        "text_offsets": [
+          0,
+          213
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_239",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_239",
+          "section": "clause_239",
+          "merged_clause_id": "clause_566",
+          "title": "Orders of Appellate Tribunal",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.04549196360234714,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 6,
+        "text": " orders thereon as it thinks fit, confirming, modifying or annulling the decision or order 41[or may refer the case back to the authority which passed such decision or order with such directions as the Appellate Tribunal may think fit, for a fresh adjudication or decision, as the case may be, after taking additional evidence, if necessary]\n(2) The Appell",
+        "text_offsets": [
+          150,
+          506
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 41.71,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 0,
+      "sdk_expanded_candidates": 0,
+      "date_windows": [
+        [
+          "2013-01-01",
+          "2013-12-31"
+        ],
+        [
+          "2024-01-01",
+          "2024-12-31"
+        ],
+        [
+          "2025-01-01",
+          "2025-12-31"
+        ]
+      ],
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 41.71,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 18503.47,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2246,
+    "completion_tokens": 86,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 2,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

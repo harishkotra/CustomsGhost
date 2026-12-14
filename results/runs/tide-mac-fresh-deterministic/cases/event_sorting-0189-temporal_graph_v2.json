@@ -1,0 +1,258 @@
+{
+  "case_id": "event_sorting:189",
+  "task": "event_sorting",
+  "system": "temporal_graph_v2",
+  "thread_id": "cluster_00773_t0",
+  "question": {
+    "question": "Arrange these events in chronological order (earliest first).",
+    "events_shuffled": [
+      "Furniture is elevated to a standalone industrial sector status within the regulatory schedule.",
+      "Furniture is explicitly listed as a category of office equipment and household goods within a regulatory schedule.",
+      "Specific H.S. Codes are introduced for furniture, moving from general descriptions to precise tariff-based classification."
+    ]
+  },
+  "answer": "{\"ordered_indices\": [2, 1, 0]}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": [
+      2,
+      1,
+      0
+    ],
+    "method": "json_indices",
+    "format_failure": false,
+    "kendall_tau": 0.33333333333333337,
+    "pairwise_accuracy": 0.6666666666666666
+  },
+  "trace": {
+    "system": "temporal_graph_v2",
+    "query": "Furniture is elevated to a standalone industrial sector status within the regulatory schedule.\nFurniture is explicitly listed as a category of office equipment and household goods within a regulatory schedule.\nSpecific H.S. Codes are introduced for furniture, moving from general descriptions to precise tariff-based classification.",
+    "as_of": null,
+    "date_resolution": "date unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "20250929_২৫ সেপ্টেম্বর, ২০২৫_clause_3",
+          "clause_id": "20250929_২৫ সেপ্টেম্বর, ২০২৫_clause_3",
+          "section": "clause_3",
+          "merged_clause_id": "clause_3206",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:384/2025",
+          "document": "20250929",
+          "source_file": "customs_sros_OCR/20250929/20250929_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250929/20250929_output.json",
+          "ocr_identifier_date": "2025-09-25",
+          "archive_date": "2025-09-29",
+          "publication_date": null,
+          "issuance_date": "2025-09-25",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.061000000000000006,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "৩। রপ্তানি শেষে শিল্প প্রতিষ্ঠান এই প্রজ্ঞাপনের আওতায় কাঁচামাল আমদানি ও তদ্দ্বারা উৎপাদিত পণ্য রপ্তানি সংশ্লিষ্ট দলিলাদি সংশ্লিষ্ট কাস্টমস, এক্সাইজ ও ভ্যাট কমিশনারেট এর নিকট দাখিল করিবেন।",
+        "text_offsets": [
+          0,
+          187
+        ]
+      },
+      {
+        "source": {
+          "id": "20210603_119-AIN_2021_08_Customs_২৪ মে, ২০২১ খ্রিস্টাব্দ_clause_2",
+          "clause_id": "20210603_119-AIN_2021_08_Customs_২৪ মে, ২০২১ খ্রিস্টাব্দ_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_2083",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:119/2021",
+          "document": "20210603_119-AIN_2021_08_Customs",
+          "source_file": "customs_sros_OCR/20210603_119-AIN_2021_08_Customs/20210603_119-AIN_2021_08_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20210603_119-AIN_2021_08_Customs/20210603_119-AIN_2021_08_Customs_output.json",
+          "ocr_identifier_date": "2021-05-24",
+          "archive_date": "2021-06-03",
+          "publication_date": null,
+          "issuance_date": "2021-05-24",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.061000000000000006,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "২। সংশ্লিষ্ট মূল্য সংযোজন কর কর্তৃপক্ষ এই প্রজ্ঞাপনের অধীন আমদানিকৃত পণ্য যথাযথ উদ্দেশ্যে ব্যবহার করা হইয়াছে কিনা তাহা যাচাইপূর্বক পণ্যচালান আমদানির ৬ (ছয়) মাসের মধ্যে সংশ্লিষ্ট কাস্টম হাউস বা কাস্টমস স্টেশন এর কমিশনার বরাবর একটি প্রতিবেদন প্রেরণ করিবেন।",
+        "text_offsets": [
+          0,
+          254
+        ]
+      },
+      {
+        "source": {
+          "id": "20210603_117-AIN_2021_06_Customs_২৪ মে, ২০২১_clause_4",
+          "clause_id": "20210603_117-AIN_2021_06_Customs_২৪ মে, ২০২১_clause_4",
+          "section": "clause_4",
+          "merged_clause_id": "clause_2080",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:117/2021",
+          "document": "20210603_117-AIN_2021_06_Customs",
+          "source_file": "customs_sros_OCR/20210603_117-AIN_2021_06_Customs/20210603_117-AIN_2021_06_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20210603_117-AIN_2021_06_Customs/20210603_117-AIN_2021_06_Customs_output.json",
+          "ocr_identifier_date": "2021-05-24",
+          "archive_date": "2021-06-03",
+          "publication_date": null,
+          "issuance_date": "2021-05-24",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.061000000000000006,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "৪। এই প্রজ্ঞাপনে উল্লিখিত পণ্যের বর্ণনা (description) ও H.S. Code এর মধ্যে কোনোরূপ সংশয় তৈরি হইলে সেই সকল ক্ষেত্রে পণ্যের বর্ণনা প্রাধান্য পাইবে।",
+        "text_offsets": [
+          0,
+          145
+        ]
+      },
+      {
+        "source": {
+          "id": "20150701_211-AIN_2015_48-Customs_১ জুলাই, ২০১৫_clause_2",
+          "clause_id": "20150701_211-AIN_2015_48-Customs_১ জুলাই, ২০১৫_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_1563",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:211/2015",
+          "document": "20150701_211-AIN_2015_48-Customs",
+          "source_file": "customs_sros_OCR/20150701_211-AIN_2015_48-Customs/20150701_211-AIN_2015_48-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20150701_211-AIN_2015_48-Customs/20150701_211-AIN_2015_48-Customs_output.json",
+          "ocr_identifier_date": "2015-07-01",
+          "archive_date": "2015-07-01",
+          "publication_date": null,
+          "issuance_date": "2015-07-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.05809523809523809,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "২। উক্ত আইনের বিধান অনুসারে প্রতিষ্ঠিত প্রতিটি অর্থনৈতিক অঞ্চল একটি ওয়্যারহাউজিং স্টেশন (Warehousing station) হিসাবে বিবেচিত হইবে।",
+        "text_offsets": [
+          0,
+          130
+        ]
+      },
+      {
+        "source": {
+          "id": "20170601_130-AIN__১ জুন, ২০১৭_clause_2",
+          "clause_id": "20170601_130-AIN__১ জুন, ২০১৭_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_1720",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:130/2017",
+          "document": "20170601_130-AIN_",
+          "source_file": "customs_sros_OCR/20170601_130-AIN_/20170601_130-AIN__output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20170601_130-AIN_/20170601_130-AIN__output.json",
+          "ocr_identifier_date": "2017-06-01",
+          "archive_date": "2017-06-01",
+          "publication_date": null,
+          "issuance_date": "2017-06-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05809523809523809,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "১। প্রযোজ্য সকল দলিলাদি দাখিল বা সম্পাদন নিশ্চিতকরণসহ বলবৎ আমদানি নীতি আদেশ কিংবা অন্যবিধ কোন বিধি নিষেধ অনুযায়ী সকল পণ্যের আমদানিযোগ্যতা সংশ্লিষ্ট কাস্টম হাউস বা স্টেশন কর্তৃক নিশ্চিত হইতে হইবে।",
+        "text_offsets": [
+          0,
+          195
+        ]
+      },
+      {
+        "source": {
+          "id": "20140403_50-AIN_2014_2476-Customs_3 GwcÖj, 2014_clause_1",
+          "clause_id": "20140403_50-AIN_2014_2476-Customs_3 GwcÖj, 2014_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_1467",
+          "title": "Gm, Avi, I bs-50-AvBb/2014/2476/Kv÷gm",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:50/2014",
+          "document": "20140403_50-AIN_2014_2476-Customs",
+          "source_file": "customs_sros_OCR/20140403_50-AIN_2014_2476-Customs/20140403_50-AIN_2014_2476-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20140403_50-AIN_2014_2476-Customs/20140403_50-AIN_2014_2476-Customs_output.json",
+          "ocr_identifier_date": null,
+          "archive_date": "2014-04-03",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.05809523809523809,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 6,
+        "text": "69.11 | All H.S Codes | Kitchen & Cooking Equipment Ceramic kitchenware |\n| 69.12 | All H.S Codes | Ceramic kitchenware |\n| 70.05 | 7005.10.00 | Float glass reflecting/ nonreflecting |\n|  | 7005.21.00 | Coloured float glass |\n| 70.13 | All H.S Codes | Glassware |\n| 73.21 | 7321.11.00 | Cooking appliances |\n| 73.23 | 7323.91.00 | Kitchen equipment |\n|  | 7323.92.00 | Kitchen equipment |\n|  | 7323.93.00 | Kitchen equipment |\n| 83.01 | 8301.40.00 | Building Security Equipment Locks |\n| 85.17 | 8517.61.00 | Base station |\n| 85.25 | 8525.80.10 | Web cam |\n| 85.28 | 8528.72.00 | DVR |\n| 40.09 | 4009.32.00 | Fire Fighting & Protection Equipments Hose pipe |\n| 84.24 | 8424.10.00 | Fire extinguishers |\n|  | 8424.20.10 | Spray gun |\n| 85.04 | 8504.22.10 | Electric Substation Transformer : Capacity more than 3000 kva |\n| 85.35 | 8535.21.00 | Automatic circuit breakers |\n",
+        "text_offsets": [
+          1358,
+          2230
+        ]
+      }
+    ],
+    "context_tokens": 2023,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 1025.03,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 3,
+      "sdk_seed_count": 106,
+      "sdk_expanded_candidates": 70,
+      "date_windows": [],
+      "ranked_candidates": 89,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 1025.03,
+  "context_tokens": 2023,
+  "explanation": null,
+  "generation_ms": 671.94,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2212,
+    "completion_tokens": 14,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 3,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

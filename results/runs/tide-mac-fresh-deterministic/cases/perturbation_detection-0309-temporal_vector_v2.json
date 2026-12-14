@@ -1,0 +1,190 @@
+{
+  "case_id": "perturbation_detection:309",
+  "task": "perturbation_detection",
+  "system": "temporal_vector_v2",
+  "thread_id": "cluster_00389_t1",
+  "question": {
+    "statement": "The 2025-03-10 Risk Management Directive requires customs offices to input the results of preventive measures taken regarding cargo or passengers into the manual logbooks.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not mention any requirement for customs offices to input the results of preventive measures taken regarding cargo or passengers into manual logbooks. The documents discuss risk management, targeting intelligence, and automated risk management systems but do not specify manual logbook entries for preventive measures.\", \"verdict\": \"INCORRECT\"}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_vector_v2",
+    "query": "The 2025-03-10 Risk Management Directive requires customs offices to input the results of preventive measures taken regarding cargo or passengers into the manual logbooks.",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "20250310_Customs_Risk_Management_Rules_2025_০৪ মার্চ, ২০২৫_clause_9",
+          "clause_id": "20250310_Customs_Risk_Management_Rules_2025_০৪ মার্চ, ২০২৫_clause_9",
+          "section": "clause_9",
+          "merged_clause_id": "clause_1231",
+          "title": "সিলেক্টভিটি নির্ণায়ক",
+          "kind": "clause",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20250310_Customs_Risk_Management_Rules_2025",
+          "source_file": "customs_rules_OCR/20250310_Customs_Risk_Management_Rules_2025/20250310_Customs_Risk_Management_Rules_2025_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20250310_Customs_Risk_Management_Rules_2025/20250310_Customs_Risk_Management_Rules_2025_output.json",
+          "ocr_identifier_date": "2025-03-04",
+          "archive_date": "2025-03-10",
+          "publication_date": null,
+          "issuance_date": "2025-03-04",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.0625,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "৯। সিলেক্টভিটি নির্ণায়ক।—কাস্টমস কম্পিউটার সিস্টেম নিম্নরূপ সিলেক্টভিটি নির্ণায়ক ব্যবহার করিবে, যথা:—\n(ক) এক বা একাধিক নির্ধারিত ঝুঁকি নির্দেশকের বিপরীতে ঘোষণার উপাত্তসমূহ এবং তৎসংশ্লিষ্ট অন্যান্য উপাত্তসমূহ তুলনা করিয়া সম্ভাব্য ঝুঁকি নিরূপণের লক্ষ্যে একটি স্বয়ংক্রিয় ঝুঁকি ব্যবস্থাপনা পদ্ধতি প্রতিষ্ঠা করা হইবে;\n(খ) ঝুঁকি ব্যবস্থাপনার মাধ্যমে ঝুঁকি নিরসনের লক্ষ্যে পণ্যচালান কাস্টমস কম্পিউটার সিস্টেমে রেড লেন, ইয়েলো লেন, ব্লু লেন ও গ্রিন লেন হিসেবে চিহ্নিত হইবে এবং আগত যাত্র",
+        "text_offsets": [
+          0,
+          480
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_113",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_113",
+          "section": "clause_113",
+          "merged_clause_id": "clause_903",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.058426966292134834,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "২৪. কাস্টমস, এক্সাইজ ও ভ্যাট বিভাগের দায়িত্বপ্রাপ্ত কর্মকর্তা আমদানিকারক বা রপ্তানিকারকের অজ্ঞানে কায়িক পরীক্ষার জন্য মনোনীত যথোপযুক্ত কাস্টমস কর্মকর্তার যাতায়াত ও আনুষঙ্গিক ব্যয় এবং মার্চেন্ডাইজ ওভারটাইম (MOT) ক্ষেত্রমতো, আমদানিকারক বা রপ্তানিকারক কর্তৃক বহনের জন্য নির্দেশনা প্রদান করতে পারবে।",
+        "text_offsets": [
+          0,
+          295
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_109",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_109",
+          "section": "clause_109",
+          "merged_clause_id": "clause_899",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05604601391118245,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "২০. নিজস্ব অজ্ঞানে আমদানি পণ্য বা রপ্তানি পণ্য কায়িক পরীক্ষা করার অনুমতি প্রদান করা হলে কাস্টমস স্টেশনের দায়িত্বপ্রাপ্ত কর্মকর্তা সংশ্লিষ্ট কাস্টমস, এক্সাইজ ও ভ্যাট বিভাগ বরাবর পরিশিষ্ট ৭.৩ মোতাবেক কায়িক পরীক্ষা সম্পাদনের জন্য লিখিত অনুরোধ প্রেরণ করবে।",
+        "text_offsets": [
+          0,
+          252
+        ]
+      },
+      {
+        "source": {
+          "id": "20250310_Customs_Risk_Management_Rules_2025_০৪ মার্চ, ২০২৫_clause_3",
+          "clause_id": "20250310_Customs_Risk_Management_Rules_2025_০৪ মার্চ, ২০২৫_clause_3",
+          "section": "clause_3",
+          "merged_clause_id": "clause_1225",
+          "title": "কাস্টমস রিস্ক ম্যানেজমেন্ট কমিশনারেট (সিআরএমসি) এর ক্ষমতা ও কার্যাবলি",
+          "kind": "clause",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20250310_Customs_Risk_Management_Rules_2025",
+          "source_file": "customs_rules_OCR/20250310_Customs_Risk_Management_Rules_2025/20250310_Customs_Risk_Management_Rules_2025_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20250310_Customs_Risk_Management_Rules_2025/20250310_Customs_Risk_Management_Rules_2025_output.json",
+          "ocr_identifier_date": "2025-03-04",
+          "archive_date": "2025-03-10",
+          "publication_date": null,
+          "issuance_date": "2025-03-04",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.05416666666666667,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "রণয়ন ও উহার বাস্তবায়ন করা;\n(ঘ) উচ্চ ও নিম্ন ঝুঁকির পণ্যচালান ও যাত্রী শনাক্তকরণের লক্ষ্যে টার্গেটিং ইন্টেলিজেন্স (targeting intelligence), কৃত্রিম বুদ্ধিমত্তা (artificial intelligence) এবং উপাত্ত বিশ্লেষণ ও ঝুঁকি ব্যবস্থাপনার অন্যাবিধ কৌশল প্রয়োগ করে সকল প্রকার ঝুঁকি ব্যবস্থাপনা বাস্তবায়ন করা;\n(ঙ) কাস্টমস সংক্রান্ত ঝুঁকি ব্যবস্থাপনা এবং এতদসংক্রান্ত ঝুঁকি প্রোফাইল (risk profile) তৈরি করা;\n(চ) কাস্টমস কম্পিউটার সিস্টেম ও স্বয়ংক্রিয় ঝুঁকি ব্যবস্থাপ",
+        "text_offsets": [
+          415,
+          867
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 30.51,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 0,
+      "sdk_expanded_candidates": 0,
+      "date_windows": [
+        [
+          "2025-03-10",
+          "2025-03-10"
+        ]
+      ],
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 30.51,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 17357.32,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2224,
+    "completion_tokens": 69,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 1,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

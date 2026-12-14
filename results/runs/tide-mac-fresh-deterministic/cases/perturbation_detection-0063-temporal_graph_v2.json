@@ -1,0 +1,190 @@
+{
+  "case_id": "perturbation_detection:63",
+  "task": "perturbation_detection",
+  "system": "temporal_graph_v2",
+  "thread_id": "cluster_00023_t0",
+  "question": {
+    "statement": "Transit or transshipment shipments in Bangladesh require an unconditional and continuous bank guarantee from a scheduled bank for an amount equivalent to the applicable duties and taxes, as per the 2025-05-18 rules.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The statement refers to the requirement of an unconditional and continuous bank guarantee for transit or transshipment shipments in Bangladesh, as per the rules dated 2025-05-18. According to the provided document (২৭ মে, ২০২১), it states that if there is no other provision in the relevant agreement, protocol, or standard operating procedure, an unconditional and continuous bank guarantee equivalent to the applicable duties and taxes must be submitted for each transit or transshipment shipment. The document does not specify a specific date of 2025-05-18, but the requirement is consistent with the statement. However, the exact date mentioned in the statement (2025-05-18) is not provided in the document, which could be a discrepancy. The requirement itself is accurate according to the document.\", \"verdict\": \"INCORRECT\"}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_graph_v2",
+    "query": "Transit or transshipment shipments in Bangladesh require an unconditional and continuous bank guarantee from a scheduled bank for an amount equivalent to the applicable duties and taxes, as per the 2025-05-18 rules.",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "20250518_._২৭ মে, ২০২১_clause_10",
+          "clause_id": "20250518_._২৭ মে, ২০২১_clause_10",
+          "section": "clause_10",
+          "merged_clause_id": "clause_2983",
+          "title": "ট্রানজিট বা ট্রান্সশিপমেন্ট গ্যারান্টি",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": null,
+          "document": "20250518_.",
+          "source_file": "customs_sros_OCR/20250518_./20250518_._output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250518_./20250518_._output.json",
+          "ocr_identifier_date": "2021-05-27",
+          "archive_date": "2025-05-18",
+          "publication_date": null,
+          "issuance_date": "2021-05-25",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.07020454545454545,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "১০। ট্রানজিট বা ট্রান্সশিপমেন্ট গ্যারান্টি।—(১) সংশ্লিষ্ট চুক্তি, প্রটোকল বা স্ট্যান্ডার্ড অপারেটিং প্রসিডিউর এ ভিন্নতর কোনো কিছু উল্লেখ না থাকিলে, ট্রানজিট বা ট্রান্সশিপমেন্ট পণ্য চালানের রাজস্ব ঝুঁকি হ্রাস এবং অন্যবিধ অনিয়মের আশঙ্কা রোধকল্পে প্রতিটি ট্রানজিট বা ট্রান্সশিপমেন্ট চালানের ক্ষেত্রে বাংলাদেশের কোনো তফসিলি ব্যাংক হইতে প্রযোজ্য শুল্ক-করের সমপরিমাণ অর্থের নিঃশর্ত ও অব্যাহত ব্যাংক গ্যারান্টি দাখিল করিতে হইবে।\n(২) সংশ্লিষ্ট চুক্তি বা প্রটোকল বা স্ট্যান্ডার্ড অপারেটিং প্রসিডিউর",
+        "text_offsets": [
+          0,
+          490
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_153",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_153",
+          "section": "clause_153",
+          "merged_clause_id": "clause_480",
+          "title": "Transit of goods in the same conveyance",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.060505380454298,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "127. Transit of goods in the same conveyance.- (1) Subject to the provisions of section 15 and the rules any goods imported in a conveyance and mentioned in the import manifest as for transit in the same conveyance to a customs-station in 1[Bangladesh] or to any destination outside 1[Bangladesh] may be allowed to be so transited without payment of duty, if any, leviable on such goods at the customs-station of transit.\n(2) Any stores and provisions imported on board a conveyance which is in transit through 1[Bangladesh] to a destination outside 1[Bangladesh], may subject to rules, be allowed to be consumed on board that conveyance without payment of the duties which would otherwise be chargeable on them.",
+        "text_offsets": [
+          0,
+          712
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_205-AIN_2024_57_Customs_২৯ মে, ২০২৪_clause_4",
+          "clause_id": "20240606_205-AIN_2024_57_Customs_২৯ মে, ২০২৪_clause_4",
+          "section": "clause_4",
+          "merged_clause_id": "clause_2730",
+          "title": "কাস্টমস গ্যারান্টি",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:205/2024",
+          "document": "20240606_205-AIN_2024_57_Customs",
+          "source_file": "customs_sros_OCR/20240606_205-AIN_2024_57_Customs/20240606_205-AIN_2024_57_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_205-AIN_2024_57_Customs/20240606_205-AIN_2024_57_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05957217261904762,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "৪। কাস্টমস গ্যারান্টি⎯ আইনের যে সকল ধারায় ব্যাংক গ্যারান্টি গ্রহণের বাধ্যবাধকতা রহিয়াছে সেই সকল ক্ষেত্রে এবং আইনের ধারা ৯৩ এর অধীন কোনো পণ্যচালান সাময়িক শুল্কায়ন ও ছাড়করণের উদ্দেশ্যে পরিশিষ্ট মোতাবেক নিঃশর্ত ও অব্যাহত ব্যাংক গ্যারান্টি গ্রহণ করিতে হইবে:\n\nতবে শর্ত থাকে যে, বোর্ড বিশেষ বিবেচনায় যৌক্তিক কারণ উল্লেখপূর্বক, কোনো নির্দিষ্ট পণ্য চালানের ক্ষেত্রে ব্যাংক গ্যারান্টি গ্রহণের পরিবর্তে অন্য কোনো কাস্টমস গ্যারান্টি গ্রহণের নির্দেশনা প্রদান করিতে পারিবে।",
+        "text_offsets": [
+          0,
+          460
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_74",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_74",
+          "section": "clause_74",
+          "merged_clause_id": "clause_864",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.055978719501008994,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "১২. স্বীকৃতি সনদপ্রাপ্ত প্রতিষ্ঠানের কোনো পণ্যচালানের জন্য আইনের আওতায় ব্যাংক গ্যারান্টি প্রদানের প্রয়োজন হলে উক্ত প্রতিষ্ঠানের অনুরোধের পরিপ্রেক্ষিতে শ্রেণি-১ এর স্বীকৃতিপ্রাপ্ত প্রতিষ্ঠানের ক্ষেত্রে স্বাভাবিক নিয়মে প্রযোজ্য ব্যাংক গ্যারান্টির ৭৫% ব্যাংক গ্যারান্টি ও ২৫% স্ট্যাম্পে অঙ্গীকারনামা এবং শ্রেণি-২ এর স্বীকৃতিপ্রাপ্ত প্রতিষ্ঠানের ক্ষেত্রে স্বাভাবিক নিয়মে প্রযোজ্য ব্যাংক গ্যারান্টির ৫০% ব্যাংক গ্যারান্ট",
+        "text_offsets": [
+          0,
+          415
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 272.54,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 34,
+      "sdk_expanded_candidates": 69,
+      "date_windows": [
+        [
+          "2025-05-18",
+          "2025-05-18"
+        ]
+      ],
+      "ranked_candidates": 81,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 272.54,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 9921.08,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2247,
+    "completion_tokens": 197,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 16,
+  "gold_evidence_recall": 0.0625,
+  "gold_evidence_hit": true,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

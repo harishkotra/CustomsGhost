@@ -1,0 +1,221 @@
+{
+  "case_id": "perturbation_detection:49",
+  "task": "perturbation_detection",
+  "system": "temporal_graph_v2",
+  "thread_id": "cluster_00013_t2",
+  "question": {
+    "statement": "Under the Customs Rules 2025, the 'yellow lane' is defined as a selectivity lane in the automated system designated for reviewing documents without requiring physical examination of the goods.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not mention the term 'yellow lane' or define it as a selectivity lane in the automated system for reviewing documents without requiring physical examination of the goods. The documents primarily discuss 'Green Lane' which is a facility provided to goods that are cleared without duties and taxes upon declaration and submission of relevant documents before the customs station. The statement about 'yellow lane' is not supported by the given documents.\", \"verdict\": \"INCORRECT\"}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_graph_v2",
+    "query": "Under the Customs Rules 2025, the 'yellow lane' is defined as a selectivity lane in the automated system designated for reviewing documents without requiring physical examination of the goods.",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_88",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_88",
+          "section": "clause_88",
+          "merged_clause_id": "clause_878",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.08600000000000001,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "২৬. স্বয়ংক্রিয়ভাবে শুল্কায়নপূর্বক খালাস (Green Lane)-এর সুবিধা প্রাপ্ত পণ্যচালানের ক্ষেত্রে জাতীয় রাজস্ব বোর্ড কর্তৃক জারিকৃত পণ্য ঘোষণা, শুল্কায়ন ও পুনঃশুল্কায়ন বিধিমালা, ২০২৪ এর আওতায় পণ্য ঘোষণা প্রাপ্তির সাথে দাখিলকৃত দলিলাদি পণ্য শুল্কায়নের পূর্বেই সংশ্লিষ্ট কাস্টমস স্টেশনের দায়িত্বপ্রাপ্ত কর্মকর্তা নিকট সরাসরি বা ইলেকট্রনিক মাধ্যমে দাখিল করতে হবে।",
+        "text_offsets": [
+          0,
+          354
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_98",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_98",
+          "section": "clause_98",
+          "merged_clause_id": "clause_888",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.08309523809523808,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "৯. কোনো স্বীকৃতিপ্রাপ্ত প্রতিষ্ঠানের আমদানিকৃত বা রপ্তানিকৃত পণ্যচালানে অনিয়ম বা শুল্ক ও কর ফাঁকি পাওয়া গেলে সংশ্লিষ্ট কাস্টমস স্টেশন কর্তৃপক্ষ তৎক্ষণাৎ উক্ত স্টেশনে প্রতিষ্ঠানটির জন্য প্রযোজ্য স্বয়ংক্রিয়ভাবে শুল্কায়নপূর্বক খালাসের ব্যবস্থা (Green Lane) স্থগিত করবে এবং উক্ত প্রতিষ্ঠানের অন্য পণ্যচালান কায়িক পরীক্ষার জন্য নির্বাচন করতে পারবে।",
+        "text_offsets": [
+          0,
+          343
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_192-AIN_2025_14_Customs_২৯ মে, ২০২৫_clause_1",
+          "clause_id": "20250602_192-AIN_2025_14_Customs_২৯ মে, ২০২৫_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_2999",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:192/2025",
+          "document": "20250602_192-AIN_2025_14_Customs",
+          "source_file": "customs_sros_OCR/20250602_192-AIN_2025_14_Customs/20250602_192-AIN_2025_14_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_192-AIN_2025_14_Customs/20250602_192-AIN_2025_14_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.08045454545454546,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": " | 0 |\n| 8524.11.10 | Panel of apparatus of Heading 85.28 Imported by TV manufacturing industry | 15 | 0 |\n| 8524.12.10 | OLED panel of apparatus of Heading 85.28 Imported by TV manufacturing industry | 15 | 0 |\n| 8524.19.10 | LED panel of apparatus of Heading 85.28 Imported by TV manufacturing industry | 15 | 0 |\n| 8529.90.21 | LED bulb with bar imported by television manufacturing industry | 15 | 0 |\n| 8529.90.22 | Open Cell for use in manufacturing of LCD,LED panel imported by TV Industry | 15 | 0 |\n\n\n\n| H.S. Code | Description of goods | CD (%) | SD (%) |\n| --- | --- | --- | --- |\n| 1901.90.20 | Dry Mixed Ingredient of food preparation in bulk imported by food processing industries | 25 | 0 |\n| 1901.90.90 | Other malt extract, food preparation imported in bulk by food processing industries | 25 | 0 |\n| 2915.70.31 | Sodium salt of palmitic acid (soap noodle) imported by soap manufacturing industry | 25 | 0 |\n| 2917.32.00 | Dioctyl orthophthalates imported under block list by pharmaceutical industry | 25 | 0 |\n| 3917.29.91 | Fibre glass imported by electric fan manufacturing industry | 25 | 0 |\n| 3920.49.20 | Other printed PVC sheet imported by SIM card or Smart card manufacturing industry | 25 | 0 |\n| 4802.54.00 | Other paper & paper board weighing less than 40g/m2 imported by manufacturing industries | 25 | 0 |\n| 4823.90.94 | Air laid paper imported by hygiene products manufacturing industry | 25 | 0 |\n| 6006.44.00 | Printed Knitted or Crocheted Fabrics imported by Footwear Manufacturing Industry |",
+        "text_offsets": [
+          21397,
+          22924
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_94",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_94",
+          "section": "clause_94",
+          "merged_clause_id": "clause_884",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.07804347826086956,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "৫. যে পণ্য খালাসের ক্ষেত্রে রাসায়নিক পরীক্ষা বা মান সনদের প্রয়োজন রয়েছে, সে পণ্যচালান স্বয়ংক্রিয়ভাবে শুল্কায়নপূর্বক খালাস (Green Lane) প্রদান করা যাবে না।",
+        "text_offsets": [
+          0,
+          154
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_113",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_113",
+          "section": "clause_113",
+          "merged_clause_id": "clause_903",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.0712037037037037,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "২৪. কাস্টমস, এক্সাইজ ও ভ্যাট বিভাগের দায়িত্বপ্রাপ্ত কর্মকর্তা আমদানিকারক বা রপ্তানিকারকের অজ্ঞানে কায়িক প",
+        "text_offsets": [
+          0,
+          105
+        ]
+      }
+    ],
+    "context_tokens": 2046,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 301.96,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 35,
+      "sdk_expanded_candidates": 73,
+      "date_windows": [
+        [
+          "2025-01-01",
+          "2025-12-31"
+        ]
+      ],
+      "ranked_candidates": 85,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 301.96,
+  "context_tokens": 2046,
+  "explanation": null,
+  "generation_ms": 4451.23,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2207,
+    "completion_tokens": 99,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 8,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

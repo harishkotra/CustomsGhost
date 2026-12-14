@@ -1,0 +1,138 @@
+{
+  "name": "tide-mac-dev-smoke",
+  "split": "dev",
+  "tasks": [
+    "temporal_mcq",
+    "event_sorting",
+    "perturbation_detection"
+  ],
+  "systems": [
+    "vector",
+    "temporal_vector_v2",
+    "temporal_graph_v2"
+  ],
+  "case_ids": [
+    "temporal_mcq:320",
+    "event_sorting:142",
+    "perturbation_detection:289"
+  ],
+  "per_task_cap": 1,
+  "excluded_case_ids": [],
+  "qa_sha256": {
+    "temporal_mcq": "ff63a0a6a68efbc3447ef199f9c5bda3cad1815bd2973cce3945a6e0e5f73888",
+    "event_sorting": "c1785b34278da33c1ce01b37720a5ea3b91bcffda3b799db0243c4c80edca0d3",
+    "perturbation_detection": "606937b22f0f4063470e654acd14d6c992be955dd15647905a6d6d75f9c4b1df",
+    "scenario_short_answer": "7e7e8db1fbfd87818ad938e47e50567f888cbbe4e657ab830470310b7d7addb6",
+    "temporal_scenario_short_answer": "66e5d4cf7063288145fc44098f5fb1e4847a9264c256d99dc9b4401d335c7e8a",
+    "relative_time_qa": "f65e95c642836026055e3e83356eb4df3375efc46d0baaf6bfb0fc5e01ddc4f7",
+    "open_ended": "e6203b75a39a3d96e8a5cf4339c742f00ef5dd20603286db5f1d2680353d2d10",
+    "context_misalignment": "efbf615bd3e1c01ffaf8b0e1ac93bcadac08c458fc1a39022fd6094fcbc9c67f"
+  },
+  "corpus": {
+    "upstream": "5b54d67949571f1aaa6e88c7ee4f496ebd17378f",
+    "input_sha256": "e837c0be87e16dd721df99dee530247eb889388088f77d080a4e5e56ca73c69c",
+    "corpus_sha256": "3b4cb6f24025f14eefe98a02fd6803c65f5fc76213579f7a10017edf791a6177",
+    "documents": 642,
+    "records": 4940,
+    "record_types": {
+      "metadata": 1721,
+      "clause": 3219
+    },
+    "languages": {
+      "bn/en": 1496,
+      "bn": 3016,
+      "en": 427,
+      "und": 1
+    },
+    "explicit_effective_dates": 260,
+    "archive_dated_records": 4274,
+    "empty_records": 0,
+    "characters": 5530602
+  },
+  "split_sha256": "1c84ed75d125ea47fc8ddbcf565474916f6f8e4dc1d93abd078e272a15d74744",
+  "selfgraph_commit": "1f57df63f6f69d7388754f42d68a7a4a29744171",
+  "tide_commit": "5b54d67949571f1aaa6e88c7ee4f496ebd17378f",
+  "graph": {
+    "sdk_commit": "1f57df63f6f69d7388754f42d68a7a4a29744171",
+    "backend": "SQLiteStore",
+    "corpus_sha256": "3b4cb6f24025f14eefe98a02fd6803c65f5fc76213579f7a10017edf791a6177",
+    "extractor_signature": "3b4cb6f24025f14eefe98a02fd6803c65f5fc76213579f7a10017edf791a6177:8e5371fb1c10b06d7e4952e117831878819b84d566f658b555abae17c51676c2",
+    "covered_records": 4940,
+    "full_corpus": true,
+    "insertion_occurrences": {
+      "CONTAINS_PASSAGE": 4940,
+      "passages": 4940,
+      "unresolved_reference_occurrences": 543,
+      "REFERENCES": 891,
+      "NAMES_INSTRUMENT": 3223,
+      "REPEALS": 160,
+      "AMENDS": 246,
+      "CITES_HS_CODE": 129,
+      "REPLACES": 4
+    },
+    "seconds_this_invocation": 90.6,
+    "api_calls": 0,
+    "api_cost_usd": 0
+  },
+  "vector": {
+    "corpus_sha256": "3b4cb6f24025f14eefe98a02fd6803c65f5fc76213579f7a10017edf791a6177",
+    "model": "Xenova/multilingual-e5-small@761b726dd34fb83930e26aab4e9ac3899aa1fa78",
+    "base_url": "",
+    "model_sha256": "f80102d3f2a1229f387d3c81909990d8945513e347b0eab049f7de3c6f98c193",
+    "tokenizer_sha256": "0b44a9d7b51c3c62626640cda0e2c2f70fdacdc25bbbd68038369d14ebdf4c39",
+    "chunk_tokens": 448,
+    "overlap_tokens": 56,
+    "batch": 24,
+    "source_records": 4940,
+    "vectors": 8408,
+    "embedding_tokens_estimate": 2256930,
+    "seconds": 215.4,
+    "embedding_calls_this_run": 0,
+    "estimated_api_usd": 0
+  },
+  "source_hashes": {
+    "__init__.py": "fdc50613d483b015a3b7865135eac1c8c3ff235ce6077200d264fc762bfb7e89",
+    "__main__.py": "b77cf21a34c04171a005db503e627a4df80af67a3b6abce9f052e4c13ed1daa4",
+    "benchmark.py": "38506aa14fe47c961e94fc3bbdaf52eb35a89eb670011a18432ebc444f62ec7c",
+    "corpus.py": "974d4b0bba2bf6b81b05a395d1d03493be41510bbaf8f7effe8e52be3558b5ff",
+    "download.py": "445a722b6c5b1e8b84c6ab0551f214cdb7582ef25f552fcce7f59a82d137989a",
+    "event_benchmark.py": "12f67d9aaa9fa81ac18eac4dc43e1d062784ea6ea2569bf400d6c4b79c9f9051",
+    "event_order.py": "04ce290e5dddcb74065da2829c53be365bea2b37e182f973fe7e470c99c942e9",
+    "generation.py": "475175ac6e93e5565b517556568f532d0d999a3642275d9121917532c63e0786",
+    "graph.py": "8e5371fb1c10b06d7e4952e117831878819b84d566f658b555abae17c51676c2",
+    "official_council.py": "613fb4ad3c9649b3c040aefe816c537c88ccd20fb940eedce76a6611dd18788a",
+    "report.py": "f33353f8e10e7100b39bbd9e681958d8dcc02d9f2e4f37f62f370899d8fab2c4",
+    "retrieval.py": "d61a76c5bf7c0413aaa9edf0bd106edafdabaeab76b855bea0c5fd6e288b2f33",
+    "scoring.py": "a29481f8c92dcb4a59c3238d4a722fcc712fdfdcfd6067ee0464c7a5bac99916",
+    "settings.py": "44d7d71f8efd0279f1e37e6351b77325ad604a2a86c78777996b70d5dcb0a144",
+    "split.py": "c11c15cccb25f6a775bb8ec4cbc5c71e223a87e3c76cde7f30178638f81ad507",
+    "temporal.py": "82539509ef1a23c7b4aaeada9c3baa9a4a68a7eef22f09e7b2a454cef6a9668f",
+    "temporal_search.py": "0f48f3e276ab8cb6fd6ae24518cd7aa96c61f6190a53dedaaed6e946ef344ed2",
+    "vector.py": "4248703ec26c76cc0a5341dcc63dd197c8cb226208fa3dce2f2322346e814c4a"
+  },
+  "code_revision": null,
+  "model": "qwen2.5:14b",
+  "provider": "http://127.0.0.1:11434/v1",
+  "model_artifact_sha256": null,
+  "judges": [],
+  "judge_providers": [],
+  "temperature": 0,
+  "official_council_providers": false,
+  "max_output_tokens": 512,
+  "max_evidence_tokens": 2048,
+  "context_tokenizer_sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+  "compact_evidence_headers": false,
+  "top_k": 10,
+  "answer_schema_requested": true,
+  "routing": "TIDE original query fields and answer templates. Exact event parsing with optional official fallback.",
+  "answer_scoring": "upstream deterministic; perturbation verdict only",
+  "compact_deterministic_json": false,
+  "request_retry_limit": 3,
+  "max_concurrency": 1,
+  "local_ollama_model_digests": {
+    "qwen2.5:14b": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6"
+  },
+  "created_at": "2026-12-14T10:14:42.470702+00:00",
+  "updated_at": "2026-12-14T10:17:02.307520+00:00",
+  "completed_at": "2026-12-14T10:17:02.307520+00:00"
+}

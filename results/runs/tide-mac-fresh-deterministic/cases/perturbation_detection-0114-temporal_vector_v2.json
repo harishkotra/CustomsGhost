@@ -1,0 +1,252 @@
+{
+  "case_id": "perturbation_detection:114",
+  "task": "perturbation_detection",
+  "system": "temporal_vector_v2",
+  "thread_id": "cluster_00079_t0",
+  "question": {
+    "statement": "According to the 2013-07-01 SRO 219-2013, the fee for inspecting a consignment with a CIF value of US$ 5000 or less is set at US$ 250.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The statement claims that the fee for inspecting a consignment with a CIF value of US$ 5000 or less is set at US$ 250. However, according to the SRO 219-2013 dated 2013-07-01, the fee for inspecting a consignment with a CIF value of US$ 5000 or less is US$ 175, not US$ 250. The fee of US$ 250 is for consignments with a CIF value of more than US$ 5000.\", \"verdict\": \"INCORRECT\"}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_vector_v2",
+    "query": "According to the 2013-07-01 SRO 219-2013, the fee for inspecting a consignment with a CIF value of US$ 5000 or less is set at US$ 250.",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "20130701_219-AIN_2013_2458-Customs_১ জুলাই, ২০১৩_clause_1",
+          "clause_id": "20130701_219-AIN_2013_2458-Customs_১ জুলাই, ২০১৩_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_1462",
+          "title": "এস.আর.ও. নং- ২১৯-আইন/২০১৩/২৪৫৮/কাস্টমস",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:219/2013",
+          "document": "20130701_219-AIN_2013_2458-Customs",
+          "source_file": "customs_sros_OCR/20130701_219-AIN_2013_2458-Customs/20130701_219-AIN_2013_2458-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20130701_219-AIN_2013_2458-Customs/20130701_219-AIN_2013_2458-Customs_output.json",
+          "ocr_identifier_date": "2013-07-01",
+          "archive_date": "2013-07-01",
+          "publication_date": null,
+          "issuance_date": "2013-07-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.06847826086956521,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "উপ-বিধি (১ক) সন্নিবেশিত হইবে, যথা:-\n\n“(১ক) উপ-বিধি (১) এ যাহা কিছুই থাকুক না কেন, সংশ্লিষ্ট আমদানিকারককে নিম্নবর্ণিত ক্ষেত্রে পিএসআই সংস্থাকে নিম্নবর্ণিত ফি পরিশোধ করিতে হইবে, যথা :-\n\n(ক) US$ 5000 এর সমান কিংবা কম মূল্যের (CIF) মানের পণ্য চালান পরীক্ষাপূর্বক প্রত্যয়নপত্র অথবা ক্ষেত্রমত এনএনআরএফ ইস্যুর জন্য US$ 175; এবং\n\n(খ) US$ 5000 এর অধিক মূল্যের (CIF) পণ্যচালান পরীক্ষাপূর্বক প্রত্যয়নপত্র অথবা ক্ষেত্রমত এনএনআরএফ ইস্যুর জন্য US$ 250:\n\nতবে শর্ত থাকে যে, ঋণপত্রে আংশিক বোঝাইকরণের শর্ত না থাকিলে প্রতিটি L/C এর প",
+        "text_offsets": [
+          260,
+          776
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_223-AIN_2025_45_Customs_২৯ মে, ২০২৫ খ্রিস্টাব্দ_clause_2",
+          "clause_id": "20250602_223-AIN_2025_45_Customs_২৯ মে, ২০২৫ খ্রিস্টাব্দ_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_3103",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:223/2025",
+          "document": "20250602_223-AIN_2025_45_Customs",
+          "source_file": "customs_sros_OCR/20250602_223-AIN_2025_45_Customs/20250602_223-AIN_2025_45_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_223-AIN_2025_45_Customs/20250602_223-AIN_2025_45_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05017123287671233,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "২। ১ জুলাই, ২০১৩ তারিখে জারীকৃত প্রজ্ঞাপন এস.আর.ও. নং ২১৫-আইন/ ২০১৩ /২৪৫৪/কাস্টমস এতদ্দ্বারা রহিত করিল।",
+        "text_offsets": [
+          0,
+          103
+        ]
+      },
+      {
+        "source": {
+          "id": "20180626_198-AIN_2018_30_Customs_২৬ জুন, ২০১৮_clause_9",
+          "clause_id": "20180626_198-AIN_2018_30_Customs_২৬ জুন, ২০১৮_clause_9",
+          "section": "clause_9",
+          "merged_clause_id": "clause_1875",
+          "title": "সেবার ফিস",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:198/2018",
+          "document": "20180626_198-AIN_2018_30_Customs",
+          "source_file": "customs_sros_OCR/20180626_198-AIN_2018_30_Customs/20180626_198-AIN_2018_30_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20180626_198-AIN_2018_30_Customs/20180626_198-AIN_2018_30_Customs_output.json",
+          "ocr_identifier_date": "2018-06-26",
+          "archive_date": "2018-06-26",
+          "publication_date": null,
+          "issuance_date": "2018-06-26",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.04802423400478505,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "৯। সেবার ফিস।- এই বিধিমালার অধীন প্রতি কন্টেইনারে ইলেকট্রনিক সীল ও লক সেবা প্রদানের ক্ষেত্রে ৪৮ (আটচল্লিশ) ঘণ্টার জন্য, প্রতি কাভার্ড ভ্যান বা ট্রাক ৬০০/- (ছয় শত) টাকা এবং ৪৮ (আটচল্লিশ) ঘণ্টার পরবর্তী প্রতি ঘণ্টার জন্য ৫০ (পঞ্চাশ) টাকা হারে ফিস প্রদেয় হইবে।",
+        "text_offsets": [
+          0,
+          257
+        ]
+      },
+      {
+        "source": {
+          "id": "20130606_164-AIN_2013_2451-Customs_০৬ জুন, ২০১৩_clause_1",
+          "clause_id": "20130606_164-AIN_2013_2451-Customs_০৬ জুন, ২০১৩_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_1449",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:164/2013",
+          "document": "20130606_164-AIN_2013_2451-Customs",
+          "source_file": "customs_sros_OCR/20130606_164-AIN_2013_2451-Customs/20130606_164-AIN_2013_2451-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20130606_164-AIN_2013_2451-Customs/20130606_164-AIN_2013_2451-Customs_output.json",
+          "ocr_identifier_date": "2013-06-06",
+          "archive_date": "2013-06-06",
+          "publication_date": null,
+          "issuance_date": "2013-06-06",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.045894428152492665,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "(১) বিধি ২ এর দফা (খ) এর পর নিম্নরূপ নতুন দফা (খখ) সন্নিবেশিত হইবে, যথা:-\n\n\"(খখ) \"প্রাক-জাহাজীকরণ পরিদর্শন সংস্থা\" অর্থ প্রাক-শিম্পমেন্ট ইন্সপেকশন বিধিমালা, ২০০২ এ সংজ্ঞায়িত প্রাক-জাহাজীকরণ পরিদর্শন সংস্থা;\";",
+        "text_offsets": [
+          0,
+          209
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_234",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_234",
+          "section": "clause_234",
+          "merged_clause_id": "clause_561",
+          "title": "Review Committee",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.04549154594788537,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "2[3[193C, Review Committee.- 4[(1) There shall be a Review Committee consisting of such number of members as the Board may determine for the purposes of reviewing any matter related to the Clean Report of Findings (CRF) issued by the pre-shipment inspection agencies appointed by the Government under section 25A.]\n(2) Any person aggrieved by any decision of the Review Committee may prefer an appeal to the Appellate Tribunal constituted under section 196.\n(3) The Appellate Tribunal may, after making such enquiry as it considers necessary and after giving the Commissioner or his authorised representative, the local representative of the concerned pre-shipment inspection agency, and the importer an opportunity of being heard, if they so desire, pass such order as it thinks fit, including fixing the price of the subject goods for the purpose of final assessment.\n(4) No fee shall be payable for an appeal under this section.]",
+        "text_offsets": [
+          0,
+          932
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_31",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_31",
+          "section": "clause_31",
+          "merged_clause_id": "clause_358",
+          "title": "Pre-shipment inspection agencies and assessment on the basis of their certificates",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.04170366716000658,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 6,
+        "text": " assessment, unless otherwise prescribed.\"]\n(3) For the purposes of this section, \"price\" means value of the",
+        "text_offsets": [
+          691,
+          799
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 30.34,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 0,
+      "sdk_expanded_candidates": 0,
+      "date_windows": [
+        [
+          "2013-07-01",
+          "2013-07-01"
+        ]
+      ],
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 30.34,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 21862.45,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2276,
+    "completion_tokens": 147,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 2,
+  "gold_evidence_recall": 0.5,
+  "gold_evidence_hit": true,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

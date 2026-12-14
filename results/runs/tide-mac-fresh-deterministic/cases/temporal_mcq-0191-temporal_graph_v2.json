@@ -1,0 +1,164 @@
+{
+  "case_id": "temporal_mcq:191",
+  "task": "temporal_mcq",
+  "system": "temporal_graph_v2",
+  "thread_id": "cluster_00352_t1",
+  "question": {
+    "question": "Which of the following was true regarding the Licensing Authority composition as of 2016-06-05?",
+    "options": [
+      "The composition allowed for any customs officer to serve as member-secretary.",
+      "The authority was exclusively composed of Joint Commissioners.",
+      "The composition was strictly defined by the availability of specific senior ranking officers at the custom house.",
+      "The structure was already fully flexible with no hierarchy."
+    ]
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not contain specific information about the composition of the Licensing Authority or the hierarchy of officers involved. However, the options suggest a focus on the structure and hierarchy of the authority. Given the context of customs regulations and the formal nature of the documents, it is most likely that the authority would have a defined structure involving specific senior ranking officers rather than being entirely flexible or open to any customs officer.\", \"choice_index\": 2}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": 2,
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_graph_v2",
+    "query": "Which of the following was true regarding the Licensing Authority composition as of 2016-06-05?",
+    "as_of": "2016-06-05",
+    "date_resolution": "single dated reference",
+    "evidence": [
+      {
+        "source": {
+          "id": "metadata_171",
+          "clause_id": "metadata_3",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "“ফরম-খ” নিজস্ব পণ্য খালাসের (Self Clearance) জন্য লাইসেন্স প্রাপ্তির আবেদন",
+          "kind": "metadata",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20160605_CF_Agents_licensing_Rules_2016",
+          "source_file": "customs_rules_OCR/20160605_CF_Agents_licensing_Rules_2016/20160605_CF_Agents_licensing_Rules_2016_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20160605_CF_Agents_licensing_Rules_2016/20160605_CF_Agents_licensing_Rules_2016_output.json",
+          "ocr_identifier_date": "2016-06-02",
+          "archive_date": "2016-06-05",
+          "publication_date": null,
+          "issuance_date": "2016-06-02",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.07539393939393939,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "effective date unknown",
+        "rank": 1,
+        "text": "“ফরম-খ”\nনিজস্ব পণ্য খালাসের (Self Clearance) জন্য লাইসেন্স প্রাপ্তির আবেদন\n(বিধি ৬ দ্রষ্টব্য)\nকোর্ট ফি স্ট্যাম্প\nবরাবর,\nসভাপতি\nলাইসেন্সিং কর্তৃপক্ষ\n-------------------\nমহোদয়,\nআমি/আমরা --------------------------------------- কাস্টমস এজেন্ট লাইসেন্সিং বিধিমালা, ২০১৬ এর আওতায় কাস্টমস এজেন্টস হিসাবে ব্যবসা পরিচালনার জন্য আবেদন করিতেছি।\n\nবিস্তারিত তথ্যাদি নিম্নে প্রদত্ত হইল, যথা :-\n১। কোম্পানির/প্রতিষ্ঠানের নাম :\n২। কোম্পানির/প্রতিষ্ঠানের ঠিকানা :\n৩। ব্যবসার ধরন (ব্যক্তি মালিকানাধীন, যৌথ মালিকানাধীন, অংশীদারীত্বমূলক, লিমিটেড কোম্পানি ইত্যাদি) :\n৪। যৌথকারবারের ক্ষেত্রে",
+        "text_offsets": [
+          0,
+          569
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_739",
+          "clause_id": "metadata_3",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "ফরম-খ: নিজস্ব পণ্য খালাসের (Self Clearance) জন্য লাইসেন্স প্রাপ্তির আবেদন (বিধি ৬ দ্রষ্টব্য)",
+          "kind": "metadata",
+          "instrument_type": "sros",
+          "instrument": "sro:174/2016",
+          "document": "20160602_174-AIN_2016_36-Customs",
+          "source_file": "customs_sros_OCR/20160602_174-AIN_2016_36-Customs/20160602_174-AIN_2016_36-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20160602_174-AIN_2016_36-Customs/20160602_174-AIN_2016_36-Customs_output.json",
+          "ocr_identifier_date": "2016-06-02",
+          "archive_date": "2016-06-02",
+          "publication_date": null,
+          "issuance_date": "2016-06-02",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.0732034632034632,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "effective date unknown",
+        "rank": 2,
+        "text": "“ফরম-খ”\nনিজস্ব পণ্য খালাসের (Self Clearance) জন্য লাইসেন্স প্রাপ্তির আবেদন\n(বিধি ৬ দ্রষ্টব্য)\n\nকোর্ট ফি স্ট্যাম্প\nবরাবর,\nসভাপতি\nলাইসেন্সিং কর্তৃপক্ষ\n-------------------\nমহোদয়,\n\nআমি/আমরা --------------------------------------- কাস্টমস এজেন্ট লাইসেন্সিং বিধিমালা, ২০১৬ এর আওতায় কাস্টমস এজেন্টস হিসাবে ব্যবসা পরিচালনার জন্য আবেদন করিতেছি।\n\nবিস্তারিত তথ্যাদি নিম্নে প্রদত্ত হইল, যথা :-\n১। কোম্পানির/প্রতিষ্ঠানের নাম :\n২। কোম্পানির/প্রতিষ্ঠানের ঠিকানা :\n৩। ব্যবসার ধরন (ব্যক্তি মালিকানাধীন, যৌথ মালিকানাধীন, অংশীদারীত্বমূলক, লিমিটেড কোম্পানি ইত্যাদি) :\n৪। যৌথকারবারের ক্ষেত্রে",
+        "text_offsets": [
+          0,
+          571
+        ]
+      },
+      {
+        "source": {
+          "id": "20160602_174-AIN_2016_36-Customs_২ জুন, ২০১৬ খ্রিস্টাব্দ (2 June 2016)_clause_9",
+          "clause_id": "20160602_174-AIN_2016_36-Customs_২ জুন, ২০১৬ খ্রিস্টাব্দ (2 June 2016)_clause_9",
+          "section": "clause_9",
+          "merged_clause_id": "clause_1665",
+          "title": "লাইসেন্স নবায়ন",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:174/2016",
+          "document": "20160602_174-AIN_2016_36-Customs",
+          "source_file": "customs_sros_OCR/20160602_174-AIN_2016_36-Customs/20160602_174-AIN_2016_36-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20160602_174-AIN_2016_36-Customs/20160602_174-AIN_2016_36-Customs_output.json",
+          "ocr_identifier_date": "2016-06-02",
+          "archive_date": "2016-06-02",
+          "publication_date": null,
+          "issuance_date": "2016-06-02",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.0711888111888112,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "effective date unknown",
+        "rank": 3,
+        "text": "৯। লাইসেন্স নবায়ন।— (১) লাইসেন্সের মেয়াদ অতিক্রান্ত হইবার ৪৫ (পঁয়তাল্লিশ) কার্যদিবস পূর্বে লাইসেন্সিং কর্তৃপক্ষের নিকট কাস্টম হাউসের ক্ষেত্রে ১০ (দশ) হাজার টাকা এবং স্থল কাস্টমস স্টেশনের ক্ষেত্রে ৫ (পাঁচ) হাজার টাকা নবায়ন ফি পরিশোধপূর্বক কাস্টমস এজেন্টকে লাইসেন্স নবায়নের জন্য নিম্নবর্ণিত দলিলাদিসহ আবেদন করিতে হইবে, যথা :-\n(ক) মূল লাইসেন্সের কপি;\n(L) হালনাগাদ ট্রেড লাইসেন্সের কপি;\n(M) হালনাগাদ আয়কর সনদের কপি;\n(N) হালনাগাদ অফিস ভাড়ার চুক্তিপত্র এবং উক্তরূপ ভাড়ার বিপরীতে পরিশোধিত মূসক চাল",
+        "text_offsets": [
+          0,
+          491
+        ]
+      }
+    ],
+    "context_tokens": 1989,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 216.25,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 35,
+      "sdk_expanded_candidates": 72,
+      "date_windows": [
+        [
+          "2016-06-05",
+          "2016-06-05"
+        ]
+      ],
+      "ranked_candidates": 84,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 216.25,
+  "context_tokens": 1989,
+  "explanation": null,
+  "generation_ms": 4899.67,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2198,
+    "completion_tokens": 94,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 3,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

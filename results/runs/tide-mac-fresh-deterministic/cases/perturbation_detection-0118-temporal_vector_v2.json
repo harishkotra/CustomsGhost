@@ -1,0 +1,345 @@
+{
+  "case_id": "perturbation_detection:118",
+  "task": "perturbation_detection",
+  "system": "temporal_vector_v2",
+  "thread_id": "cluster_00079_t0",
+  "question": {
+    "statement": "The 2023-09-27 NBR Directive introduced a new tiered fee structure for PSI agencies based on the CIF value of the imported goods.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not contain any information about a 2023-09-27 NBR Directive or a new tiered fee structure for PSI agencies based on the CIF value of imported goods. The documents are related to customs post-clearance audit manuals and procedures, but do not mention any specific directive or fee structure.\", \"verdict\": \"INCORRECT\"}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_vector_v2",
+    "query": "The 2023-09-27 NBR Directive introduced a new tiered fee structure for PSI agencies based on the CIF value of the imported goods.",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "metadata_97",
+          "clause_id": "metadata_12",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "অধ্যায়-৮ কাস্টমস পোস্ট ক্লিয়ারেন্স অডিট পরবর্তী পদক্ষেপ",
+          "kind": "metadata",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20230927",
+          "source_file": "customs_gos_OCR/20230927/20230927_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20230927/20230927_output.json",
+          "ocr_identifier_date": "2023-10-10",
+          "archive_date": "2023-09-27",
+          "publication_date": null,
+          "issuance_date": "2023-09-27",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.06666666666666667,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "কাস্টমস পোস্ট ক্লিয়ারেন্স অডিট ম্যানুয়াল, ২০২৩\nঅধ্যায়-৮\nকাস্টমস পোস্ট ক্লিয়ারেন্স অডিট পরবর্তী পদক্ষেপ",
+        "text_offsets": [
+          0,
+          106
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_92",
+          "clause_id": "metadata_7",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "পোস্ট ক্লিয়ারেন্স অডিট চক্র",
+          "kind": "metadata",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20230927",
+          "source_file": "customs_gos_OCR/20230927/20230927_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20230927/20230927_output.json",
+          "ocr_identifier_date": "2023-10-10",
+          "archive_date": "2023-09-27",
+          "publication_date": null,
+          "issuance_date": "2023-09-27",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05625,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "কাস্টমস পোস্ট ক্লিয়ারেন্স অডিট ম্যানুয়াল, ২০২৩\nপোস্ট ক্লিয়ারেন্স অডিট চক্র\n\n[লেখচিত্র-৩.২ পোস্ট ক্লিয়ারেন্স অডিট চক্র]",
+        "text_offsets": [
+          0,
+          122
+        ]
+      },
+      {
+        "source": {
+          "id": "20200611_127-AIN_2020_78_Customs_৩ জুন, ২০২০_clause_2",
+          "clause_id": "20200611_127-AIN_2020_78_Customs_৩ জুন, ২০২০_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_2006",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:127/2020",
+          "document": "20200611_127-AIN_2020_78_Customs",
+          "source_file": "customs_sros_OCR/20200611_127-AIN_2020_78_Customs/20200611_127-AIN_2020_78_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20200611_127-AIN_2020_78_Customs/20200611_127-AIN_2020_78_Customs_output.json",
+          "ocr_identifier_date": "2020-06-03",
+          "archive_date": "2020-06-11",
+          "publication_date": null,
+          "issuance_date": "2020-06-03",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05060435132957293,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "২। ৩০ মে, ২০১৮ খ্রিস্টাব্দ তারিখে জারীকৃত জাতীয় রাজস্ব বোর্ডের বিশেষ আদেশ প্রজ্ঞাপন নং ২১৮/২০১৮/কাস্টমস এতদ্দ্বারা রহিত করা হইল।",
+        "text_offsets": [
+          0,
+          128
+        ]
+      },
+      {
+        "source": {
+          "id": "20230927_১০ অক্টোবর, ২০২৩_clause_69",
+          "clause_id": "20230927_১০ অক্টোবর, ২০২৩_clause_69",
+          "section": "clause_69",
+          "merged_clause_id": "clause_740",
+          "title": "৯.৩ অসত্য ঘোষণার ক্ষেত্রে অপরিশোধিত/কম পরিশোধিত শুল্ক-করাদিসহ জরিমানা আদায়ের ক্ষেত্রে করণীয় ধাপসমূহ",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20230927",
+          "source_file": "customs_gos_OCR/20230927/20230927_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20230927/20230927_output.json",
+          "ocr_identifier_date": "2023-10-10",
+          "archive_date": "2023-09-27",
+          "publication_date": null,
+          "issuance_date": "2023-09-27",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.04939024390243903,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "৯.৩ অসত্য ঘোষণার ক্ষেত্রে অপরিশোধিত/কম পরিশোধিত শুল্ক-করাদিসহ জরিমানা আদায়ের ক্ষেত্রে করণীয় ধাপসমূহ",
+        "text_offsets": [
+          0,
+          101
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_98",
+          "clause_id": "metadata_13",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "অধ্যায়-৯ পরিশিষ্টসমূহ",
+          "kind": "metadata",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20230927",
+          "source_file": "customs_gos_OCR/20230927/20230927_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20230927/20230927_output.json",
+          "ocr_identifier_date": "2023-10-10",
+          "archive_date": "2023-09-27",
+          "publication_date": null,
+          "issuance_date": "2023-09-27",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.04880952380952381,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "কাস্টমস পোস্ট ক্লিয়ারেন্স অডিট ম্যানুয়াল, ২০২৩\nঅধ্যায়-৯\nপরিশিষ্টসমূহ",
+        "text_offsets": [
+          0,
+          71
+        ]
+      },
+      {
+        "source": {
+          "id": "20240924_২৩-০৯-২০২৪_clause_2",
+          "clause_id": "20240924_২৩-০৯-২০২৪_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_790",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20240924",
+          "source_file": "customs_gos_OCR/20240924/20240924_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20240924/20240924_output.json",
+          "ocr_identifier_date": null,
+          "archive_date": "2024-09-24",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.0486686659396583,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 6,
+        "text": "২। সাব-কন্ট্রাক্ট বা চুক্তিভিত্তিক পণ্য উৎপাদনপূর্বক রপ্তানি সংক্রান্ত এ আদেশ জনস্বার্থে কাস্টমস আইন ২০২৩ এর ধারা ২৬৬ এ প্রদত্ত ক্ষমতাবলে জারি করা হইলো এবং অবিলম্বে তা কার্যকর হইবে।",
+        "text_offsets": [
+          0,
+          181
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_91",
+          "clause_id": "metadata_6",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "অধ্যায়-৩ অডিট কার্যক্রমের ধরণ",
+          "kind": "metadata",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20230927",
+          "source_file": "customs_gos_OCR/20230927/20230927_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20230927/20230927_output.json",
+          "ocr_identifier_date": "2023-10-10",
+          "archive_date": "2023-09-27",
+          "publication_date": null,
+          "issuance_date": "2023-09-27",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.04825581395348837,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 7,
+        "text": "কাস্টমস পোস্ট ক্লিয়ারেন্স অডিট ম্যানুয়াল, ২০২৩\nঅধ্যায়-৩\nঅডিট কার্যক্রমের ধরণ",
+        "text_offsets": [
+          0,
+          79
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_93",
+          "clause_id": "metadata_8",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "অধ্যায়-৪ রিস্ক ম্যানেজমেন্ট এর ভিত্তিতে অডিটের জন্য ব্যক্তি/প্রতিষ্ঠান নির্বাচন কৌশল",
+          "kind": "metadata",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20230927",
+          "source_file": "customs_gos_OCR/20230927/20230927_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20230927/20230927_output.json",
+          "ocr_identifier_date": "2023-10-10",
+          "archive_date": "2023-09-27",
+          "publication_date": null,
+          "issuance_date": "2023-09-27",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.04722222222222222,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 8,
+        "text": "কাস্টমস পোস্ট ক্লিয়ারেন্স অডিট ম্যানুয়াল, ২০২৩\nঅধ্যায়-৪\nরিস্ক ম্যানেজমেন্ট এর ভিত্তিতে অডিটের জন্য ব্যক্তি/প্রতিষ্ঠান নির্বাচন কৌশল",
+        "text_offsets": [
+          0,
+          134
+        ]
+      },
+      {
+        "source": {
+          "id": "20240912_১২-০৯-২০২৪_clause_4",
+          "clause_id": "20240912_১২-০৯-২০২৪_clause_4",
+          "section": "clause_4",
+          "merged_clause_id": "clause_786",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20240912",
+          "source_file": "customs_gos_OCR/20240912/20240912_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20240912/20240912_output.json",
+          "ocr_identifier_date": null,
+          "archive_date": "2024-09-12",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.04653722261989979,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 9,
+        "text": "৪। কাস্টমস আইন, ২০২৩ (২০২৩",
+        "text_offsets": [
+          0,
+          26
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 27.82,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 0,
+      "sdk_expanded_candidates": 0,
+      "date_windows": [
+        [
+          "2023-09-27",
+          "2023-09-27"
+        ]
+      ],
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 27.82,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 18182.21,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2255,
+    "completion_tokens": 83,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 6,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

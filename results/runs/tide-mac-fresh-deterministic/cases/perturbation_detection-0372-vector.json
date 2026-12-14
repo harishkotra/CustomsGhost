@@ -1,0 +1,274 @@
+{
+  "case_id": "perturbation_detection:372",
+  "task": "perturbation_detection",
+  "system": "vector",
+  "thread_id": "cluster_00513_t0",
+  "question": {
+    "statement": "Under the AEO Rules 2024, the formalization of rejection criteria for tier promotion and cancellation due to non-compliance was introduced on 2025-02-17.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not contain any information regarding the formalization of rejection criteria for tier promotion and cancellation due to non-compliance on 2025-02-17. The documents mention the revocation of certain SROs from 2024 but do not provide details about specific rules or criteria introduced in February 2025.\", \"verdict\": \"INCORRECT\"}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "vector",
+    "query": "Under the AEO Rules 2024, the formalization of rejection criteria for tier promotion and cancellation due to non-compliance was introduced on 2025-02-17.",
+    "as_of": null,
+    "date_resolution": "unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_150",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_150",
+          "section": "clause_150",
+          "merged_clause_id": "clause_940",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8556072115898132,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": "১. অথরাইজড ইকোনমিক অপারেটর (স্বীকৃতি প্রদান) বিধিমালা, ২০১৮ এর আওতায় স্বীকৃতি সনদপ্রাপ্ত অথরাইজড ইকোনমিক অপারেটরগণের প্রতিষ্ঠান ও সুবিধা নতুন অথরাইজড ইকোনমিক অপারেটর (স্বীকৃতি প্রদান ও পরিচালনা) বিধিমালা, ২০২৪ এর বিধি ২০ অনুসারে ব্যবস্থিত হবে।",
+        "text_offsets": [
+          0,
+          243
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_207-AIN_2025_29_Customs_২৯ মে, ২০২৫_clause_2",
+          "clause_id": "20250602_207-AIN_2025_29_Customs_২৯ মে, ২০২৫_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_3059",
+          "title": "২৯ মে, ২০২৪ খ্রিষ্টাব্দে জারীকৃত প্রজ্ঞাপন রহিতকরণ",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:207/2025",
+          "document": "20250602_207-AIN_2025_29_Customs",
+          "source_file": "customs_sros_OCR/20250602_207-AIN_2025_29_Customs/20250602_207-AIN_2025_29_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_207-AIN_2025_29_Customs/20250602_207-AIN_2025_29_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8515876531600952,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "২। ২৯ মে, ২০২৪ খ্রিষ্টাব্দে জারীকৃত প্রজ্ঞাপন এস,আর,ও নং- ১৭৫-আইন/২০২৪/২৭/কাস্টমস এতদ্দ্বারা রহিত করা হইল।",
+        "text_offsets": [
+          0,
+          106
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_226-AIN_2025_48_Customs_২৯ মে, ২০২৫_clause_3",
+          "clause_id": "20250602_226-AIN_2025_48_Customs_২৯ মে, ২০২৫_clause_3",
+          "section": "clause_3",
+          "merged_clause_id": "clause_3112",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:226/2025",
+          "document": "20250602_226-AIN_2025_48_Customs",
+          "source_file": "customs_sros_OCR/20250602_226-AIN_2025_48_Customs/20250602_226-AIN_2025_48_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_226-AIN_2025_48_Customs/20250602_226-AIN_2025_48_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8497129678726196,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "৩। ২৯ মে, ২০২৪ তারিখে জারীকৃত প্রজ্ঞাপন এস.আর.ও. নং ২০২-আইন/২০২৪/৫৪/কাস্টমস এতদ্দ্বারা রহিত করা হইল।",
+        "text_offsets": [
+          0,
+          100
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_208-AIN_2025_30_Customs_২৯ মে, ২০২৫_clause_4",
+          "clause_id": "20250602_208-AIN_2025_30_Customs_২৯ মে, ২০২৫_clause_4",
+          "section": "clause_4",
+          "merged_clause_id": "clause_3064",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:208/2025",
+          "document": "20250602_208-AIN_2025_30_Customs",
+          "source_file": "customs_sros_OCR/20250602_208-AIN_2025_30_Customs/20250602_208-AIN_2025_30_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_208-AIN_2025_30_Customs/20250602_208-AIN_2025_30_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8493122458457947,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": "৪। ২৯ মে, ২০২৪ তারিখে জারীকৃত প্রজ্ঞাপন এস.আর.ও. নং ১৭৭-আইন/২০২৪/২৯/কাস্টমস এতদ্দ্বারা রহিত করা হইল।",
+        "text_offsets": [
+          0,
+          100
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_151",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_151",
+          "section": "clause_151",
+          "merged_clause_id": "clause_941",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8488948345184326,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 5,
+        "text": "২. সেন্টার পুরাতন বিধিমালার আওতায় স্বীকৃতিপ্রাপ্ত প্রতিষ্ঠানকে অথরাইজড ইকোনমিক অপারেটর (স্বীকৃতি প্রদান ও পরিচালনা) বিধিমালা, ২০২৪ এর আওতায় শ্রেণি-১ হিসাবে গণ্য করে পুরাতন সনদ বাতিলক্রমে নতুন স্বীকৃতি সনদ নম্বর ও সনদ প্রদান করবে এবং",
+        "text_offsets": [
+          0,
+          232
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_115",
+          "clause_id": "metadata_3",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "বিষয়: অথরাইজড ইকোনমিক অপারেটর (স্বীকৃতি প্রদান ও পরিচালনা) বিধিমালা, ২০২৪ এর উদ্দেশ্য বাস্তবায়নকল্পে বিস্তারিত কার্যপদ্ধতি সংক্রান্ত স্ট্যান্ডার্ড অপারেটিং প্রসিডিউর (Standard Operating Procedure) জারীকরণ।",
+          "kind": "metadata",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.846808910369873,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 6,
+        "text": "বিষয়: অথরাইজড ইকোনমিক অপারেটর (স্বীকৃতি প্রদান ও পরিচালনা) বিধিমালা, ২০২৪ এর উদ্দেশ্য বাস্তবায়নকল্পে বিস্তারিত কার্যপদ্ধতি সংক্রান্ত স্ট্যান্ডার্ড অপারেটিং প্রসিডিউর (Standard Operating Procedure) জারীকরণ।",
+        "text_offsets": [
+          0,
+          207
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_19",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_19",
+          "section": "clause_19",
+          "merged_clause_id": "clause_809",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8454557061195374,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 7,
+        "text": "্রতিষ্ঠানের বা AEO স",
+        "text_offsets": [
+          105,
+          125
+        ]
+      }
+    ],
+    "context_tokens": 2046,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 18.04,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 18.04,
+  "context_tokens": 2046,
+  "explanation": null,
+  "generation_ms": 18383.37,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2253,
+    "completion_tokens": 89,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 10,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

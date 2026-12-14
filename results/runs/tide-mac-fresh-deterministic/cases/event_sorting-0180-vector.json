@@ -1,0 +1,223 @@
+{
+  "case_id": "event_sorting:180",
+  "task": "event_sorting",
+  "system": "vector",
+  "thread_id": "cluster_00750_t0",
+  "question": {
+    "question": "Arrange these events in chronological order (earliest first).",
+    "events_shuffled": [
+      "The customs authority formalizes the status of Authorized Economic Operators and introduces a tiered classification system for eligible entities.",
+      "Manufacturers are required to submit reports detailing raw material requirements and waste projections for each unit of production to the customs authorities.",
+      "Customs stations are mandated to implement automated identification markers for accredited entities and provide priority treatment for their imports and exports during assessment and physical inspection."
+    ]
+  },
+  "answer": "{\"ordered_indices\": [0, 2, 1]}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": [
+      0,
+      2,
+      1
+    ],
+    "method": "json_indices",
+    "format_failure": false,
+    "kendall_tau": -0.33333333333333337,
+    "pairwise_accuracy": 0.3333333333333333
+  },
+  "trace": {
+    "system": "vector",
+    "query": "The customs authority formalizes the status of Authorized Economic Operators and introduces a tiered classification system for eligible entities.\nManufacturers are required to submit reports detailing raw material requirements and waste projections for each unit of production to the customs authorities.\nCustoms stations are mandated to implement automated identification markers for accredited entities and provide priority treatment for their imports and exports during assessment and physical inspection.",
+    "as_of": null,
+    "date_resolution": "unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_109",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_109",
+          "section": "clause_109",
+          "merged_clause_id": "clause_899",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8629875183105469,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": "২০. নিজস্ব অজ্ঞানে আমদানি পণ্য বা রপ্তানি পণ্য কায়িক পরীক্ষা করার অনুমতি প্রদান করা হলে কাস্টমস স্টেশনের দায়িত্বপ্রাপ্ত কর্মকর্তা সংশ্লিষ্ট কাস্টমস, এক্সাইজ ও ভ্যাট বিভাগ বরাবর পরিশিষ্ট ৭.৩ মোতাবেক কায়িক পরীক্ষা সম্পাদনের জন্য লিখিত অনুরোধ প্রেরণ করবে।",
+        "text_offsets": [
+          0,
+          252
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_113",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_113",
+          "section": "clause_113",
+          "merged_clause_id": "clause_903",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8615388870239258,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "২৪. কাস্টমস, এক্সাইজ ও ভ্যাট বিভাগের দায়িত্বপ্রাপ্ত কর্মকর্তা আমদানিকারক বা রপ্তানিকারকের অজ্ঞানে কায়িক পরীক্ষার জন্য মনোনীত যথোপযুক্ত কাস্টমস কর্মকর্তার যাতায়াত ও আনুষঙ্গিক ব্যয় এবং মার্চেন্ডাইজ ওভারটাইম (MOT) ক্ষেত্রমতো, আমদানিকারক বা রপ্তানিকারক কর্তৃক বহনের জন্য নির্দেশনা প্রদান করতে পারবে।",
+        "text_offsets": [
+          0,
+          295
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_69",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_69",
+          "section": "clause_69",
+          "merged_clause_id": "clause_859",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8590640425682068,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "৭. স্বীকৃতিপ্রাপ্ত প্রতিষ্ঠানের আমদানিকৃত বা রপ্তানিকৃত পণ্য স্ক্যানিং এর ক্ষেত্রে কাস্টমস স্টেশন অগ্রাধিকার প্রদান করবে এবং সম্ভব হলে তাদের জন্য বিশেষায়িত স্ক্যানিং লেইন চালু করবে। কাস্টমস স্টেশন কর্তৃপক্ষ এক্ষেত্রে বন্দর কর্তৃপক্ষ, অফডকসহ অন্যান্য পক্ষের সাথে প্রয়োজনীয় যোগাযোগ করবে এবং এ উদ্দেশ্যে প্রয়োজনীয় অফিস আদেশ জারি করবে।",
+        "text_offsets": [
+          0,
+          331
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_206-AIN_2024_58_Customs_২৯ মে, ২০২৪ খ্রিষ্টাব্দ_clause_3",
+          "clause_id": "20240606_206-AIN_2024_58_Customs_২৯ মে, ২০২৪ খ্রিষ্টাব্দ_clause_3",
+          "section": "clause_3",
+          "merged_clause_id": "clause_2735",
+          "title": "পণ্য ঘোষণা ফরম",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:206/2024",
+          "document": "20240606_206-AIN_2024_58_Customs",
+          "source_file": "customs_sros_OCR/20240606_206-AIN_2024_58_Customs/20240606_206-AIN_2024_58_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_206-AIN_2024_58_Customs/20240606_206-AIN_2024_58_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8585306406021118,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": "৩। পণ্য ঘোষণা ফরম।⎯ সকল প্রকার আমদানি ও রপ্তানি পণ্যচালানের জন্য পরিশিষ্ট-১ এ বর্ণিত পণ্য ঘোষণা ফরম আমদানিকারক বা রপ্তানিকারক বা তাহার নিয়োজিত এজেন্ট কর্তৃক সঠিকভাবে পূরণ করিয়া সকল প্রয়োজনীয় দলিলাদিসহ যথাযথ কর্মকর্তার নিকট দাখিল করিতে হইবে।",
+        "text_offsets": [
+          0,
+          240
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_105",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_105",
+          "section": "clause_105",
+          "merged_clause_id": "clause_895",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8566008806228638,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 5,
+        "text": "১৬. শ্রেণি-৩ (Tier-3) এর কোনো স্বীকৃতিপ্রাপ্ত প্রতিষ্ঠান তার নিজস্ব অজ্ঞানে আমদানি পণ্য বা রপ্তানিব্য পণ্য কায়িক পরীক্ষা করার জন্য সংশ্লিষ্ট কাস্টমস স্টেশনের দায়িত্বপ্রাপ্ত প্রধান বরাবর আবেদন করতে পারবে এবং উক্ত আবেদনের পরিপ্রেক্ষিতে সংশ্লিষ্ট কাস্টমস স্টেশনের দপ্তর প্রধান পরিশিষ্ট ৭.২ অনুসার",
+        "text_offsets": [
+          0,
+          293
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 21.1,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 21.1,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 13723.11,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2222,
+    "completion_tokens": 14,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 3,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

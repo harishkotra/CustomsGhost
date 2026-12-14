@@ -1,0 +1,243 @@
+{
+  "case_id": "perturbation_detection:64",
+  "task": "perturbation_detection",
+  "system": "vector",
+  "thread_id": "cluster_00023_t0",
+  "question": {
+    "statement": "The Customs Act 1969 empowers the Government to authorize customs officials holding the rank of Assistant Commissioner or above with the powers of a Second Class Magistrate for entry, search, and seizure.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The statement mentions that the Government can authorize customs officials to have the powers of a Second Class Magistrate, but according to Clause 158A of the Customs Act 1969, the Government may confer the powers of a Magistrate of the First Class on customs officers not below the rank of Assistant Commissioner. The statement is incorrect in specifying 'Second Class Magistrate' instead of 'First Class Magistrate'.\", \"verdict\": \"INCORRECT\"}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "vector",
+    "query": "The Customs Act 1969 empowers the Government to authorize customs officials holding the rank of Assistant Commissioner or above with the powers of a Second Class Magistrate for entry, search, and seizure.",
+    "as_of": null,
+    "date_resolution": "unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_185",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_185",
+          "section": "clause_185",
+          "merged_clause_id": "clause_512",
+          "title": "Conferring certain Powers of Magistrate 1st Class on Customs officers",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8957014083862305,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": "5[158A. Conferring certain Powers of Magistrate 1st Class on Customs officers.- For the purposes of entry search, seizure and arrest under this Act, the Government may, by notification in the official Gazette, confer the powers of a Magistrate of the First Class described in the Schedule III of the Code of Criminal Procedure, 1898 (Act V of 1898) on an officer of customs not below the rank of Assistant Commissioner.]",
+        "text_offsets": [
+          0,
+          420
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_5",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_5",
+          "section": "clause_5",
+          "merged_clause_id": "clause_332",
+          "title": "Delegation of Powers",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8625749349594116,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "1[5. Delegation of Powers.- The Board may, by notification in the official Gazette, and subject to such limitations or conditions, if any, as may be specified therein, empower by name or designation-\n8[(a) any Additional Commissioner of Customs to exercise any of the powers of a Commissioner of Customs specified in clauses (a), (b), (c) and (d) of section 3];\n(b) any 5[Joint Commissioner of Customs] to exercise the powers of an 2[Additional Commissioner of Customs] or a 3[Commissioner of Customs 4[specified at clauses (a), (c) and (d) of section 3]];\n(c) any 6[Deputy Commissioner of Customs] to exercise any of the powers of a 5[Joint Commissioner of Customs] or an 2[Additional Commissioner of Customs];\n(d) any 7[Assistant Commissioner of Customs] to exercise any of the powers of a 6[Deputy Commissioner of Customs];\n(e) any other officer of Customs to exercise any of the powers of an 7[Assistant Commissioner of Customs].",
+        "text_offsets": [
+          0,
+          933
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_190",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_190",
+          "section": "clause_190",
+          "merged_clause_id": "clause_517",
+          "title": "Power to search and arrest without warrant",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.86231529712677,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": " or cause of search to be made for such goods, documents or things in that place.\n(2) Any officer or person who makes a search or causes a search to be made under sub-section (1) shall leave a signed copy of the aforementioned statement in or about the place searched and shall, at the time the search is made or as soon as is practicable thereafter, deliver furthermore a signed copy of such statement to the occupier of the place at his last known address.\n(3) All searches made under this section shall be carried out mutatis mutandis in accordance with the provisions of the Code of Criminal Procedure, 1898 (Act V of 1898).\n(4) Notwithstanding anything contained in the foregoing sub-sections and subject to previous authorization by an officer of customs not below the rank of an 1[Assistant Commissioner of Customs], any officer of customs or any person duly empowered as such may, with respect to an offence 3[of smuggling]-\n(a) arrest without warrant any person concerned in such offence or against whom reasonable suspicion exists that he is about to be concerned in such offence;\n(b) enter and search without warrant any premises to make an arrest under clause (a), or to seize an goods which are reasonable suspected to be intended for 4[smuggling] contrary to any prohibition or restriction for the time being in force, and all documents or things which in his opinion will be useful for or relevant to any proceeding under this Act; and\n(c) for the purpose of arresting, detaining or taking into custody or preventing the escape of any person concerned or likely to be concerned in such offence, or for the purpose of seizing or preventing the removal of any goods in respect of which any such offence has occurred or is likely to occur, use or cause to be used such force to the extent of causing death as may be necessary.\n(5) The provisions of sub-section (4) shall apply only to the areas within five miles of the land frontier of 1[Bangladesh], and within a five mile belt running along the sea coast of 1[Bangladesh].\n(6) No suit, prosecution or other legal proceeding shall be instituted, except with the previous sanction in writing of the 2[Government], against any person in respect of anything done or purporting to be done in exercise of the powers conferred by sub-section (1) or sub-section (2) or, in the areas specified in sub-section (3), by sub-section (4).",
+        "text_offsets": [
+          698,
+          3087
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_34",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_34",
+          "section": "clause_34",
+          "merged_clause_id": "clause_361",
+          "title": "Requisition to produce documents",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8515987396240234,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": "2[26. Requisition to produce documents.- (1) Where-\n(a) an officer of Customs has reasons to believe that goods have been unlawfully imported, exported, under valued or overvalued, entered, removed, or otherwise unlawfully dealt with by any person contrary to this Act or that any person attempts to import, export, under or overvalue, enter, remove or otherwise deal with any goods; or\n(b) goods have been seized under this Act, an officer of Customs not below the rank of an Assistant Commissioner may, by notice in writing, require that person or any person whom the officer suspects to be or to have been the owner, importer or exporter of those goods, or agent thereof, as the case may be, as and when required, to produce and deliver to the officer or to any other specified Customs officer all books of account, invoice books, or other books, records or documents in which any entry or memorandum appears or may be supposed to appear in respect of the purchase, importation, exportation, cost, or value of, or payment for, the goods and any other goods so imported or exported or otherwise dealt with within a period of three years preceding the date of the notice.\n(2) In addition to the requirements of sub-section (1) of this section, an officer of Customs not below the rank of an Assistant Commissioner may require the owner or importer or exporter of those goods, or agent thereof, as the case may be, as and 3[when necessary], to-\n(a) produce for the inspection of the officer or any specified Customs officer, and allow the officer to make copies of or extracts from, any of the documents, books, or records referred to in sub-section (1), 4[* *]\n4[(aa) transmit or send, by electronic or other means, the information contained in those documents, books or records, and]\n(b) answer any question concerning those documents, books, or records.",
+        "text_offsets": [
+          0,
+          1856
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_237",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_237",
+          "section": "clause_237",
+          "merged_clause_id": "clause_564",
+          "title": "Appellate Tribunal",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8505063056945801,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 5,
+        "text": "1[196. Appellate Tribunal.- (1) The Government shall constitute an Appellate Tribunal to be called the Customs, Excise and Appellate Tribunal which shall consist of as many technical and judicial members as it thinks fit to exercise the powers and discharge the functions conferred on the Appellate Tribunal by this Act.\n(2) A technical member shall be a person who has held 2[or is holding] the post of Member of the Board or has held 2[or is holding] the post of Commissioner of Customs and Excise or any equivalent post for 40[at least one year].\n(3) A judicial member shall be a person who has for at least ten years held a judicial office in the capacity of a District and Sessions Judge in the territory of Bangladesh or who has been a member of Bangladesh Civil Service (Judicial) and has held a judicial post for at least three years having earned pay in the selection grade of the scale of pay, or who has been an advocate for at least ten years in a court, not lower than that of a Court of District and Sessions Judge.\n(4) The Government shall appoint one of the members of the Appellate Tribunal to be the President thereof.",
+        "text_offsets": [
+          0,
+          1136
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_35",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_35",
+          "section": "clause_35",
+          "merged_clause_id": "clause_362",
+          "title": "Further powers in relation to documents",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8497047424316406,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 6,
+        "text": "26A. Further powers in relation to documents.- An officer of Customs not below the rank of Joint Commissioner may, by notice in writing, require any person (including any officer employed in or in connection with any Government department, Corporation, or local authority, or any officer employed in or in connection with any bank), as and when required to-\n(a) produce for inspection by an officer of Customs any documents or records that the Joint Commissioner considers necessary or relevant to an investigation or audit under this Act;\n(b) allow the officer of Customs to make copies of or extracts from any such documents or records;\n(c) appear before the Joint Commissioner of Customs and",
+        "text_offsets": [
+          0,
+          694
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 25.09,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 25.09,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 19707.99,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2263,
+    "completion_tokens": 101,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 16,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

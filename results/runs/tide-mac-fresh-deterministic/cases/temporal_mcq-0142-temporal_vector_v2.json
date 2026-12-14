@@ -1,0 +1,164 @@
+{
+  "case_id": "temporal_mcq:142",
+  "task": "temporal_mcq",
+  "system": "temporal_vector_v2",
+  "thread_id": "cluster_00145_t1",
+  "question": {
+    "question": "What is a primary responsibility of the Authorized Economic Operator (AEO) committee established on 13 June 2024?",
+    "options": [
+      "Drafting the national budget",
+      "Licensing all freight forwarders in Bangladesh",
+      "Submitting an annual report on program activities to the head of the National Board of Revenue",
+      "Directly managing warehouse operations"
+    ]
+  },
+  "answer": "{\"reasoning\": \"The documents provided do not specify the responsibilities of the AEO committee, but they do indicate that the AEO program is regulated by the National Board of Revenue. Given the context, the most plausible responsibility would be to submit an annual report to the head of the National Board of Revenue, as this is a common practice for regulatory bodies to report their activities.\", \"choice_index\": 2}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": 2,
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_vector_v2",
+    "query": "What is a primary responsibility of the Authorized Economic Operator (AEO) committee established on 13 June 2024?",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "20250217_2024_2024-06-06_clause_59",
+          "clause_id": "20250217_2024_2024-06-06_clause_59",
+          "section": "clause_59",
+          "merged_clause_id": "clause_1172",
+          "title": "অথরাইজড ইকোনমিক অপারেটর (AEO) এর আবেদন প্রাপ্তি স্বীকারপত্র",
+          "kind": "clause",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20250217_2024",
+          "source_file": "customs_rules_OCR/20250217_2024/20250217_2024_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20250217_2024/20250217_2024_output.json",
+          "ocr_identifier_date": "2024-06-06",
+          "archive_date": "2025-02-17",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.05969447708578143,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "ফরম-খ\n[বিধি ৬(৩) দ্রষ্টব্য]\n\nগণপ্রজাতন্ত্রী বাংলাদেশ সরকার\nঅথরাইজড ইকোনমিক অপারেটর সেন্টার\n\nঅথরাইজড ইকোনমিক অপারেটর (AEO) এর আবেদন প্রাপ্তি স্বীকারপত্র\n\nআবেদন নম্বর: (নম্বর/সাল; যেমন, ০১/২০২৪)\nতারিখ: --------------------\n\nএই মর্মে প্রাপ্তি স্বীকার করা যাইতেছে যে, জাতীয় রাজস্ব বোর্ড কর্তৃক জারীকৃত অথরাইজড ইকোনমিক অপারেটর (স্বীকৃতি প্রদান ও পরিচালনা) বিধিমালা, ২০২৪ এর বিধি ৬(১) এর অধীন আপনার আবেদনপত্র এ দপ্তর কর্তৃক গ্রহণ করা হইয়াছে।\n\nমহাপরিচালক/দায়িত্বপ্রাপ্ত কর্মকর্তা\nঅথরাইজড ইকোনমিক অপারেটর (AEO) সেন্টার",
+        "text_offsets": [
+          0,
+          510
+        ]
+      },
+      {
+        "source": {
+          "id": "20250216_SRO-217-Ain-2024-67-Customs_৬ জুন, ২০২৪_clause_25",
+          "clause_id": "20250216_SRO-217-Ain-2024-67-Customs_৬ জুন, ২০২৪_clause_25",
+          "section": "clause_25",
+          "merged_clause_id": "clause_1090",
+          "title": "ফরম-খ",
+          "kind": "clause",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20250216_SRO-217-Ain-2024-67-Customs",
+          "source_file": "customs_rules_OCR/20250216_SRO-217-Ain-2024-67-Customs/20250216_SRO-217-Ain-2024-67-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20250216_SRO-217-Ain-2024-67-Customs/20250216_SRO-217-Ain-2024-67-Customs_output.json",
+          "ocr_identifier_date": "2024-06-06",
+          "archive_date": "2025-02-16",
+          "publication_date": null,
+          "issuance_date": "2024-06-04",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.05923076923076923,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "ফরম-খ\n[বিধি ৬(৩) দ্রষ্টব্য]\n\nগণপ্রজাতন্ত্রী বাংলাদেশ সরকার\nঅথরাইজড ইকোনমিক অপারেটর সেন্টার\n\nঅথরাইজড ইকোনমিক অপারেটর (AEO) এর আবেদন প্রাপ্তি স্বীকারপত্র\n\nআবেদন নম্বর: (নম্বর/সাল; যেমন, ০১/২০২৪) তারিখ :------------------\n\nএই মর্মে প্রাপ্তি স্বীকার করা যাইতেছে যে, জাতীয় রাজস্ব বোর্ড কর্তৃক জারীকৃত অথরাইজড ইকোনমিক অপারেটরের (স্বীকৃতি প্রদান ও পরিচালনা) বিধিমালা, ২০২৪ এর বিধি ৬(১) এর অধীন আপনার আবেদনপত্র এ দপ্তর কর্তৃক গ্রহণ করা হইয়াছে।\n\nমহাপরিচালক/দায়িত্বপ্রাপ্ত কর্মকর্তা\nঅথরাইজড ইকোনমিক অপারেটর (AEO) সেন",
+        "text_offsets": [
+          0,
+          506
+        ]
+      },
+      {
+        "source": {
+          "id": "20240613_217-_2024_67_০৪ জুন, ২০২৪_clause_25",
+          "clause_id": "20240613_217-_2024_67_০৪ জুন, ২০২৪_clause_25",
+          "section": "clause_25",
+          "merged_clause_id": "clause_2891",
+          "title": "অথরাইজড ইকোনমিক অপারেটর (AEO) এর আবেদন প্রাপ্তি স্বীকারপত্র",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": null,
+          "document": "20240613_217-_2024_67",
+          "source_file": "customs_sros_OCR/20240613_217-_2024_67/20240613_217-_2024_67_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240613_217-_2024_67/20240613_217-_2024_67_output.json",
+          "ocr_identifier_date": "2024-06-04",
+          "archive_date": "2024-06-13",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.05384615384615385,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "ফরম-খ\n[বিধি ৬(৩) দ্রষ্টব্য]\n\nগণপ্রজাতন্ত্রী বাংলাদেশ সরকার\nঅথরাইজড ইকোনমিক অপারেটর সেন্টার\n\nঅথরাইজড ইকোনমিক অপারেটর (AEO) এর আবেদন প্রাপ্তি স্বীকারপত্র\n\nআবেদন নম্বর: (নম্বর/সাল; যেমন, ০১/২০২৪)\tতারিখ :------------------\n\nএই মর্মে প্রাপ্তি স্বীকার করা যাইতেছে যে, জাতীয় রাজস্ব বোর্ড কর্তৃক জারীকৃত অথরাইজড ইকোনমিক অপারেটরের (স্বীকৃতি প্রদান ও পরিচালনা) বিধিমালা, ২০২৪ এর বিধি ৬(১) এর অধীন আপনার আবেদনপত্র এ দপ্তর কর্তৃক গ্রহণ করা হইয়াছে।\n\nমহাপরিচালক/দায়িত্বপ্রাপ্ত কর্মকর্তা\nঅথরাইজড ইকোনমিক অপারেটর (AEO) সেন",
+        "text_offsets": [
+          0,
+          506
+        ]
+      }
+    ],
+    "context_tokens": 1991,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 61.46,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 0,
+      "sdk_expanded_candidates": 0,
+      "date_windows": [
+        [
+          "2024-06-13",
+          "2024-06-13"
+        ]
+      ],
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 61.46,
+  "context_tokens": 1991,
+  "explanation": null,
+  "generation_ms": 17902.41,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2193,
+    "completion_tokens": 84,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 1,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

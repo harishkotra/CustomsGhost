@@ -1,0 +1,291 @@
+{
+  "case_id": "event_sorting:15",
+  "task": "event_sorting",
+  "system": "temporal_graph_v2",
+  "thread_id": "cluster_00009_t1",
+  "question": {
+    "question": "Arrange these events in chronological order (earliest first).",
+    "events_shuffled": [
+      "The government extended duty and tax exemptions to developers and industrial units operating within Economic Zones.",
+      "The government formalized the exemption framework under the Value Added Tax Act.",
+      "The government consolidated exemption clauses under the Value Added Tax and Supplementary Duty Act.",
+      "The government expanded duty and tax exemption coverage to include High-Tech Park developers."
+    ]
+  },
+  "answer": "{\"ordered_indices\": [1, 3, 0, 2]}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "method": "json_indices",
+    "format_failure": false,
+    "kendall_tau": 0.6666666666666669,
+    "pairwise_accuracy": 0.8333333333333334
+  },
+  "trace": {
+    "system": "temporal_graph_v2",
+    "query": "The government extended duty and tax exemptions to developers and industrial units operating within Economic Zones.\nThe government formalized the exemption framework under the Value Added Tax Act.\nThe government consolidated exemption clauses under the Value Added Tax and Supplementary Duty Act.\nThe government expanded duty and tax exemption coverage to include High-Tech Park developers.",
+    "as_of": null,
+    "date_resolution": "date unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_107",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_107",
+          "section": "clause_107",
+          "merged_clause_id": "clause_897",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.061000000000000006,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "১৮. সংশ্লিষ্ট কাস্টমস স্টেশন কর্তৃপক্ষ দাখিলকৃত পণ্য ঘোষণা (বিল অব এন্ট্রি/বিল অব এক্সপোর্ট) অনুসারে সংশ্লিষ্ট স্বীকৃতিপ্রাপ্ত প্রতিষ্ঠানকে প্রযোজ্য শুল্ক ও কর (যদি থাকে) সরকারি কোষাগারে জমা প্রদান করার সুযোগ প্রদান করবে।",
+        "text_offsets": [
+          0,
+          221
+        ]
+      },
+      {
+        "source": {
+          "id": "20170601_133-AIN__২০১৭-০৬-০১_clause_3",
+          "clause_id": "20170601_133-AIN__২০১৭-০৬-০১_clause_3",
+          "section": "clause_3",
+          "merged_clause_id": "clause_1754",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:133/2017",
+          "document": "20170601_133-AIN_",
+          "source_file": "customs_sros_OCR/20170601_133-AIN_/20170601_133-AIN__output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20170601_133-AIN_/20170601_133-AIN__output.json",
+          "ocr_identifier_date": "2017-06-01",
+          "archive_date": "2017-06-01",
+          "publication_date": null,
+          "issuance_date": "2017-06-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.061000000000000006,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "২। সংশ্লিষ্ট প্রতিষ্ঠানকে মূল্য সংযোজন কর আইন, ১৯৯১ এর অধীন উৎপাদক হিসাবে নিবন্ধিত হইতে হইবে।",
+        "text_offsets": [
+          0,
+          93
+        ]
+      },
+      {
+        "source": {
+          "id": "20220609_124-AIN_2022_72_Customs_১ জুন, ২০২২_clause_1",
+          "clause_id": "20220609_124-AIN_2022_72_Customs_১ জুন, ২০২২_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_2200",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:124/2022",
+          "document": "20220609_124-AIN_2022_72_Customs",
+          "source_file": "customs_sros_OCR/20220609_124-AIN_2022_72_Customs/20220609_124-AIN_2022_72_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20220609_124-AIN_2022_72_Customs/20220609_124-AIN_2022_72_Customs_output.json",
+          "ocr_identifier_date": "2022-06-01",
+          "archive_date": "2022-06-09",
+          "publication_date": null,
+          "issuance_date": "2022-06-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.061000000000000006,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": " Camera & Mouse |\n| 58.06 | 5806.32.90 | SYNTHETIC CLOTH |\n| 71.11 | 7111.00.00 | Dome3-PCB Assy shield cover, SUN Shield |\n| 72.12 | 7212.20.90 | FRAME |\n| 72.26 | 7226.99.90 | Processed plain metal- Alloy Sheet for NBR/DVR Housing; Decoration Steel Sheet for making NBR/DVR Body Casing |\n| 73.18 | 7318.15.90 | Screw |\n| 74.08 | 7408.11.00 | COIL |\n| 84.62 | 8462.90.00 | Turret5-Front Dome-JF, C-2190 466X352X278 Turret 3 1(36), Turret5-Fixing Ring-(STD), Turret5-Rear Dome(3.6mm/6mm)-JF, Back Box (Steel/Plastic), IR board, Front Box, C-3889 111x111x84 dome camera gift, Turret5-Fixing Shell, Enclosure |\n| 84.70 | 8470.10.00 | Calculating machines and pocket-size data recording, reproducing and",
+        "text_offsets": [
+          1643,
+          2343
+        ]
+      },
+      {
+        "source": {
+          "id": "20150701_213-AIN_2015_50-Customs_১ জুলাই, ২০১৫_clause_2",
+          "clause_id": "20150701_213-AIN_2015_50-Customs_১ জুলাই, ২০১৫_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_1568",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:213/2015",
+          "document": "20150701_213-AIN_2015_50-Customs",
+          "source_file": "customs_sros_OCR/20150701_213-AIN_2015_50-Customs/20150701_213-AIN_2015_50-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20150701_213-AIN_2015_50-Customs/20150701_213-AIN_2015_50-Customs_output.json",
+          "ocr_identifier_date": "2015-07-01",
+          "archive_date": "2015-07-01",
+          "publication_date": null,
+          "issuance_date": "2015-07-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.061000000000000006,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "(২) আমদানিকৃত যানবাহনের শুল্ক নিরূপন ও খালাসের সময় হাই-টেক পার্ক কর্তৃপক্ষের অনুমোদন ও তৎসংক্রান্ত প্রত্যয়নপত্র শুল্ক কর্তৃপক্ষের নিকট দাখিল করিতে হইবে।",
+        "text_offsets": [
+          0,
+          154
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_214-AIN_2025_36_Customs_২৯ মে, ২০২৫_clause_4",
+          "clause_id": "20250602_214-AIN_2025_36_Customs_২৯ মে, ২০২৫_clause_4",
+          "section": "clause_4",
+          "merged_clause_id": "clause_3083",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:214/2025",
+          "document": "20250602_214-AIN_2025_36_Customs",
+          "source_file": "customs_sros_OCR/20250602_214-AIN_2025_36_Customs/20250602_214-AIN_2025_36_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_214-AIN_2025_36_Customs/20250602_214-AIN_2025_36_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05809523809523809,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "৪। বকাদনা উৎপােনকারী বা সাংদ াজনকারী প্রবতষ্ঠান এই প্রজ্ঞাপদনর শতথলঙ্ঘন কবরদল এবাং উক্ত লঙ্ঘনজবনত কারদণ রাজস্ব ক্ষবত িইদল বসইদক্ষদে তািার ববরুদদ্ধ কাস্টমস আইন ও মূল্য সাংদ াজন কর আইদনর ববধান অনু ায়ী ও প্রদ াজযদক্ষদে সাংবিষ্ট অন্যান্য আইন বমাতাদবক প্রদয়াজনীয় ব্যবস্থা গ্রিণ করা িইদব।",
+        "text_offsets": [
+          0,
+          282
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_1327",
+          "clause_id": "metadata_9",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "পরিশিষ্ট-২ [শর্ত (৫) দ্রষ্টব্য]",
+          "kind": "metadata",
+          "instrument_type": "sros",
+          "instrument": "sro:120/2023",
+          "document": "20230601_120-AIN_2023_164_Customs",
+          "source_file": "customs_sros_OCR/20230601_120-AIN_2023_164_Customs/20230601_120-AIN_2023_164_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20230601_120-AIN_2023_164_Customs/20230601_120-AIN_2023_164_Customs_output.json",
+          "ocr_identifier_date": "2023-05-21",
+          "archive_date": "2023-06-01",
+          "publication_date": null,
+          "issuance_date": "2023-05-21",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05809523809523809,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 6,
+        "text": "পরিশিষ্ট-২\n[শর্ত (৫) দ্রষ্টব্য]\nগণপ্রজাতন্ত্রী বাংলাদেশ সরকার\nজাতীয় রাজস্ব বোর্ড, ঢাকা।",
+        "text_offsets": [
+          0,
+          87
+        ]
+      },
+      {
+        "source": {
+          "id": "20220717_202-_2022_110_২৮ জুন, ২০২২_clause_9",
+          "clause_id": "20220717_202-_2022_110_২৮ জুন, ২০২২_clause_9",
+          "section": "clause_9",
+          "merged_clause_id": "clause_2369",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": null,
+          "document": "20220717_202-_2022_110",
+          "source_file": "customs_sros_OCR/20220717_202-_2022_110/20220717_202-_2022_110_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20220717_202-_2022_110/20220717_202-_2022_110_output.json",
+          "ocr_identifier_date": "2022-06-28",
+          "archive_date": "2022-07-17",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.05809523809523809,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 7,
+        "text": " তাহার বিরুদ্ধে Customs Act, 1969 এবং মূ",
+        "text_offsets": [
+          120,
+          160
+        ]
+      }
+    ],
+    "context_tokens": 2046,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 1192.35,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 4,
+      "sdk_seed_count": 144,
+      "sdk_expanded_candidates": 246,
+      "date_windows": [],
+      "ranked_candidates": 237,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 1192.35,
+  "context_tokens": 2046,
+  "explanation": null,
+  "generation_ms": 812.15,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2251,
+    "completion_tokens": 17,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 4,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

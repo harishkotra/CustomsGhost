@@ -1,0 +1,129 @@
+{
+  "n": 24,
+  "counts": {
+    "vector/candidate_hits": 7,
+    "vector/context_hits": 5,
+    "vector/candidate_missed_in_context": 2,
+    "temporal_graph/candidate_hits": 11,
+    "temporal_graph/context_hits": 4,
+    "temporal_graph/candidate_missed_in_context": 7
+  },
+  "stage_misses": {
+    "temporal_mcq:124": {
+      "temporal_graph": {
+        "graph_or_top10_gold_ids": [
+          "20240606_207-AIN_2024_59_Customs_২৯ মে, ২০২৪_clause_20",
+          "20250217_2024_1_২৯ মে, ২০২৪_clause_20"
+        ],
+        "sent_ids": [
+          "customs-act-1969-english_8th March, 1969_clause_33",
+          "customs-act-1969-english_8th March, 1969_clause_47",
+          "metadata_133",
+          "20250121_১০ জানুয়ারি, ২০২৫_clause_55"
+        ]
+      }
+    },
+    "event_sorting:29": {
+      "temporal_graph": {
+        "graph_or_top10_gold_ids": [
+          "20180628_214-AIN_2018_37_Customs_28 June, 2018_clause_12",
+          "20250216_SRO-217-Ain-2024-67-Customs_৬ জুন, ২০২৪_clause_14"
+        ],
+        "sent_ids": [
+          "20240613_217-_2024_67_০৪ জুন, ২০২৪_clause_23",
+          "20250216_SRO-217-Ain-2024-67-Customs_৬ জুন, ২০২৪_clause_23",
+          "20180628_214-AIN_2018_37_Customs_28 June, 2018_clause_6"
+        ]
+      }
+    },
+    "event_sorting:147": {
+      "vector": {
+        "graph_or_top10_gold_ids": [
+          "20180628_214-AIN_2018_37_Customs_28 June, 2018_clause_12",
+          "20250121_১০ জানুয়ারি, ২০২৫_clause_98"
+        ],
+        "sent_ids": [
+          "20250121_১০ জানুয়ারি, ২০২৫_clause_135",
+          "20250216_SRO-217-Ain-2024-67-Customs_৬ জুন, ২০২৪_clause_5",
+          "20250121_১০ জানুয়ারি, ২০২৫_clause_126"
+        ]
+      }
+    },
+    "perturbation_detection:289": {
+      "temporal_graph": {
+        "graph_or_top10_gold_ids": [
+          "20130606_150-AIN_2013_2437-Customs_2013-06-06_clause_3"
+        ],
+        "sent_ids": [
+          "customs-act-1969-english_8th March, 1969_clause_183",
+          "customs-act-1969-english_8th March, 1969_clause_92",
+          "customs-act-1969-english_8th March, 1969_clause_157"
+        ]
+      }
+    },
+    "perturbation_detection:98": {
+      "vector": {
+        "graph_or_top10_gold_ids": [
+          "20250121_১০ জানুয়ারি, ২০২৫_clause_119"
+        ],
+        "sent_ids": [
+          "20250121_১০ জানুয়ারি, ২০২৫_clause_120",
+          "20250121_১০ জানুয়ারি, ২০২৫_clause_125",
+          "20250121_১০ জানুয়ারি, ২০২৫_clause_49"
+        ]
+      }
+    },
+    "open_ended:158": {
+      "temporal_graph": {
+        "graph_or_top10_gold_ids": [
+          "20180607_149-AIN_2018_15_Customs_২৯ মে, ২০১৮_clause_1"
+        ],
+        "sent_ids": [
+          "20221018_251-Act_2022_133_Customs_২০ জুলাই ২০২২_clause_5",
+          "customs-act-1969-english_8th March, 1969_clause_41",
+          "customs-act-1969-english_8th March, 1969_clause_203",
+          "customs-act-1969-english_8th March, 1969_clause_261",
+          "customs-act-1969-english_8th March, 1969_clause_105"
+        ]
+      }
+    },
+    "context_misalignment:69": {
+      "temporal_graph": {
+        "graph_or_top10_gold_ids": [
+          "20160408_TRANSFER_OF_RESIDENCE_RULES_CORRECTION_৪ জুন, ২০১৫ খ্রিস্টাব্দ_clause_1"
+        ],
+        "sent_ids": [
+          "metadata_713",
+          "metadata_1357",
+          "20160602_164-AIN_2016_26-Customs_২ জুন, ২০১৬ খ্রিস্টাব্দ_clause_8"
+        ]
+      }
+    },
+    "context_misalignment:17": {
+      "temporal_graph": {
+        "graph_or_top10_gold_ids": [
+          "20210829_Rules_for_speedy_disposal_and_disposal_of_perishable_goods_2021_০৮ আগস্ট, ২০২১_clause_5",
+          "20210829_Rules_for_speedy_disposal_and_disposal_of_perishable_goods_2021_০৮ আগস্ট, ২০২১_clause_7",
+          "20210829_Rules_for_speedy_disposal_and_disposal_of_perishable_goods_2021_০৮ আগস্ট, ২০২১_clause_8"
+        ],
+        "sent_ids": [
+          "20210829_Rules_for_speedy_disposal_and_disposal_of_perishable_goods_2021_০৮ আগস্ট, ২০২১_clause_1",
+          "customs-act-1969-english_8th March, 1969_clause_256",
+          "20210829_Rules_for_speedy_disposal_and_disposal_of_perishable_goods_2021_০৮ আগস্ট, ২০২১_clause_3"
+        ]
+      }
+    },
+    "context_misalignment:90": {
+      "temporal_graph": {
+        "graph_or_top10_gold_ids": [
+          "20220717_202-_2022_110_২৮ জুন, ২০২২_clause_2"
+        ],
+        "sent_ids": [
+          "20220609_119-AIN_2022_67_Customs_১ জুন, ২০২২ খ্রিষ্টাব্দ_clause_1",
+          "20220628_205-_2022_113_২৮ জুন, ২০২২_clause_2",
+          "20220628_205-_2022_113_২৮ জুন, ২০২২_clause_1"
+        ]
+      }
+    }
+  }
+}

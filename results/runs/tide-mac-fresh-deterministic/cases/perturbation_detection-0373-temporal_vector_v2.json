@@ -1,0 +1,287 @@
+{
+  "case_id": "perturbation_detection:373",
+  "task": "perturbation_detection",
+  "system": "temporal_vector_v2",
+  "thread_id": "cluster_00513_t0",
+  "question": {
+    "statement": "The AEO status framework allows for the promotion from Tier-1 to Tier-2, and Tier-2 to Tier-3, as formally introduced in the AEO Rules 2024 on 2025-02-17.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not contain any information about the AEO status framework, promotion tiers, or specific dates such as 2025-02-17. The documents are related to customs regulations and standard operating procedures but do not mention the AEO Rules 2024 or any promotion tiers from Tier-1 to Tier-2 or Tier-2 to Tier-3.\", \"verdict\": \"INCORRECT\"}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_vector_v2",
+    "query": "The AEO status framework allows for the promotion from Tier-1 to Tier-2, and Tier-2 to Tier-3, as formally introduced in the AEO Rules 2024 on 2025-02-17.",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_150",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_150",
+          "section": "clause_150",
+          "merged_clause_id": "clause_940",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.06102941176470589,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "১. অথরাইজড ইকোনমিক অপারেটর (স্বীকৃতি প্রদান) বিধিমালা, ২০১৮ এর আওতায় স্বীকৃতি সনদপ্রাপ্ত অথরাইজড ইকোনমিক অপারেটরগণের প্রতিষ্ঠান ও সুবিধা নতুন অথরাইজড ইকোনমিক অপারেটর (স্বীকৃতি প্রদান ও পরিচালনা) বিধিমালা, ২০২৪ এর বিধি ২০ অনুসারে ব্যবস্থিত হবে।",
+        "text_offsets": [
+          0,
+          243
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_162-AIN_2024_14_Customs_২৯ মে, ২০২৪_clause_3",
+          "clause_id": "20240606_162-AIN_2024_14_Customs_২৯ মে, ২০২৪_clause_3",
+          "section": "clause_3",
+          "merged_clause_id": "clause_2573",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:162/2024",
+          "document": "20240606_162-AIN_2024_14_Customs",
+          "source_file": "customs_sros_OCR/20240606_162-AIN_2024_14_Customs/20240606_162-AIN_2024_14_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_162-AIN_2024_14_Customs/20240606_162-AIN_2024_14_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05886904761904762,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "৩। এই প্রজ্ঞাপন ৬ জুন, ২০২৪ খ্রিষ্টাব্দ তারিখে কার্যকর হইবে এবং ৩০ জুন, ২০২৫ খ্রিষ্টাব্দ তারিখ পর্যন্ত বলবৎ থাকিবে।",
+        "text_offsets": [
+          0,
+          115
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_164-AIN_2024_16_Customs_২৯ মে, ২০২৪_clause_10",
+          "clause_id": "20240606_164-AIN_2024_16_Customs_২৯ মে, ২০২৪_clause_10",
+          "section": "clause_10",
+          "merged_clause_id": "clause_2583",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:164/2024",
+          "document": "20240606_164-AIN_2024_16_Customs",
+          "source_file": "customs_sros_OCR/20240606_164-AIN_2024_16_Customs/20240606_164-AIN_2024_16_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_164-AIN_2024_16_Customs/20240606_164-AIN_2024_16_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.051250000000000004,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "১০। এই প্রজ্ঞাপন ৬ জুন, ২০২৪ খ্রিষ্টাব্দ তারিখে কার্যকর হইবে এবং ৩০ জুন, ২০২৫ খ্রিষ্টাব্দ তারিখ পর্যন্ত বলবৎ থাকিবে।",
+        "text_offsets": [
+          0,
+          116
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_222-AIN_2025_44_Customs_২৯ মে, ২০২৫_clause_2",
+          "clause_id": "20250602_222-AIN_2025_44_Customs_২৯ মে, ২০২৫_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_3101",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:222/2025",
+          "document": "20250602_222-AIN_2025_44_Customs",
+          "source_file": "customs_sros_OCR/20250602_222-AIN_2025_44_Customs/20250602_222-AIN_2025_44_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_222-AIN_2025_44_Customs/20250602_222-AIN_2025_44_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05117973629424011,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "২। এই প্রজ্ঞাপন ১ জুলাই, ২০২৪ তারিখে কার্যকর হইয়াছে বলিয়া গণ্য হইবে।",
+        "text_offsets": [
+          0,
+          68
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_197-_2025_19_১৫ জ্যৈষ্ঠ, ১৪৩২ বঙ্গাব্দ/ ২৯ মে, ২০২৫ খ্রিষ্টাব্দ_clause_2",
+          "clause_id": "20250602_197-_2025_19_১৫ জ্যৈষ্ঠ, ১৪৩২ বঙ্গাব্দ/ ২৯ মে, ২০২৫ খ্রিষ্টাব্দ_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_3031",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:197/2025",
+          "document": "20250602_197-_2025_19",
+          "source_file": "customs_sros_OCR/20250602_197-_2025_19/20250602_197-_2025_19_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_197-_2025_19/20250602_197-_2025_19_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.04920345170925987,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "২। এই প্রজ্ঞাপন ২ জুন, ২০২৫ খ্রিষ্টাব্দে কার্যকর হইবে এবং ইহা ৩০ জুন, ২০৩০ খ্রিষ্টাব্দ তারিখ পর্যন্ত বলবৎ থাকিবে।",
+        "text_offsets": [
+          0,
+          113
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_200-AIN_2025_22_Customs_২৯ মে, ২০২৫_clause_3",
+          "clause_id": "20250602_200-AIN_2025_22_Customs_২৯ মে, ২০২৫_clause_3",
+          "section": "clause_3",
+          "merged_clause_id": "clause_3041",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:200/2025",
+          "document": "20250602_200-AIN_2025_22_Customs",
+          "source_file": "customs_sros_OCR/20250602_200-AIN_2025_22_Customs/20250602_200-AIN_2025_22_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_200-AIN_2025_22_Customs/20250602_200-AIN_2025_22_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.04739185750636132,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 6,
+        "text": "৩। এই প্রজ্ঞাপন ২ জুন, ২০২৫ খ্রিষ্টাব্দে কার্যকর হইবে এবং ইহা ৩০ জুন, ২০৩০ খ্রিষ্টাব্দ পর্যন্ত বলবৎ থাকিবে।",
+        "text_offsets": [
+          0,
+          107
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_115",
+          "clause_id": "metadata_3",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "বিষয়: অথরাইজড ইকোনমিক অপারেটর (স্বীকৃতি প্রদান ও পরিচালনা) বিধিমালা, ২০২৪ এর উদ্দেশ্য বাস্তবায়নকল্পে বিস্তারিত কার্যপদ্ধতি সংক্রান্ত স্ট্যান্ডার্ড অপারেটিং প্রসিডিউর (Standard Operating Procedure) জারীকরণ।",
+          "kind": "metadata",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.04551217038539554,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 7,
+        "text": "বিষয়: অথরাইজড ইকোনমিক অপারেটর (স্বীকৃতি প্রদান ও পরিচালনা) বিধিমালা, ২০২৪ এর উদ্দেশ্য বাস্তবায়নকল্পে বিস্তারিত কার্যপদ্ধতি সংক্রান্ত স্ট্যান্ডার্ড অপারেটিং প্রসিডিউর (Standard Operating Procedure) জারীকরণ।",
+        "text_offsets": [
+          0,
+          207
+        ]
+      }
+    ],
+    "context_tokens": 2028,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 30.05,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 0,
+      "sdk_expanded_candidates": 0,
+      "date_windows": [
+        [
+          "2024-01-01",
+          "2024-12-31"
+        ],
+        [
+          "2025-02-17",
+          "2025-02-17"
+        ]
+      ],
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 30.05,
+  "context_tokens": 2028,
+  "explanation": null,
+  "generation_ms": 15138.78,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2250,
+    "completion_tokens": 95,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 10,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

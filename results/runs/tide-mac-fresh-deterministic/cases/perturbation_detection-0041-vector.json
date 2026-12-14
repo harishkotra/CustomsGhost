@@ -1,0 +1,307 @@
+{
+  "case_id": "perturbation_detection:41",
+  "task": "perturbation_detection",
+  "system": "vector",
+  "thread_id": "cluster_00009_t1",
+  "question": {
+    "statement": "The initial VAT exemption framework was established under the VAT Act 1991 via SRO 176/2010 on June 10, 2010.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not contain any information about SRO 176/2010 or the VAT Act 1991. The documents only mention SROs related to customs and do not provide any details about VAT exemptions or the specific SRO mentioned in the statement.\", \"verdict\": \"INCORRECT\"}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "vector",
+    "query": "The initial VAT exemption framework was established under the VAT Act 1991 via SRO 176/2010 on June 10, 2010.",
+    "as_of": null,
+    "date_resolution": "unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "20240606_186-AIN_2024_38_Customs_২৯ মে, ২০২৪_clause_2",
+          "clause_id": "20240606_186-AIN_2024_38_Customs_২৯ মে, ২০২৪_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_2654",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:186/2024",
+          "document": "20240606_186-AIN_2024_38_Customs",
+          "source_file": "customs_sros_OCR/20240606_186-AIN_2024_38_Customs/20240606_186-AIN_2024_38_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_186-AIN_2024_38_Customs/20240606_186-AIN_2024_38_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8660435080528259,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": "২। ১ জুলাই, ২০১৫ খ্রিস্টাব্দ তারিখে জারীকৃত প্রজ্ঞাপন এস.আর.ও. নং ২১০-আইন/২০১৫/৪৭/কাস্টমস এতদ্দ্বারা রহিত করা হইল।",
+        "text_offsets": [
+          0,
+          114
+        ]
+      },
+      {
+        "source": {
+          "id": "20210603_124-AIN_2021_13_Customs_২৪ মে, ২০২১_clause_2",
+          "clause_id": "20210603_124-AIN_2021_13_Customs_২৪ মে, ২০২১_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_2096",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:124/2021",
+          "document": "20210603_124-AIN_2021_13_Customs",
+          "source_file": "customs_sros_OCR/20210603_124-AIN_2021_13_Customs/20210603_124-AIN_2021_13_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20210603_124-AIN_2021_13_Customs/20210603_124-AIN_2021_13_Customs_output.json",
+          "ocr_identifier_date": "2021-05-24",
+          "archive_date": "2021-06-03",
+          "publication_date": null,
+          "issuance_date": "2021-05-24",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8643141984939575,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "২। ১ জুলাই, ২০১৫ খ্রিস্টাব্দ তারিখে জারীকৃত প্রজ্ঞাপন এস.আর.ও. নং ২০৯-আইন/২০১৫/৪৬/কাস্টমস এতদ্বারা রহিত করা হইল।",
+        "text_offsets": [
+          0,
+          112
+        ]
+      },
+      {
+        "source": {
+          "id": "20200611_133-AIN_2019_84_Customs_২০ জ্যৈষ্ঠ, ১৪২৭ বঙ্গাব্দ/৩ জুন, ২০২০ খ্রিস্টাব্দ_clause_5",
+          "clause_id": "20200611_133-AIN_2019_84_Customs_২০ জ্যৈষ্ঠ, ১৪২৭ বঙ্গাব্দ/৩ জুন, ২০২০ খ্রিস্টাব্দ_clause_5",
+          "section": "clause_5",
+          "merged_clause_id": "clause_2035",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:133/2019",
+          "document": "20200611_133-AIN_2019_84_Customs",
+          "source_file": "customs_sros_OCR/20200611_133-AIN_2019_84_Customs/20200611_133-AIN_2019_84_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20200611_133-AIN_2019_84_Customs/20200611_133-AIN_2019_84_Customs_output.json",
+          "ocr_identifier_date": "2020-06-03",
+          "archive_date": "2020-06-11",
+          "publication_date": null,
+          "issuance_date": "2020-06-03",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8609230518341064,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "২। ২৩ মে ১৯৯৯ খ্রিস্টাব্দ তারিখে জারীকৃত প্রজ্ঞাপন এস. আর. ও নং-১০৫-আইন/৯৯/১৭৮৪/শুল্ক এতদ্বারা রহিত করা হইল।",
+        "text_offsets": [
+          0,
+          108
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_203-AIN_2025_25_Customs_২৯ মে, ২০২৫_clause_2",
+          "clause_id": "20250602_203-AIN_2025_25_Customs_২৯ মে, ২০২৫_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_3048",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:203/2025",
+          "document": "20250602_203-AIN_2025_25_Customs",
+          "source_file": "customs_sros_OCR/20250602_203-AIN_2025_25_Customs/20250602_203-AIN_2025_25_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_203-AIN_2025_25_Customs/20250602_203-AIN_2025_25_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8604577779769897,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": "২। ৩ জুন, ২০২০ খ্রিস্টাব্দে জারীকৃত প্রজ্ঞাপন এস.আর.ও. নং- ১২৮-আইন/২০২০/৭৯/কাস্টমস এতদ্দ্বারা রহিত করা হইল।",
+        "text_offsets": [
+          0,
+          107
+        ]
+      },
+      {
+        "source": {
+          "id": "20200611_128-AIN_2020_79_Customs_৩ জুন, ২০২০ খ্রিস্টাব্দ_clause_10",
+          "clause_id": "20200611_128-AIN_2020_79_Customs_৩ জুন, ২০২০ খ্রিস্টাব্দ_clause_10",
+          "section": "clause_10",
+          "merged_clause_id": "clause_2017",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:128/2020",
+          "document": "20200611_128-AIN_2020_79_Customs",
+          "source_file": "customs_sros_OCR/20200611_128-AIN_2020_79_Customs/20200611_128-AIN_2020_79_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20200611_128-AIN_2020_79_Customs/20200611_128-AIN_2020_79_Customs_output.json",
+          "ocr_identifier_date": "2020-06-03",
+          "archive_date": "2020-06-11",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8603456020355225,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 5,
+        "text": "২। ১ জুন, ২০১৭ খ্রিস্টাব্দ তারিখে জারীকৃত প্রজ্ঞাপন এস.আর.ও. নং- ১৩০-আইন/২০১৭/১৬/কাস্টমস এতদ্বারা রহিত করা হইল।",
+        "text_offsets": [
+          0,
+          111
+        ]
+      },
+      {
+        "source": {
+          "id": "20210603_121-AIN_2021_10_Customs_২৪ মে, ২০২১_clause_2",
+          "clause_id": "20210603_121-AIN_2021_10_Customs_২৪ মে, ২০২১_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_2091",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:121/2021",
+          "document": "20210603_121-AIN_2021_10_Customs",
+          "source_file": "customs_sros_OCR/20210603_121-AIN_2021_10_Customs/20210603_121-AIN_2021_10_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20210603_121-AIN_2021_10_Customs/20210603_121-AIN_2021_10_Customs_output.json",
+          "ocr_identifier_date": "2021-05-24",
+          "archive_date": "2021-06-03",
+          "publication_date": null,
+          "issuance_date": "2021-05-24",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8592120409011841,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 6,
+        "text": "২। ১ জুলাই, ২০১৫ খ্রিষ্টাব্দ তারিখে জারীকৃত প্রজ্ঞাপন এস.আর.ও. নং- ২০৩-আইন/২০১৫/৪০/কাস্টমস এতদ্দ্বারা রহিত করা হইল।",
+        "text_offsets": [
+          0,
+          115
+        ]
+      },
+      {
+        "source": {
+          "id": "20210603_113-AIN_2021_02_Customs_২৪ মে, ২০২১_clause_2",
+          "clause_id": "20210603_113-AIN_2021_02_Customs_২৪ মে, ২০২১_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_2061",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:113/2021",
+          "document": "20210603_113-AIN_2021_02_Customs",
+          "source_file": "customs_sros_OCR/20210603_113-AIN_2021_02_Customs/20210603_113-AIN_2021_02_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20210603_113-AIN_2021_02_Customs/20210603_113-AIN_2021_02_Customs_output.json",
+          "ocr_identifier_date": "2021-05-24",
+          "archive_date": "2021-06-03",
+          "publication_date": null,
+          "issuance_date": "2021-05-24",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8586940765380859,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 7,
+        "text": "২। ৩ জুন, ২০২০ খ্রিষ্টাব্দ তারিখে জারীকৃত প্রজ্ঞাপন এস.আর.ও. নং ১২১-আইন/২০২০/৭২/কাস্টমস এতদ্দ্বারা রহিত করা হইল।",
+        "text_offsets": [
+          0,
+          112
+        ]
+      },
+      {
+        "source": {
+          "id": "20200611_126-AIN_2020_77_Customs_৩ জুন, ২০২০ খ্রিষ্টাব্দ_clause_2",
+          "clause_id": "20200611_126-AIN_2020_77_Customs_৩ জুন, ২০২০ খ্রিষ্টাব্দ_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_2003",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:126/2020",
+          "document": "20200611_126-AIN_2020_77_Customs",
+          "source_file": "customs_sros_OCR/20200611_126-AIN_2020_77_Customs/20200611_126-AIN_2020_77_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20200611_126-AIN_2020_77_Customs/20200611_126-AIN_2020_77_Customs_output.json",
+          "ocr_identifier_date": "2020-06-03",
+          "archive_date": "2020-06-11",
+          "publication_date": null,
+          "issuance_date": "2020-06-03",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8574524521827698,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 8,
+        "text": "২। ৯ জুন, ২০১১ খ্রিষ্টাব্দ তারিখে জারীকৃত প্রজ্ঞাপন এস.আর.ও. নং ১৫৬-আইন/২০১১/২৩৪২/কাস্টমস এবং ১",
+        "text_offsets": [
+          0,
+          95
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 17.11,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [
+        "sro:176/2010"
+      ],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 17.11,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 19780.97,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2262,
+    "completion_tokens": 74,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 5,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

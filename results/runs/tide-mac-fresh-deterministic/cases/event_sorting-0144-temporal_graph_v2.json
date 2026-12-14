@@ -1,0 +1,260 @@
+{
+  "case_id": "event_sorting:144",
+  "task": "event_sorting",
+  "system": "temporal_graph_v2",
+  "thread_id": "cluster_00451_t0",
+  "question": {
+    "question": "Arrange these events in chronological order (earliest first).",
+    "events_shuffled": [
+      "The Commissionerate mandates the formation of a committee for the management of perishable goods, with leadership requirements tied to consignment value thresholds.",
+      "The Commissionerate is tasked with auditing or verifying that the correct amount of Value Added Tax and Supplementary Duty is paid on inputs imported at concessional duty rates.",
+      "Customs Houses and Commissionerates are required to establish a dedicated team for Authorized Economic Operator matters, led by an officer at the rank of Joint Commissioner or higher.",
+      "The Commissioner of a Customs House or Commissionerate is responsible for forming an auction committee, with an Additional or Joint Commissioner serving as the convener."
+    ]
+  },
+  "answer": "{\"ordered_indices\": [3, 1, 2, 0]}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": [
+      3,
+      1,
+      2,
+      0
+    ],
+    "method": "json_indices",
+    "format_failure": false,
+    "kendall_tau": 0.0,
+    "pairwise_accuracy": 0.5
+  },
+  "trace": {
+    "system": "temporal_graph_v2",
+    "query": "The Commissionerate mandates the formation of a committee for the management of perishable goods, with leadership requirements tied to consignment value thresholds.\nThe Commissionerate is tasked with auditing or verifying that the correct amount of Value Added Tax and Supplementary Duty is paid on inputs imported at concessional duty rates.\nCustoms Houses and Commissionerates are required to establish a dedicated team for Authorized Economic Operator matters, led by an officer at the rank of Joint Commissioner or higher.\nThe Commissioner of a Customs House or Commissionerate is responsible for forming an auction committee, with an Additional or Joint Commissioner serving as the convener.",
+    "as_of": null,
+    "date_resolution": "date unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "20250223_General_১০ অক্টোবর, ২০২৪_clause_4",
+          "clause_id": "20250223_General_১০ অক্টোবর, ২০২৪_clause_4",
+          "section": "clause_4",
+          "merged_clause_id": "clause_978",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250223_General",
+          "source_file": "customs_gos_OCR/20250223_General/20250223_General_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250223_General/20250223_General_output.json",
+          "ocr_identifier_date": "2024-10-10",
+          "archive_date": "2025-02-23",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.061000000000000006,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "প (follow-up) এবং সমন্বয় সাধন;\n\nঘ. কার্যদিবস ও কার্যঘণ্টা (Working days and hours) প্রয়োজনানুসারে অভিন্ন রাখার (alignment) লক্ষ্যে বিভিন্ন সংস্থার মধ্যে সমন্বয় সাধন;\n\nঙ. আমদানি-রপ্তানি কার্যক্রম সহজীকরণে অভিন্ন (alignment) প্রক্রিয়া ও আনুষ্ঠানিকতা (Procedures and Formalities) রক্ষার লক্ষ্যে বিভিন্ন সংস্থার মধ্যে সমন্বয় সাধন;\n\nচ. উন্নয়ন ও অভিন্ন সেবা পরিকাঠামো (Common Facilities) বিনিময় (sharing) এর উদ্যোগ গ্র",
+        "text_offsets": [
+          3439,
+          3851
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_164-AIN_2024_16_Customs_২৯ মে, ২০২৪_clause_5",
+          "clause_id": "20240606_164-AIN_2024_16_Customs_২৯ মে, ২০২৪_clause_5",
+          "section": "clause_5",
+          "merged_clause_id": "clause_2578",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:164/2024",
+          "document": "20240606_164-AIN_2024_16_Customs",
+          "source_file": "customs_sros_OCR/20240606_164-AIN_2024_16_Customs/20240606_164-AIN_2024_16_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_164-AIN_2024_16_Customs/20240606_164-AIN_2024_16_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.061000000000000006,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "৫। এই প্রজ্ঞাপনের আওতায় রেয়াতি হারে আমদানিকৃত উপকরণ বা কাঁচামাল অনুযায়ী ব্যবহারপূর্বক মূসক আইন ও মূসক বিধিমালা অনুযায়ী যথাযথ পরিমাণ মূসক ও সম্পূরক শুল্ক (যে ক্ষেত্রে থাকে) প্রদান করা হইয়াছে বা হইতেছে কিনা তাহা সংশ্লিষ্ট মূসক কমিশনারেট অডিট বা যাচাইপূর্বক নিশ্চিত করিবে।",
+        "text_offsets": [
+          0,
+          269
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_35",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_35",
+          "section": "clause_35",
+          "merged_clause_id": "clause_362",
+          "title": "Further powers in relation to documents",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.061000000000000006,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "26A. Further powers in relation to documents.- An officer of Customs not below the rank of Joint Commissioner may, by notice in writing, require any person (including any officer employed in or in connection with any Government department, Corporation, or local authority, or any officer employed in or in connection with any bank), as and when required to-\n(a) produce for inspection by an officer of Customs any documents or records that the Joint Commissioner considers necessary or relevant to an investigation or audit under this Act;\n(b) allow the officer of Customs to make copies of or extracts from any such documents or records;\n(c) appear before the Joint Commissioner of Customs and answer all questions put to him concerning any goods or any transactions relating to those goods that are the subject of any such investigation, or concerning the documents or records that are relevant to any such investigation.",
+        "text_offsets": [
+          0,
+          923
+        ]
+      },
+      {
+        "source": {
+          "id": "20160602_148-AIN_2016_10-Customs_২ জুন, ২০১৬_clause_7",
+          "clause_id": "20160602_148-AIN_2016_10-Customs_২ জুন, ২০১৬_clause_7",
+          "section": "clause_7",
+          "merged_clause_id": "clause_1596",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:148/2016",
+          "document": "20160602_148-AIN_2016_10-Customs",
+          "source_file": "customs_sros_OCR/20160602_148-AIN_2016_10-Customs/20160602_148-AIN_2016_10-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20160602_148-AIN_2016_10-Customs/20160602_148-AIN_2016_10-Customs_output.json",
+          "ocr_identifier_date": "2016-06-02",
+          "archive_date": "2016-06-02",
+          "publication_date": null,
+          "issuance_date": "2016-06-02",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.061000000000000006,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "(৬) প্রত্যেক মূসক কমিশনার কাস্টম হাউস বা কাস্টমস স্টেশন কর্তৃপক্ষ অথবা জাতীয় রাজস্ব বোর্ডের Customs Information System (CIS) সেলের সহিত নিয়মিত যোগাযোগ রাখিয়া তাঁহার প্রশাসনিক এলাকাধীন রেয়াতি সুবিধা ভোগকারী আমদানিকারক-উৎপাদকের একটি হালনাগাদ তালিকা প্রণয়নপূর্বক প্রত্যেকের আমদানি তথ্য সংগ্রহ ও যাচাই করিবেন।",
+        "text_offsets": [
+          0,
+          310
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_10",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_10",
+          "section": "clause_10",
+          "merged_clause_id": "clause_800",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.05809523809523809,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "২. কমিটিতে প্রতিনিধি মনোনয়নের জন্য বোর্ডের AEO সংশ্লিষ্ট শাখা সংশ্লিষ্ট দপ্তরসমূহ বরাবর পত্র প্রেরণ করবে।",
+        "text_offsets": [
+          0,
+          105
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_192-AIN_2025_14_Customs_২৯ মে, ২০২৫_clause_5",
+          "clause_id": "20250602_192-AIN_2025_14_Customs_২৯ মে, ২০২৫_clause_5",
+          "section": "clause_5",
+          "merged_clause_id": "clause_3003",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:192/2025",
+          "document": "20250602_192-AIN_2025_14_Customs",
+          "source_file": "customs_sros_OCR/20250602_192-AIN_2025_14_Customs/20250602_192-AIN_2025_14_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_192-AIN_2025_14_Customs/20250602_192-AIN_2025_14_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05809523809523809,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 6,
+        "text": "৫। এই প্রজ্ঞাপনের আওতায় রেয়াতী হারে আমদানিকৃত উপকরণ বা কাঁচামাল অনুযায়ী ব্যবহারপূর্বক মূসক আইন ও মূসক বিধিমালা অনুযায়ী যথাযথ পরিমাণ মূসক ও সম্পূরক শুল্ক (যদি থাকে) প্রদান করা হইয়াছে বা হ",
+        "text_offsets": [
+          0,
+          186
+        ]
+      }
+    ],
+    "context_tokens": 2046,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 1154.95,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 4,
+      "sdk_seed_count": 137,
+      "sdk_expanded_candidates": 273,
+      "date_windows": [],
+      "ranked_candidates": 226,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 1154.95,
+  "context_tokens": 2046,
+  "explanation": null,
+  "generation_ms": 781.26,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2279,
+    "completion_tokens": 17,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 4,
+  "gold_evidence_recall": 0.25,
+  "gold_evidence_hit": true,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

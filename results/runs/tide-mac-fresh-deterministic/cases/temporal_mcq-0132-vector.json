@@ -1,0 +1,279 @@
+{
+  "case_id": "temporal_mcq:132",
+  "task": "temporal_mcq",
+  "system": "vector",
+  "thread_id": "cluster_00115_t2",
+  "question": {
+    "question": "Which instrument established that administrative and other fees for transit and transshipment movements must be determined by an official gazette notification?",
+    "options": [
+      "The Customs Act 1969",
+      "SRO/Directive 2013-06-06",
+      "The 2025-05-18 regulatory framework",
+      "The 2024-06-06 Comprehensive Guarantee regime"
+    ]
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not mention SRO/Directive 2013-06-06, the 2025-05-18 regulatory framework, or the 2024-06-06 Comprehensive Guarantee regime. The Customs Act 1969, however, is the only document that could potentially establish such regulations through notifications in the official gazette.\", \"choice_index\": 0}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": 0,
+    "format_failure": false
+  },
+  "trace": {
+    "system": "vector",
+    "query": "Which instrument established that administrative and other fees for transit and transshipment movements must be determined by an official gazette notification?",
+    "as_of": null,
+    "date_resolution": "unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_31",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_31",
+          "section": "clause_31",
+          "merged_clause_id": "clause_358",
+          "title": "Pre-shipment inspection agencies and assessment on the basis of their certificates",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8302052021026611,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": "4[25A. Pre-shipment inspection agencies and assessment on the basis of their certificates.-\n5[(1) For the purposes of this Act, the Government may, by notification in the official gazette -\n(a) appoint pre-shipment inspection agencies and audit agencies, and\n(b) determine the scope and manner of certification, and also the scope and manner of audit, and any matter related to such certification and audit.]\n13[\"(2) The Government may, by notification in the official gazette, declare that the quality, quantity, price, description and customs classification of any goods verified and certified in the prescribed manner by a pre-shipment inspection agency shall be accepted as the basis for assessment, unless otherwise prescribed.\"]\n(3) For the purposes of this section, \"price\" means value of the goods determined in accordance with sub-sections (1) and (2) of section 25.\";]",
+        "text_offsets": [
+          0,
+          878
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_56",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_56",
+          "section": "clause_56",
+          "merged_clause_id": "clause_383",
+          "title": "Delivery of import manifest in respect of a vessel",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.82757568359375,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "43. Delivery of import manifest in respect of a vessel.- (1) The Board may, by notification in the official Gazette, fix a place in any river or port beyond which no vessel arriving shall pass until an import manifest has been delivered to the pilot, 1[officer of customs, or other person duly authorised to receive the same, or as the case may be, until the manifest has been transmitted to the Customs computer system by a registered user].\n(2) If in any river or port wherein a place has been fixed by the Board under this section, the master of any vessel arriving remains outside or below the place so fixed, such master shall, nevertheless, within twenty-four hours after the vessel anchors, deliver an import manifest to the pilot, officer of customs or other person duly authorised to receive the same.\n(3) If any vessel arrives at any customs-port in which a place has not been so fixed, the master of such vessel shall, within twenty-four hours after such vessel has anchored within the limits of the port, deliver an import manifest to the pilot, officer of customs or other person authorised to receive the same 2[:\nProvided that if any officer not below the rank of 19[Revenue Officer] is satisfied that the master of the vessel was prevented by circumstances beyond his control from delivering the import manifest within twenty-four hours after the vessel anchored outside or below the place fixed by the Board under sub-section (1), allow it to be delivered within a further period of twenty-four hours or immediately after the first lighter vessel takes berth, whichever is earlier.]\n(4) Notwithstanding anything hereinbefore contained, the appropriate officer may allow an import manifest to be delivered in anticipation of the arrival of a vessel.",
+        "text_offsets": [
+          0,
+          1765
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_89",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_89",
+          "section": "clause_89",
+          "merged_clause_id": "clause_416",
+          "title": "Procedure in respect of goods not unloaded by vessels within time allowed",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8259339332580566,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "76. Procedure in respect of goods not unloaded by vessels within time allowed.- (1) (a) If any goods imported by a vessel (except such as have been shown in the import manifest as not to be unloaded) are not unloaded within such period as is specified in the bill of lading or if no period is so specified, within such number of the working days, not exceeding fifteen, after entry of the vessel as the Board may from time to time by notification in the official Gazette appoint, or\n(b) if the cargo of any vessel, excepting a small quantity of goods, has been discharged before the expiration of the period so specified or appointed, the master of such vessel or, on this application, the appropriate officer may then carry such goods to the custom-house, there to remain for entry.\n1[(2) The appropriate officer shall thereupon take charge of, and grant receipt for, such goods; and if notice in writing has been given by the master or the agent of the vessel to the appropriate officer that goods are to remain subject to a lien for freight, primage, general average demurrage, container detention charges, dead-freight, terminal handling charges, container service charge or other charges of a stated amount, the appropriate officer shall hold such goods until he receives notice in writing that the said charges have been paid.]",
+        "text_offsets": [
+          0,
+          1333
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_93",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_93",
+          "section": "clause_93",
+          "merged_clause_id": "clause_420",
+          "title": "Acceptance of electronically transmitted bills of entry and documents",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8252308368682861,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": "79A. Acceptance of electronically transmitted bills of entry and documents.- The Board may, by notification in the official Gazette, declare that electronically transmitted bills of entry and related documents may be acceptable subject to such conditions as are specified in that notification.",
+        "text_offsets": [
+          0,
+          293
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_33",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_33",
+          "section": "clause_33",
+          "merged_clause_id": "clause_360",
+          "title": "Pre-shipment inspection service charge",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.824874758720398,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 5,
+        "text": "25C. Pre-shipment inspection service charge.- The Government may, by notification in the official Gazette, impose pre-shipment inspection service charge on imported goods required to be inspected by pre-shipment inspection agencies at a rate not exceeding one percent of the value of such goods and this charge shall be collected as if it were a customs duty leviable under section 18(1).];",
+        "text_offsets": [
+          0,
+          390
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_234",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_234",
+          "section": "clause_234",
+          "merged_clause_id": "clause_561",
+          "title": "Review Committee",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8243633508682251,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 6,
+        "text": "2[3[193C, Review Committee.- 4[(1) There shall be a Review Committee consisting of such number of members as the Board may determine for the purposes of reviewing any matter related to the Clean Report of Findings (CRF) issued by the pre-shipment inspection agencies appointed by the Government under section 25A.]\n(2) Any person aggrieved by any decision of the Review Committee may prefer an appeal to the Appellate Tribunal constituted under section 196.\n(3) The Appellate Tribunal may, after making such enquiry as it considers necessary and after giving the Commissioner or his authorised representative, the local representative of the concerned pre-shipment inspection agency, and the importer an opportunity of being heard, if they so desire, pass such order as it thinks fit, including fixing the price of the subject goods for the purpose of final assessment.\n(4) No fee shall be payable for an appeal under this section.]",
+        "text_offsets": [
+          0,
+          932
+        ]
+      },
+      {
+        "source": {
+          "id": "20230425_২৪ এপ্রিল, ২০২৩_clause_5",
+          "clause_id": "20230425_২৪ এপ্রিল, ২০২৩_clause_5",
+          "section": "clause_5",
+          "merged_clause_id": "clause_668",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20230425",
+          "source_file": "customs_gos_OCR/20230425/20230425_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20230425/20230425_output.json",
+          "ocr_identifier_date": "2023-04-24",
+          "archive_date": "2023-04-25",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8191425800323486,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 7,
+        "text": " অপারেটর পরিশিষ্ট-১ (IM-8) অনুযায়ী একটি ট্রানজিট ঘোষণা ইলেকট্রনিক পদ্ধতিতে কাস্টমস কম্পিউটার সিস্টেমে দাখিল করিবেন। কাস্টমস ট্রানজিট ঘোষণা প্রদানকালে IM-8 এর নিম্নবর্ণিত ঘর বা বক্সসমূহ অবশ্যই যথাযথভাবে পূরণ করিতে হইবে, যথা-\n\nBox 50: Transit Operator Number, Name and Address\nBox 52: The Transit Operator's guarantee or bond number which must be compatible with the transit operator entered in Box 50\nBox 53: Office of Destination - transit exit point in Bangladesh\nBox 54: Signature of the Transit Operator\n\nট্রানজিট ঘোষণার শুল্কায়ন বা অনুমোদনের নিমিত্ত ট্রানজিট অপারেটর নিম্নবর্ণিত প্রয়",
+        "text_offsets": [
+          2326,
+          2916
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 69.89,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 69.89,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 19620.04,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2281,
+    "completion_tokens": 97,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 6,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

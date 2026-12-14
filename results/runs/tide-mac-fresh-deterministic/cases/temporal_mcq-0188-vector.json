@@ -1,0 +1,186 @@
+{
+  "case_id": "temporal_mcq:188",
+  "task": "temporal_mcq",
+  "system": "vector",
+  "thread_id": "cluster_00352_t1",
+  "question": {
+    "question": "Which instrument introduced the flexible 'either/or' structure for the Licensing Authority, allowing for a Deputy Commissioner or Assistant Commissioner to serve as member-secretary?",
+    "options": [
+      "SRO 2016 dated 2016-06-02",
+      "SRO 2016 dated 2016-07-01",
+      "CF Agents Licensing Rules 2016 dated 2016-06-05",
+      "The Customs Act 2016 amendment dated 2016-06-02"
+    ]
+  },
+  "answer": "{\"reasoning\": \"The document provided (20160605_CF_Agents_licensing_Rules_2016) outlines the structure of the Licensing Authority and includes the 'either/or' structure for the Deputy Commissioner or Assistant Commissioner to serve as member-secretary. This matches the description in the question.\", \"choice_index\": 2}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": 2,
+    "format_failure": false
+  },
+  "trace": {
+    "system": "vector",
+    "query": "Which instrument introduced the flexible 'either/or' structure for the Licensing Authority, allowing for a Deputy Commissioner or Assistant Commissioner to serve as member-secretary?",
+    "as_of": null,
+    "date_resolution": "unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_5",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_5",
+          "section": "clause_5",
+          "merged_clause_id": "clause_332",
+          "title": "Delegation of Powers",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8188973665237427,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": "1[5. Delegation of Powers.- The Board may, by notification in the official Gazette, and subject to such limitations or conditions, if any, as may be specified therein, empower by name or designation-\n8[(a) any Additional Commissioner of Customs to exercise any of the powers of a Commissioner of Customs specified in clauses (a), (b), (c) and (d) of section 3];\n(b) any 5[Joint Commissioner of Customs] to exercise the powers of an 2[Additional Commissioner of Customs] or a 3[Commissioner of Customs 4[specified at clauses (a), (c) and (d) of section 3]];\n(c) any 6[Deputy Commissioner of Customs] to exercise any of the powers of a 5[Joint Commissioner of Customs] or an 2[Additional Commissioner of Customs];\n(d) any 7[Assistant Commissioner of Customs] to exercise any of the powers of a 6[Deputy Commissioner of Customs];\n(e) any other officer of Customs to exercise any of the powers of an 7[Assistant Commissioner of Customs].",
+        "text_offsets": [
+          0,
+          933
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_194-AIN_2025_16_Customs_২৯ মে, ২০২৫_clause_6",
+          "clause_id": "20250602_194-AIN_2025_16_Customs_২৯ মে, ২০২৫_clause_6",
+          "section": "clause_6",
+          "merged_clause_id": "clause_3023",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:194/2025",
+          "document": "20250602_194-AIN_2025_16_Customs",
+          "source_file": "customs_sros_OCR/20250602_194-AIN_2025_16_Customs/20250602_194-AIN_2025_16_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_194-AIN_2025_16_Customs/20250602_194-AIN_2025_16_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8123324513435364,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "৬। এই প্রজ্ঞাপনে উল্লিখিত যন্ত্রাংশ বা উপকরণ পরিশিষ্ট-২ অনুযায়ী আমদানি করিয়া অনুমোদিত উপকরণ-উৎপাদ সহগ মোতাবেক লিথিয়াম/গ্রাফিন ব্যাটারি উৎপাদন করা হইতেছে কিনা তাহা সংশ্লিষ্ট ভ্যাট কমিশনারেটের কমিশনার তাহার অধীন যুগ্ম-কমিশনারের নিম্নে নহেন এইরূপ কোনো কর্মকর্তার নেতৃত্বে সংশ্লিষ্ট ভ্যাট বিভাগীয় কর্মকর্তা ও সদর দপ্তরের পদস্থ সহকারী বা ডেপুটি কমিশনারের সমন্বয়ে গঠিত কমিটি কর্তৃক প্রতি ৬ (ছয়) মাস অন্তর সরেজমিন পরিদর্শন করিয়া নিশ্চিত করিবেন।",
+        "text_offsets": [
+          0,
+          437
+        ]
+      },
+      {
+        "source": {
+          "id": "20160605_CF_Agents_licensing_Rules_2016_2 June, 2016_clause_3",
+          "clause_id": "20160605_CF_Agents_licensing_Rules_2016_2 June, 2016_clause_3",
+          "section": "clause_3",
+          "merged_clause_id": "clause_1020",
+          "title": "লাইসেন্সিং কর্তৃপক্ষ",
+          "kind": "clause",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20160605_CF_Agents_licensing_Rules_2016",
+          "source_file": "customs_rules_OCR/20160605_CF_Agents_licensing_Rules_2016/20160605_CF_Agents_licensing_Rules_2016_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20160605_CF_Agents_licensing_Rules_2016/20160605_CF_Agents_licensing_Rules_2016_output.json",
+          "ocr_identifier_date": "2016-06-02",
+          "archive_date": "2016-06-05",
+          "publication_date": null,
+          "issuance_date": "2016-06-02",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8081735372543335,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "৩। লাইসেন্সিং কর্তৃপক্ষ।— (১) লাইসেন্সিং কর্তৃপক্ষ কাস্টমস এজেন্ট লাইসেন্স প্রদান করিবে।\n(২) উপ-বিধি (১) এর উদ্দেশ্যপূরণকল্পে নিম্নবর্ণিত কর্মকর্তাগণের সমন্বয়ে লাইসেন্সিং কর্তৃপক্ষ গঠিত হইবে, যথা:-\n(ক) কাস্টম হাউসে কর্মরত একজন অতিরিক্ত কমিশনার এবং একজন ডেপুটি কমিশনার; অথবা\n(খ) কাস্টম হাউসে অতিরিক্ত কমিশনার না থাকিলে একজন যুগ্ম কমিশনার এবং একজন সহকারী কমিশনার।\n(৩) উপ-বিধি (২) এর দফা (ক) এর ক্ষেত্রে অতিরিক্ত কমিশনার সভাপতি ও ডেপুটি কমিশনার সদস্য-সচিব হইবেন এবং দফা (খ) এর ক্ষেত্রে যুগ্ম-কমিশনার স",
+        "text_offsets": [
+          0,
+          498
+        ]
+      },
+      {
+        "source": {
+          "id": "20160602_174-AIN_2016_36-Customs_২ জুন, ২০১৬ খ্রিস্টাব্দ (2 June 2016)_clause_3",
+          "clause_id": "20160602_174-AIN_2016_36-Customs_২ জুন, ২০১৬ খ্রিস্টাব্দ (2 June 2016)_clause_3",
+          "section": "clause_3",
+          "merged_clause_id": "clause_1659",
+          "title": "লাইসেন্সিং কর্তৃপক্ষ",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:174/2016",
+          "document": "20160602_174-AIN_2016_36-Customs",
+          "source_file": "customs_sros_OCR/20160602_174-AIN_2016_36-Customs/20160602_174-AIN_2016_36-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20160602_174-AIN_2016_36-Customs/20160602_174-AIN_2016_36-Customs_output.json",
+          "ocr_identifier_date": "2016-06-02",
+          "archive_date": "2016-06-02",
+          "publication_date": null,
+          "issuance_date": "2016-06-02",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8081735372543335,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": "৩। লাইসেন্সিং কর্তৃপক্ষ।— (১) লাইসেন্সিং কর্তৃপক্ষ কাস্টমস এজেন্ট লাইসেন্স প্রদান করিবে।\n\n(২) উপ-বিধি (১) এর উদ্দেশ্যপূরণকল্পে নিম্নবর্ণিত কর্মকর্তাগণের সমন্বয়ে লাইসেন্সিং কর্তৃপক্ষ গঠিত হইবে, যথা:-\n(ক) কাস্টম হাউসে কর্মরত একজন অতিরিক্ত কমিশনার এবং একজন ডেপুটি কমিশনার; অথবা\n(খ) কাস্টম হাউসে অতিরিক্ত কমিশনার না থাকিলে একজন যুগ্ম কমিশনার এবং একজন স",
+        "text_offsets": [
+          0,
+          348
+        ]
+      }
+    ],
+    "context_tokens": 2046,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 18.44,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 18.44,
+  "context_tokens": 2046,
+  "explanation": null,
+  "generation_ms": 18342.24,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2297,
+    "completion_tokens": 77,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 3,
+  "gold_evidence_recall": 0.6666666666666666,
+  "gold_evidence_hit": true,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "case_id": "temporal_mcq:28",
+  "task": "temporal_mcq",
+  "system": "vector",
+  "thread_id": "cluster_00018_t2",
+  "question": {
+    "question": "When were System Based Audits (SBA) and risk-based selection criteria formally introduced for Authorized Economic Operators (AEOs) in the customs audit framework?",
+    "options": [
+      "2024-06-13",
+      "2023-09-27",
+      "2025-01-21",
+      "2022-12-01"
+    ]
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not contain specific information about the introduction dates of System Based Audits (SBA) and risk-based selection criteria for Authorized Economic Operators (AEOs). However, the most recent dates mentioned in the documents are 2025-01-21 and 2024-06-13, which could suggest a more recent implementation. Given the options, 2024-06-13 seems the most plausible as it is the latest date before 2025-01-21 and the documents suggest ongoing updates and reviews.\", \"choice_index\": 0}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": 0,
+    "format_failure": false
+  },
+  "trace": {
+    "system": "vector",
+    "query": "When were System Based Audits (SBA) and risk-based selection criteria formally introduced for Authorized Economic Operators (AEOs) in the customs audit framework?",
+    "as_of": null,
+    "date_resolution": "unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "metadata_133",
+          "clause_id": "metadata_21",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "শব্দ সংক্ষেপ (List of Abbreviations)",
+          "kind": "metadata",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8382297158241272,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": "শব্দ সংক্ষেপ (List of Abbreviations)\n\nAEO= Authorized Economic Operator\nAEO-LO= Authorized Economic Operator-Logistics Operator\nAIN= Agent Identification Number\nBCT= Bangladesh Customs Tariff\nBIN= Business Identification Number\nCEN= Customs Enforcement Network\nCIC= Central Intelligence Cell\nCIID= Customs Intelligence and Investigation Directorate\nCPC= Customs Procedure Code\nCRMC= Customs Risk Management Commissionerate\nCVIAC= Customs Valuation and Internal Audit Commissionerate\nERP= Enterprise Resources Planning\nESPIN= Express Service Provider Identification Number\nFCL= Full Container Load\nFOB= Free on Board\nGAAP= Generally Accepted Accounting Principle\nICIS= Independent Commodity Intelligence Services\nIFRS= International Financial Reporting Standard\nIVAS= Integrated VAT Administration System\nLCL= Less-than-Container Load\nMIS= Management Information Systems\nMOT= Merchandise Overtime\nMRA= Mutual Recognition Agreement\nSOP= Standard Operating Procedure\nPCA= Post Clerance Audit\nRILO= Regional Intelligence Liaison Office\nRJSC= Registrar of Joint Stock Companies and Firms\nSAP= System Analysis Program (Development)\nSAQ= Self-Assessment Questionnaire\nTIN= Tax Identification Number\nUD= Utilization Declaration\nUP= Utilization Permission",
+        "text_offsets": [
+          0,
+          1246
+        ]
+      },
+      {
+        "source": {
+          "id": "20240613_217-_2024_67_০৪ জুন, ২০২৪_clause_23",
+          "clause_id": "20240613_217-_2024_67_০৪ জুন, ২০২৪_clause_23",
+          "section": "clause_23",
+          "merged_clause_id": "clause_2889",
+          "title": "Self-Assessment Questionnaire (SAQ)",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": null,
+          "document": "20240613_217-_2024_67",
+          "source_file": "customs_sros_OCR/20240613_217-_2024_67/20240613_217-_2024_67_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240613_217-_2024_67/20240613_217-_2024_67_output.json",
+          "ocr_identifier_date": "2024-06-04",
+          "archive_date": "2024-06-13",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8277387619018555,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "3.2.3 (a) At what location are the computer activities of the EO undertaken?\n(b) Have the computer applications been outsourced by the EO?\nIf yes, details (name, address, VAT and other identification number) of supplier(s) to where the applications are outsourced and how are access controls for the outsourced applications managed should be provided by the EO? Yes No\n(c) Are there written procedures to show how the outsourcing of computer applications is managed by the EO?\nIf Yes, brief details should be provided by the EO of the procedures or a reference to their names / numbers should be provided by the EO.\nIf No, how is the arrangement managed by the EO? Yes No\nSub-section 3.3: Internal Control System\n3.3.1 (a) Are there in-house guidelines for the internal control system of the EO, in accounts / buying / sales / customs departments, in addition to production, material and merchandise management and logistics?\n(b) If Yes, they should be described briefly by the EO and how they are updated, such as job instructions, employee training, instructions for checking faults and mechanism for proof-reading or a reference to the name / number of the related written guidelines should be provided (by the EO).\n(c) If No, how is the internal control system managed by the EO? Yes No\n3.3.2 (a) Have the internal control processes of the EO been subject to any internal / external audit?\nIf Yes, a copy of the most recent audit report should be provided by the EO. Yes No\n(b) Does this include audit of the customs routines?\nIf Yes, a copy of the most recent audit report should be provided by the EO. Yes No\n(c) If the answer to (a) and/or (b) is No, how is the operation of the internal control systems / audit routines validated by the EO?\n3.3.3 (a) Does the EO have a procedure to check its computer files (standing data or master files)?\nIf Yes, the procedure should be described briefly by the EO or a reference made to its name / number should be provided by the EO.\nIf No, the EO should describe how the computer files are checked? Yes No\n(b) How does it cover the following risks?\n(i) Incorrect and / or incomplete recording of transactions in the accounting system.\n(ii) Use of incorrect, permanent or out-of-date data, such as, number of articles and tariff codes.\n(iii) Inade",
+        "text_offsets": [
+          0,
+          2293
+        ]
+      },
+      {
+        "source": {
+          "id": "20250216_SRO-217-Ain-2024-67-Customs_৬ জুন, ২০২৪_clause_5",
+          "clause_id": "20250216_SRO-217-Ain-2024-67-Customs_৬ জুন, ২০২৪_clause_5",
+          "section": "clause_5",
+          "merged_clause_id": "clause_1070",
+          "title": "অথরাইজড ইকোনোমিক অপারেটর (AEO) হিসাবে আবেদনের যোগ্যতা",
+          "kind": "clause",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20250216_SRO-217-Ain-2024-67-Customs",
+          "source_file": "customs_rules_OCR/20250216_SRO-217-Ain-2024-67-Customs/20250216_SRO-217-Ain-2024-67-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20250216_SRO-217-Ain-2024-67-Customs/20250216_SRO-217-Ain-2024-67-Customs_output.json",
+          "ocr_identifier_date": "2024-06-06",
+          "archive_date": "2025-02-16",
+          "publication_date": null,
+          "issuance_date": "2024-06-04",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8272366523742676,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": " been detected in respect of the EO, in the last three years? If so, they should be briefly described by the EO with reference to the following factors:— Minor infringements / repeated infringements / serious infringements. (a) How were the infringements notified by the EO, to customs / tax authority / relevant governmental agencies? (b) What quality assurance measures were introduced by the EO to avoid a recurrence of such infringements? (c) Are notes kept by the EO of these quality assurance measures? (d) Are there written procedures in place to cater for (a), (b) and (c)? If Yes, a brief description of the procedures should be provided by the EO or a reference to the name(s) / number(s) of the related documents should be provided by the EO. If No, what arrangements has the EO put in place to deal with the matter of infringements? | Yes / No |\n| 2.1.2 | Has the EO been convicted of any serious infringement(s) of criminal laws related to its business activities? If Yes, describe the infringement(s) and when committed. Reference should also be made to any court sentence. | Yes / No |\n| 2.2.1 | Does the applicant has previous record of refusal / revocation / suspension of AEO status? | Yes / No |\n| 3.1.1 | Does the accounting system facilitate a full audit trail of customs activities or tax-relevant movement of goods? If Yes, describe the essential features of this audit trail. If No, the application for AEO recognition might be rejected by customs. | Yes / No |\n| 3.2.1 | (a) What computer system (hardware/software) is used for the EO’s business activities and customs matters in particular? (b) Information on the following should be provided by the EO in relation to the extent of— - separation of functions between development, testing and operation, - separation of functions between users, - access controls (which ones/to whom), - traceability between business system and the customs declaration system. |  |\n| 3.2.2 | Can the logistical system of the EO distinguish between different categories of goods, for example, duty paid and duty suspended, and indicate their locations? If Yes, details should be provided by the EO. If No, how does the EO distinguish between the different categories of goods and indicate their locations? | Yes / No |\n| 3.2.3 (a) | At",
+        "text_offsets": [
+          25158,
+          27450
+        ]
+      },
+      {
+        "source": {
+          "id": "20250216_SRO-217-Ain-2024-67-Customs_৬ জুন, ২০২৪_clause_23",
+          "clause_id": "20250216_SRO-217-Ain-2024-67-Customs_৬ জুন, ২০২৪_clause_23",
+          "section": "clause_23",
+          "merged_clause_id": "clause_1088",
+          "title": "Self-Assessment Questionnaire (SAQ)",
+          "kind": "clause",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20250216_SRO-217-Ain-2024-67-Customs",
+          "source_file": "customs_rules_OCR/20250216_SRO-217-Ain-2024-67-Customs/20250216_SRO-217-Ain-2024-67-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20250216_SRO-217-Ain-2024-67-Customs/20250216_SRO-217-Ain-2024-67-Customs_output.json",
+          "ocr_identifier_date": "2024-06-06",
+          "archive_date": "2025-02-16",
+          "publication_date": null,
+          "issuance_date": "2024-06-04",
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8259448409080505,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": " a reference to their names / numbers should be provided by the EO.\nIf No, how is the arrangement managed by the EO?\nYes / No\n\nSub-section 3.3: Internal Control System\n3.3.1 (a) Are there in-house guidelines for the internal control system of the EO, in accounts / buying / sales / customs departments, in addition to production, material and merchandise management and logistics?\n(b) If Yes, they should be described briefly by the EO and how they are updated, such as job instructions, employee training, instructions for checking faults and mechanism for proofreading or a reference to the name / number of the related written guidelines should be provided (by the EO).\n(c) If No, how is the internal control system managed by the EO?\nYes / No\n3.3.2 (a) Have the internal control processes of the EO been subject to any internal / external audit?\nIf Yes, a copy of the most recent audit report should be provided by the EO.\nYes / No\n(b) Does this include audit of the customs routines?\nIf Yes, a copy of the most recent audit report should",
+        "text_offsets": [
+          550,
+          1592
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 86.76,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 86.76,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 21421.22,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2280,
+    "completion_tokens": 137,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 18,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

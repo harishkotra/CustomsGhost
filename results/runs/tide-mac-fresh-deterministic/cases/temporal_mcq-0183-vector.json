@@ -1,0 +1,186 @@
+{
+  "case_id": "temporal_mcq:183",
+  "task": "temporal_mcq",
+  "system": "vector",
+  "thread_id": "cluster_00330_t1",
+  "question": {
+    "question": "Which document refined the category definitions for refrigerator and freezer vendors?",
+    "options": [
+      "SRO 2017-06-01",
+      "SRO 2022-06-09",
+      "SRO 2022-06-28",
+      "The 2022-06-09 motorcycle manufacturing regulation"
+    ]
+  },
+  "answer": "{\"reasoning\": \"The documents provided do not mention SRO 2017-06-01 or any motorcycle manufacturing regulation. Document 2 from 2024-05-29 does not refine category definitions for vendors, but Document 3 from 2022-06-28 does refine definitions for refrigerator and freezer vendors.\", \"choice_index\": 2}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": 2,
+    "format_failure": false
+  },
+  "trace": {
+    "system": "vector",
+    "query": "Which document refined the category definitions for refrigerator and freezer vendors?",
+    "as_of": null,
+    "date_resolution": "unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "20220609_120-AIN_2022_68_Customs_১ জুন, ২০২২_clause_2",
+          "clause_id": "20220609_120-AIN_2022_68_Customs_১ জুন, ২০২২_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_2178",
+          "title": "১। (ক) আমদানিকারক প্রতিষ্ঠানকে...",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:120/2022",
+          "document": "20220609_120-AIN_2022_68_Customs",
+          "source_file": "customs_sros_OCR/20220609_120-AIN_2022_68_Customs/20220609_120-AIN_2022_68_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20220609_120-AIN_2022_68_Customs/20220609_120-AIN_2022_68_Customs_output.json",
+          "ocr_identifier_date": "2022-06-01",
+          "archive_date": "2022-06-09",
+          "publication_date": null,
+          "issuance_date": "2022-06-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8376460671424866,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": "াহারা ইহার আওতাভুক্ত হইবে না;\n\n(আ) ‘‘ভেন্ডর’’ অর্থ মূসক নিবন্ধিত উৎপাদনকারী প্রতিষ্ঠান যাহারা স্থানীয়ভাবে সংগৃহীত অথবা আমদানিকৃত কাঁচামাল দ্বারা রেফ্রিজারেটর ও ফ্রিজার এর যন্ত্রাংশ প্রস্তুতপূর্বক রেফ্রিজারেটর ও ফ্রিজার উৎপাদনকারী প্রতিষ্ঠানকে সুনির্দিষ্ট বিক্রয় চুক্তির আওতায় অথবা স্থানীয়ভাবে সরবরাহ করিয়া থাকে;\n\n(ই) (i) ‘‘প্রধান অংশ (Main Part)’’ অর্থ Body Cabinet, Door ও Gasket।\n(ii) ‘‘গুরুত্বপূর্ণ অংশ’’ অর্থ Compressor, Evaporator, Printed Circuit Board (PCB), ABS (Acrylonitrile-butadiene-Styrene) sheet, Shrinkable Tube ও Temperature Sensor (Thermostat)।\n\n(খ) এই প্রজ্ঞাপনের আওতায় পণ্য আমদানি ও খালাসের লক্ষ্যে প্রতিষ্ঠ",
+        "text_offsets": [
+          1519,
+          2145
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_194-AIN_2024_66_Customs_২৯ মে, ২০২৪_clause_2",
+          "clause_id": "20240606_194-AIN_2024_66_Customs_২৯ মে, ২০২৪_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_2666",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:194/2024",
+          "document": "20240606_194-AIN_2024_66_Customs",
+          "source_file": "customs_sros_OCR/20240606_194-AIN_2024_66_Customs/20240606_194-AIN_2024_66_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_194-AIN_2024_66_Customs/20240606_194-AIN_2024_66_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8376337289810181,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "মাল দ্বারা রেফ্রিজারেটর ও ফ্রিজার এর যন্ত্রাংশ প্রস্তুতপূর্বক রেফ্রিজারেটর ও ফ্রিজার উৎপাদনকারী প্রতিষ্ঠানকে সুনির্দিষ্ট বিক্রয় চুক্তির আওতায় অথবা স্থানীয়ভাবে সরবরাহ করিয়া থাকে;\n\n(ই) (i) “প্রধান অংশ” অর্থ Body Cabinet, Door ও Gasket;\n(ii) “গুরুত্বপূর্ণ অংশ” অর্থ Compressor, Evaporator, Printed Circuit Board (PCB), ABS (Acrylonitrile-butadiene-Styrene) sheet, Shrinkable Tube ও Temperature Sensor (Thermostat);\n\n(খ) এই প্রজ্ঞাপনের রেয়াতি সুবিধায় রেফ্রিজারেটর ও ফ্রিজার উৎপাদনকারী প্রতিষ্ঠান ক্যাটাগরি-১ TABLE-1 ও TABLE-2 এর অন্তর্ভুক্ত পণ্য এবং রেফ্রিজারেটর ও ফ্রিজার উৎপাদনকারী প্রতিষ্ঠান ক্যাটাগরি-২ TABLE-2, TABLE-3 ও TABLE-4 এর অন্তর্ভুক",
+        "text_offsets": [
+          2289,
+          2931
+        ]
+      },
+      {
+        "source": {
+          "id": "20220628_199-_2022_107_২৮ জুন, ২০২২ খ্রিষ্টাব্দ_clause_2",
+          "clause_id": "20220628_199-_2022_107_২৮ জুন, ২০২২ খ্রিষ্টাব্দ_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_2296",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:199/2022",
+          "document": "20220628_199-_2022_107",
+          "source_file": "customs_sros_OCR/20220628_199-_2022_107/20220628_199-_2022_107_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20220628_199-_2022_107/20220628_199-_2022_107_output.json",
+          "ocr_identifier_date": "2022-06-28",
+          "archive_date": "2022-06-28",
+          "publication_date": null,
+          "issuance_date": "2022-06-28",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8355745077133179,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": " Cabinet উৎপাদনের সক্ষমতা নিশ্চিত না হইলে উক্ত প্রতিষ্ঠান এই প্রজ্ঞাপনের আওতায় রেয়াতি সুবিধা প্রাপ্ত হইবে না;\n(আ) “ভেন্ডর” অর্থ মূসক নিবন্ধিত উৎপাদনকারী প্রতিষ্ঠান যাহারা স্থানীয়ভাবে সংগৃহীত অথবা আমদানিকৃত কাঁচামাল দ্বারা রেফ্রিজারেটর ও ফ্রিজার এর যন্ত্রাংশ প্রস্তুতপূর্বক রেফ্রিজারেটর ও ফ্রিজার উৎপাদনকারী প্রতিষ্ঠানকে সুনির্দিষ্ট বিক্রয় চুক্তির আওতায় অথবা স্থানীয়ভাবে সরবরাহ করিয়া থাকে;\n(ই) (i) “প্রধান অংশ” অর্থ Body Cabinet, Door ও Gasket;\n(ii) “গুরুত্বপূর্ণ অংশ” অর্থ Compressor, Evaporator, Printed Circuit Board (PCB), ABS (Acrylonitrile-butadiene-Styrene) sheet, Shrinkable Tube ও Temperature Sensor (Thermostat);",
+        "text_offsets": [
+          2092,
+          2713
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_1229",
+          "clause_id": "metadata_2",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "পরিশিষ্ট-১",
+          "kind": "metadata",
+          "instrument_type": "sros",
+          "instrument": "sro:199/2022",
+          "document": "20220628_199-_2022_107",
+          "source_file": "customs_sros_OCR/20220628_199-_2022_107/20220628_199-_2022_107_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20220628_199-_2022_107/20220628_199-_2022_107_output.json",
+          "ocr_identifier_date": "2022-06-28",
+          "archive_date": "2022-06-28",
+          "publication_date": null,
+          "issuance_date": "2022-06-28",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8235471844673157,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 9,
+        "text": "পরিশিষ্ট-১\n[শর্ত (২) দ্রষ্ট",
+        "text_offsets": [
+          0,
+          27
+        ]
+      }
+    ],
+    "context_tokens": 2046,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 21.11,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 21.11,
+  "context_tokens": 2046,
+  "explanation": null,
+  "generation_ms": 18313.01,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2233,
+    "completion_tokens": 86,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 5,
+  "gold_evidence_recall": 0.4,
+  "gold_evidence_hit": true,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

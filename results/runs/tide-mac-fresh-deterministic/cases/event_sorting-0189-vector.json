@@ -1,0 +1,161 @@
+{
+  "case_id": "event_sorting:189",
+  "task": "event_sorting",
+  "system": "vector",
+  "thread_id": "cluster_00773_t0",
+  "question": {
+    "question": "Arrange these events in chronological order (earliest first).",
+    "events_shuffled": [
+      "Furniture is elevated to a standalone industrial sector status within the regulatory schedule.",
+      "Furniture is explicitly listed as a category of office equipment and household goods within a regulatory schedule.",
+      "Specific H.S. Codes are introduced for furniture, moving from general descriptions to precise tariff-based classification."
+    ]
+  },
+  "answer": "{\"ordered_indices\": [1, 2, 0]}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": [
+      1,
+      2,
+      0
+    ],
+    "method": "json_indices",
+    "format_failure": false,
+    "kendall_tau": 1.0,
+    "pairwise_accuracy": 1.0
+  },
+  "trace": {
+    "system": "vector",
+    "query": "Furniture is elevated to a standalone industrial sector status within the regulatory schedule.\nFurniture is explicitly listed as a category of office equipment and household goods within a regulatory schedule.\nSpecific H.S. Codes are introduced for furniture, moving from general descriptions to precise tariff-based classification.",
+    "as_of": null,
+    "date_resolution": "unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "20180607_148-AIN_2018_14_Customs_2018-05-29_clause_1",
+          "clause_id": "20180607_148-AIN_2018_14_Customs_2018-05-29_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_1836",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:148/2018",
+          "document": "20180607_148-AIN_2018_14_Customs",
+          "source_file": "customs_sros_OCR/20180607_148-AIN_2018_14_Customs/20180607_148-AIN_2018_14_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20180607_148-AIN_2018_14_Customs/20180607_148-AIN_2018_14_Customs_output.json",
+          "ocr_identifier_date": "2018-05-29",
+          "archive_date": "2018-06-07",
+          "publication_date": null,
+          "issuance_date": "2018-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8457497358322144,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": " |\n| 6406.10.10 | Parts of footwear, uppers and parts thereof, imported by VAT registered footwear manufacturing industry | 25 | 0 |\n| 6406.20.10 | Parts of footwear, outer soles and heels of rubber or plastic, imported by VAT registered footwear manufacturing industry | 25 | 0 |\n| 7310.21.20 | Tin plated printed cans imported by VAT registered manufacturers | 25 | 0 |\n| 7323.99.10 | Parts of table, kitchen or other household articles imported by VAT registered table, kitchen or other household articles manufacturers | 25 | 0 |\n| 8301.20.10 | Locks of a kind used for motorcycle imported by VAT registered motorcycle manufacturing industries | 25 | 0 |\n| 8418.50.10 | Other furniture for storage and displaying, incorporating refrigerating or freezing equipment imported by VAT registered supershop | 25 | 0 |\n| 8418.99.10 | Other parts, other than furniture designed to receive refrigerating or freezing equipment, imported by VAT registered refrigerator and freezer manufacturing industries | 25 | 0 |\n| 8529.90.21 | Parts of apparatus of Heading 85.28, imported by VAT registered television manufacturing industry | 25 | 0 |\n| 8529.90.22 | Parts of apparatus of Heading 85.28, imported by VAT registered television manufacturing industry | 25 | 0 |\n| 8529.90.40 | LCD/LED panel of Heading 85.28 without PCB imported by VAT registered TV manufacturing industry | 25 | 0 |\n\n\nTABLE-6\n\n| H.S. Code | Description of goods | CD (%) | SD (%) |\n| --- | --- | --- | --- |\n| 2106.90.50 | Creamer in bulk imported by VAT registered milk foodstuffs manufacturers | 25 | 10 |\n| 4813.10.10 | Cigarette paper imported by VAT registered tobacco products manufacturing industries | 25 | 60 |\n| 4813.20.10 | Cigarette paper",
+        "text_offsets": [
+          29549,
+          31263
+        ]
+      },
+      {
+        "source": {
+          "id": "20200611_134-AIN_2019_85_Customs_৩ জুন, ২০২০ খ্রিষ্টাব্দ_clause_1",
+          "clause_id": "20200611_134-AIN_2019_85_Customs_৩ জুন, ২০২০ খ্রিষ্টাব্দ_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_2038",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:134/2019",
+          "document": "20200611_134-AIN_2019_85_Customs",
+          "source_file": "customs_sros_OCR/20200611_134-AIN_2019_85_Customs/20200611_134-AIN_2019_85_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20200611_134-AIN_2019_85_Customs/20200611_134-AIN_2019_85_Customs_output.json",
+          "ocr_identifier_date": "2020-06-03",
+          "archive_date": "2020-06-11",
+          "publication_date": null,
+          "issuance_date": "2020-06-03",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8454516530036926,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": ".49.00 |\n| 06. | (a) Tyre for vehicles/fork lift to be used within the EPZ premises--- (b) Tube for vehicles/forklift to be used within the EPZ premises. - | (a) 40.11  (b) 40.13 |\n| 07. | Safety working shoes/rubber boot. | 64.01 |\n| 08. | Hand tools and their parts & components. | 82.05 |\n| 09. | Air conditioners (industrial type) and related spare parts. | 8415.10.10 8415.81.10 8415.82.10 |\n| 10. | Lamps (UV, fluorescent, sodium mercury, halogen, etc.) | 85.39 9405.40.40 |\n| 11. | Ventilation exhaust fan. | 8414.59.10 |\n| 12. | Washing machine (industrial type). | 84.51 |\n| 13. | Measuring, testing device and their parts & components. | 90.31 |\n| 14. | Office equipment-- (a) photocopiers----------------------------- (b) computers and peripherals---------------- (c) typewriter ----------------------------- | (a) 8443.39.91 (b) 84.71 (c) 8470.90.00 |\n| 15. | Telephone, PABX systems, fax machine, switch, etc. | 8517.18.00 8517.62.20 8443.39.91 |\n| 16. | Refrigerator for canteen. | 84.18 |\n| 17. | Wireless sets (walkie talkie). | 8525.60.20 |\n| 18. | Basic medical equipment (stethoscope, BP checking machine, oxygen cans, etc.). | 9018.90.90 9019.20 10 |\n| 19. | Hospital furniture. | 94",
+        "text_offsets": [
+          1408,
+          2611
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_164-AIN_2024_16_Customs_২৯ মে, ২০২৪_clause_1",
+          "clause_id": "20240606_164-AIN_2024_16_Customs_২৯ মে, ২০২৪_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_2574",
+          "title": "এস.আর.ও. নং ১৬৪-আইন/২০২৪/১৬/কাস্টমস",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:164/2024",
+          "document": "20240606_164-AIN_2024_16_Customs",
+          "source_file": "customs_sros_OCR/20240606_164-AIN_2024_16_Customs/20240606_164-AIN_2024_16_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_164-AIN_2024_16_Customs/20240606_164-AIN_2024_16_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8440161347389221,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "4 | Air laid paper imported by Industrial IRC holder VAT compliant hygiene products manufacturing industry | 25 | 0 |\n| 6006.44.10 | Printed Knitted or Crocheted Fabrics imported by Industrial IRC holder VAT compliant Footwear Manufacturing Industry | 25 | 0 |\n| 6406.10.10 | Parts of footwear, uppers and parts thereof, imported by Industrial IRC holder VAT compliant footwear manufacturing industry | 25 | 0 |\n| 6406.20.10 | Parts of footwear, outer soles and heels of rubber or plastic, imported by Industrial IRC holder VAT compliant footwear manufacturing industry | 25 | 0 |\n| 6802.10.10 | Tiles cube Imported by industrail IRC holder VAT compliant tiles mozaic manufactuing industry | 25 | 0 |\n| 7007.19.10 | UL marked glass Imported by industrial IRC holder VAT compliant fire door manufacturing industry | 25 | 0 |\n| 7310.21.20 | Tin plated printed cans imported by Industrial IRC holder VAT compliant manufacturing industry | 25 | 0 |\n| 7323.99.10 | Parts of table, kitchen or other household articles imported by Industrial IRC holder VAT compliant table, kitchen or other household articles manufacturing industry | 25 | 0 |\n| 8418.50.10 | Other furniture for storage and displaying, incorporating refrigerating or freezing equipment imported by VAT compliant supershop | 25 | 0 |\n| 8529.90.23 | Parts of apparatus of Heading 85.28, imported by Industrial IRC holder VAT compliant television manufacturing industry | 25 | 0 |\n\n\nTABLE-6\n\n| H.S. Code | Description of goods | CD (%) | SD (%) |\n| --- | --- | --- | --- |\n| 2106.90.50 | Creamer in bulk imported by Industrial IRC holder VAT compliant milk foodstuffs manufacturing industry | 25 | 10 |\n| 4813.10.10 | Cigarette paper imported by Industrial IRC holder VAT compliant tobacco products manufacturing industries | 25 | 60 |\n| 4813.20.10 | Cigarette paper imported",
+        "text_offsets": [
+          36187,
+          38019
+        ]
+      }
+    ],
+    "context_tokens": 1947,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 41.64,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 41.64,
+  "context_tokens": 1947,
+  "explanation": null,
+  "generation_ms": 13477.16,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2148,
+    "completion_tokens": 14,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 3,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

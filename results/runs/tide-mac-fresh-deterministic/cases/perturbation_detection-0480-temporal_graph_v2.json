@@ -1,0 +1,283 @@
+{
+  "case_id": "perturbation_detection:480",
+  "task": "perturbation_detection",
+  "system": "temporal_graph_v2",
+  "thread_id": "cluster_00806_t1",
+  "question": {
+    "statement": "Under Section 207 of the Customs Act 1969, transit operators are required to execute a bond to guarantee faithful and honest conduct during their operations.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The statement refers to Section 207 of the Customs Act 1969, but the provided documents do not contain such a section. The closest sections mentioned are related to bonds and guarantees for warehousing, removal of goods, and exportation, but none of them specifically mention Section 207 or transit operators.\", \"verdict\": \"INCORRECT\"}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_graph_v2",
+    "query": "Under Section 207 of the Customs Act 1969, transit operators are required to execute a bond to guarantee faithful and honest conduct during their operations.",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_128",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_128",
+          "section": "clause_128",
+          "merged_clause_id": "clause_455",
+          "title": "Transmission of account of goods to officers at warehousing station of destination",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.081,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "101. Transmission of account of goods to officers at warehousing station of destination.- (1) When permission is granted for the removal of any goods from one warehousing station to another under section 100, an account containing the particulars thereof shall be transmitted by the appropriate officer of the customs-station of removal to the appropriate officer of the customs- station of destination.\n(2) The person requiring the removal shall before such removal enter into a bond with one sufficient surety, in a sum equal at least to the duty chargeable on such goods, for the due arrival and re-warehousing thereof at the custom- station of destination, within such time, as the 1[Commissioner of Customs (Bond) or any other Commissioner of Customs authorised by the Board] directs.\n(3) Such bond may be taken by the appropriate officer either at the customs-station of removal or at the customs-station of destination as best suits the convenience of the owner.\n(4) If such bond is taken at customs-station of destination, a certificate thereof signed by the appropriate officer of such station shall at the time of the removal of such goods be produced to the appropriate officer at the customs- station of removal; and such bond shall not be discharged unless such goods are produced to the appropriate officer, and duly re-warehoused at the customs- station of destination within the time allowed for such removal or are otherwise accounted for to the satisfaction of such officer; nor until the full duty due upon any deficiency of such goods, not so accounted for, has been paid.\n2[(5) Notwithstanding anything contained in the aforesaid sub-sections, the 3[Commissioner of Customs (Bond) or any other Commissioner of Customs authorised by the Board] may prescribe such conditions as he deems fit for the removal of warehoused goods from special bonded warehouse.]",
+        "text_offsets": [
+          0,
+          1877
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_111",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_111",
+          "section": "clause_111",
+          "merged_clause_id": "clause_438",
+          "title": "Warehousing bond",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.07809523809523809,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "86. Warehousing bond.- (1) When any such application has been made in respect of any goods, the owner of the goods to which it relates shall execute a bond, binding himself in a penalty of twice the amount of the duty assessed under section 80 or section 81 1[* *] on such goods,-\n(a) to observe all provisions of this Act and the rules in respect of such goods;\n(b) to pay on or before a date specified in a notice of demand all duties, rent and charges payable in respect of such goods together with interest on the same from the date so specified at the rate 2[to be determined by the Board, being a rate not less than the bank rate fixed by the Bangladesh Bank and not more than double the Bank rate so fixed]; and\n(c) to discharge all penalties incurred for violation of the provisions of this Act and the rules in respect of such goods.\n(2) Every such bond shall be in such form as is from time to time prescribed by the Board, and shall relate to the goods or portion of goods of one conveyance only.\n(3) Notwithstanding anything in sub-section (2), for the purposes of sub- section (1), the 3[Commissioner of Customs (Bond) or any other Commissioner of Customs authorised by the Board] may permit any importer to entry into a general bond in such amount and subject to such conditions, limitations or restrictions as the 3[Commissioner of Customs (Bond) or any other Commissioner of Customs authorised by the Board] may determine in respect of the warehousing of goods to be imported by such importer within a specified period.\n(4) A bond executed under this section by an importer in respect of any goods shall continue in force notwithstanding the transfer of the goods to any other person or the removal of the goods to another warehouse or warehousing station:\nProvided that, where the whole of the goods or any part thereof are transferred to another person, the appropriate officer may accept a fresh bond from the transferee in a sum equal to twice the amount of the duty assessed on the goods transferred and thereupon the bond executed by the transferer shall be deemed to be discharged to the extent to which the fresh bond has been executed by the transferee.",
+        "text_offsets": [
+          0,
+          2178
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_138",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_138",
+          "section": "clause_138",
+          "merged_clause_id": "clause_465",
+          "title": "Procedure on failure to pay duty, etc.",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.07166666666666667,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "112. Procedure on failure to pay duty, etc.- 4[(1) If any owner fails to pay any sum demanded under section 111, the appropriate officer may either proceed upon the bond executed under 86 or as prescribed by rules made under this Act or cause such portion of the owners goods in the warehouse or any plant or machinery or equipment used for the manufacture of goods or any other goods and properties belonging to such persons to be detained as he may consider adequate to recover the demand, and the notice in writing for such detention, shall immediately be given to the owner.]\n(2) In case the demand is not discharged within fifteen days of the date of such notice, the goods so detained may be sold.\n(3) The net proceeds of any such sale shall be entered upon and adjusted against the bond and the surplus if any remaining after full satisfaction of the bond shall be disposed of in the manner provided in section 201.\n(4) No transfer or assignment of the goods shall prevent the appropriate officer from proceeding against such goods in the manner above provided, for any amount due thereon.",
+        "text_offsets": [
+          0,
+          1096
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_158",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_158",
+          "section": "clause_158",
+          "merged_clause_id": "clause_485",
+          "title": "Bond required in certain cases before exportation",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.06660225442834139,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "132. Bond required in certain cases before exportation.- Before any warehoused goods subject to excise duties, or goods entitled to drawback or repayment of customs-duties on exportation, or goods exportable only under particular rules or restrictions, are permitted to be exported, the owner shall, if required so to do, give security by bond in such sum not exceeding twice the duty leviable on such goods as the appropriate officer directs, with one sufficient surety, that such goods shall be exported and landed at the place for which they are entered outwards or shall be otherwise accounted for to the satisfaction of such officer.",
+        "text_offsets": [
+          0,
+          638
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_112",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_112",
+          "section": "clause_112",
+          "merged_clause_id": "clause_439",
+          "title": "Warehousing bank guarantee",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.06488095238095239,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "86A. Warehousing bank guarantee.- Notwithstanding anything contained in this Act regarding execution of a bond in relation to clearance of goods for warehousing, the Board or a Commissioner of Customs authorised in this behalf by the Board, may, in addition to requiring execution of bond, direct that a bank guarantee, for an amount not exceeding the duties leviable on the goods, be furnished in such manner as may be prescribed.",
+        "text_offsets": [
+          0,
+          431
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_251",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_251",
+          "section": "clause_251",
+          "merged_clause_id": "clause_578",
+          "title": "Customs control over conveyances and goods",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.06328275862068966,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 6,
+        "text": "197. Customs control over conveyances and goods.- The appropriate officer shall, for the purposes of this Act, have control over all conveyances and goods in a customs-area.",
+        "text_offsets": [
+          0,
+          173
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_193",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_193",
+          "section": "clause_193",
+          "merged_clause_id": "clause_520",
+          "title": "Power to summon persons to give evidence and produce documents or things",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.05876456876456877,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 7,
+        "text": "166. Power to summon persons to give evidence and produce documents or things.- (1) Any gazetted officer of customs shall have power to summon any person whose attendance he considers necessary either to give evidence or to produce a document or any other thing in any inquiry which such officer is making in connection with the smuggling of any goods.\n(2) A summon to produce documents or other things may be for the production of certain specified documents or things or for the production of all documents or things of a certain description in the possession or under the control of the person summoned.\n(3) All persons so summoned shall be bound to attend either in person or by an authorised agent, as such officer may direct; and all persons so summoned shall be bound to state the truth upon any subject respecting which they are examined or make statement and produce such documents and other things as may be required :\nProvided that the exemption under section 132 of the Code of Civil Procedure, 1908 (Act V of 1908), shall be applicable to any",
+        "text_offsets": [
+          0,
+          1055
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 271.2,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 29,
+      "sdk_expanded_candidates": 78,
+      "date_windows": [
+        [
+          "1969-01-01",
+          "1969-12-31"
+        ]
+      ],
+      "ranked_candidates": 90,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 271.2,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 4182.04,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2256,
+    "completion_tokens": 82,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 2,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

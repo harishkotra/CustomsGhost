@@ -1,0 +1,223 @@
+{
+  "case_id": "event_sorting:35",
+  "task": "event_sorting",
+  "system": "vector",
+  "thread_id": "cluster_00023_t0",
+  "question": {
+    "question": "Arrange these events in chronological order (earliest first).",
+    "events_shuffled": [
+      "The customs authority formalizes inter-agency coordination for transit and transshipment, introducing electronic sealing and risk-based physical examination protocols.",
+      "The customs authority introduces digital system access for express services, establishes the Authorized Economic Operator program, and mandates electronic record-keeping.",
+      "The customs authority mandates that violations of specific regulatory orders resulting in revenue loss will trigger enforcement actions under the customs and value added tax legal frameworks."
+    ]
+  },
+  "answer": "{\"ordered_indices\": [1, 2, 0]}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": [
+      1,
+      2,
+      0
+    ],
+    "method": "json_indices",
+    "format_failure": false,
+    "kendall_tau": 0.33333333333333337,
+    "pairwise_accuracy": 0.6666666666666666
+  },
+  "trace": {
+    "system": "vector",
+    "query": "The customs authority formalizes inter-agency coordination for transit and transshipment, introducing electronic sealing and risk-based physical examination protocols.\nThe customs authority introduces digital system access for express services, establishes the Authorized Economic Operator program, and mandates electronic record-keeping.\nThe customs authority mandates that violations of specific regulatory orders resulting in revenue loss will trigger enforcement actions under the customs and value added tax legal frameworks.",
+    "as_of": null,
+    "date_resolution": "unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_276",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_276",
+          "section": "clause_276",
+          "merged_clause_id": "clause_603",
+          "title": "Reward for detection etc. of evasion of duties or violation of laws",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8493988513946533,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": "3[217A. Reward for detection etc. of evasion of duties or violation of laws.- Notwithstanding anything contained to the contrary in this Act or any other law for time being in force, the Board may, in such manner and in such circumstances and to such extent as may be prescribed by rules, grant reward to the following persons :-\n(a) a person giving information to Customs Authorities with regard to evasion or attempted evasion of customs duties or violation of any provision of this Act or any other law for the time being in force under which a customs officer is authorised to collect tax or other revenue;\n(b) 45[an officer or employee of Customs] or an officer or employee of any other government agency or of a local authority who detects or unearths the evasion or attempted evasion of customs duties or violation of this Act or that other law;\n\nif such supply of information, the act of detection of or unearthing the evasion or attempted evasion of customs duty or violation of law leads to :-\n(i) the seizure and confiscation of goods or other things in relation to which the evasion or attempted evasion or violation takes place; or\n(ii) the realisation of customs duty or other revenue leviable under this Act or that other law for the time being in force or the realisation of a penalty or fine imposed under the relevant law; or\n(iii) conviction of and sentence imposed on the person liable for such evasion, attempted evasion or violation.]",
+        "text_offsets": [
+          0,
+          1456
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_267",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_267",
+          "section": "clause_267",
+          "merged_clause_id": "clause_594",
+          "title": "Keeping of business record",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8478541374206543,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "1[211. Keeping of business record.- 2[(1)] Every licensee, importer, exporter or their agents shall keep or cause to be kept such records as may be specified by the Board, for a period of three years.]\n(2) Every such person must, as and when required by an officer of Customs.-\n(a) make the records and accounts available to Customs;\n(b) provide copies of the records and accounts as required; and\n(c) answer any question relevant to the matters arising under this Act asked by any officer of Customs in respect of them.\n(3) Where for the purpose of complying with sub-section (2) of this section, information is recorded or stored by means of an electronic or other device, the licensee, importer, exporter, or its agent, shall, at the request of an officer of Customs, operate the device, or cause it to be operated, to fulfil the requirements of sub-sections (2).]\n3[(4) For the purposes of sub-section (2) and (3) the audit agencies appointed by the Government under section 25A and an employee of that agency shall be deemed to be the officers of Customs.]",
+        "text_offsets": [
+          0,
+          1061
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_113",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_113",
+          "section": "clause_113",
+          "merged_clause_id": "clause_903",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.846524715423584,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "২৪. কাস্টমস, এক্সাইজ ও ভ্যাট বিভাগের দায়িত্বপ্রাপ্ত কর্মকর্তা আমদানিকারক বা রপ্তানিকারকের অজ্ঞানে কায়িক পরীক্ষার জন্য মনোনীত যথোপযুক্ত কাস্টমস কর্মকর্তার যাতায়াত ও আনুষঙ্গিক ব্যয় এবং মার্চেন্ডাইজ ওভারটাইম (MOT) ক্ষেত্রমতো, আমদানিকারক বা রপ্তানিকারক কর্তৃক বহনের জন্য নির্দেশনা প্রদান করতে পারবে।",
+        "text_offsets": [
+          0,
+          295
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_206-AIN_2024_58_Customs_২৯ মে, ২০২৪ খ্রিষ্টাব্দ_clause_5",
+          "clause_id": "20240606_206-AIN_2024_58_Customs_২৯ মে, ২০২৪ খ্রিষ্টাব্দ_clause_5",
+          "section": "clause_5",
+          "merged_clause_id": "clause_2737",
+          "title": "শুল্কায়ন",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:206/2024",
+          "document": "20240606_206-AIN_2024_58_Customs",
+          "source_file": "customs_sros_OCR/20240606_206-AIN_2024_58_Customs/20240606_206-AIN_2024_58_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_206-AIN_2024_58_Customs/20240606_206-AIN_2024_58_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8434783220291138,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": "৫। শুল্কায়ন।⎯ (১) আইনের ধারা ৮১ অনুযায়ী দাখিলকৃত পণ্য ঘোষণা ধারা ৯০ এর বিধান অনুযায়ী শুল্কায়ন করিতে হইবে।\n(২) শুল্কায়নের ক্ষেত্রে নিম্নবর্ণিত বিষয়সমূহ অনুসরণীয় হইবে, যথা:-\n(ক) আমদানিকারক বা রপ্তানিকারক বা তাহার মনোনীত এজেন্ট কর্তৃক বিধি ৪ অনুযায়ী পণ্য ঘোষণা সম্পর্কিত দলিলাদি নির্দিষ্ট সময়ের মধ্যে যথাযথ কর্মকর্তার নিকট দাখিল করিবেন;\n(খ) যথাযথ কর্মকর্তা তদ্কর্তৃক শুল্কায়নের জন্য নির্ধারিত পণ্য ঘোষণা শুল্কায়নকালে-\n(অ) পুঙ্খানুপুঙ্খরূপে পরীক্ষা করিয়া পণ্যের",
+        "text_offsets": [
+          0,
+          457
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_193-AIN_2025_15_Customs_২৯ মে, ২০২৫_clause_6",
+          "clause_id": "20250602_193-AIN_2025_15_Customs_২৯ মে, ২০২৫_clause_6",
+          "section": "clause_6",
+          "merged_clause_id": "clause_3014",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:193/2025",
+          "document": "20250602_193-AIN_2025_15_Customs",
+          "source_file": "customs_sros_OCR/20250602_193-AIN_2025_15_Customs/20250602_193-AIN_2025_15_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_193-AIN_2025_15_Customs/20250602_193-AIN_2025_15_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8428407311439514,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 5,
+        "text": "৫। ই-বাইক ও ই-বাইক এক্সেসরিজ উৎপাদনকারী কর্তৃক প্রতি একক ই-বাইক উৎপাদনের জন্য সম্ভাব্য বা যৌক্তিক অপচয়সহ কী কী উপকরণ কী পরিমাণে আবশ্যক (উপকরণ-উৎপাদ সহগ) সে সম্পর্কিত তথ্য",
+        "text_offsets": [
+          0,
+          170
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 24.12,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 24.12,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 14517.63,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2234,
+    "completion_tokens": 14,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 3,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

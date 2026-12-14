@@ -1,0 +1,212 @@
+{
+  "case_id": "perturbation_detection:307",
+  "task": "perturbation_detection",
+  "system": "vector",
+  "thread_id": "cluster_00389_t1",
+  "question": {
+    "statement": "According to the 2023-09-27 PCA Audit Guidelines, the final audit report must be submitted to the National Board of Revenue for review.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not contain any information about the 2023-09-27 PCA Audit Guidelines or the requirement to submit a final audit report to the National Board of Revenue for review. The documents discuss customs regulations and procedures but do not mention the specific audit guidelines or submission requirements stated in the statement.\", \"verdict\": \"INCORRECT\"}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "vector",
+    "query": "According to the 2023-09-27 PCA Audit Guidelines, the final audit report must be submitted to the National Board of Revenue for review.",
+    "as_of": null,
+    "date_resolution": "unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_121",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_121",
+          "section": "clause_121",
+          "merged_clause_id": "clause_911",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8838653564453125,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": "৬. নিরীক্ষাকালে যতদূর সম্ভব কাস্টমস পোস্ট ক্লিয়ারেন্স অডিট ম্যানুয়াল, ২০২৩ অনুসরণ করতে হবে।",
+        "text_offsets": [
+          0,
+          91
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_192-AIN_2025_14_Customs_২৯ মে, ২০২৫_clause_8",
+          "clause_id": "20250602_192-AIN_2025_14_Customs_২৯ মে, ২০২৫_clause_8",
+          "section": "clause_8",
+          "merged_clause_id": "clause_3006",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:192/2025",
+          "document": "20250602_192-AIN_2025_14_Customs",
+          "source_file": "customs_sros_OCR/20250602_192-AIN_2025_14_Customs/20250602_192-AIN_2025_14_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_192-AIN_2025_14_Customs/20250602_192-AIN_2025_14_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.876591682434082,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "৮। অনুচ্ছেদ ৬ এ উল্লিখিত অভিযোগ চূড়ান্তভাবে প্রমাণিত হইলে অপব্যবহারজনিত রেয়াতের সহিত সংশ্লিষ্ট শুল্ক ও কর আদায় ছাড়াও কাস্টমস আইন, ২০২৩ এর ধারা ১৭১ এর উপ-ধারা (১) এর টেবিল এর ক্রমিক ৮ এর বিধান অনুযায়ী ব্যবস্থা গ্রহণ করা যাইবে।",
+        "text_offsets": [
+          0,
+          225
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_194-AIN_2025_16_Customs_২৯ মে, ২০২৫_clause_7",
+          "clause_id": "20250602_194-AIN_2025_16_Customs_২৯ মে, ২০২৫_clause_7",
+          "section": "clause_7",
+          "merged_clause_id": "clause_3024",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:194/2025",
+          "document": "20250602_194-AIN_2025_16_Customs",
+          "source_file": "customs_sros_OCR/20250602_194-AIN_2025_16_Customs/20250602_194-AIN_2025_16_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_194-AIN_2025_16_Customs/20250602_194-AIN_2025_16_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8765178322792053,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "৭। অনুচ্ছেদ ৬ এর অধীন মূল্য সংযোজন কর কমিশনার কর্তৃক যাচাইকালে যদি তাহার নিকট প্রতীয়মান হয় যে, উক্ত প্রতিষ্ঠান এই প্রজ্ঞাপনের শর্তলঙ্ঘন করিয়াছে, তাহা হইলে উহার বিরুদ্ধে মূল্য সংযোজন কর ও সম্পূরক শুল্ক আইন, ২০১২ ও কাস্টমস আইন, ২০২৩ এর বিধান অনুযায়ী প্রয়োজনীয় ব্যবস্থা গ্রহণ করা যাইবে এবং বোর্ড মূল্য সংযোজন কর অব্যাহতির সুবিধা বাতিল করিতে পারিবে।",
+        "text_offsets": [
+          0,
+          345
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_164-AIN_2024_16_Customs_২৯ মে, ২০২৪_clause_8",
+          "clause_id": "20240606_164-AIN_2024_16_Customs_২৯ মে, ২০২৪_clause_8",
+          "section": "clause_8",
+          "merged_clause_id": "clause_2581",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:164/2024",
+          "document": "20240606_164-AIN_2024_16_Customs",
+          "source_file": "customs_sros_OCR/20240606_164-AIN_2024_16_Customs/20240606_164-AIN_2024_16_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_164-AIN_2024_16_Customs/20240606_164-AIN_2024_16_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8751382827758789,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": "৮। দফা (৬) এ উল্লিখিত অভিযোগ চূড়ান্তভবে প্রমাণিত হইলে অপব্যবহারজনিত রেয়াতের সহিত সংশ্লিষ্ট শুল্ক ও কর আদায় ছাড়াও কাস্টমস আইন, ২০২৩ এর ধারা ১৭১ এর উপ-ধারা (১) এর টেবিল এর ক্রমিক ৮ এর বিধান অনুযায়ী ব্যবস্থা গ্রহণ করিতে হইবে।",
+        "text_offsets": [
+          0,
+          222
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_193-AIN_2025_15_Customs_২৯ মে, ২০২৫_clause_8",
+          "clause_id": "20250602_193-AIN_2025_15_Customs_২৯ মে, ২০২৫_clause_8",
+          "section": "clause_8",
+          "merged_clause_id": "clause_3016",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:193/2025",
+          "document": "20250602_193-AIN_2025_15_Customs",
+          "source_file": "customs_sros_OCR/20250602_193-AIN_2025_15_Customs/20250602_193-AIN_2025_15_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_193-AIN_2025_15_Customs/20250602_193-AIN_2025_15_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8746055960655212,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 5,
+        "text": "৭। অনুচ্ছেদ ৬ এর অধীন মূল্য সংযোজন কর কমিশনার কর্তৃক যাচাইকালে যদি তাহার নিকট প্রতীয়মান হয় যে, উক্ত প্রতিষ্ঠান এই প্রজ্ঞাপনের শর্ত লঙ্ঘন করিতেছে, তাহা হইলে উহার বিরুদ্ধে মূল্য সংযোজন কর ও সম্পূরক শুল্ক আইন, ২০১২ ও কাস্টমস আইন, ২০২৩ এর বিধান অনুযায়ী প্রয়োজনীয় ব্যবস্থা গ্রহণ করা যাইবে এবং বোর্ড মূল্য সংযোজন কর অব্যাহতির সুবিধা বাতিল করিতে পারিবে।",
+        "text_offsets": [
+          0,
+          346
+        ]
+      }
+    ],
+    "context_tokens": 1959,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 50.34,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 50.34,
+  "context_tokens": 1959,
+  "explanation": null,
+  "generation_ms": 17254.89,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2126,
+    "completion_tokens": 80,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 1,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

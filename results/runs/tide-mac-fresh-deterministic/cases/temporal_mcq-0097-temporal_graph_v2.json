@@ -1,0 +1,190 @@
+{
+  "case_id": "temporal_mcq:97",
+  "task": "temporal_mcq",
+  "system": "temporal_graph_v2",
+  "thread_id": "cluster_00066_t0",
+  "question": {
+    "question": "Which document formalized the procedures for automated decisions and electronic record retention for express services?",
+    "options": [
+      "2010-06-10 | Clause 8",
+      "2022-06-28 | SRO 199",
+      "2024-06-06 | Customs Rules 2024",
+      "2025-01-21 | AEO Operational Guidelines"
+    ]
+  },
+  "answer": "{\"reasoning\": \"None of the provided documents directly mention procedures for automated decisions and electronic record retention for express services. However, the most recent document (2024-06-06 | Customs Rules 2024) is likely to contain the most updated regulations.\", \"choice_index\": 2}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": 2,
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_graph_v2",
+    "query": "Which document formalized the procedures for automated decisions and electronic record retention for express services?",
+    "as_of": null,
+    "date_resolution": "date unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_93",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_93",
+          "section": "clause_93",
+          "merged_clause_id": "clause_420",
+          "title": "Acceptance of electronically transmitted bills of entry and documents",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.061000000000000006,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "79A. Acceptance of electronically transmitted bills of entry and documents.- The Board may, by notification in the official Gazette, declare that electronically transmitted bills of entry and related documents may be acceptable subject to such conditions as are specified in that notification.",
+        "text_offsets": [
+          0,
+          293
+        ]
+      },
+      {
+        "source": {
+          "id": "20240314_._১৪ মার্চ, ২০২৪_clause_4",
+          "clause_id": "20240314_._১৪ মার্চ, ২০২৪_clause_4",
+          "section": "clause_4",
+          "merged_clause_id": "clause_2547",
+          "title": "পূর্ব এন্ট্রি সংক্রান্ত বিধান",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:54/2024",
+          "document": "20240314_.",
+          "source_file": "customs_sros_OCR/20240314_./20240314_._output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240314_./20240314_._output.json",
+          "ocr_identifier_date": "2024-03-14",
+          "archive_date": "2024-03-14",
+          "publication_date": null,
+          "issuance_date": "2024-03-14",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.05809523809523809,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "৫। পূর্ব এন্ট্রি সংক্রান্ত বিধান।—(১) Customs Act, 1969 এর section 79 এর উদ্দেশ্যপূরণকল্পে, যেসকল চালানের আমদানি ম্যানিফেস্ট এককভাবে সিস্টেমে দাখিল বা প্রেরণ করা সম্ভব নহে, সেই সকল চালানের বিল অব লেডিং, এয়ারওয়ে বিল, ট্রাক রিসিট বা রেল কার্গো রিসিটের নম্বরের ভিত্তিতে বিল অব এন্ট্রি দাখিলের সুযোগ প্রদান করা যাইবে এবং এইক্ষেত্রে সিস্টেমে রেড লেন নির্বাচিত চালান ব্যতীত, দাখিলকৃত বিল অব এন্ট্রি শুল্কায়ন ও শুল্ক পরিশোধের সুযোগ পাইবে।\n\n(২) ক্ষমতাপ্রাপ্ত ব্যক্তি বা এজেন্ট কর্তৃক সিস্টেমে দাখিলকৃত আমদানি ম্যান",
+        "text_offsets": [
+          0,
+          506
+        ]
+      },
+      {
+        "source": {
+          "id": "20180628_214-AIN_2018_37_Customs_28 June, 2018_clause_6",
+          "clause_id": "20180628_214-AIN_2018_37_Customs_28 June, 2018_clause_6",
+          "section": "clause_6",
+          "merged_clause_id": "clause_1882",
+          "title": "আবেদন দাখিল ও আনুষঙ্গিক বিষয়াদি",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:214/2018",
+          "document": "20180628_214-AIN_2018_37_Customs",
+          "source_file": "customs_sros_OCR/20180628_214-AIN_2018_37_Customs/20180628_214-AIN_2018_37_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20180628_214-AIN_2018_37_Customs/20180628_214-AIN_2018_37_Customs_output.json",
+          "ocr_identifier_date": "2018-06-28",
+          "archive_date": "2018-06-28",
+          "publication_date": null,
+          "issuance_date": "2018-06-28",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.05545454545454546,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": " / No] If Yes, what measures have you taken? |\n| 5.11.1 | a) The EO should set out how the employment policy deal with security and safety requirements. Who is responsible for this area (name / rank / department)? b) Are the security procedures of the EO’s business activities recorded in writing? [Yes / No] c) Describe briefly how compliance with these procedures is checked? d) If Yes to b) and / or c), a brief description or a reference to the name(s) / number(s) of the procedures should be given by the EO. If No, how the security and safety requirements in the employment policy should be explained by the EO |\n| 5.11.2 | a) To what extent are the following types of employees of the EO subjected to security checks, for example, police check to confirm whether any of them has a criminal record; i) new employees who will be working in security-sensitive fields, ii) existing employees who are to be transferred into security-sensitive fields. b) How is it ensured that when staff leave, they no longer have any physical or electronic access to the EO’s premises or data? |\n| 5.11.3 | Is security and safety training provided by the EO for its employees? [Yes / No] if Yes: a) What is the frequency of security and safety training? b) Is there a periodic (every six months / yearly / longer than a year) refresher training? Yes / No? If No, how is the issue of refresher training dealt with by the EO c) Is this training provided internally by the EO or an external supplier? d) Are there written records maintained by the EO of all of this training? Yes / No? If No, what controls are applied by the EO to ensure that staff receive the appropriate and necessary training so as to be able to discharge their duties fully and properly |\n| 5.12.1 | The ‘external services’, such as transportation, security guards, maintenance, cleaning, supplies, etc., used by the EO under contract should be indicated as follows; a) the services provided should be described by the EO and to what extent (for those services that have not been described in previous subsections)? b) Has the EO entered into written agreements with the external service providers containing security requirements? [Yes / No] c) How compliance with the procedures, included in these agreements, is checked by the EO, should be described? |\n",
+        "text_offsets": [
+          34071,
+          36384
+        ]
+      },
+      {
+        "source": {
+          "id": "20250216_SRO-217-Ain-2024-67-Customs_৬ জুন, ২০২৪_clause_23",
+          "clause_id": "20250216_SRO-217-Ain-2024-67-Customs_৬ জুন, ২০২৪_clause_23",
+          "section": "clause_23",
+          "merged_clause_id": "clause_1088",
+          "title": "Self-Assessment Questionnaire (SAQ)",
+          "kind": "clause",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20250216_SRO-217-Ain-2024-67-Customs",
+          "source_file": "customs_rules_OCR/20250216_SRO-217-Ain-2024-67-Customs/20250216_SRO-217-Ain-2024-67-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20250216_SRO-217-Ain-2024-67-Customs/20250216_SRO-217-Ain-2024-67-Customs_output.json",
+          "ocr_identifier_date": "2024-06-06",
+          "archive_date": "2025-02-16",
+          "publication_date": null,
+          "issuance_date": "2024-06-04",
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.05304347826086957,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "1 (a) The EO should set out how the employment policy deal with security and safety requirements. Who is responsible for this area (name / rank / department)?\n(b) Are the security procedures of the EO’s business activities recorded in writing?\nYes / No\n(c) Describe briefly how compliance with these procedures is checked?\n(d) If Yes to (b) and / or (c), a brief description or a reference to the name(s) / number(s) of the procedures should be given by the EO.\nIf No, how the security and safety requirements in the employment policy should be explained by the EO?\n5.11.2 (a) To what extent are the following types of employees of the EO subjected to security checks, for example, police check to confirm whether any of them has a criminal record—\n(i) new employees who will be working in security-sensitive fields,\n(ii) existing employees who are to be transferred into security-sensitive fields.\n(b) How is it ensured that when staff leave, they no Longer have any physical or electronic access to the EO’s premises or data?\n5.11.3 Is security and safety training provided by the EO for its employees?\nYes / No\nIf Yes,—\n(a) What is the frequency of security and safety training?\n(b) Is there a periodic (every six months / yearly / longer than a year) refresher training? Yes / No? If No, how is the issue of refresher training dealt with by the EO?\n(c) Is this training provided internally by the EO or an external supplier?\n(d) Are there written records maintained by the EO of all of this training? Yes / No?\nIf No, what controls are applied by the EO to ensure that staff receive the appropriate and necessary training so as to be able to discharge their duties fully and properly?\n\nSub-section 5.12: External Services\n5.12.1 The ‘external services’, such as transportation, security guards, maintenance, cleaning, supplies, etc., used by the EO under contract should be indicated as follows:—\n(a) the services provided should be described by the EO and to what extent (for those services that have not been described in previous sub sections)?\n(b) Has the EO entered into written agreements with the external service providers containing security requirements?\nYes / No\n(c) How compliance with the procedures, included in these agreements, is checked by the EO, should be described?",
+        "text_offsets": [
+          27986,
+          30276
+        ]
+      }
+    ],
+    "context_tokens": 2044,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 354.57,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 34,
+      "sdk_expanded_candidates": 71,
+      "date_windows": [],
+      "ranked_candidates": 83,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 354.57,
+  "context_tokens": 2044,
+  "explanation": null,
+  "generation_ms": 3135.83,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2282,
+    "completion_tokens": 67,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 77,
+  "gold_evidence_recall": 0.012987012987012988,
+  "gold_evidence_hit": true,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

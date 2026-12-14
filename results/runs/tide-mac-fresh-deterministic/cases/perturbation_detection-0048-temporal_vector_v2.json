@@ -1,0 +1,225 @@
+{
+  "case_id": "perturbation_detection:48",
+  "task": "perturbation_detection",
+  "system": "temporal_vector_v2",
+  "thread_id": "cluster_00013_t2",
+  "question": {
+    "statement": "According to the Customs Rules 2025, licensees must obtain an Express Service Providers Identification Number (ESPIN) from the Customs Authority to process cargo declarations, effective from May 18, 2025.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not contain any information about the requirement for licensees to obtain an Express Service Providers Identification Number (ESPIN) from the Customs Authority to process cargo declarations, nor do they mention a specific date such as May 18, 2025. The documents discuss customs procedures, declarations, and inspections but do not reference the specific regulation mentioned in the statement.\", \"verdict\": \"INCORRECT\"}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_vector_v2",
+    "query": "According to the Customs Rules 2025, licensees must obtain an Express Service Providers Identification Number (ESPIN) from the Customs Authority to process cargo declarations, effective from May 18, 2025.",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_113",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_113",
+          "section": "clause_113",
+          "merged_clause_id": "clause_903",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.07261904761904761,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "২৪. কাস্টমস, এক্সাইজ ও ভ্যাট বিভাগের দায়িত্বপ্রাপ্ত কর্মকর্তা আমদানিকারক বা রপ্তানিকারকের অজ্ঞানে কায়িক পরীক্ষার জন্য মনোনীত যথোপযুক্ত কাস্টমস কর্মকর্তার যাতায়াত ও আনুষঙ্গিক ব্যয় এবং মার্চেন্ডাইজ ওভারটাইম (MOT) ক্ষেত্রমতো, আমদানিকারক বা রপ্তানিকারক কর্তৃক বহনের জন্য নির্দেশনা প্রদান করতে পারবে।",
+        "text_offsets": [
+          0,
+          295
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_230-AIN_2025_52_Customs_২৯ মে, ২০২৫ খ্রিস্টাব্দ_clause_12",
+          "clause_id": "20250602_230-AIN_2025_52_Customs_২৯ মে, ২০২৫ খ্রিস্টাব্দ_clause_12",
+          "section": "clause_12",
+          "merged_clause_id": "clause_3148",
+          "title": "বিশেষ বিধান",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:230/2025",
+          "document": "20250602_230-AIN_2025_52_Customs",
+          "source_file": "customs_sros_OCR/20250602_230-AIN_2025_52_Customs/20250602_230-AIN_2025_52_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_230-AIN_2025_52_Customs/20250602_230-AIN_2025_52_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.06847826086956521,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "১২। বিশেষ বিধান।─ (১) কাস্টমস আইন, ২০২৩ এর ধারা ৯৬ এর উদ্দেশ্যপূরণকল্পে, যেই সকল পণ্যচালানের কার্গো ঘোষণা এককভাবে কাস্টমস কম্পিউটার সিস্টেমে দাখিল বা প্রেরণ করা সম্ভবপর নহে, সেই সকল পণ্যচালানের বিল অব লেডিং বা এয়ারওয়ে বিল বা ট্রাক রিসিপ্ট বা রেল কার্গোরিসিপ্ট, যেই ক্ষেত্রে যেইটি প্রযোজ্য, এর ভিত্তিতে পণ্যের ঘোষণা দাখিলের সুযোগ প্রদান করা যাইবে এবং এইক্ষেত্রে ঝুঁকি ব্যবস্থাপনার আওতায় কায়িক পরীক্ষার জন্য নির্বাচিত চালান ব্যতীত, দাখিলকৃত পণ্যের ঘোষণা, সত্যতা প্রতিপাদন এবং ছাড়ে",
+        "text_offsets": [
+          0,
+          478
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_88",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_88",
+          "section": "clause_88",
+          "merged_clause_id": "clause_878",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.06666666666666667,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "২৬. স্বয়ংক্রিয়ভাবে শুল্কায়নপূর্বক খালাস (Green Lane)-এর সুবিধা প্রাপ্ত পণ্যচালানের ক্ষেত্রে জাতীয় রাজস্ব বোর্ড কর্তৃক জারিকৃত পণ্য ঘোষণা, শুল্কায়ন ও পুনঃশুল্কায়ন বিধিমালা, ২০২৪ এর আওতায় পণ্য ঘোষণা প্রাপ্তির সাথে দাখিলকৃত দলিলাদি পণ্য শুল্কায়নের পূর্বেই সংশ্লিষ্ট কাস্টমস স্টেশনের দায়িত্বপ্রাপ্ত কর্মকর্তা নিকট সরাসরি বা ইলেকট্রনিক মাধ্যমে দাখিল করতে হবে।",
+        "text_offsets": [
+          0,
+          354
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_109",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_109",
+          "section": "clause_109",
+          "merged_clause_id": "clause_899",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.06346153846153846,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "২০. নিজস্ব অজ্ঞানে আমদানি পণ্য বা রপ্তানি পণ্য কায়িক পরীক্ষা করার অনুমতি প্রদান করা হলে কাস্টমস স্টেশনের দায়িত্বপ্রাপ্ত কর্মকর্তা সংশ্লিষ্ট কাস্টমস, এক্সাইজ ও ভ্যাট বিভাগ বরাবর পরিশিষ্ট ৭.৩ মোতাবেক কায়িক পরীক্ষা সম্পাদনের জন্য লিখিত অনুরোধ প্রেরণ করবে।",
+        "text_offsets": [
+          0,
+          252
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_121",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_121",
+          "section": "clause_121",
+          "merged_clause_id": "clause_911",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.062037037037037036,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "৬. নিরীক্ষাকালে যতদূর সম",
+        "text_offsets": [
+          0,
+          24
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 31.58,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 0,
+      "sdk_expanded_candidates": 0,
+      "date_windows": [
+        [
+          "2025-01-01",
+          "2025-12-31"
+        ],
+        [
+          "2025-05-18",
+          "2025-05-18"
+        ]
+      ],
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 31.58,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 18276.33,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2220,
+    "completion_tokens": 92,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 8,
+  "gold_evidence_recall": 0.125,
+  "gold_evidence_hit": true,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

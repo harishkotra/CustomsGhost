@@ -1,0 +1,181 @@
+{
+  "case_id": "perturbation_detection:481",
+  "task": "perturbation_detection",
+  "system": "vector",
+  "thread_id": "cluster_00806_t1",
+  "question": {
+    "statement": "The licensing authority for transit operators is responsible for the enrollment of Clearing and Forwarding agents, as established by the Customs Act 1969, Section 505.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not contain information about the licensing authority for transit operators or the enrollment of Clearing and Forwarding agents as per Section 505 of the Customs Act 1969. The documents mention definitions and duties related to customs regulations but do not specify the exact section or authority mentioned in the statement.\", \"verdict\": \"INCORRECT\"}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "vector",
+    "query": "The licensing authority for transit operators is responsible for the enrollment of Clearing and Forwarding agents, as established by the Customs Act 1969, Section 505.",
+    "as_of": null,
+    "date_resolution": "unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "20240314_._১৪ মার্চ, ২০২৪_clause_2",
+          "clause_id": "20240314_._১৪ মার্চ, ২০২৪_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_2545",
+          "title": "সংজ্ঞা",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:54/2024",
+          "document": "20240314_.",
+          "source_file": "customs_sros_OCR/20240314_./20240314_._output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240314_./20240314_._output.json",
+          "ocr_identifier_date": "2024-03-14",
+          "archive_date": "2024-03-14",
+          "publication_date": null,
+          "issuance_date": "2024-03-14",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8450881242752075,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": "২। সংজ্ঞা।—(১) বিষয় বা প্রসঙ্গের পরিপন্থী কোনো কিছু না থাকিলে, এই বিধিমালায়,—\n\n(ক) “আইন” অর্থ Customs Act, 1969 (Act No. IV of 1969);\n\n(খ) “আমদানি ম্যানিফেস্ট” অর্থ আইনের section 2 এর clause (11)- এ সংজ্ঞায়িত import manifest;\n\n(গ) “এজেন্ট” অর্থ আইনের section 2 এর clause (a)- এ সংজ্ঞায়িত agent;\n\n(ঘ) “কমিশনার” অর্থ আইনের section 3 এর অধীন নিযুক্ত কমিশনার অব কাস্টমস এবং, ক্ষেত্রমত, মূল্য সংযোজন কর ও সম্পূরক শুল্ক আইন, ২০১২ এর ধারা ৭৮ এর অধীন নিযুক্ত কমিশনার, মূল্য সংযোজন কর;\n\n(ঙ) “সিস্টেম” অর্থ আইনের section 2 এর clause (ii)- এ সংজ্ঞায়িত customs computer system।\n\n(২) এই বিধিমালায় ব্যবহৃত যে সক",
+        "text_offsets": [
+          0,
+          597
+        ]
+      },
+      {
+        "source": {
+          "id": "20200611_122-AIN_2020_73_Customs_৩ জুন, ২০২০_clause_1",
+          "clause_id": "20200611_122-AIN_2020_73_Customs_৩ জুন, ২০২০_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_1987",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:122/2020",
+          "document": "20200611_122-AIN_2020_73_Customs",
+          "source_file": "customs_sros_OCR/20200611_122-AIN_2020_73_Customs/20200611_122-AIN_2020_73_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20200611_122-AIN_2020_73_Customs/20200611_122-AIN_2020_73_Customs_output.json",
+          "ocr_identifier_date": "2020-06-03",
+          "archive_date": "2020-06-11",
+          "publication_date": null,
+          "issuance_date": "2020-06-03",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8418025374412537,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "-rolled of a thickness of 3 mm or more but less than 4.75 mm imported by Industrial IRC holder VAT compliant transformer, pre-fabricated building and products of Chapter 72 and Chapter 73 manufacturing industry | 5 | 0 |\n| 7208.54.10 | Other, not in coils, not further worked than hot-rolled of a thickness of less than 3 mm imported by Industrial IRC holder VAT compliant transformer, pre-fabricated building and products of Chapter 72 and Chapter 73 manufacturing industry | 5 | 0 |\n| 7208.90.10 | Other, not in coils, not further worked than hot-rolled, other, imported by Industrial IRC holder VAT compliant transformer, pre-fabricated building and products of Chapter 72 and Chapter 73 manufacturing industry | 5 | 0 |\n| 7211.19.10 | Hot rolled steel sheet imported by Industrial IRC holder VAT compliant compressor manufacturers | 5 | 0 |\n| 7212.20.10 | Flat rolled products of iron or non-alloy steel electrolytically plated or coated with zinc imported by Industrial IRC holder VAT compliant refrigerator or air conditioner manufacturing industries | 5 | 0 |\n| 7212.40.10 | Flat rolled products of iron or non-alloy steel painted, varnished or coated with plastics imported by Industrial IRC holder VAT compliant refrigerator or air conditioner manufacturing industries | 5 | 0 |\n| 7212.50.10 | Steel plate of a thickness of 0.25 mm to 0.50 mm imported by Industrial IRC holder VAT compliant refrigerator manufacturing industry | 5 | 0 |\n| 7213.91.10 | Other bars and rods, hot-rolled, in irregularly wound coils, of iron or non-alloy steel of circular cross-section measuring less than 14 mm in diameter imported by Industrial IRC holder VAT compliant electrode manufacturing and wire drawing industries | 5 | 0 |\n| 7213.91.20 | Wire rod imported by Industrial IRC holder VAT compliant bicycle parts/components manufacturers | 5 | 0 |\n| 7213.91.30 | Wire rod imported by Industrial IRC holder VAT compliant electric cable clip manufacturing industry | 5 | 0 |\n| 7",
+        "text_offsets": [
+          13051,
+          15023
+        ]
+      },
+      {
+        "source": {
+          "id": "20220609_149-AIN_2022_97_Customs_১ জুন, ২০২২_clause_1",
+          "clause_id": "20220609_149-AIN_2022_97_Customs_১ জুন, ২০২২_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_2283",
+          "title": "এস,আর,ও নং ১৪৯-আইন/২০২২/৯৭/কাস্টমস",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:149/2022",
+          "document": "20220609_149-AIN_2022_97_Customs",
+          "source_file": "customs_sros_OCR/20220609_149-AIN_2022_97_Customs/20220609_149-AIN_2022_97_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20220609_149-AIN_2022_97_Customs/20220609_149-AIN_2022_97_Customs_output.json",
+          "ocr_identifier_date": "2022-06-01",
+          "archive_date": "2022-06-09",
+          "publication_date": null,
+          "issuance_date": "2022-06-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8415346741676331,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "এস,আর,ও নং ১৪৯-আইন/২০২২/৯৭/কাস্টমস।- Customs Act, 1969 (Act IV of 1969), অত:পর উক্ত Act বলিয়া উল্লিখিত, এর section 19 এর sub-section (1) এবং মূল্য সংযোজন কর ও সম্পূরক শুল্ক আইন, ২০১২ (২০১২ সনের ৪৭ নং আইন) এর ধারা ১২৬ এর উপ-ধারা (১) এ প্রদত্ত ক্ষমতাবলে সরকার, জাতীয় রাজস্ব বোর্ডের সহিত পরামর্শক্রমে, জনস্বার্থে, উক্ত Customs Act এর First Schedule ভুক্ত পণ্যসমূহের মধ্যে নিম্নবর্ণিত TABLE এর কলাম (1) ও (2) এ উল্লিখিত Heading এবং H.S.Code এর বিপরীতে কলাম (3) এ বর্ণিত equipment ও accessories কে, উহাদের উপর আরোপনীয় আমদানি শুল্ক, যেই পরিমাণে মূল্যভিত্তিক ৫% এর অতিরিক্ত হয়",
+        "text_offsets": [
+          0,
+          569
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_113",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_113",
+          "section": "clause_113",
+          "merged_clause_id": "clause_903",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8415313959121704,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": "২৪. কাস্টমস, এক্সাইজ ও ভ্য",
+        "text_offsets": [
+          0,
+          26
+        ]
+      }
+    ],
+    "context_tokens": 2046,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 33.24,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 33.24,
+  "context_tokens": 2046,
+  "explanation": null,
+  "generation_ms": 17812.9,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2238,
+    "completion_tokens": 80,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 2,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

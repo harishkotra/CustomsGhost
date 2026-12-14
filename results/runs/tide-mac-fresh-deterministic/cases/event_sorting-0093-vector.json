@@ -1,0 +1,254 @@
+{
+  "case_id": "event_sorting:93",
+  "task": "event_sorting",
+  "system": "vector",
+  "thread_id": "cluster_00191_t1",
+  "question": {
+    "question": "Arrange these audit and compliance reporting requirements in the order they were introduced.",
+    "events_shuffled": [
+      "Audit reports are required to explicitly identify specific legal or regulatory violations linked to audit findings.",
+      "Commissioners are provided with a standardized template to record audit observations, recommendations, and actions taken.",
+      "Audit files must incorporate working papers that detail transaction-specific results, decisions, and mandatory recommendations."
+    ]
+  },
+  "answer": "{\"ordered_indices\": [2, 1, 0]}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": [
+      2,
+      1,
+      0
+    ],
+    "method": "json_indices",
+    "format_failure": false,
+    "kendall_tau": 0.33333333333333337,
+    "pairwise_accuracy": 0.6666666666666666
+  },
+  "trace": {
+    "system": "vector",
+    "query": "Audit reports are required to explicitly identify specific legal or regulatory violations linked to audit findings.\nCommissioners are provided with a standardized template to record audit observations, recommendations, and actions taken.\nAudit files must incorporate working papers that detail transaction-specific results, decisions, and mandatory recommendations.",
+    "as_of": null,
+    "date_resolution": "unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "20230927_১০ অক্টোবর, ২০২৩_clause_3",
+          "clause_id": "20230927_১০ অক্টোবর, ২০২৩_clause_3",
+          "section": "clause_3",
+          "merged_clause_id": "clause_674",
+          "title": "কার্যপদ্ধতি অনুসরণে শৈথিল্য প্রদর্শন রোধ",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20230927",
+          "source_file": "customs_gos_OCR/20230927/20230927_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20230927/20230927_output.json",
+          "ocr_identifier_date": "2023-10-10",
+          "archive_date": "2023-09-27",
+          "publication_date": null,
+          "issuance_date": "2023-09-27",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.845799446105957,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": "৩। এখানে আরও উল্লেখ্য যে, ম্যানুয়ালে বর্ণিত কার্যপদ্ধতি অনুসরণের ক্ষেত্রে কোনো প্রকার শৈথিল্য যেন প্রদর্শন করা না হয় তা নিশ্চিতকল্পে সংশ্লিষ্ট কমিশনারগণ প্রয়োজনীয় পদক্ষেপ গ্রহণ করবেন। উপরন্তু, এ বিষয়ে জাতীয় রাজস্ব বোর্ডের সংশ্লিষ্ট শাখায় মাসিক প্রতিবেদন দাখিল করবেন।",
+        "text_offsets": [
+          0,
+          273
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_127",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_127",
+          "section": "clause_127",
+          "merged_clause_id": "clause_917",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8419237732887268,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "১২. সেন্টার হতে প্রাপ্ত পত্রের পরিপ্রেক্ষিতে সংশ্লিষ্ট দপ্তর প্রতিষ্ঠানের অনিয়ম বা শুল্ক ও কর ফাঁকির বিষয়ে প্রয়োজনীয় আইনানুগ ব্যবস্থা গ্রহণ করবে।",
+        "text_offsets": [
+          0,
+          145
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_51",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_51",
+          "section": "clause_51",
+          "merged_clause_id": "clause_841",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8389527797698975,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "৬. কমিটি উক্ত সুপারিশ প্রাপ্তির পর সভা আহ্বানের পত্রের সাথে আবেদনকারী প্রতিষ্ঠানের একটি তালিকা প্রেরণ করে আবেদনকারী প্রতিষ্ঠানের বিষয়ে প্রয়োজনীয় তথ্য-উপাত্ত সংগ্রহের জন্য কাস্টমস গোয়েন্দা ও তদন্ত অধিদপ্তর, কাস্টমস মূল্যায়ন ও অভ্যন্তরীণ নিরীক্ষা কমিশনারেট, কাস্টমস রিস্ক ম্যানেজমেন্ট কমিশনারেট, সেন্ট্রাল ইন্টেলিজেন্স সেল বরাবর অনুরোধ প্রেরণ করবে।",
+        "text_offsets": [
+          0,
+          347
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_118",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_118",
+          "section": "clause_118",
+          "merged_clause_id": "clause_908",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8368483185768127,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": "৩. স্বীকৃতিপ্রাপ্ত প্রতিষ্ঠান তার স্বীকৃতি প্রাপ্তির আবশ্যকীয় শর্তাবলি বা মানদণ্ড যথাযথ পরিপালন করছে কি না তাও ঝুঁকি বিবেচনায় দৈবচয়নভিত্তিতে নিরীক্ষাকালে যাচাই করতে হবে। এক্ষেত্রে, কী কী বিষয় যাচাই করা হয়েছে (পরিশিষ্ট-৮ অনুসারে) এবং উক্ত যাচাইয়ে প্রাপ্ত ফলাফল স্পষ্টভাবে প্রতিবেদনে উল্লেখ করতে হবে।",
+        "text_offsets": [
+          0,
+          298
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_39",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_39",
+          "section": "clause_39",
+          "merged_clause_id": "clause_829",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8365322947502136,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 5,
+        "text": "১১. মূল্যায়নকারী টিম সরজমিনে পরিদর্শন ও যাচাই এবং সংশ্লিষ্ট ব্যক্তি বা দপ্তর হতে তথ্য সংগ্রহ ও যাচাই করে বিধিমালার বিধি ৭(১৪) অনুসারে পরিশিষ্ট ৪.৫ মোতাবেক মহাপরিচালক, সেন্টার বরাবর প্রতিবেদন দাখিল করবে।",
+        "text_offsets": [
+          0,
+          202
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_116",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_116",
+          "section": "clause_116",
+          "merged_clause_id": "clause_906",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.836112380027771,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 6,
+        "text": "১. স্বীকৃতিপ্রাপ্ত প্রতিষ্ঠানের সনদ নবায়ন ও পরিবর",
+        "text_offsets": [
+          0,
+          49
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 19.65,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 19.65,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 13652.02,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2208,
+    "completion_tokens": 14,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 3,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

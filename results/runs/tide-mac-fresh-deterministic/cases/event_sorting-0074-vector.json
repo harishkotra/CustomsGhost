@@ -1,0 +1,256 @@
+{
+  "case_id": "event_sorting:74",
+  "task": "event_sorting",
+  "system": "vector",
+  "thread_id": "cluster_00115_t2",
+  "question": {
+    "question": "Arrange these events in chronological order (earliest first).",
+    "events_shuffled": [
+      "The customs authority mandates that customs guarantees are released only upon the fulfillment of all stipulated conditions and the payment of all applicable duties, taxes, charges, fees, interest, and penalties.",
+      "The national board of revenue establishes operational procedures for transit and transshipment goods, including requirements for electronic manifesto filing and the application of specific administrative fees and charges.",
+      "The director general of the authorized economic operator program is granted the authority to suspend or cancel recognition certificates based on violations such as document falsification, smuggling, or misuse of concessional imports.",
+      "The customs authority formalizes the requirement for importers to obtain and submit expert opinions from the university for machinery and materials used in vessel or dredger construction, covering all associated fees."
+    ]
+  },
+  "answer": "{\"ordered_indices\": [1, 3, 2, 0]}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "method": "json_indices",
+    "format_failure": false,
+    "kendall_tau": 0.3333333333333334,
+    "pairwise_accuracy": 0.6666666666666666
+  },
+  "trace": {
+    "system": "vector",
+    "query": "The customs authority mandates that customs guarantees are released only upon the fulfillment of all stipulated conditions and the payment of all applicable duties, taxes, charges, fees, interest, and penalties.\nThe national board of revenue establishes operational procedures for transit and transshipment goods, including requirements for electronic manifesto filing and the application of specific administrative fees and charges.\nThe director general of the authorized economic operator program is granted the authority to suspend or cancel recognition certificates based on violations such as document falsification, smuggling, or misuse of concessional imports.\nThe customs authority formalizes the requirement for importers to obtain and submit expert opinions from the university for machinery and materials used in vessel or dredger construction, covering all associated fees.",
+    "as_of": null,
+    "date_resolution": "unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_104",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_104",
+          "section": "clause_104",
+          "merged_clause_id": "clause_431",
+          "title": "Clearance for home-consumption",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8692629337310791,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": "83. Clearance for home-consumption.- 3[1] When the owner of any goods entered for home-consumption and assessed under section 80 has paid the import duty and other charges, if any in respect of the same, the appropriate officer, if he is satisfied that the import of the goods is not prohibited or in breach of any restrictions or conditions applying to the importer of such goods, may make an order for the clearance of the same.\n3[(2) Notwithstanding anything contained in sub-section (1) the importer or a class of importers for any goods, notified under section 80(3), shall be allowed clearance without any formal order under sub-section(1) of this section and such goods shall be deemed to have been duly allowed to pass.]\n25[(3) The Board may, by special order, in the public interest, allow any government or semi-government organization or statutory public authority to take clearance of goods without paying the import duty and other charges on submission of a guarantee that such duty and charges shall be paid within specific period to be determined by the Board.]",
+        "text_offsets": [
+          0,
+          1076
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_58",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_58",
+          "section": "clause_58",
+          "merged_clause_id": "clause_385",
+          "title": "Signature and contents of import manifest and amendment thereof",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8687887191772461,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "45. Signature and contents of import manifest and amendment thereof.- (1) Every manifest delivered under section 43 or section 44 shall be signed by the person-in-charge of the conveyance or his duly authorised agent and shall specify all goods imported in such conveyance showing separately all goods, if any, intended to be landed, transhipped, transited or taken on to another customs-station or to a destination outside 1[Bangladesh] and stores intended for consumption at the customs-station or in the outward voyage or journey, and shall be made out in such form and contain such further particulars as the Board may from time to time direct 2[:]\n3[Provided that the manifest transmitted to the Customs computer system by a registered user shall be deemed to have been signed by him.]\n(2) The appropriate officer shall permit the person-in-charge of a conveyance or his duly authorised agent to correct any obvious error in the import manifest or to supply any omission which in the opinion of such officer results from accident or inadvertence, by furnishing an amended or supplementary import manifest and shall levy thereon such fees as the Board from time to time directs.\n4[(3) Notwithstanding anything contained in sub-section (2), the Board may specify, by special Order, the manner, conditions, limitations or restrictions under which the appropriate officer shall permit the person-in-charge of a conveyance, or his duly authorised agent, to submit an amended or supplementary import manifest in special circumstances and shall levy thereon such fees as the Board may direct.]",
+        "text_offsets": [
+          0,
+          1591
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_13",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_13",
+          "section": "clause_13",
+          "merged_clause_id": "clause_340",
+          "title": "Licensing of private warehouses",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8572903871536255,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "2[\"13. Licensing of private warehouses.- (1) Subject to sub-section (2), at any warehousing station, the Commissioner of Customs (Bond) or any other Commissioner of Customs authorized by the Board may, license private warehouses wherein dutiable goods imported by or on behalf of the licensee, or any other imported goods in respect of which facilities for deposit in a public warehouse are not available, may be deposited.\n(2) The Board may, from time to time, by notification in the official Gazette, impose conditions, limitations or restrictions-\n(a) on granting licence for private warehouse;\n(b) on goods to be warehoused; and\n(c) on import entitlement of the warehouse.\n(3) The Commissioner of Customs (Bond) or any other Commissioner of Customs authorized by the Board may, suspend or cancel a licence granted under sub-section (1)-\n(a) if the licensee contravenes any provision of this Act or the rules made thereunder or commits breach of any of the conditions of the licence; or\n(b) in the case where, he deems fit, a license to be suspended or cancelled in the public interest:\nProvided that in case of cancellation of any licence, the licensee shall be served with a show cause notice of thirty days, and be given a reasonable opportunity of being heard. \"]",
+        "text_offsets": [
+          0,
+          1270
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_66",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_66",
+          "section": "clause_66",
+          "merged_clause_id": "clause_393",
+          "title": "Application for port-clearance of vessels",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8564022779464722,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": "53. Application for port-clearance of vessels.- (1) Every application for port-clearance Shall be made by the master of a vessel at least twenty-four hours before the intended departure of the vessel:\nProvided that the 1[Commissioner of Customs] or an officer authorised by him in this behalf may for special reasons to be recorded allow a shorter period for the delivery of the said application2[:]\n3[Provided further that when the master is a registered user, he may make the application under this sub-section by transmitting it to the Customs computer system, and an application so transmitted shall be deemed to have been duly signed by him.]\n(2) The master shall, at the time of applying for port-clearance,-\n(a) deliver to the appropriate officer an export manifest in duplicate in such form as may from time to time be prescribed by the Board signed by such master specifying all goods to be exported in the vessel and showing separately all goods and stores entered in the import manifest, and not landed or consumed on board or transhipped;\n(b) deliver to the appropriate officer such bills of export or other documents as such officer acting under the general instructions of the 1[Commissioner of Customs] requires; and\n(c) answer such questions respecting the departure and destination of the vessel as are put to him by the appropriate officer2[:\nProvided that if the master is a registered user, he may transmit to the Customs computer system the export manifest and other documents specified at clauses (b) and (c) and the documents so transmitted shall be deemed to have been signed by him for the purposes of this section.]\n(3) The provisions of section 45, relating to the amendment of import manifest shall, mutatis mutandis, apply also to export manifest delivered under this section or under section 54.",
+        "text_offsets": [
+          0,
+          1825
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_67",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_67",
+          "section": "clause_67",
+          "merged_clause_id": "clause_394",
+          "title": "Conveyances other than vessels to deliver documents and answer question before departure",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8563470244407654,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 5,
+        "text": "54. Conveyances other than vessels to deliver documents and answer question before departure.- The person-in-charge of a conveyance other than a vessel or his duly authorised agent shall-\n(a) deliver to the appropriate officer an export manifest in duplicate in such form as may from time to time be prescribed by the Board signed by such person-in-charge or the agent specifying all goods or stores entered in the import manifest, and not landed or transhipped or consumed on board the conveyance;\n(b) deliver to the appropriate officer such bills of export or other documents as such officer acting under the general instructions of the 1[Commissioner of Customs] requires; and\n(c) answer such questions respecting the departure and destination of the conveyance as are put to him by the appropriate officer.",
+        "text_offsets": [
+          0,
+          810
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_247",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_247",
+          "section": "clause_247",
+          "merged_clause_id": "clause_574",
+          "title": "Appearance by the authorised representative",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8541228771209717,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 6,
+        "text": " relative of, or a person regularly employed by, the aggrieved person, or an advocate who is entitled to plead in any Court of Law, or a Customs Consultant as defined and licensed under rules prescribed in this behalf, and not being disqualified under sub-section (2).\n(2) No person who has been dismissed from Government service shall be qualified to represent a person under sub-section (1); and if any advocate or Customs Consultant is found guilty of misconduct in connection with any customs proceedings by the authority empowered to take disciplinary action against members of the profession to which he belongs, or if any other person is found guilty of such misconduct by the 3[Commissioner of Customs], the 3[Commissioner of Customs] may direct that he shall be thence forward disqualified to represent a person under sub-section (1) :\nProvided that-\n(a) no such direction shall be issued in respect of any person unless he is given a reasonable opportunity of being heard;\n(b) any person against whom such direction is issued may, within one month from the date of receipt of the direction, appeal to the Board to have the direction cancelled; and\n(c) no such direction shall take effect until one month from the date of receipt thereof by the person concerned or, when an appeal is preferred; until the disposal of the appeal.]",
+        "text_offsets": [
+          459,
+          1797
+        ]
+      }
+    ],
+    "context_tokens": 2044,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 33.56,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 33.56,
+  "context_tokens": 2044,
+  "explanation": null,
+  "generation_ms": 15268.88,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2338,
+    "completion_tokens": 17,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 4,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

@@ -1,0 +1,225 @@
+{
+  "case_id": "event_sorting:144",
+  "task": "event_sorting",
+  "system": "vector",
+  "thread_id": "cluster_00451_t0",
+  "question": {
+    "question": "Arrange these events in chronological order (earliest first).",
+    "events_shuffled": [
+      "The Commissionerate mandates the formation of a committee for the management of perishable goods, with leadership requirements tied to consignment value thresholds.",
+      "The Commissionerate is tasked with auditing or verifying that the correct amount of Value Added Tax and Supplementary Duty is paid on inputs imported at concessional duty rates.",
+      "Customs Houses and Commissionerates are required to establish a dedicated team for Authorized Economic Operator matters, led by an officer at the rank of Joint Commissioner or higher.",
+      "The Commissioner of a Customs House or Commissionerate is responsible for forming an auction committee, with an Additional or Joint Commissioner serving as the convener."
+    ]
+  },
+  "answer": "{\"ordered_indices\": [3, 1, 2, 0]}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": [
+      3,
+      1,
+      2,
+      0
+    ],
+    "method": "json_indices",
+    "format_failure": false,
+    "kendall_tau": 0.0,
+    "pairwise_accuracy": 0.5
+  },
+  "trace": {
+    "system": "vector",
+    "query": "The Commissionerate mandates the formation of a committee for the management of perishable goods, with leadership requirements tied to consignment value thresholds.\nThe Commissionerate is tasked with auditing or verifying that the correct amount of Value Added Tax and Supplementary Duty is paid on inputs imported at concessional duty rates.\nCustoms Houses and Commissionerates are required to establish a dedicated team for Authorized Economic Operator matters, led by an officer at the rank of Joint Commissioner or higher.\nThe Commissioner of a Customs House or Commissionerate is responsible for forming an auction committee, with an Additional or Joint Commissioner serving as the convener.",
+    "as_of": null,
+    "date_resolution": "unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_39",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_39",
+          "section": "clause_39",
+          "merged_clause_id": "clause_366",
+          "title": "Abatement of duty on damaged, deteriorated, lost, or destroyed goods",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8681417107582092,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": "1[27. Abatement of duty on damaged, deteriorated, lost, or destroyed goods.- 14(1)Where, at the time of first examination, of any imported goods, it is shown by the owner in writing to the satisfaction of an officer not below the rank of an 2[Assistant Commissioner of Customs]-\n(a) that the goods had been damaged or had deteriorated at any time before or during their landing; or\n(b) that the goods 3[* *] had been damaged, at any time after landing but before such examination, by accident and not due to any wilful act, negligence or default of the importer or his agents;\nthe value of such goods shall, on a written application made by the owner of the goods, be appraised by an appropriate officer of Customs, and the owner shall be allowed abatement of duty in proportion to the diminution in value of the gods as so appraised.\n(2) Where it is shown, in writing by the owner of any imported goods to the satisfaction of the 4[Commissioner of Customs] that the goods have been 5[damaged, deteriorated, lost or destroyed] by an accident or force majeure, after importation but before clearance thereof for home consumption, the Commissioner may, on an application made by the owner, furnishing all particulars necessary to establish the fact of such 6[damage, deterioration, loss or destruction], remit or repay any duty chargeable or paid on such goods.\nExplanation.-For the purpose of this sub-section \"force majeure\" means an act of god.]\n7[(3) Where it is shown to the satisfaction of the 4[Commissioner of Customs] that any warehoused goods had been damaged at any time before clearance for home-consumption by an accident or force majeure, the 4[Commissioner of Customs] may, on an application from the owner of the goods furnishing all particulars necessary to establish the fact of such damage, allow the value of such goods to be appraised by an appropriate officer of customs and the owner of the goods shall be allowed abatement of duty in proportion to the diminution in value of the goods as so appraised.]",
+        "text_offsets": [
+          0,
+          2024
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_253",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_253",
+          "section": "clause_253",
+          "merged_clause_id": "clause_580",
+          "title": "Power to take sample of goods",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8600733876228333,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "199. Power to take sample of goods.- (1) The appropriate officer may, on the entry or clearance of any goods or at any time while such goods are being passed through the customs-area, take samples of such goods in the presence of the owner thereof or his agent, for examination or testing or for ascertaining the value thereof or for any other necessary purpose.\n\n(2) After the purpose for which a sample was taken in carried out, such sample shall, if practicable, be restored to the owner, but if the owner fails to take delivery of the sample within one month of the date on which he is asked in writing to take its delivery, it may be disposed of in such manner as the 2[Commissioner of Customs] may direct.\n\n(3) In the case of goods which consist of drugs or articles intended for consumption as food, and in respect of which the taking of samples for the purposes of this sub-section may have been authorised by a general or special order of the 3[Government], the appropriate officer may also in like circumstances take samples thereof for submission to, and examination by such officer of Government or of a local authority as may be specified in such order.\n\n4[(4) The owner of any imported or exportable goods or his authorized representative may draw samples before presentation or transmission of bill of entry or bill of export thereof, as the case may be, subject to the conditions laid down by an officer of customs not below the rank of Assistant Commissioner.]",
+        "text_offsets": [
+          0,
+          1477
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_206",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_206",
+          "section": "clause_206",
+          "merged_clause_id": "clause_533",
+          "title": "Power of adjudication",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8590136170387268,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "1[179. Power of adjudication.- (1) In cases involving confiscation of goods or imposition of penalty under this Act, the jurisdiction and powers of the officers of customs shall be as shown in the Table below:-\n[35[TABLE] \n| Type of cases | Designation of Officer | Jurisdiction and powers |\n| --- | --- | --- |\n| I. Adjudication of cases involving confiscation of goods or imposition of penalty or both | (1) Commissioner of Customs or Commissioner of Customs (Bond) or Director General (Duty Exemption and Drawback). | (1) Value of goods exceeding Taka 20,00,000.00 |\n|  | (2) Additional Commissioner of Customs | (2) Value of goods not exceeding Taka 20,00,000.00 |\n|  | (3) Joint Commissioner of Customs | Value of goods not exceeding Taka 15,00,000.00 |\n|  | (4) Deputy Commissioner of Customs | (4) Value of goods not exceeding Taka 10,00,000.00 |\n|  | (5) Assistant Commissioner of Customs | (5) Value of goods not exceeding Taka 5,00,000.00 |\n|  | (6) Revenue Officer | (6) Value of goods not exceeding Taka 2,00,000.00 |\n| II. Adjudication of cases relating to Manifest clearance in custom- houses and customs- stations involving only imposition of penalty under item 24 of the Table under sub-section (1) of section 156. | II. Deputy Commissioner of Customs or Assistant Commissioner of Customs in charge of Manifest clearance in custom-houses or customs- stations, as the case may be. | Value of goods without limit. |\n\nProvided that the Board may, be notification in the official Gazette, reduce or extend the jurisdiction and powers of any particular officer or class of officers.]\n36[(2) The Board may , by notification in the official Gazette, fix jurisdiction and confer powers upon any officers of customs to adjudicate cases where jurisdiction and powers are not shown in the Table of the sub-section (1).]",
+        "text_offsets": [
+          0,
+          1824
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_3",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_3",
+          "section": "clause_3",
+          "merged_clause_id": "clause_330",
+          "title": "Appointment of officers of Customs",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8510633707046509,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": "5[3. Appointment of officers of Customs.- For the purposes of this Act, the Board may, by notification in the official Gazette, appoint, in relation to any area or function specified in the notification, any person to be-\n[(a) a Chief Commissioner of Customs;\n(aa) a Commissioner of Customs; ]\n(b) a Commissioner of Customs (Appeal);\n(c) a Commissioner of Customs (Bond);\n(d) a Commissioner of Customs (Valuation and Internal Audit);\n(e) a Director General (Customs Intelligence and Investigation);\n[(f) a Director General (Audit, Intelligence and Investigation, Value Added Tax)]\n(g) a Director General (Duty Exemption and Drawback);\n(h) a Director General (Training);\n5(hh) a Director General, Central Intelligence Cell;\n[6[(i) an Additional Commissioner of Customs or an Additional Director General or a Director (Central Intelligence Cell)\n(j) a Joint Commissioner of Customs or a Director or a Joint Director (Central Intelligence Cell)]]\n(k) a Deputy Commissioner of Customs or a Deputy Director;\n(l) an Assistant Commissioner of Customs or an Assistant Director;\n7[(ll) a Revenue Officer; ]\n(m) an Officer of Customs with any other designation.].",
+        "text_offsets": [
+          0,
+          1153
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_35",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_35",
+          "section": "clause_35",
+          "merged_clause_id": "clause_362",
+          "title": "Further powers in relation to documents",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8508545756340027,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 5,
+        "text": "26A. Further powers in relation to documents.- An officer of Customs not below the rank of Joint Commissioner may, by notice in writing, require any person (including any officer employed in or in connection with any Government department, Corporation, or local authority, or any officer employed in or in connection with any bank), as and when required to-\n(a) produce for inspection by an officer of Customs any documents or records that the Joint Commissioner considers necessary or relevant to an investigation or audit under this Act;\n(b) allow the officer of Customs to make copies of or extracts from any such documents or records;\n(c) appear before the Joint Commissioner of Customs and answer all questions put to him concerning any goods or any transactions relating to those goods that are the subject of any such investigation, or concerning the documents or records that are relevant to any such investigation.",
+        "text_offsets": [
+          0,
+          923
+        ]
+      }
+    ],
+    "context_tokens": 2015,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 31.84,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 31.84,
+  "context_tokens": 2015,
+  "explanation": null,
+  "generation_ms": 11293.55,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2286,
+    "completion_tokens": 17,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 4,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

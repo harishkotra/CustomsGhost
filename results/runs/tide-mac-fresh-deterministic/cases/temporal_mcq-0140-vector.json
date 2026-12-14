@@ -1,0 +1,217 @@
+{
+  "case_id": "temporal_mcq:140",
+  "task": "temporal_mcq",
+  "system": "vector",
+  "thread_id": "cluster_00145_t1",
+  "question": {
+    "question": "Under which legal instrument was the National Board of Revenue empowered to amend the Freight Forwarders (Licensing and Operations) Rules 2008?",
+    "options": [
+      "Customs Act 2023",
+      "Warehouse Licensing Rules 2024",
+      "Customs Act 1969",
+      "AEO Committee Charter 2024"
+    ]
+  },
+  "answer": "{\"reasoning\": \"The documents provided mention the Customs Act, 1969 (Act No. IV of 1969) as the legal instrument under which the National Board of Revenue has the power to amend the Freight Forwarders (Licensing and Operations) Rules 2008.\", \"choice_index\": 2}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": 2,
+    "format_failure": false
+  },
+  "trace": {
+    "system": "vector",
+    "query": "Under which legal instrument was the National Board of Revenue empowered to amend the Freight Forwarders (Licensing and Operations) Rules 2008?",
+    "as_of": null,
+    "date_resolution": "unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "metadata_532",
+          "clause_id": "metadata_3",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "এস,আর,ও নং- ১৩৯-আইন/২০১৪/২৫০৩/কাস্টমস",
+          "kind": "metadata",
+          "instrument_type": "sros",
+          "instrument": "sro:139/2014",
+          "document": "20140605_139-AIN_2014_2503-Customs",
+          "source_file": "customs_sros_OCR/20140605_139-AIN_2014_2503-Customs/20140605_139-AIN_2014_2503-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20140605_139-AIN_2014_2503-Customs/20140605_139-AIN_2014_2503-Customs_output.json",
+          "ocr_identifier_date": "2014-06-05",
+          "archive_date": "2014-06-05",
+          "publication_date": null,
+          "issuance_date": "2014-06-05",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8624061942100525,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": "এস,আর,ও নং- ১৩৯-আইন/২০১৪/২৫০৩/কাস্টমস ।- Customs Act, 1969 (Act No. IV of 1969) এর section 207 ও section 219 এবং THIRD SCHEDULE এর Item 21 এর সহিত পঠিতব্য, এ প্রদত্ত ক্ষমতাবলে, জাতীয় রাজস্ব বোর্ড, ফ্রেইট ফরওয়ার্ডার্স (লাইসেন্সিং ও কার্য-পরিচালনা) বিধিমালা, ২০০৮ এর নিম্নরূপ অধিকতর সংশোধন করিল, যথা :-\n\nউপরি-উক্ত বিধিমালা-",
+        "text_offsets": [
+          0,
+          321
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_623",
+          "clause_id": "metadata_3",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "এস, আর, ও নং ২০৬-আইন/২০১৫/৪৩/কাস্টমস",
+          "kind": "metadata",
+          "instrument_type": "sros",
+          "instrument": "sro:206/2015",
+          "document": "20150701_206-AIN_2015_43-Customs",
+          "source_file": "customs_sros_OCR/20150701_206-AIN_2015_43-Customs/20150701_206-AIN_2015_43-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20150701_206-AIN_2015_43-Customs/20150701_206-AIN_2015_43-Customs_output.json",
+          "ocr_identifier_date": "2015-07-01",
+          "archive_date": "2015-07-01",
+          "publication_date": null,
+          "issuance_date": "2015-07-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.848084568977356,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "এস, আর, ও নং ২০৬-আইন/২০১৫/৪৩/কাস্টমস।- Customs Act, 1969 (Act No. IV of 1969) এর sections 207 এবং 219, THIRD SCHEDULE এর item 21 এর সহিত পঠিতব্য, এ প্রদত্ত ক্ষমতাবলে, জাতীয় রাজস্ব বোর্ড, ফ্রেট ফরোয়ার্ডার্স (লাইসেন্সিং ও কার্য-পরিচালনা) বিধিমালা, ২০০৮ এর নিম্নরূপ অধিকতর সংশোধন করিল, যথা :-\n\nউপরি-উক্ত বিধিমালার-",
+        "text_offsets": [
+          0,
+          311
+        ]
+      },
+      {
+        "source": {
+          "id": "20120607_177-AIN_2012_2405-Customs_০৭ জুন, ২০১২_clause_1",
+          "clause_id": "20120607_177-AIN_2012_2405-Customs_০৭ জুন, ২০১২_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_1396",
+          "title": "এস.আর.ও. নং ১৭৭-আইন/২০১২/২৪০৫/কাস্টমস",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:177/2012",
+          "document": "20120607_177-AIN_2012_2405-Customs",
+          "source_file": "customs_sros_OCR/20120607_177-AIN_2012_2405-Customs/20120607_177-AIN_2012_2405-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20120607_177-AIN_2012_2405-Customs/20120607_177-AIN_2012_2405-Customs_output.json",
+          "ocr_identifier_date": "2012-06-07",
+          "archive_date": "2012-06-07",
+          "publication_date": null,
+          "issuance_date": "2012-06-07",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8469564318656921,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "এস.আর.ও. নং ১৭৭-আইন/২০১২/২৪০৫/কাস্টমস।- Customs Act, 1969 (Act IV of 1969) এর sections 207 ও 219, THIRD SCHEDULE এর Item 21 এর সহিত পঠিতব্য, এ প্রদত্ত ক্ষমতাবলে, জাতীয় রাজস্ব বোর্ড, ফ্রেট ফরওয়ার্ডার্স (লাইসেন্সিং ও কার্য-পরিচালনা) বিধিমালা, ২০০৮ এর নিম্নরূপ অধিকতর সংশোধন করিল, যথা :-\n\nউপরি-উক্ত বিধিমালার বিধি ১৩ এর উপ-বিধি (ক) এ উল্লি-খিত “বা” শব্দটির পরিবর্তে “ও” শব্দটি প্রতিস্থাপিত হইবে।",
+        "text_offsets": [
+          0,
+          392
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_819",
+          "clause_id": "metadata_1",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "",
+          "kind": "metadata",
+          "instrument_type": "sros",
+          "instrument": null,
+          "document": "20170601_148-AIN_",
+          "source_file": "customs_sros_OCR/20170601_148-AIN_/20170601_148-AIN__output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20170601_148-AIN_/20170601_148-AIN__output.json",
+          "ocr_identifier_date": "2017-06-01",
+          "archive_date": "2017-06-01",
+          "publication_date": null,
+          "issuance_date": "2017-06-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8288604617118835,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": "গণপ্রজাতন্ত্রী বাংলাদেশ সরকার\nঅর্থ মন্ত্রণালয়\nঅভ্যন্তরীণ সম্পদ বিভাগ\nজাতীয় রাজস্ব বোর্ড\n(কাস্টমস)\nপ্রজ্ঞাপন\nতারিখ, ১৮ জ্যৈষ্ঠ, ১৪২৪ বঙ্গাব্দ/১ জুন, ২০১৭ খ্রিস্টাব্দ\n\nএস.আর.ও. নং ১৪৮-আইন/২০১৭/৩৪/কাস্টমস।- Customs Act, 1969 (Act No. IV of 1969) এর section 207, section 219 এবং Third Schedule এর item 21 এর সহিত পঠিতব্য, এ প্রদত্ত ক্ষমতাবলে জাতীয় রাজস্ব বোর্ড, ফ্রেট ফরওয়ার্ডার্স (লাইসেন্সিং ও কার্য-পরিচালনা) বিধিমালা, ২০০৮ এর নিম্নরূপ অধিকতর সংশোধন করিল, যথা:-",
+        "text_offsets": [
+          0,
+          459
+        ]
+      },
+      {
+        "source": {
+          "id": "20240314_._১৪ মার্চ, ২০২৪_clause_2",
+          "clause_id": "20240314_._১৪ মার্চ, ২০২৪_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_2545",
+          "title": "সংজ্ঞা",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:54/2024",
+          "document": "20240314_.",
+          "source_file": "customs_sros_OCR/20240314_./20240314_._output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240314_./20240314_._output.json",
+          "ocr_identifier_date": "2024-03-14",
+          "archive_date": "2024-03-14",
+          "publication_date": null,
+          "issuance_date": "2024-03-14",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8245972990989685,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 5,
+        "text": "২। সংজ্ঞা।—(১) বিষয় বা প্রসঙ্গের পরিপন্থী কো",
+        "text_offsets": [
+          0,
+          44
+        ]
+      }
+    ],
+    "context_tokens": 2046,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 19.53,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": true
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 19.53,
+  "context_tokens": 2046,
+  "explanation": null,
+  "generation_ms": 17764.28,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2244,
+    "completion_tokens": 71,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 1,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

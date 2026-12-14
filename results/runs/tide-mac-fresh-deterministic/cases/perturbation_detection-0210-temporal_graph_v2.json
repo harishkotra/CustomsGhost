@@ -1,0 +1,283 @@
+{
+  "case_id": "perturbation_detection:210",
+  "task": "perturbation_detection",
+  "system": "temporal_graph_v2",
+  "thread_id": "cluster_00234_t1",
+  "question": {
+    "statement": "Under the Customs Act 1969, the owner of warehoused goods must provide at least ten days' prior written notice to the Commissioner of Customs (Bond) before carrying out manufacturing processes in a warehouse.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The statement mentions a requirement of at least ten days' prior written notice, but according to clause 95 of the Customs Act 1969, the requirement is fifteen days' prior written notice. The rest of the statement is accurate.\", \"verdict\": \"INCORRECT\"}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_graph_v2",
+    "query": "Under the Customs Act 1969, the owner of warehoused goods must provide at least ten days' prior written notice to the Commissioner of Customs (Bond) before carrying out manufacturing processes in a warehouse.",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_121",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_121",
+          "section": "clause_121",
+          "merged_clause_id": "clause_448",
+          "title": "Manufacture and other operations in relation to goods in a warehouse",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.081,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "95. Manufacture and other operations in relation to goods in a warehouse.- (1) Subject to rules, the owner of any warehoused goods may, 1[by giving fifteen days prior notice in writing to the 2[Commissioner of Customs (Bond) or any other Commissioner of Customs authorised by the Board]], carry on any manufacturing process or other operations in the warehouse in relation to such goods.\n(2) Where in the course of any such operation or process there is any waste or refuse the following provisions shall apply, namely:-\n(a) If the whole or any part of the goods produced by such operation or process are exported, no duty shall be charged on the quantity of the warehoused goods wasted or turned into refuse in the course of the operation or processing carried on in relation to the goods exported:\nProvided that such waste or refuse is either destroyed or duty is paid on such waste or refuse as if it had been imported into 1[Bangladesh] in that form.\n2[(b) If the whole or any part of the goods produced by such operation or process are cleared from the warehouse for home- consumption, duty and other taxes shall be charged on the quantity of such goods cleared for home-consumption and also on the warehoused goods wasted or turned into refuse in the course of the operation or processing carried on the relation to such goods cleared for home-consumption in a manner to be prescribed by rules:\nProvided that the value for assessment purposes under this clause shall, notwithstanding any other provisions of this Act, be determined by the 3[Commissioner of Customs (Bond) or any other Commissioner of Customs authorised by the Board].]",
+        "text_offsets": [
+          0,
+          1641
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_131",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_131",
+          "section": "clause_131",
+          "merged_clause_id": "clause_458",
+          "title": "Clearance of bonded goods for home-consumption",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.07809523809523809,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "104. Clearance of bonded goods for home-consumption.- Any owner of warehoused goods may, at any time within the period of their warehousing under section 98, clear such goods for home-consumption by paying-\n(a) the duty assessed on such goods under the provisions of this Act; and\n(b) all rent, penalties, interest and other charges payable in respect of such goods6[:\nProvided that necessary permission will have to be taken from 1[Commissioner of Customs (Bond) or any other Commissioner of Customs authorised by the Board] fifteen days in advance in case of Special Bonded Warehouse for special purposes to be determined by the 1[Commissioner of Customs (Bond) or any other Commissioner of Customs authorised by the Board].]",
+        "text_offsets": [
+          0,
+          727
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_13",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_13",
+          "section": "clause_13",
+          "merged_clause_id": "clause_340",
+          "title": "Licensing of private warehouses",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.07545454545454545,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "2[\"13. Licensing of private warehouses.- (1) Subject to sub-section (2), at any warehousing station, the Commissioner of Customs (Bond) or any other Commissioner of Customs authorized by the Board may, license private warehouses wherein dutiable goods imported by or on behalf of the licensee, or any other imported goods in respect of which facilities for deposit in a public warehouse are not available, may be deposited.\n(2) The Board may, from time to time, by notification in the official Gazette, impose conditions, limitations or restrictions-\n(a) on granting licence for private warehouse;\n(b) on goods to be warehoused; and\n(c) on import entitlement of the warehouse.\n(3) The Commissioner of Customs (Bond) or any other Commissioner of Customs authorized by the Board may, suspend or cancel a licence granted under sub-section (1)-\n(a) if the licensee contravenes any provision of this Act or the rules made thereunder or commits breach of any of the conditions of the licence; or\n(b) in the case where, he deems fit, a license to be suspended or cancelled in the public interest:\nProvided that in case of cancellation of any licence, the licensee shall be served with a show cause notice of thirty days, and be given a reasonable opportunity of being heard. \"]",
+        "text_offsets": [
+          0,
+          1270
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_124",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_124",
+          "section": "clause_124",
+          "merged_clause_id": "clause_451",
+          "title": "Period for which goods may remain warehoused",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.07304347826086957,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "98. Period for which goods may remain warehoused. - (1) Goods imported for and warehoused in any special bonded warehouse or in any hundred percent export oriented industry, may remain in such warehouse or industry for a period not exceeding twenty four months from the date of warehousing :\n(2) The Commissioner of Customs (Bond) or any other Commissioner of Customs authorized by the Board in this behalf may extend the period of warehousing metioned in sub-section (1) for further period of six months if the goods specified in sub-section (1) are not likely to deteriorate.\n[(2A) Notwithstanding anything contained in sub-section (1) and (2), goods imported and warehoused by a hundred percent export oriented ship building industry, may remain in such warehouse for a period not exceeding forty eight months from the date of warehousing.]\n(3) Goods imported for and warehoused in any diplomatic bonded warehouse, may remain in the warehouse for a period not exceeding twelve months from the date of warehousing.\n(4) Warehoused goods other than the goods mentioned in sub-sections (1) and (3) may remain in the warehouse for a period not exceeding six months following the date of execution of the bond under section 86 in respect of such goods.\n(5) In the case of any goods specified in sub-sections (3) and (4) which are not likely to deteriorate, the period for warehousing of such goods may, with reasons in writing, be extended by the Commissioner of Customs (Bond) or any other Commissioner of Customs authorized by the Board in this behalf for a period not exceeding three months and subsequently by the Board for a further period not exceeding three months.\n(6) The Commissioner of Customs (Bond) or any other Commissioner of Customs authorized by the Board in this behalf may reduce the period for warehousing mentioned in sub-sections (1), (3), and (4) to such reasonable period as he deems fit in each case, if the goods mentioned in such sub- sections are likely to deteriorate.]",
+        "text_offsets": [
+          0,
+          1995
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_141",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_141",
+          "section": "clause_141",
+          "merged_clause_id": "clause_468",
+          "title": "Power to remit duties on warehoused goods lost or destroyed",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.07083333333333333,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "115. Power to remit duties on warehoused goods lost or destroyed.- If any warehoused goods, in respect of which a bond has been executed under section 86 and which have not been cleared for home-consumption are lost or destroyed by unavoidable accident or cause, the 5[Commissioner of Customs (Bond) or any other Commissioner of Customs authorised by the Board] may in his discretion remit the duties due thereon:\nProvided that, if any such goods be so lost or destroyed in a private warehouse, 6[notice thereof in writing shall] be given to the appropriate officer 6[within two working days] after the discovery of such loss or destruction.",
+        "text_offsets": [
+          0,
+          641
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_134",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_134",
+          "section": "clause_134",
+          "merged_clause_id": "clause_461",
+          "title": "Application for clearance of goods",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.0688,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 6,
+        "text": "107. Application for clearance of goods.- (1) An application to clear goods from any warehouse for home-consumption or for export shall be made in such form as the Board may prescribe.\n(2) Such application shall ordinarily be made to the appropriate officer at least twenty-four hours before it is intended to clear such goods4[:\nProvided that in the case of Special Bonded Warehouses, the procedure to be followed will be determined by 5[that 6[Commissioner] of Customs (Bond) or any other Commissioner of Customs authorised by the Board.]",
+        "text_offsets": [
+          0,
+          540
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_143",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_143",
+          "section": "clause_143",
+          "merged_clause_id": "clause_470",
+          "title": "Power to decide where goods may be deposited in warehouse, and on what terms",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.06692307692307693,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 7,
+        "text": "118. Power to decide where goods may be deposited in 3[warehouse], and on what terms.- The 4[Commissioner of Customs (Bond) or any other Commissioner of Customs authorised by the Board] may from time to time determine in what division of any 5[warehouse], and in what manner, and on what",
+        "text_offsets": [
+          0,
+          287
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 259.84,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 26,
+      "sdk_expanded_candidates": 14,
+      "date_windows": [
+        [
+          "1969-01-01",
+          "1969-12-31"
+        ]
+      ],
+      "ranked_candidates": 26,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 259.84,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 3083.06,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2266,
+    "completion_tokens": 65,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 15,
+  "gold_evidence_recall": 0.06666666666666667,
+  "gold_evidence_hit": true,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

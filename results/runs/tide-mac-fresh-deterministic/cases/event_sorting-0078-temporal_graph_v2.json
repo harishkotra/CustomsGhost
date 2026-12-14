@@ -1,0 +1,260 @@
+{
+  "case_id": "event_sorting:78",
+  "task": "event_sorting",
+  "system": "temporal_graph_v2",
+  "thread_id": "cluster_00140_t0",
+  "question": {
+    "question": "Arrange these events in chronological order (earliest first).",
+    "events_shuffled": [
+      "The government mandates a specific regulatory duty rate on the import of copper-based products such as bars, plates, and tubes.",
+      "The government transitions the legal authority for regulatory duty administration from the Customs Act to the Customs Act.",
+      "The government standardizes the application of regulatory duty at a specific percentage on goods subject to a statutory import duty rate of 25%.",
+      "The government establishes a broad-based exemption framework for regulatory duty alongside other import duties."
+    ]
+  },
+  "answer": "{\"ordered_indices\": [3, 1, 2, 0]}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": [
+      3,
+      1,
+      2,
+      0
+    ],
+    "method": "json_indices",
+    "format_failure": false,
+    "kendall_tau": 0.3333333333333334,
+    "pairwise_accuracy": 0.6666666666666666
+  },
+  "trace": {
+    "system": "temporal_graph_v2",
+    "query": "The government mandates a specific regulatory duty rate on the import of copper-based products such as bars, plates, and tubes.\nThe government transitions the legal authority for regulatory duty administration from the Customs Act to the Customs Act.\nThe government standardizes the application of regulatory duty at a specific percentage on goods subject to a statutory import duty rate of 25%.\nThe government establishes a broad-based exemption framework for regulatory duty alongside other import duties.",
+    "as_of": null,
+    "date_resolution": "date unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "20250929_২৫ সেপ্টেম্বর, ২০২৫_clause_3",
+          "clause_id": "20250929_২৫ সেপ্টেম্বর, ২০২৫_clause_3",
+          "section": "clause_3",
+          "merged_clause_id": "clause_3206",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:384/2025",
+          "document": "20250929",
+          "source_file": "customs_sros_OCR/20250929/20250929_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250929/20250929_output.json",
+          "ocr_identifier_date": "2025-09-25",
+          "archive_date": "2025-09-29",
+          "publication_date": null,
+          "issuance_date": "2025-09-25",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.061000000000000006,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "৩। রপ্তানি শেষে শিল্প প্রতিষ্ঠান এই প্রজ্ঞাপনের আওতায় কাঁচামাল আমদানি ও তদ্দ্বারা উৎপাদিত পণ্য রপ্তানি সংশ্লিষ্ট দলিলাদি সংশ্লিষ্ট কাস্টমস, এক্সাইজ ও ভ্যাট কমিশনারেট এর নিকট দাখিল করিবেন।",
+        "text_offsets": [
+          0,
+          187
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_445",
+          "clause_id": "metadata_2",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "এস.আর.ও. নং- ১৬৩-আইন/২০১৩/২৪৫০/কাস্টমস",
+          "kind": "metadata",
+          "instrument_type": "sros",
+          "instrument": "sro:163/2013",
+          "document": "20130606_163-AIN_2013_2450-Customs",
+          "source_file": "customs_sros_OCR/20130606_163-AIN_2013_2450-Customs/20130606_163-AIN_2013_2450-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20130606_163-AIN_2013_2450-Customs/20130606_163-AIN_2013_2450-Customs_output.json",
+          "ocr_identifier_date": "2013-06-06",
+          "archive_date": "2013-06-06",
+          "publication_date": null,
+          "issuance_date": "2013-06-06",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.061000000000000006,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "এস.আর.ও. নং- ১৬৩-আইন/২০১৩/২৪৫০/কাস্টমস।- Customs Act, 1969 (Act IV of 1969) এর section 219, উক্ত Act এর THIRD SCHEDULE এর item 17 এর সহিত পঠিতব্য, এ প্রদত্ত ক্ষমতাবলে জাতীয় রাজস্ব বোর্ড, ট্রান্সফার অফ রেসিডেন্স (Transfer of Residence) ব্যাগেজ (আমদানি) বিধিমালা, ২০০০ এর নিম্নরূপ সংশোধন করিল, যথা:-",
+        "text_offsets": [
+          0,
+          297
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_171-AIN_2024_23_Customs_২৯ মে, ২০২৪_clause_8",
+          "clause_id": "20240606_171-AIN_2024_23_Customs_২৯ মে, ২০২৪_clause_8",
+          "section": "clause_8",
+          "merged_clause_id": "clause_2616",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:171/2024",
+          "document": "20240606_171-AIN_2024_23_Customs",
+          "source_file": "customs_sros_OCR/20240606_171-AIN_2024_23_Customs/20240606_171-AIN_2024_23_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_171-AIN_2024_23_Customs/20240606_171-AIN_2024_23_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.061000000000000006,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "(৭) শর্ত (৫) অনুযায়ী প্রদত্ত অঙ্গীকার লঙ্ঘিত হইয়াছে মর্মে প্রমাণিত হইলে, আমদানিকৃত যন্ত্রপাতি ও যন্ত্রাংশের উপর প্রযোজ্য সমুদয় শুল্ক ও কর মাসিক ৫% (পাঁচ শতাংশ) সুদসহ আদায়যোগ্য হইবে।",
+        "text_offsets": [
+          0,
+          181
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_25",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_25",
+          "section": "clause_25",
+          "merged_clause_id": "clause_352",
+          "title": "Government's power to grant exemption from duty in exceptional circumstances",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.061000000000000006,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "20. 6[Government's power] to grant exemption from duty in exceptional circumstances.- 7[If the 8[Government] is satisfied that it is necessary in the public interest to do so, it may, under circumstances of exceptional nature,] subject to such conditions, limitations or restrictions, if any, as it thinks fit to impose, by a special order in each case recording such circumstances, exempt any goods from payment of the whole or any part of the customs-duties chargeable thereon.",
+        "text_offsets": [
+          0,
+          479
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_164-AIN_2024_16_Customs_২৯ মে, ২০২৪_clause_5",
+          "clause_id": "20240606_164-AIN_2024_16_Customs_২৯ মে, ২০২৪_clause_5",
+          "section": "clause_5",
+          "merged_clause_id": "clause_2578",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:164/2024",
+          "document": "20240606_164-AIN_2024_16_Customs",
+          "source_file": "customs_sros_OCR/20240606_164-AIN_2024_16_Customs/20240606_164-AIN_2024_16_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_164-AIN_2024_16_Customs/20240606_164-AIN_2024_16_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05809523809523809,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "৫। এই প্রজ্ঞাপনের আওতায় রেয়াতি হারে আমদানিকৃত উপকরণ বা কাঁচামাল অনুযায়ী ব্যবহারপূর্বক মূসক আইন ও মূসক বিধিমালা অনুযায়ী যথাযথ পরিমাণ মূসক ও সম্পূরক শুল্ক (যে ক্ষেত্রে থাকে) প্রদান করা হইয়াছে বা হইতেছে কিনা তাহা সংশ্লিষ্ট মূসক কমিশনারেট অডিট বা যাচাইপূর্বক নিশ্চিত করিবে।",
+        "text_offsets": [
+          0,
+          269
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_817",
+          "clause_id": "metadata_2",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "এস.আর.ও. নং ১৪৭-আইন/২০১৭/৩৩/কাস্টমস",
+          "kind": "metadata",
+          "instrument_type": "sros",
+          "instrument": "sro:147/2017",
+          "document": "20170601_147-AIN_",
+          "source_file": "customs_sros_OCR/20170601_147-AIN_/20170601_147-AIN__output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20170601_147-AIN_/20170601_147-AIN__output.json",
+          "ocr_identifier_date": "2017-06-01",
+          "archive_date": "2017-06-01",
+          "publication_date": null,
+          "issuance_date": "2017-06-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.05809523809523809,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 6,
+        "text": "এস.আর.ও. নং ১৪৭-আইন/২০১৭/৩৩/কাস্টমস।- Customs Act, 1969 (Act No. IV of 1969) এর section 219 এ প্রদত্ত ক্ষমতাবলে, section 13 এবং section 207 এর উদ্দেশ্য পূরণকল্পে, জাতীয় রাজস্ব বোর্ড, কুরিয়ার সার্ভিস (শুল্কায়ন) পরিচালনা এবং লাইসেন্সিং বিধিমালা, ২০১৬ এর নিম্নরূপ সংশোধন করিল, যথা:-\n\nউপরিউক্ত বিধিমালার-",
+        "text_offsets": [
+          0,
+          302
+        ]
+      }
+    ],
+    "context_tokens": 1978,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 1529.05,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 4,
+      "sdk_seed_count": 141,
+      "sdk_expanded_candidates": 112,
+      "date_windows": [],
+      "ranked_candidates": 115,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 1529.05,
+  "context_tokens": 1978,
+  "explanation": null,
+  "generation_ms": 805.37,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2194,
+    "completion_tokens": 17,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 4,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

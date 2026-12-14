@@ -1,0 +1,7 @@
+system,reference,metric,n_paired,n_thread_groups,system_macro,reference_macro,absolute_pp,relative_pct,ci95_low_pp,ci95_high_pp,system_win,reference_win
+temporal_vector_v2,vector,answer_accuracy,3,3,1.0,1.0,0.0,0.0,0.0,0.0,0,0
+temporal_vector_v2,vector,evidence_recall,3,3,0.6666666666666666,0.4444444444444444,22.22222222222222,50.0,0.0,66.66666666666667,1,0
+temporal_graph_v2,vector,answer_accuracy,3,3,1.0,1.0,0.0,0.0,0.0,0.0,0,0
+temporal_graph_v2,vector,evidence_recall,3,3,0.6666666666666666,0.4444444444444444,22.22222222222222,50.0,0.0,66.66666666666667,1,0
+temporal_graph_v2,temporal_vector_v2,answer_accuracy,3,3,1.0,1.0,0.0,0.0,0.0,0.0,0,0
+temporal_graph_v2,temporal_vector_v2,evidence_recall,3,3,0.6666666666666666,0.6666666666666666,0.0,0.0,0.0,0.0,0,0

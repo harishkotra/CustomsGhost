@@ -1,0 +1,194 @@
+{
+  "case_id": "event_sorting:15",
+  "task": "event_sorting",
+  "system": "vector",
+  "thread_id": "cluster_00009_t1",
+  "question": {
+    "question": "Arrange these events in chronological order (earliest first).",
+    "events_shuffled": [
+      "The government extended duty and tax exemptions to developers and industrial units operating within Economic Zones.",
+      "The government formalized the exemption framework under the Value Added Tax Act.",
+      "The government consolidated exemption clauses under the Value Added Tax and Supplementary Duty Act.",
+      "The government expanded duty and tax exemption coverage to include High-Tech Park developers."
+    ]
+  },
+  "answer": "{\"ordered_indices\": [1, 0, 3, 2]}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "method": "json_indices",
+    "format_failure": false,
+    "kendall_tau": 1.0,
+    "pairwise_accuracy": 1.0
+  },
+  "trace": {
+    "system": "vector",
+    "query": "The government extended duty and tax exemptions to developers and industrial units operating within Economic Zones.\nThe government formalized the exemption framework under the Value Added Tax Act.\nThe government consolidated exemption clauses under the Value Added Tax and Supplementary Duty Act.\nThe government expanded duty and tax exemption coverage to include High-Tech Park developers.",
+    "as_of": null,
+    "date_resolution": "unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "20150701_212-AIN_2015_49-Customs_১ জুলাই, ২০১৫_clause_1",
+          "clause_id": "20150701_212-AIN_2015_49-Customs_১ জুলাই, ২০১৫_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_1566",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:212/2015",
+          "document": "20150701_212-AIN_2015_49-Customs",
+          "source_file": "customs_sros_OCR/20150701_212-AIN_2015_49-Customs/20150701_212-AIN_2015_49-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20150701_212-AIN_2015_49-Customs/20150701_212-AIN_2015_49-Customs_output.json",
+          "ocr_identifier_date": "2015-07-01",
+          "archive_date": "2015-07-01",
+          "publication_date": null,
+          "issuance_date": "2015-07-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8464910984039307,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": "এস, আর, ও নং ২১২-আইন/২০১৫/৪৯/কাস্টমস- Customs Act, 1969 (Act No. IV of 1969) এর section 19 এর sub-section (1), মূল্য সংযোজন কর আইন, ১৯৯১ (১৯৯১ সনের ২২ নং আইন) এর ধারা ১৪ এর উপ-ধারা (১) এর সহিত পঠিতব্য, এ প্রদত্ত ক্ষমতাবলে সরকার, জাতীয় রাজস্ব বোর্ডের সহিত পরামর্শক্রমে, বাংলাদেশ হাই-টেক পার্ক কর্তৃপক্ষ আইন, ২০১০ (২০১০ সনের ৮ নং আইন) এর ধারা ১৭ এর বিধান অনুযায়ী হাই-টেক পার্ক প্রতিষ্ঠার লক্ষ্যে উক্ত আইনের ধারা ১৫ অনুসারে হাই-টেক পার্কে শিল্প প্রতিষ্ঠান কর্তৃক মূলধনী যন্ত্রপাতি এবং নির্মাণ উপকরণ আ",
+        "text_offsets": [
+          0,
+          497
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_188-AIN_2024_40_Customs_২৯ মে, ২০২৪_clause_1",
+          "clause_id": "20240606_188-AIN_2024_40_Customs_২৯ মে, ২০২৪_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_2656",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:188/2024",
+          "document": "20240606_188-AIN_2024_40_Customs",
+          "source_file": "customs_sros_OCR/20240606_188-AIN_2024_40_Customs/20240606_188-AIN_2024_40_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_188-AIN_2024_40_Customs/20240606_188-AIN_2024_40_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8434692621231079,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "২৬ এর উপ-ধারা (১) এর সহিত পঠিতব্য, এ প্রদত্ত ক্ষমতাবলে, জাতীয় রাজস্ব বোর্ডের সহিত পরামর্শক্রমে, জনস্বার্থে, বাংলাদেশ হাই-টেক পার্ক কর্তৃপক্ষ আইন, ২০১০ (২০১০ সনের ৮ নং আইন) এর ধারা ১৭ এর বিধান অনুযায়ী হাই-টেক পার্ক প্রতিষ্ঠার লক্ষ্যে উক্ত আইনের ধারা ২০ অনুসারে নিয়োগপ্রাপ্ত ডেভেলপারকে হাই-টেক পার্ক উন্নয়ন কাজে ব্যবহার্য পণ্য আমদানিতে উহার উপর আরোপণীয় উক্ত আইনের প্রথম তফসিলে উল্লিখিত কাস্টমস শুল্ক (Customs Duty) যেই পরিমাণ মূল্যভিত্তিক ৫% (পাঁচ শতাংশ) এর অতিরিক্ত হয়, সে পরিমাণ এবং",
+        "text_offsets": [
+          217,
+          699
+        ]
+      },
+      {
+        "source": {
+          "id": "20151129_352-AIN_2015_60-Customs_২৯ নভেম্বর ২০১৫_clause_1",
+          "clause_id": "20151129_352-AIN_2015_60-Customs_২৯ নভেম্বর ২০১৫_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_1582",
+          "title": "এস, আর, ও নং ৩৫২-আইন/২০১৫/৬০/কাস্টমস",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:352/2015",
+          "document": "20151129_352-AIN_2015_60-Customs",
+          "source_file": "customs_sros_OCR/20151129_352-AIN_2015_60-Customs/20151129_352-AIN_2015_60-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20151129_352-AIN_2015_60-Customs/20151129_352-AIN_2015_60-Customs_output.json",
+          "ocr_identifier_date": "2015-11-29",
+          "archive_date": "2015-11-29",
+          "publication_date": null,
+          "issuance_date": "2015-11-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8422587513923645,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "এস, আর, ও নং ৩৫২-আইন/২০১৫/৬০/কাস্টমস—Customs Act, 1969 (Act No. IV of 1969) এর section 19 এর sub-section (1), মূল্য সংযোজন কর আইন, ১৯৯১ (১৯৯১ সনের ২২নং আইন) এর ধারা ১৪ এর উপ-ধারা (১) এর সহিত পঠিতব্য এ প্রদত্ত ক্ষমতাবলে সরকার, জাতীয় রাজস্ব বোর্ডের সহিত পরামর্শক্রমে, বাংলাদেশ হাই-টেক পার্ক কর্তৃপক্ষ আইন, ২০১০ (২০১০ সনের ৮নং আইন) এর ধারা ১৭ এর বিধান অনুযায়ী হাই-টেক পার্ক প্রতিষ্ঠার লক্ষ্যে উক্ত আইনের ধারা ২০ অনুসারে নিয়োগপ্রাপ্ত ডেভেলপারকে হাই-টেক পার্ক উন্নয়ন কাজে ব্যবহার্য পণ্য আমদানিতে উহার",
+        "text_offsets": [
+          0,
+          495
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_639",
+          "clause_id": "metadata_2",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "",
+          "kind": "metadata",
+          "instrument_type": "sros",
+          "instrument": "sro:213/2015",
+          "document": "20150701_213-AIN_2015_50-Customs",
+          "source_file": "customs_sros_OCR/20150701_213-AIN_2015_50-Customs/20150701_213-AIN_2015_50-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20150701_213-AIN_2015_50-Customs/20150701_213-AIN_2015_50-Customs_output.json",
+          "ocr_identifier_date": "2015-07-01",
+          "archive_date": "2015-07-01",
+          "publication_date": null,
+          "issuance_date": "2015-07-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8390506505966187,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": "/৫০/কাস্টমস।- Customs Act",
+        "text_offsets": [
+          194,
+          219
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 22.69,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 22.69,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 14564.51,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2236,
+    "completion_tokens": 17,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 4,
+  "gold_evidence_recall": 0.25,
+  "gold_evidence_hit": true,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

@@ -1,0 +1,278 @@
+{
+  "case_id": "perturbation_detection:484",
+  "task": "perturbation_detection",
+  "system": "temporal_vector_v2",
+  "thread_id": "cluster_00806_t1",
+  "question": {
+    "statement": "The National Board of Revenue is the authority responsible for issuing permanent orders that establish the conditions for the transit and transshipment of goods.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The statement claims that the National Board of Revenue is responsible for issuing permanent orders that establish conditions for the transit and transshipment of goods. Document 4 provides definitions related to customs regulations, including definitions for 'transporter' and 'transit' or 'transshipment'. However, it does not explicitly state that the National Board of Revenue issues permanent orders for these conditions. The documents provided do not contain explicit information confirming the issuance of such orders by the National Board of Revenue. Therefore, the statement cannot be verified as accurate based on the given documents.\", \"verdict\": \"INCORRECT\"}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_vector_v2",
+    "query": "The National Board of Revenue is the authority responsible for issuing permanent orders that establish the conditions for the transit and transshipment of goods.",
+    "as_of": null,
+    "date_resolution": "date unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "metadata_166",
+          "clause_id": "metadata_3",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "",
+          "kind": "metadata",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20160408_TRANSFER_OF_RESIDENCE_RULES_CORRECTION",
+          "source_file": "customs_rules_OCR/20160408_TRANSFER_OF_RESIDENCE_RULES_CORRECTION/20160408_TRANSFER_OF_RESIDENCE_RULES_CORRECTION_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20160408_TRANSFER_OF_RESIDENCE_RULES_CORRECTION/20160408_TRANSFER_OF_RESIDENCE_RULES_CORRECTION_output.json",
+          "ocr_identifier_date": "2015-06-04",
+          "archive_date": "2016-04-08",
+          "publication_date": null,
+          "issuance_date": "2015-06-04",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "জাতীয় রাজস্ব বোর্ডের আদেশক্রমে,\n\nস্বাক্ষরিত/-\n(মোঃ নজিবুর রহমান)\nচেয়ারম্যান।",
+        "text_offsets": [
+          0,
+          76
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_177",
+          "clause_id": "metadata_9",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "জাতীয় রাজস্ব বোর্ডের আদেশক্রমে স্বাক্ষর",
+          "kind": "metadata",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20160605_CF_Agents_licensing_Rules_2016",
+          "source_file": "customs_rules_OCR/20160605_CF_Agents_licensing_Rules_2016/20160605_CF_Agents_licensing_Rules_2016_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20160605_CF_Agents_licensing_Rules_2016/20160605_CF_Agents_licensing_Rules_2016_output.json",
+          "ocr_identifier_date": "2016-06-02",
+          "archive_date": "2016-06-05",
+          "publication_date": null,
+          "issuance_date": "2016-06-02",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.047619047619047616,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "জাতীয় রাজস্ব বোর্ডের আদেশক্রমে,\n\nস্বাক্ষরিত/-\n(মোঃ নজিবুর রহমান)\nচেয়ারম্যান।",
+        "text_offsets": [
+          0,
+          76
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_624",
+          "clause_id": "metadata_6",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "স্বাক্ষর",
+          "kind": "metadata",
+          "instrument_type": "sros",
+          "instrument": "sro:206/2015",
+          "document": "20150701_206-AIN_2015_43-Customs",
+          "source_file": "customs_sros_OCR/20150701_206-AIN_2015_43-Customs/20150701_206-AIN_2015_43-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20150701_206-AIN_2015_43-Customs/20150701_206-AIN_2015_43-Customs_output.json",
+          "ocr_identifier_date": "2015-07-01",
+          "archive_date": "2015-07-01",
+          "publication_date": null,
+          "issuance_date": "2015-07-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.045454545454545456,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "জাতীয় রাজস্ব বোর্ডের আদেশক্রমে,\n\nস্বাক্ষরিত/-\n(মোঃ নজিবুর রহমান)\nচেয়ারম্যান।",
+        "text_offsets": [
+          0,
+          76
+        ]
+      },
+      {
+        "source": {
+          "id": "20100610_182-AIN_2010_2300-Customs_১০ জুন, ২০১০_clause_2",
+          "clause_id": "20100610_182-AIN_2010_2300-Customs_১০ জুন, ২০১০_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_1249",
+          "title": "সংজ্ঞা",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:182/2010",
+          "document": "20100610_182-AIN_2010_2300-Customs",
+          "source_file": "customs_sros_OCR/20100610_182-AIN_2010_2300-Customs/20100610_182-AIN_2010_2300-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20100610_182-AIN_2010_2300-Customs/20100610_182-AIN_2010_2300-Customs_output.json",
+          "ocr_identifier_date": "2010-06-10",
+          "archive_date": "2010-06-10",
+          "publication_date": null,
+          "issuance_date": "2010-06-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.043478260869565216,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "জেন্ট অথবা পণ্যের রপ্তানীকারক কর্তৃক পণ্যের ট্রানশিপমেন্ট বা ট্রানজিটের জন্য মনোনীত ব্যক্তি বা পণ্যের রপ্তানীকারকের এজেন্ট;\n(ছ) “পণ্য বহনকারী (transporter)” অর্থ বাংলাদেশ রেলওয়ে, জাহাজ মালিক বা কন্টেইনার ট্রেইলারের মালিক অথবা কাভার্ড ভ্যান বা কাভার্ড ট্রাক এর মালিক অথবা হ্যান্ডলিং বা ট্রান্সপোর্ট এজেন্সি, যাহার পরিবহনে ট্রানশিপমেন্ট অথবা ট্রানজিট এর উদ্দেশ্যে পণ্য পরিবাহিত হইবে;\n(জ) “বোর্ড” অর্থ National Board of Revenue Order, 1972 (P.O. No. 76 of 1972) এর অধীন প্রতিষ্ঠিত National Board of Revenue;\n(ঝ) “যথোপযুক্ত কর্মকর্তা” অর্থ আইনের section 2 এর clause (b) তে সংজ্ঞায়িত appropriate officer।",
+        "text_offsets": [
+          815,
+          1414
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_164",
+          "clause_id": "metadata_3",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "স্বাক্ষর",
+          "kind": "metadata",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20160408_BONDED_WARE_HOUSE_LICENSING_RULES_CORRECTION",
+          "source_file": "customs_rules_OCR/20160408_BONDED_WARE_HOUSE_LICENSING_RULES_CORRECTION/20160408_BONDED_WARE_HOUSE_LICENSING_RULES_CORRECTION_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20160408_BONDED_WARE_HOUSE_LICENSING_RULES_CORRECTION/20160408_BONDED_WARE_HOUSE_LICENSING_RULES_CORRECTION_output.json",
+          "ocr_identifier_date": "2015-06-04",
+          "archive_date": "2016-04-08",
+          "publication_date": null,
+          "issuance_date": "2015-06-04",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.041666666666666664,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "জাতীয় রাজস্ব বোর্ডের আদেশক্রমে,\n\nস্বাক্ষরিত/-\n(মোঃ নজিবুর রহমান)\nচেয়ারম্যান।",
+        "text_offsets": [
+          0,
+          78
+        ]
+      },
+      {
+        "source": {
+          "id": "20200611_127-AIN_2020_78_Customs_৩ জুন, ২০২০_clause_2",
+          "clause_id": "20200611_127-AIN_2020_78_Customs_৩ জুন, ২০২০_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_2006",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:127/2020",
+          "document": "20200611_127-AIN_2020_78_Customs",
+          "source_file": "customs_sros_OCR/20200611_127-AIN_2020_78_Customs/20200611_127-AIN_2020_78_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20200611_127-AIN_2020_78_Customs/20200611_127-AIN_2020_78_Customs_output.json",
+          "ocr_identifier_date": "2020-06-03",
+          "archive_date": "2020-06-11",
+          "publication_date": null,
+          "issuance_date": "2020-06-03",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.04,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 6,
+        "text": "২। ৩০ মে, ২০১৮ খ্রিস্টাব্দ তারিখে জারীকৃত জাতীয় রাজস্ব বোর্ডের বিশেষ আদেশ প্রজ্ঞাপন নং ২১৮/২০১৮/কাস্টমস এতদ্দ্বারা রহিত করা হইল।",
+        "text_offsets": [
+          0,
+          128
+        ]
+      },
+      {
+        "source": {
+          "id": "20250929_২৫ সেপ্টেম্বর, ২০২৫_clause_7",
+          "clause_id": "20250929_২৫ সেপ্টেম্বর, ২০২৫_clause_7",
+          "section": "clause_7",
+          "merged_clause_id": "clause_3210",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:384/2025",
+          "document": "20250929",
+          "source_file": "customs_sros_OCR/20250929/20250929_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250929/20250929_output.json",
+          "ocr_identifier_date": "2025-09-25",
+          "archive_date": "2025-09-29",
+          "publication_date": null,
+          "issuance_date": "2025-09-25",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.038461538461538464,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 7,
+        "text": "৭। পণ্য উৎপাদনের আগে বা পরে রপ্তানি আদেশ বাতিল হইবার পর যদি নতুন নতুন রপ্তানি আদেশ পাওয়া যায় এবং এরূপ রপ্তানি আদেশের পণ্য ইতিমধ্যে এই প্রজ্ঞাপনের আওতায় আমদানিকৃত উপকরণ দ্বারা উৎপাদন করা সম্ভব হইলে কমিশনার, কাস্টমস, এক্সাইজ ও ভ্যাট কমিশনারেট-কে সকল দলিলসহ লিখিতভাবে অবহিত করিতে হইবে এবং অনুচ্ছেদ-২ তে বর্ণিত সময়ের মধ্যে রপ্তানি সম্পন্ন করিতে হইবে, ত",
+        "text_offsets": [
+          0,
+          348
+        ]
+      }
+    ],
+    "context_tokens": 2046,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 20.74,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 0,
+      "sdk_expanded_candidates": 0,
+      "date_windows": [],
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 20.74,
+  "context_tokens": 2046,
+  "explanation": null,
+  "generation_ms": 5854.88,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2221,
+    "completion_tokens": 125,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 2,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

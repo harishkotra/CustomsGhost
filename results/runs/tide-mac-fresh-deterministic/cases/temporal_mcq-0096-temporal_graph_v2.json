@@ -1,0 +1,282 @@
+{
+  "case_id": "temporal_mcq:96",
+  "task": "temporal_mcq",
+  "system": "temporal_graph_v2",
+  "thread_id": "cluster_00066_t0",
+  "question": {
+    "question": "In which year were automated manifest submission and electronic selection for physical examination first introduced into the customs framework?",
+    "options": [
+      "2010",
+      "2021",
+      "2024",
+      "2025"
+    ]
+  },
+  "answer": "{\"reasoning\": \"The provided documents are from 1969 and do not mention any automated manifest submission or electronic selection for physical examination. The question asks for a year that is not covered in the given documents. The options provided are recent years, and the most plausible year based on technological advancements in customs procedures would be 2021, as it is a recent year and customs procedures have been modernizing over time.\", \"choice_index\": 1}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": 1,
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_graph_v2",
+    "query": "In which year were automated manifest submission and electronic selection for physical examination first introduced into the customs framework?",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_59",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_59",
+          "section": "clause_59",
+          "merged_clause_id": "clause_386",
+          "title": "Duty of person receiving import manifest",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.061040163330878916,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "46. Duty of person receiving import manifest.- The person receiving an import manifest under section 43 or section 44 shall countersign the same and enter thereon such particulars as the 5[Commissioner of Customs] from time to time directs6[, and where the import manifest is transmitted electronically to the Customs computer system by a registered user, the import manifest shall be deemed to have been countersigned by the person authorised to receive such transmission and that person shall comply with the direction of that Commissioner, if any, in this regard].",
+        "text_offsets": [
+          0,
+          567
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_66",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_66",
+          "section": "clause_66",
+          "merged_clause_id": "clause_393",
+          "title": "Application for port-clearance of vessels",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.058135401426117006,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "53. Application for port-clearance of vessels.- (1) Every application for port-clearance Shall be made by the master of a vessel at least twenty-four hours before the intended departure of the vessel:\nProvided that the 1[Commissioner of Customs] or an officer authorised by him in this behalf may for special reasons to be recorded allow a shorter period for the delivery of the said application2[:]\n3[Provided further that when the master is a registered user, he may make the application under this sub-section by transmitting it to the Customs computer system, and an application so transmitted shall be deemed to have been duly signed by him.]\n(2) The master shall, at the time of applying for port-clearance,-\n(a) deliver to the appropriate officer an export manifest in duplicate in such form as may from time to time be prescribed by the Board signed by such master specifying all goods to be exported in the vessel and showing separately all goods and stores entered in the import manifest, and not landed or consumed on board or transhipped;\n(b) deliver to the appropriate officer such bills of export or other documents as such officer acting under the general instructions of the 1[Commissioner of Customs] requires; and\n(c) answer such questions respecting the departure and destination of the vessel as are put to him by the appropriate officer2[:\nProvided that if the master is a registered user, he may transmit to the Customs computer system the export manifest and other documents specified at clauses (b) and (c) and the documents so transmitted shall be deemed to have been signed by him for the purposes of this section.]\n(3) The provisions of section 45, relating to the amendment of import manifest shall, mutatis mutandis, apply also to export manifest delivered under this section or under section 54.",
+        "text_offsets": [
+          0,
+          1825
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_58",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_58",
+          "section": "clause_58",
+          "merged_clause_id": "clause_385",
+          "title": "Signature and contents of import manifest and amendment thereof",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.05549470878542437,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "45. Signature and contents of import manifest and amendment thereof.- (1) Every manifest delivered under section 43 or section 44 shall be signed by the person-in-charge of the conveyance or his duly authorised agent and shall specify all goods imported in such conveyance showing separately all goods, if any, intended to be landed, transhipped, transited or taken on to another customs-station or to a destination outside 1[Bangladesh] and stores intended for consumption at the customs-station or in the outward voyage or journey, and shall be made out in such form and contain such further particulars as the Board may from time to time direct 2[:]\n3[Provided that the manifest transmitted to the Customs computer system by a registered user shall be deemed to have been signed by him.]\n(2) The appropriate officer shall permit the person-in-charge of a conveyance or his duly authorised agent to correct any obvious error in the import manifest or to supply any omission which in the opinion of such officer results from accident or inadvertence, by furnishing an amended or supplementary import manifest and shall levy thereon such fees as the Board from time to time directs.\n4[(3) Notwithstanding anything contained in sub-section (2), the Board may specify, by special Order, the manner, conditions, limitations or restrictions under which the appropriate officer shall permit the person-in-charge of a conveyance, or his duly authorised agent, to submit an amended or supplementary import manifest in special circumstances and shall levy thereon such fees as the Board may direct.]",
+        "text_offsets": [
+          0,
+          1591
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_2",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_329",
+          "title": "Definitions",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.05308364159174847,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "2. Definitions.- In this Act, unless there in anything repugnant in the subject or context-\n4[(a) \"agent\" means any person, including a shipping agent, clearing and forwarding agent, cargo agent 5[and freight forwarding agent], licenced under section 207, or any person permitted to transact any business under section 208;]\n6[(aa) \"Appellate Tribunal\" means the Customs, Excise and মূল্য সংযোজন কর Appellate Tribunal constituted under section 196;]\n(b) \"appropriate officer\", in relation to any functions to be performed under this Act, means the officer of customs to whom such functions have been assigned by or under this Act;\n7[(bb) \"Bangladesh customs-waters\" means the waters extending into the sea to a distance of twelve nautical miles measured from the appropriate base line on the coast of Bangladesh;]\n8[(c) \"bill of entry\" means a bill of entry delivered under section 79, and includes, an electronically transmitted bill of entry in such cases and in such manner containing such particulars as the Board may specify;]\n1(d) \"bill of export\" means a bill of export delivered under section 131, and includes an electronically transmitted bill of export in such cases and in such manner containing such particulars as the Board may specify;\n2[(e)\"Board\" means the National Board of Revenue constituted under the National Board of Revenue Order, 1972 (P.O. No. 76 of 1972);]\n(f) \"coastal goods\" means goods transported in a vessel from one port in 3[Bangladesh] to another, but dose not include imported goods on which customs duty has not been paid;\n4[(ff) \"container\" means a receptacle of permanent nature, having an internal volume of one meter or more, full or partially enclosed to constitute a compartment for containing goods and specially designed to facilitate carriage of goods by one or more modes of transport, without intermediate reloading, and ready handling, particularly when transferred from one mode of transport to another and strong enough for repeated use;\n(fff) \"controlling authority\", in relating to any customs-airport, customs-port, customs-inland container depot or customs- station, means the owner or legal occupier thereof or any person having legal control thereof;]\n(g) \"conveyance\" means any means",
+        "text_offsets": [
+          0,
+          2241
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_259",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_259",
+          "section": "clause_259",
+          "merged_clause_id": "clause_586",
+          "title": "Issue of certificate and duplicates of customs' document",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.050873496664212245,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "204. Issue of certificate and duplicates of customs' document.- A certificate or a duplicate of any certificate, manifest, bill or other customs' document may, 43[on payment of such fee as the Board may determine for this purpose], be furnished, at the discretion of an officer of customs not below the rank of an 10[Assistant Commissioner of Customs], to any person applying for the same, if the said officer is satisfied that no fraud has been committed or is intended to be committed by the applicant.",
+        "text_offsets": [
+          0,
+          504
+        ]
+      },
+      {
+        "source": {
+          "id": "20210603_121-AIN_2021_10_Customs_২৪ মে, ২০২১_clause_2",
+          "clause_id": "20210603_121-AIN_2021_10_Customs_২৪ মে, ২০২১_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_2091",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:121/2021",
+          "document": "20210603_121-AIN_2021_10_Customs",
+          "source_file": "customs_sros_OCR/20210603_121-AIN_2021_10_Customs/20210603_121-AIN_2021_10_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20210603_121-AIN_2021_10_Customs/20210603_121-AIN_2021_10_Customs_output.json",
+          "ocr_identifier_date": "2021-05-24",
+          "archive_date": "2021-06-03",
+          "publication_date": null,
+          "issuance_date": "2021-05-24",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.048951515151515156,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 6,
+        "text": "২। ১ জুলাই, ২০১৫ খ্রিষ্টাব্দ তারিখে জারীকৃত প্রজ্ঞাপন এস.আর.ও. নং- ২০৩-আইন/২০১৫/৪০/কাস্টমস এতদ্দ্বারা রহিত করা হইল।",
+        "text_offsets": [
+          0,
+          115
+        ]
+      }
+    ],
+    "context_tokens": 2025,
+    "relationships": [
+      {
+        "id": "relation:48874a43040ee2964d6a8717",
+        "type": "REPEALS",
+        "from": "sourcepassage:7ec35800a12197473984f8f8",
+        "to": "instrumentidentifier:3113fe113e1e7a0ba7b41b06",
+        "event_time": null,
+        "source_id": "20210603_121-AIN_2021_10_Customs_২৪ মে, ২০২১_clause_2",
+        "target": "sro:203/2015",
+        "scope": "unresolved or partial",
+        "quote": "১ জুলাই, ২০১৫ খ্রিষ্টাব্দ তারিখে জারীকৃত প্রজ্ঞাপন এস.আর.ও. নং- ২০৩-আইন/২০১৫/৪০/কাস্টমস এতদ্দ্বারা রহিত করা হইল",
+        "target_in_corpus": true
+      }
+    ],
+    "excluded": [],
+    "latency_ms": 390.71,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 35,
+      "sdk_expanded_candidates": 67,
+      "date_windows": [
+        [
+          "2010-01-01",
+          "2010-12-31"
+        ],
+        [
+          "2021-01-01",
+          "2021-12-31"
+        ],
+        [
+          "2024-01-01",
+          "2024-12-31"
+        ],
+        [
+          "2025-01-01",
+          "2025-12-31"
+        ]
+      ],
+      "ranked_candidates": 79,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 390.71,
+  "context_tokens": 2025,
+  "explanation": null,
+  "generation_ms": 4674.55,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2224,
+    "completion_tokens": 96,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 72,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

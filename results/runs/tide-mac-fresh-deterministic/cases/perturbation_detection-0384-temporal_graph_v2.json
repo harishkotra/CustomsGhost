@@ -1,0 +1,234 @@
+{
+  "case_id": "perturbation_detection:384",
+  "task": "perturbation_detection",
+  "system": "temporal_graph_v2",
+  "thread_id": "cluster_00559_t0",
+  "question": {
+    "statement": "SRO 2021 explicitly removed the VAT official from the committee responsible for inspecting lift manufacturing industrial establishments.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not contain any information about SRO 2021 explicitly removing the VAT official from the committee responsible for inspecting lift manufacturing industrial establishments. The documents mention customs regulations and committee inspections but do not specify the removal of a VAT official from a committee related to lift manufacturing.\", \"verdict\": \"INCORRECT\"}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_graph_v2",
+    "query": "SRO 2021 explicitly removed the VAT official from the committee responsible for inspecting lift manufacturing industrial establishments.",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "20210603_126-AIN_2021_15_Customs_২৪ মে, ২০২১_clause_2",
+          "clause_id": "20210603_126-AIN_2021_15_Customs_২৪ মে, ২০২১_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_2106",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:126/2021",
+          "document": "20210603_126-AIN_2021_15_Customs",
+          "source_file": "customs_sros_OCR/20210603_126-AIN_2021_15_Customs/20210603_126-AIN_2021_15_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20210603_126-AIN_2021_15_Customs/20210603_126-AIN_2021_15_Customs_output.json",
+          "ocr_identifier_date": "2021-05-24",
+          "archive_date": "2021-06-03",
+          "publication_date": null,
+          "issuance_date": "2021-05-24",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.0836190476190476,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "২। জাতীয় রাজস্ব বোর্ড কর্তৃক জারীকৃত বিশেষ আদেশ নং- ৩৭৩/৬৫৫, তারিখ : ১৩/১২/২০১৮ খ্রি: এতদ্বারা বাতিল করা হইল।",
+        "text_offsets": [
+          0,
+          109
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_193-AIN_2025_15_Customs_২৯ মে, ২০২৫_clause_8",
+          "clause_id": "20250602_193-AIN_2025_15_Customs_২৯ মে, ২০২৫_clause_8",
+          "section": "clause_8",
+          "merged_clause_id": "clause_3016",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:193/2025",
+          "document": "20250602_193-AIN_2025_15_Customs",
+          "source_file": "customs_sros_OCR/20250602_193-AIN_2025_15_Customs/20250602_193-AIN_2025_15_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_193-AIN_2025_15_Customs/20250602_193-AIN_2025_15_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.06106442577030813,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "৭। অনুচ্ছেদ ৬ এর অধীন মূল্য সংযোজন কর কমিশনার কর্তৃক যাচাইকালে যদি তাহার নিকট প্রতীয়মান হয় যে, উক্ত প্রতিষ্ঠান এই প্রজ্ঞাপনের শর্ত লঙ্ঘন করিতেছে, তাহা হইলে উহার বিরুদ্ধে মূল্য সংযোজন কর ও সম্পূরক শুল্ক আইন, ২০১২ ও কাস্টমস আইন, ২০২৩ এর বিধান অনুযায়ী প্রয়োজনীয় ব্যবস্থা গ্রহণ করা যাইবে এবং বোর্ড মূল্য সংযোজন কর অব্যাহতির সুবিধা বাতিল করিতে পারিবে।",
+        "text_offsets": [
+          0,
+          346
+        ]
+      },
+      {
+        "source": {
+          "id": "20210603_117-AIN_2021_06_Customs_২৪ মে, ২০২১_clause_2",
+          "clause_id": "20210603_117-AIN_2021_06_Customs_২৪ মে, ২০২১_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_2078",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:117/2021",
+          "document": "20210603_117-AIN_2021_06_Customs",
+          "source_file": "customs_sros_OCR/20210603_117-AIN_2021_06_Customs/20210603_117-AIN_2021_06_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20210603_117-AIN_2021_06_Customs/20210603_117-AIN_2021_06_Customs_output.json",
+          "ocr_identifier_date": "2021-05-24",
+          "archive_date": "2021-06-03",
+          "publication_date": null,
+          "issuance_date": "2021-05-24",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05722222222222222,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "২। এই প্রজ্ঞাপনে উল্লিখিত যন্ত্রাংশ বা উপকরণ আমদানি করিয়া অনুমোদিত উপকরণ-উৎপাদ সহগ মোতাবেক চিকিৎসা যন্ত্রপাতি ও যন্ত্রাংশ উৎপাদন করা হইতেছে কিনা তাহা সংশ্লিষ্ট ভ্যাট কমিশনারেটের কমিশনার তাহার অধীনস্থ যুগ্ম-কমিশনারের নিম্নে নহেন এইরূপ কোনো কর্মকর্তার নেতৃত্বে সংশ্লিষ্ট ভ্যাট বিভাগীয় কর্মকর্তা ও সদর দপ্তরে পদস্থ সহকারী বা ডেপুটি কমিশনারের সমন্বয়ে গঠিত কমিটি কর্তৃক প্রতি ৬ (ছয়) মাস অন্তর সরেজমিনে পরিদর্শন করিয়া নিশ্চিত করিবেন।",
+        "text_offsets": [
+          0,
+          427
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_194-AIN_2025_16_Customs_২৯ মে, ২০২৫_clause_7",
+          "clause_id": "20250602_194-AIN_2025_16_Customs_২৯ মে, ২০২৫_clause_7",
+          "section": "clause_7",
+          "merged_clause_id": "clause_3024",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:194/2025",
+          "document": "20250602_194-AIN_2025_16_Customs",
+          "source_file": "customs_sros_OCR/20250602_194-AIN_2025_16_Customs/20250602_194-AIN_2025_16_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_194-AIN_2025_16_Customs/20250602_194-AIN_2025_16_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05549035108114392,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "৭। অনুচ্ছেদ ৬ এর অধীন মূল্য সংযোজন কর কমিশনার কর্তৃক যাচাইকালে যদি তাহার নিকট প্রতীয়মান হয় যে, উক্ত প্রতিষ্ঠান এই প্রজ্ঞাপনের শর্তলঙ্ঘন করিয়াছে, তাহা হইলে উহার বিরুদ্ধে মূল্য সংযোজন কর ও সম্পূরক শুল্ক আইন, ২০১২ ও কাস্টমস আইন, ২০২৩ এর বিধান অনুযায়ী প্রয়োজনীয় ব্যবস্থা গ্রহণ করা যাইবে এবং বোর্ড মূল্য সংযোজন কর অব্যাহতির সুবিধা বাতিল করিতে পারিবে।",
+        "text_offsets": [
+          0,
+          345
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_195-AIN_2024_47_Customs_২৯ মে, ২০২৪_clause_5",
+          "clause_id": "20240606_195-AIN_2024_47_Customs_২৯ মে, ২০২৪_clause_5",
+          "section": "clause_5",
+          "merged_clause_id": "clause_2680",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:195/2024",
+          "document": "20240606_195-AIN_2024_47_Customs",
+          "source_file": "customs_sros_OCR/20240606_195-AIN_2024_47_Customs/20240606_195-AIN_2024_47_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_195-AIN_2024_47_Customs/20240606_195-AIN_2024_47_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05346910336040771,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "৫। ৩ জুন, ২০২১ খ্রিষ্টাব্দ তারিখে জারীকৃত এস.আর.ও. নং- ১২৫-আইন/২০২১/১",
+        "text_offsets": [
+          0,
+          69
+        ]
+      }
+    ],
+    "context_tokens": 2046,
+    "relationships": [
+      {
+        "id": "relation:8a6cb66fbde4990ae66ec0ad",
+        "type": "REPEALS",
+        "from": "sourcepassage:a8f06a034ef3434b5edcf11b",
+        "to": "instrumentidentifier:a91f200f09ee9dd4dcef7256",
+        "event_time": null,
+        "source_id": "20240606_195-AIN_2024_47_Customs_২৯ মে, ২০২৪_clause_5",
+        "target": "sro:125/2021",
+        "scope": "unresolved or partial",
+        "quote": "৩ জুন, ২০২১ খ্রিষ্টাব্দ তারিখে জারীকৃত এস.আর.ও. নং- ১২৫-আইন/২০২১/১৪/কাস্টমস এেদ্দ্বারা রহিত করা হইল",
+        "target_in_corpus": true
+      }
+    ],
+    "excluded": [],
+    "latency_ms": 304.69,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 36,
+      "sdk_expanded_candidates": 35,
+      "date_windows": [
+        [
+          "2021-01-01",
+          "2021-12-31"
+        ]
+      ],
+      "ranked_candidates": 47,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 304.69,
+  "context_tokens": 2046,
+  "explanation": null,
+  "generation_ms": 3796.6,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2213,
+    "completion_tokens": 74,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 1,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

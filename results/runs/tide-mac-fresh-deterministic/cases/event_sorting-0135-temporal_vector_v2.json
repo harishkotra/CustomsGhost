@@ -1,0 +1,258 @@
+{
+  "case_id": "event_sorting:135",
+  "task": "event_sorting",
+  "system": "temporal_vector_v2",
+  "thread_id": "cluster_00391_t0",
+  "question": {
+    "question": "Arrange these events in chronological order (earliest first).",
+    "events_shuffled": [
+      "The regulations are updated to revise terminology for passenger age and establish a formal requirement for the submission of import and export declaration forms.",
+      "The regulatory framework establishes the basic duty-free baggage allowance for passengers arriving by air or water.",
+      "A mandatory requirement is introduced for all arriving passengers to submit a Schedule-1 declaration form to customs authorities, including specific procedures for unaccompanied baggage."
+    ]
+  },
+  "answer": "{\"ordered_indices\": [1, 0, 2]}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": [
+      1,
+      0,
+      2
+    ],
+    "method": "json_indices",
+    "format_failure": false,
+    "kendall_tau": 0.33333333333333337,
+    "pairwise_accuracy": 0.6666666666666666
+  },
+  "trace": {
+    "system": "temporal_vector_v2",
+    "query": "The regulations are updated to revise terminology for passenger age and establish a formal requirement for the submission of import and export declaration forms.\nThe regulatory framework establishes the basic duty-free baggage allowance for passengers arriving by air or water.\nA mandatory requirement is introduced for all arriving passengers to submit a Schedule-1 declaration form to customs authorities, including specific procedures for unaccompanied baggage.",
+    "as_of": null,
+    "date_resolution": "date unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_130",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_130",
+          "section": "clause_130",
+          "merged_clause_id": "clause_920",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "১৫. বিধিমালার বিধি ১৩(৫) এ উল্লিখিত কোনো ব্যবসায়িক পরিবর্তনের তথ্য স্বীকৃতিপ্রাপ্ত কর্তৃক সেন্টরকে যথাযথ ফরমে অবহিত করতে হবে।",
+        "text_offsets": [
+          0,
+          125
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_167",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_167",
+          "section": "clause_167",
+          "merged_clause_id": "clause_494",
+          "title": "Bona fide baggage exempt from duty",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.05,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "141. Bona fide baggage exempt from duty.- The appropriate officer may, subject to the limitations, conditions and restriction specified in the rules, pass free of duty any article in the baggage of a passenger or a member of the crew in respect of which the said officer is satisfied that it is bona fide meant for the use of such passenger or for making gift.",
+        "text_offsets": [
+          0,
+          360
+        ]
+      },
+      {
+        "source": {
+          "id": "20160408_BAGGAGE_RULES2016_০৭ জুন, ২০১২_clause_8",
+          "clause_id": "20160408_BAGGAGE_RULES2016_০৭ জুন, ২০১২_clause_8",
+          "section": "clause_8",
+          "merged_clause_id": "clause_997",
+          "title": "সকল যাত্রীর জন্য শুল্ক ঘোষণাপত্রের বিধান",
+          "kind": "clause",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20160408_BAGGAGE_RULES2016",
+          "source_file": "customs_rules_OCR/20160408_BAGGAGE_RULES2016/20160408_BAGGAGE_RULES2016_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20160408_BAGGAGE_RULES2016/20160408_BAGGAGE_RULES2016_output.json",
+          "ocr_identifier_date": "2012-06-07",
+          "archive_date": "2016-04-08",
+          "publication_date": null,
+          "issuance_date": "2012-06-07",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.05,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "৮। সকল যাত্রীর জন্য শুল্ক ঘোষণাপত্রের বিধান।- (১) বিদেশ হইতে আগত সকল যাত্রীকে শুল্ক (Customs) কর্তৃপক্ষের নিকট তফসিল-১ এ বর্ণিত ফরম পূরণ করিয়া ব্যাগেজ ঘোষণা প্রদান করিতে হইবে।\n(২) যাত্রীর সঙ্গে আনীত হয় নাই এমন ব্যাগেজ (unaccompanied baggage) এর ক্ষেত্রে কাস্টমস হল (Customs hall) বা শুল্ক এলাকা ত্যাগ করিবার পূর্বেই যাত্রী কর্তৃক শুল্ক (Customs) কর্তৃপক্ষের নিকট তফসিল-১ এ বর্ণিত ফরম পূরণ করিয়া ব্যাগেজ ঘোষণা প্রদান করিতে",
+        "text_offsets": [
+          0,
+          424
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_192-AIN_2025_14_Customs_২৯ মে, ২০২৫_clause_2",
+          "clause_id": "20250602_192-AIN_2025_14_Customs_২৯ মে, ২০২৫_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_3000",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:192/2025",
+          "document": "20250602_192-AIN_2025_14_Customs",
+          "source_file": "customs_sros_OCR/20250602_192-AIN_2025_14_Customs/20250602_192-AIN_2025_14_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_192-AIN_2025_14_Customs/20250602_192-AIN_2025_14_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.047619047619047616,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "২। আমদানি ও শুল্কায়ন সংক্রান্ত অন্যান্য বিষয়সহ উপরিবর্ণিত শর্তাবলির দফা (ক) ও (খ) পরিপালন করা হইয়াছে কিনা তাহা সংশ্লিষ্ট শুল্কায়নকারী কর্মকর্তা কর্তৃক যাচাই করিয়া নিশ্চিত হইতে হইবে এবং শুল্কায়ন তত্ত্বাবধানকারী সংশ্লিষ্ট ডেপুটি কমিশনার বা সহকারী কমিশনার পর্যায়ে শুল্কায়ন অনুমোদন করাইতে হইবে।",
+        "text_offsets": [
+          0,
+          290
+        ]
+      },
+      {
+        "source": {
+          "id": "20160408_BAGGAGE_RULES2016_০৭ জুন, ২০১২_clause_5",
+          "clause_id": "20160408_BAGGAGE_RULES2016_০৭ জুন, ২০১২_clause_5",
+          "section": "clause_5",
+          "merged_clause_id": "clause_994",
+          "title": "অসুস্থ ও পঙ্গু যাত্রীর জন্য সুবিধা",
+          "kind": "clause",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20160408_BAGGAGE_RULES2016",
+          "source_file": "customs_rules_OCR/20160408_BAGGAGE_RULES2016/20160408_BAGGAGE_RULES2016_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20160408_BAGGAGE_RULES2016/20160408_BAGGAGE_RULES2016_output.json",
+          "ocr_identifier_date": "2012-06-07",
+          "archive_date": "2016-04-08",
+          "publication_date": null,
+          "issuance_date": "2012-06-07",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.047619047619047616,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "৫। অসুস্থ ও পঙ্গু যাত্রীর জন্য সুবিধা।- আকাশ, জলপথ বা স্থলপথে আগত একজন অসুস্থ, পঙ্গু অথবা বৃদ্ধ যাত্রীর ব্যবহার্য চিকিৎসা যন্ত্রপাতি ও হুইল চেয়ার সকল প্রকার শুল্ক ও কর পরিশোধ ব্যতিরেকে খালাস করা যাইবে।",
+        "text_offsets": [
+          0,
+          202
+        ]
+      },
+      {
+        "source": {
+          "id": "20120607_172-AIN_2012_2400-Customs_০৭ জুন, ২০১২_clause_8",
+          "clause_id": "20120607_172-AIN_2012_2400-Customs_০৭ জুন, ২০১২_clause_8",
+          "section": "clause_8",
+          "merged_clause_id": "clause_1383",
+          "title": "সকল যাত্রীর জন্য শুল্ক ঘোষণাপত্রের বিধান",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:172/2012",
+          "document": "20120607_172-AIN_2012_2400-Customs",
+          "source_file": "customs_sros_OCR/20120607_172-AIN_2012_2400-Customs/20120607_172-AIN_2012_2400-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20120607_172-AIN_2012_2400-Customs/20120607_172-AIN_2012_2400-Customs_output.json",
+          "ocr_identifier_date": "2012-06-07",
+          "archive_date": "2012-06-07",
+          "publication_date": null,
+          "issuance_date": "2012-06-07",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.047619047619047616,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 6,
+        "text": "ূরণ করিয়া ব্যাগেজ ঘোষণা প্রদান করিতে হইবে।\n(২) যাত্রীর সঙ্গে আনীত হয় নাই এমন ব্যাগেজ (unaccompanied baggage) এর ক্ষেত্রে কাস্টমস হল (Customs hall) বা শুল্ক",
+        "text_offsets": [
+          133,
+          288
+        ]
+      }
+    ],
+    "context_tokens": 2046,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 71.87,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 3,
+      "sdk_seed_count": 0,
+      "sdk_expanded_candidates": 0,
+      "date_windows": [],
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 71.87,
+  "context_tokens": 2046,
+  "explanation": null,
+  "generation_ms": 14782.64,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2244,
+    "completion_tokens": 14,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 3,
+  "gold_evidence_recall": 0.3333333333333333,
+  "gold_evidence_hit": true,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

@@ -1,0 +1,243 @@
+{
+  "case_id": "temporal_mcq:106",
+  "task": "temporal_mcq",
+  "system": "temporal_graph_v2",
+  "thread_id": "cluster_00076_t1",
+  "question": {
+    "question": "Before the 2025-06-02 Customs Ruling (Advance) Rules were introduced, what was the primary procedural timeframe constraint for certificate amendments established in 2013?",
+    "options": [
+      "60 working days",
+      "10 working days",
+      "5 working days",
+      "15 working days"
+    ]
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not contain specific information about the procedural timeframe constraints for certificate amendments established in 2013. However, given the context of customs regulations and the nature of the options provided, the most plausible timeframe for such administrative tasks would likely be a shorter period to ensure efficiency and compliance.\", \"choice_index\": 3}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": 3,
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_graph_v2",
+    "query": "Before the 2025-06-02 Customs Ruling (Advance) Rules were introduced, what was the primary procedural timeframe constraint for certificate amendments established in 2013?",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "metadata_445",
+          "clause_id": "metadata_2",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "এস.আর.ও. নং- ১৬৩-আইন/২০১৩/২৪৫০/কাস্টমস",
+          "kind": "metadata",
+          "instrument_type": "sros",
+          "instrument": "sro:163/2013",
+          "document": "20130606_163-AIN_2013_2450-Customs",
+          "source_file": "customs_sros_OCR/20130606_163-AIN_2013_2450-Customs/20130606_163-AIN_2013_2450-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20130606_163-AIN_2013_2450-Customs/20130606_163-AIN_2013_2450-Customs_output.json",
+          "ocr_identifier_date": "2013-06-06",
+          "archive_date": "2013-06-06",
+          "publication_date": null,
+          "issuance_date": "2013-06-06",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.0836190476190476,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "এস.আর.ও. নং- ১৬৩-আইন/২০১৩/২৪৫০/কাস্টমস।- Customs Act, 1969 (Act IV of 1969) এর section 219, উক্ত Act এর THIRD SCHEDULE এর item 17 এর সহিত পঠিতব্য, এ প্রদত্ত ক্ষমতাবলে জাতীয় রাজস্ব বোর্ড, ট্রান্সফার অফ রেসিডেন্স (Transfer of Residence) ব্যাগেজ (আমদানি) বিধিমালা, ২০০০ এর নিম্নরূপ সংশোধন করিল, যথা:-",
+        "text_offsets": [
+          0,
+          297
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_442",
+          "clause_id": "metadata_2",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "এস.আর.ও. নং- ১৬২-আইন/২০১৩/২৪৪৯/কাস্টমস",
+          "kind": "metadata",
+          "instrument_type": "sros",
+          "instrument": "sro:162/2013",
+          "document": "20130606_162-AIN_2013_2449-Customs",
+          "source_file": "customs_sros_OCR/20130606_162-AIN_2013_2449-Customs/20130606_162-AIN_2013_2449-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20130606_162-AIN_2013_2449-Customs/20130606_162-AIN_2013_2449-Customs_output.json",
+          "ocr_identifier_date": "2013-06-06",
+          "archive_date": "2013-06-06",
+          "publication_date": null,
+          "issuance_date": "2013-06-06",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.07393772893772893,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "এস.আর.ও. নং- ১৬২-আইন/২০১৩/২৪৪৯/কাস্টমস।- Customs Act, 1969 (Act IV of 1969) এর section 219, উক্ত Act এর THIRD SCHEDULE এর item 17 এর সহিত পঠিতব্য, এ প্রদত্ত ক্ষমতাবলে জাতীয় রাজস্ব বোর্ড, Tourists Baggage (Import) Rules, 1981 এর নিম্নরূপ অধিকতর সংশোধন করিল, যথা:-",
+        "text_offsets": [
+          0,
+          262
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_436",
+          "clause_id": "metadata_2",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "তারিখ ও এস.আর.ও নং",
+          "kind": "metadata",
+          "instrument_type": "sros",
+          "instrument": "sro:159/2013",
+          "document": "20130606_159-AIN_2013_2446-Customs",
+          "source_file": "customs_sros_OCR/20130606_159-AIN_2013_2446-Customs/20130606_159-AIN_2013_2446-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20130606_159-AIN_2013_2446-Customs/20130606_159-AIN_2013_2446-Customs_output.json",
+          "ocr_identifier_date": "2013-06-06",
+          "archive_date": "2013-06-06",
+          "publication_date": null,
+          "issuance_date": "2013-06-06",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.06948275862068966,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "তারিখ : ২৩ জ্যৈষ্ঠ, ১৪২০ বঙ্গাব্দ/০৬ জুন, ২০১৩ খ্রিস্টাব্দ।\n\nএস.আর.ও. নং- ১৫৯-আইন/২০১৩/২৪৪৬/কাস্টমস।- Customs Act, 1969 (Act IV of 1969) এর section 219, উক্ত Act এর THIRD SCHEDULE এর Item ১৭ এর সহিত পঠিতব্য, এ প্রদত্ত ক্ষমতাবলে জাতীয় রাজস্ব বোর্ড, যাত্রী (অপযটক) ব্যাগেজ (আমদানি) বিধিমালা, ২০১২ এর নিম্নরূপ সংশোধন করিল, যথা:-",
+        "text_offsets": [
+          0,
+          325
+        ]
+      },
+      {
+        "source": {
+          "id": "20130701_324-AIN_2013_2460-Customs_১ জুলাই, ২০১৩_clause_1",
+          "clause_id": "20130701_324-AIN_2013_2460-Customs_১ জুলাই, ২০১৩_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_1466",
+          "title": "প্রজ্ঞাপন নং- ৩২৪/২০১৩/কাস্টমস",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:324/2013",
+          "document": "20130701_324-AIN_2013_2460-Customs",
+          "source_file": "customs_sros_OCR/20130701_324-AIN_2013_2460-Customs/20130701_324-AIN_2013_2460-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20130701_324-AIN_2013_2460-Customs/20130701_324-AIN_2013_2460-Customs_output.json",
+          "ocr_identifier_date": "2013-07-01",
+          "archive_date": "2013-07-01",
+          "publication_date": null,
+          "issuance_date": "2013-07-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.06789855072463769,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "প্রজ্ঞাপন নং- ৩২৪/২০১৩/কাস্টমস ।- Customs Act, 1969 (Act IV of 1969) এর section 21(b) এ প্রদত্ত ক্ষমতাবলে জাতীয় রাজস্ব বোর্ড, অত্র বিভাগের ২৩ জ্যৈষ্ঠ, ১৪২০ বঙ্গাব্দ তারিখের প্রজ্ঞাপন এস.আর.ও. নং ১৪৮-আইন/২০১৩/২৪৩৫/কাস্টমস এর নিম্নরূপ সংশোধন করিল, যথাঃ\n\nউপরি-উক্ত প্রজ্ঞাপনের প্রথম অংশে জারির তারিখে উল্লিখিত “২৩ জ্যৈষ্ঠ, ১৪২০ বঙ্গাব্দ” এর পর উল্লিখিত “০৬ জুন, ২০১২ খ্রিষ্টাব্দ” সংখ্যাগুলি, শব্দগুলি ও কমার পরিবর্তে “০৬ জুন, ২০১৩ খ্রিষ্টাব্দ” সংখ্যাগুলি, শব্দগুলি ও কমা প্রতিস্থাপিত",
+        "text_offsets": [
+          0,
+          481
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_539",
+          "clause_id": "metadata_4",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "এস,আর,ও নং- ১৪১-আইন/২০১৪/২৫০৫/কাস্টমস",
+          "kind": "metadata",
+          "instrument_type": "sros",
+          "instrument": "sro:141/2014",
+          "document": "20140605_141-AIN_2014_2505-Customs",
+          "source_file": "customs_sros_OCR/20140605_141-AIN_2014_2505-Customs/20140605_141-AIN_2014_2505-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20140605_141-AIN_2014_2505-Customs/20140605_141-AIN_2014_2505-Customs_output.json",
+          "ocr_identifier_date": "2014-06-05",
+          "archive_date": "2014-06-05",
+          "publication_date": null,
+          "issuance_date": "2014-06-05",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.0631989247311828,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "এস,আর,ও নং- ১৪১-আইন/২০১৪/২৫০৫/কাস্টমস।- Customs Act, 1969 (Act No. IV of 1969) এর section 219 এর sub-section (1), উক্ত Act এর",
+        "text_offsets": [
+          0,
+          125
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [
+      {
+        "id": "relation:a8abd5ef59b2aec258fd402f",
+        "type": "AMENDS",
+        "from": "sourcepassage:fc5af8d2effec6825501d404",
+        "to": "instrumentidentifier:79097ae5c1a9e0c4b80eed29",
+        "event_time": null,
+        "source_id": "20130701_324-AIN_2013_2460-Customs_১ জুলাই, ২০১৩_clause_1",
+        "target": "sro:148/2013",
+        "scope": "partial or unresolved",
+        "quote": "- Customs Act, 1969 (Act IV of 1969) এর section 21(b) এ প্রদত্ত ক্ষমতাবলে জাতীয় রাজস্ব বোর্ড, অত্র বিভাগের ২৩ জ্যৈষ্ঠ, ১৪২০ বঙ্গাব্দ তারিখের প্রজ্ঞাপন এস.আর.ও. নং ১৪৮-আইন/২০১৩/২৪৩৫/কাস্টমস এর নিম্নরূপ সংশোধন করিল, যথাঃ",
+        "target_in_corpus": true
+      }
+    ],
+    "excluded": [],
+    "latency_ms": 304.89,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 36,
+      "sdk_expanded_candidates": 52,
+      "date_windows": [
+        [
+          "2013-01-01",
+          "2013-12-31"
+        ],
+        [
+          "2025-06-02",
+          "2025-06-02"
+        ]
+      ],
+      "ranked_candidates": 64,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": true
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 304.89,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 3410.47,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2258,
+    "completion_tokens": 73,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 2,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

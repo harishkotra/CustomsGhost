@@ -1,0 +1,217 @@
+{
+  "case_id": "temporal_mcq:190",
+  "task": "temporal_mcq",
+  "system": "vector",
+  "thread_id": "cluster_00352_t1",
+  "question": {
+    "question": "What structural change was implemented regarding the Licensing Authority composition by the 2016-07-01 amendment?",
+    "options": [
+      "It removed the chairperson role entirely.",
+      "It shifted from a rigid hierarchy to a flexible 'either/or' designation for officials.",
+      "It mandated that only Joint Commissioners could serve as chairpersons.",
+      "It removed the Assistant Commissioner from the Licensing Authority."
+    ]
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not explicitly mention the removal of the chairperson role, a shift in hierarchy, or a mandate for only Joint Commissioners to serve as chairpersons. However, Document 4 (20160701_220-AIN_2016_47-Customs) suggests a change in the composition of the Licensing Authority, which could imply a removal of a specific role. Given the options, the most plausible change is the removal of the Assistant Commissioner from the Licensing Authority, as it is a specific structural change.\", \"choice_index\": 3}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": 3,
+    "format_failure": false
+  },
+  "trace": {
+    "system": "vector",
+    "query": "What structural change was implemented regarding the Licensing Authority composition by the 2016-07-01 amendment?",
+    "as_of": null,
+    "date_resolution": "unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "metadata_817",
+          "clause_id": "metadata_2",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "এস.আর.ও. নং ১৪৭-আইন/২০১৭/৩৩/কাস্টমস",
+          "kind": "metadata",
+          "instrument_type": "sros",
+          "instrument": "sro:147/2017",
+          "document": "20170601_147-AIN_",
+          "source_file": "customs_sros_OCR/20170601_147-AIN_/20170601_147-AIN__output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20170601_147-AIN_/20170601_147-AIN__output.json",
+          "ocr_identifier_date": "2017-06-01",
+          "archive_date": "2017-06-01",
+          "publication_date": null,
+          "issuance_date": "2017-06-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.825420081615448,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": "এস.আর.ও. নং ১৪৭-আইন/২০১৭/৩৩/কাস্টমস।- Customs Act, 1969 (Act No. IV of 1969) এর section 219 এ প্রদত্ত ক্ষমতাবলে, section 13 এবং section 207 এর উদ্দেশ্য পূরণকল্পে, জাতীয় রাজস্ব বোর্ড, কুরিয়ার সার্ভিস (শুল্কায়ন) পরিচালনা এবং লাইসেন্সিং বিধিমালা, ২০১৬ এর নিম্নরূপ সংশোধন করিল, যথা:-\n\nউপরিউক্ত বিধিমালার-",
+        "text_offsets": [
+          0,
+          302
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_170-AIN_2024_22_Customs_২৯ মে, ২০২৪_clause_2",
+          "clause_id": "20240606_170-AIN_2024_22_Customs_২৯ মে, ২০২৪_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_2604",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:170/2024",
+          "document": "20240606_170-AIN_2024_22_Customs",
+          "source_file": "customs_sros_OCR/20240606_170-AIN_2024_22_Customs/20240606_170-AIN_2024_22_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_170-AIN_2024_22_Customs/20240606_170-AIN_2024_22_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8094927072525024,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "২। ২ জুন, ২০১৬ খ্রিস্টাব্দ তারিখে জারীকৃত এস.আর.ও. নং ১৬১-আইন/২০১৬/২৩/কাস্টমস এতদ্দ্বারা রহিত করা হইল।",
+        "text_offsets": [
+          0,
+          102
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_306",
+          "clause_id": "metadata_2",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "",
+          "kind": "metadata",
+          "instrument_type": "sros",
+          "instrument": "sro:161/2011",
+          "document": "20110609_161-AIN_2011_2348-Customs",
+          "source_file": "customs_sros_OCR/20110609_161-AIN_2011_2348-Customs/20110609_161-AIN_2011_2348-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20110609_161-AIN_2011_2348-Customs/20110609_161-AIN_2011_2348-Customs_output.json",
+          "ocr_identifier_date": "2011-06-09",
+          "archive_date": "2011-06-09",
+          "publication_date": null,
+          "issuance_date": "2011-06-09",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8077758550643921,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "এস,আর,ও, নং ১৬১-আইন/২০১১/২৩৪৮/শুল্ক।— Customs Act, 1969 (Act IV of 1969) এর section 219(1), THIRD SCHEDULE এর Item 21 এর সহিত পঠিতব্য, এ প্রদত্ত ক্ষমতাবলে জাতীয় রাজস্ব বোর্ড, কাস্টমস্ এজেন্টস্ (লাইসেন্সিং) বিধিমালা, ২০০৯ এর নিম্নরূপ অধিকতর সংশোধন করিল, যথা:-\n\nউপরি-উক্ত বিধিমালার-",
+        "text_offsets": [
+          0,
+          281
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_759",
+          "clause_id": "metadata_2",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "গণপ্রজাতন্ত্রী বাংলাদেশ সরকার, অর্থ মন্ত্রণালয়, অভ্যন্তরীণ সম্পদ বিভাগ, জাতীয় রাজস্ব বোর্ড (কাস্টমস), প্রজ্ঞাপন",
+          "kind": "metadata",
+          "instrument_type": "sros",
+          "instrument": "sro:220/2016",
+          "document": "20160701_220-AIN_2016_47-Customs",
+          "source_file": "customs_sros_OCR/20160701_220-AIN_2016_47-Customs/20160701_220-AIN_2016_47-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20160701_220-AIN_2016_47-Customs/20160701_220-AIN_2016_47-Customs_output.json",
+          "ocr_identifier_date": "2016-07-01",
+          "archive_date": "2016-07-01",
+          "publication_date": null,
+          "issuance_date": "2016-07-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8071836233139038,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": "গণপ্রজাতন্ত্রী বাংলাদেশ সরকার\nঅর্থ মন্ত্রণালয়\nঅভ্যন্তরীণ সম্পদ বিভাগ\nজাতীয় রাজস্ব বোর্ড\n\n(কাস্টমস)\n\nপ্রজ্ঞাপন\n\nতারিখ : ১৭ আষাঢ়, ১৪২৩ বঙ্গাব্দ/০১ জুলাই, ২০১৬ খ্রিষ্টাব্দ\n\nএস.আর.ও. নং ২২০-আইন/২০১৬/৪৭/কাস্টমস।- Customs Act, 1969 (Act No. IV of 1969), অতঃপর উক্ত Act বলিয়া উল্লিখিত, এর section 219 এর sub-section (1), THIRD SCHEDULE এর সহিত পঠিতব্য, এ প্রদত্ত ক্ষমতাবলে জাতীয় রাজস্ব বোর্ড, কাস্টমস এজেন্ট লাইসেন্সিং বিধিমালা, ২০১৬ এর নিম্নরূপ সংশোধন করিল, যথা :-\n\nউপরি-উক্ত বিধিমালা-",
+        "text_offsets": [
+          0,
+          479
+        ]
+      },
+      {
+        "source": {
+          "id": "20100610_197-AIN_2010_2315-Customs_2010-06-10_clause_1",
+          "clause_id": "20100610_197-AIN_2010_2315-Customs_2010-06-10_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_1286",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:197/2010",
+          "document": "20100610_197-AIN_2010_2315-Customs",
+          "source_file": "customs_sros_OCR/20100610_197-AIN_2010_2315-Customs/20100610_197-AIN_2010_2315-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20100610_197-AIN_2010_2315-Customs/20100610_197-AIN_2010_2315-Customs_output.json",
+          "ocr_identifier_date": "2010-06-10",
+          "archive_date": "2010-06-10",
+          "publication_date": null,
+          "issuance_date": "2010-06-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8066194653511047,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 5,
+        "text": "জাতীয় রাজস্ব বোর্ড, ফ্রেইট ফরোয়ার্ডার্স (লাইসেন্সিং ও কার্য-পরিচালনা) বিধিমালা, ২০০৮ এর নিম্নরূপ অধিকতর সংশোধন করিল, যথা :-\n\nউপরি-উক্ত বিধিমালা-\n\n(ক) বিধি ৩ এ উল্লিখিত “ Customs Agents (Licensing) Rules, 1986 এর Rule 2(f) এর অধীন গঠিত লাইসেন্সিং কর্তৃপক্ষ” শব্দগুলি, সংখ্যাগুলি এবং বন্ধনীগুলির পরিবর্তে “কাস্ট",
+        "text_offsets": [
+          181,
+          490
+        ]
+      }
+    ],
+    "context_tokens": 2046,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 15.92,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": true
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 15.92,
+  "context_tokens": 2046,
+  "explanation": null,
+  "generation_ms": 20454.62,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2254,
+    "completion_tokens": 127,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 3,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

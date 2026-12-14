@@ -1,0 +1,300 @@
+{
+  "case_id": "temporal_mcq:61",
+  "task": "temporal_mcq",
+  "system": "temporal_vector_v2",
+  "thread_id": "cluster_00052_t2",
+  "question": {
+    "question": "When was the term 'Import Duty' formally defined in the context of duty drawback and application procedures?",
+    "options": [
+      "2021-08-16",
+      "2025-06-02",
+      "1969-01-01",
+      "2012-01-01"
+    ]
+  },
+  "answer": "{\"reasoning\": \"The provided documents are from 1969 and do not mention a formal definition date for 'Import Duty' in the context of duty drawback and application procedures. The other dates provided are not referenced in the documents either, but 1969 is the closest and most relevant year mentioned.\", \"choice_index\": 2}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": 2,
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_vector_v2",
+    "query": "When was the term 'Import Duty' formally defined in the context of duty drawback and application procedures?",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_49",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_49",
+          "section": "clause_49",
+          "merged_clause_id": "clause_376",
+          "title": "Drawback on goods taken into use between importation and exportation",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.05625,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "36. Drawback on goods taken into use between importation and exportation.- Notwithstanding anything contended in section 35, the repayment of duty as drawback in respect of goods which have been taken into use between their importation and subsequent exportation shall be made in accordance with the provisions of the rules made in that behalf.",
+        "text_offsets": [
+          0,
+          344
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_171",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_171",
+          "section": "clause_171",
+          "merged_clause_id": "clause_498",
+          "title": "Rate of duty in respect of goods imported or exported by post",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.053869047619047615,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "145. Rate of duty in respect of goods imported or exported by post.- (1) The rate of duty, if any, applicable to any goods imported by post shall be the rate in force on the date on which the postal authorities present to the appropriate officer the declaration or label referred to in section 144 for the purpose of assessing the duty thereon.\n(2) The rate of duty, if any, applicable to any goods exported by the post shall be the rate in force on the date on which the exporter delivers such goods to the postal authorities for exportation.",
+        "text_offsets": [
+          0,
+          543
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_50",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_50",
+          "section": "clause_50",
+          "merged_clause_id": "clause_377",
+          "title": "Drawback on goods used in the manufacture of goods which are exported",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.051704545454545454,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "37. Drawback on goods used in the manufacture of goods which are exported.- Where it appears to the Board that in respect of goods of any class or description manufactured in 1[Bangladesh] and exported to any place outside 1[Bangladesh], a drawback of customs-duties should be allowed on any imported goods of a class or description used in the manufacture of such exported goods, the Board may, by notification in the official Gazette, direct that drawback shall be allowed in respect of such imported goods to such extent and subject to such condition as may be provided in the rules.",
+        "text_offsets": [
+          0,
+          586
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_23",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_23",
+          "section": "clause_23",
+          "merged_clause_id": "clause_350",
+          "title": "Imposition of safeguard duty",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.049728260869565215,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "2[18E. Imposition of safeguard duty.—(1) If the Government after conducting such enquiry as it deems fit, is satisfied that any article is being imported into Bangladesh in such increased quantities and under such conditions that such importation may cause or threaten to cause serious injury to domestic industry, it may, by notification in the official Gazette, impose a safeguard duty on that article:\nProvided that the Government, may, by notification in the official Gazette, exempt any goods from the whole or any part of safeguard duty leviable thereon, subject to such conditions, limitations or restrictions as it thinks fit to impose.\n(2) The Government may, pending the determination under sub-section (1) of the injury or threat thereof, impose a provisional safeguard duty on the basis of a preliminary determination in the prescribed manner that increased imports have caused or threatened to cause serious injury to a domestic industry:\nProvided that where, on final determination, the Government is of the opinion that increased imports have not caused or threatened to cause serious injury to a domestic industry, it shall refund the duty so collected:\nProvided further that the provisional safeguard duty shall not remain in force for more than two hundred days from the date on which it was imposed.\n(3) The duty chargeable under this section shall be in addition to any other duty imposed under this Act or under any other law for the time being in force.\n(4) The duty imposed under this section shall, unless revoked earlier, cease to have effect on the expiry of four years from the date of such imposition:\nProvided that if the Government is of the opinion that the domestic industry has taken measures to adjust to such injury or threat thereof and it is necessary that the safeguard duty should continue to be imposed, it may extend the period of such imposition:\nProvided further that in no case the safeguard duty shall continue to be imposed beyond a period of ten years from the date on which such duty was first imposed.\n(5) The Government may, by notification in the official Gazette, make rules for the purposes of this section, and without prejudice to the generality of the foregoing, such rules may provide for the manner in which articles liable for safeguard duty may be identified and for the manner in which the causes of serious injury or causes of threat of serious injury in relation to such articles may be determined and for the assessment and collection of such safeguard duty.\n(6) For the purposes of this section, —\n(a) \"domestic industry\" means the producers—\n(i) as a",
+        "text_offsets": [
+          0,
+          2616
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_54",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_54",
+          "section": "clause_54",
+          "merged_clause_id": "clause_381",
+          "title": "Declaration by parties claiming drawback",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.04791666666666666,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "41. Declaration by parties claiming drawback.- Every person, or his duly authorized agent, claiming drawback on any goods duly exported shall make and subscribe a declaration that such goods have been actually exported and have not relanded and are not intended to be relanded at any place in 4[Bangladesh] and that such person was at the time of entry outwards and export and continues to be entitled to drawback thereon.",
+        "text_offsets": [
+          0,
+          422
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_1669",
+          "clause_id": "metadata_3",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "পরিশিষ্ট-২ [বিধি ৩(১) দ্রষ্টব্য]",
+          "kind": "metadata",
+          "instrument_type": "sros",
+          "instrument": "sro:230/2025",
+          "document": "20250602_230-AIN_2025_52_Customs",
+          "source_file": "customs_sros_OCR/20250602_230-AIN_2025_52_Customs/20250602_230-AIN_2025_52_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_230-AIN_2025_52_Customs/20250602_230-AIN_2025_52_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.047058823529411764,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 6,
+        "text": "পরিশিষ্ট-২\n[বিধি ৩(১) দ্রষ্টব্য]\nManifest- General Information \nOffice of departure/ arrival \n(office code) (office name)\n\nLast Status \n\nGeneral Information \nVoyage number \nDate of departure / sail \nArrived \nATA (Actual Time of Arrival)\nRegistration number\n/ \n\nBL/AWB/TR/RR Ref No \nBL/AWB/TR/RR Type \nNature \nLast discharge\nLine number\nMaster BL/AWB \nETA (Estimated Time of Arrival)\nDG Status \n\nPort of Origin \nConsolidated [ ] \nPlace of unloading\n\nCarrier/ Shipping Agent \nShipping Agent \n\nConsignor/ Exporter \n\nTransport \nMode of Transport \nVessel/ Transport Name\nNationality \nNumber of Trucks\nNotify \nImporter/ Consignee \n\nGoods Details \nTotal Containers \nPackage Codes \nCategory \nStatus \nNumber of de-grouped BL/AWB \nMarks and Numbers \nSpecific Circumstances Indicator \nManifested Packages \nRemaining/ Exported packages \nManifested gross weight \nRemaining/ Exported weight \nVolume (CBM) \nDescription of goods \nLocation \n\nDeclared Values and Seals Details \nP/C Ind \nFreight amount and currency \nValue for customs \nValue for transport \nValue for Insurance \nSeals number \nMarks \nParty \nRemarks \n\nOnward Transport \nTransit \nDoc. reference \nTranshipment \nDoc. reference \n\nDomestic Transfer \nDoc. Reference \nPlace of Unloading \nEstimated Arrival \nMode of Transport \nActual Arrival \nCarrier",
+        "text_offsets": [
+          0,
+          1287
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_42",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_42",
+          "section": "clause_42",
+          "merged_clause_id": "clause_369",
+          "title": "Date for determination of rate of duty, value and exchange rate for imported goods",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.04625,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 7,
+        "text": "1[\"30. Date for determination of rate of duty, value and exchange rate for imported goods- The rate of duty, 8[value and exchange rate applicable to any imported goods, shall be the rate of duty, value and exchange rate] in force, -\n(a) in the case of goods cleared for home consumption under section 79, on the date a bill of entry is presented under that section and a bill of entry number is allocated thereto;\n(b) in the case of goods cleared from a warehouse for home consumption under section 104, on the date 15[a bill of entry was presented under section 79 and the bill of entry number was allocated thereto]; and\n(c) in the case of any other goods, on the date of payment of duty:\nProvided that if a bill of entry is presented in anticipation of arrival of a conveyance by which the goods are imported, the relevant date for the purpose of this section shall be the date on which the manifest of the conveyance is delivered after its arrival.\"]",
+        "text_offsets": [
+          0,
+          954
+        ]
+      }
+    ],
+    "context_tokens": 2004,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 40.8,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 0,
+      "sdk_expanded_candidates": 0,
+      "date_windows": [
+        [
+          "1969-01-01",
+          "1969-01-01"
+        ],
+        [
+          "2012-01-01",
+          "2012-01-01"
+        ],
+        [
+          "2021-08-16",
+          "2021-08-16"
+        ],
+        [
+          "2025-06-02",
+          "2025-06-02"
+        ]
+      ],
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 40.8,
+  "context_tokens": 2004,
+  "explanation": null,
+  "generation_ms": 9662.65,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2227,
+    "completion_tokens": 73,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 5,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

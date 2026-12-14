@@ -1,0 +1,226 @@
+{
+  "case_id": "temporal_mcq:119",
+  "task": "temporal_mcq",
+  "system": "temporal_vector_v2",
+  "thread_id": "cluster_00092_t1",
+  "question": {
+    "question": "Under the Customs Act 1969, what is the mandatory minimum financial penalty for an individual acting as a customs agent without a valid license?",
+    "options": [
+      "Ten thousand taka",
+      "Fifteen thousand taka",
+      "Twenty thousand taka",
+      "Fifty thousand taka"
+    ]
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not specify a monetary penalty for acting as a customs agent without a valid license. However, the question asks for the mandatory minimum financial penalty, and based on the options provided, the most likely answer would be the highest amount, as penalties for illegal activities are often substantial.\", \"choice_index\": 3}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": 3,
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_vector_v2",
+    "query": "Under the Customs Act 1969, what is the mandatory minimum financial penalty for an individual acting as a customs agent without a valid license?",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_247",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_247",
+          "section": "clause_247",
+          "merged_clause_id": "clause_574",
+          "title": "Appearance by the authorised representative",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.07,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "1[2[196K]. Appearance by the authorised representative.- Notwithstanding anything contained in this Act, any person, who is entitled or required to attend before any officer of customs, an appellate authority, the Board or the Government in any proceedings under this Act or any, rules made thereunder, otherwise than when required under law to attend personally, may attend in such proceedings by a person authorised by him in writing in this behalf, being a relative of, or a person regularly employed by, the aggrieved person, or an advocate who is entitled to plead in any Court of Law, or a Customs Consultant as defined and licensed under rules prescribed in this behalf, and not being disqualified under sub-section (2).\n(2) No person who has been dismissed from Government service shall be qualified to represent a person under sub-section (1); and if any advocate or Customs Consultant is found guilty of misconduct in connection with any customs proceedings by the authority empowered to take disciplinary action against members of the profession to which he belongs, or if any other person is found guilty of such misconduct by the 3[Commissioner of Customs], the 3[Commissioner of Customs] may direct that he shall be thence forward disqualified to represent a person under sub-section (1) :\nProvided that-\n(a) no such direction shall be issued in respect of any person unless he is given a reasonable opportunity of being heard;\n(b) any person against whom such direction is issued may, within one month from the date of receipt of the direction, appeal to the Board to have the direction cancelled; and\n(c) no such direction shall take effect until one month from the date of receipt thereof by the person concerned or, when an appeal is preferred; until the disposal of the appeal.]",
+        "text_offsets": [
+          0,
+          1797
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_263",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_263",
+          "section": "clause_263",
+          "merged_clause_id": "clause_590",
+          "title": "Custom-house agents to be licensed",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.06761904761904762,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "207. Custom-house agents to be licensed.- No person shall act as an agent for the transaction of any business relating to the entrance or departure of any conveyance or the import or export of goods or baggage at any customs-station unless such person holds a licence granted in this behalf in accordance with the rules.",
+        "text_offsets": [
+          0,
+          320
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_45",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_45",
+          "section": "clause_45",
+          "merged_clause_id": "clause_372",
+          "title": "Untrue statement, error, etc",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.06545454545454546,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "32. Untrue statement, error, etc.- (1) If any person, in connection with any matter of customs,-\n(a) make or signs or causes to be made or signed, or delivers or causes to be delivered to an officer of customs any declaration, notice, certificate or other document whatsoever, or\n(b) makes any statement in answer to any question put to him by an officer of customs which he is required by or under this Act to answer, 4[or]\n5[(c)transmits any statement, document, information or record through electronic device or produces soft copy thereof,]\nand such document or statement is untrue in any material particular, he shall be guilty of an offence under this section.\n(2) Where, by reason of any such document or statement as aforesaid or by reason of some collusion, any duty or charge has not been levied or has been short-levied or has been erroneously refunded, the person liable to pay any amount on that account shall be served with a notice 16[**] requiring him to show cause why he should not pay the amount specified in the notice.\n(3) Where, by reason of any inadvertence, error or misconstruction, any duty or charge 1[amounting to not less than one thousand taka] has not been levied or has been short-levied or has been erroneously refunded, the person liable to pay any amount on that account shall be served with a notice within 2[three years] of the relevant date requiring him to show cause why he should not pay the amount specified in the notice.\n(4) The appropriate officer, after considering the representation, if any, of such person as is refereed to in sub-section (2) or sub-section (3) shall determine the amount of duty payable by him which shall in no case exceed the amount specified in the notice, and such person shall pay the amount so determined3[:\nProvided that where the amount so determined is less than one thousand taka, the person concerned shall not be required to make the payment.]\n(5) For the purposes of this section, the expression \"relevant date\" means-\n(a) in any case where duty is not levied, the duty on which an order for the clearance of goods is made;\n(b) in a case where duty is provisionally assessed under section 81, the date of adjustment of duty after its final assessment;\n(c) in a case where duty has been errone",
+        "text_offsets": [
+          0,
+          2272
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_286",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_286",
+          "section": "clause_286",
+          "merged_clause_id": "clause_613",
+          "title": "THE THIRD SCHEDULE",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.06347826086956522,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": " of any goods to deal with them as provided in section 94.\n\n11. Matters pertaining to the manufacturing and other operation carried on in the warehouse.\n\n12. Transshipment and prohibition and regulation and restriction of transshipment of goods without payment of duty; power of officers of customs in that behalf ; and the fees for transshipment.\n\n13. Export of frustrated cargo under section 138.\n\n14. Transport of goods from one port of 51[Bangladesh] to another through foreign territory; condition as to the due arrival of such goods at the destination.\n\n15. Conditions and restrictions applying to the transit of goods to a foreign territory without payment of duty;\n\n16. Bill of Export.\n\n17. Baggage of passengers and the crew; definition. declaration, custody, examinations, assessment and clearance of such baggage ; transit and transshipment of each baggage; circumstances and conditions under which such baggage or any specified class of goods included in such baggage would be exempt from duty; extent of such exemption.\n\n18. Matter pertaining to the import or export of goods by post; examination, assessment, clearance, transit of transshipment of the goods so imported or to be exported.\n\n19. Prevention of the taking out of 2[Bangladesh] of any coastal goods the export of which is dutiable of prohibited under this Act or any other law; prevention of the substitution of imported goods or export goods by coastal goods on board a vessel; prohibiting the conveyance of any specified class of goods generally, or to or between specified ports in a coastal vessel.\n\n20. Power to be exercised by an officer stationed at a factory or building under section 176.\n\n21. Licensing of agents: the form of the licence and fee payable therefor; the authority competent to grant the licence. the period of validity of the licence; qualifications of the licence; conditions and restrictions applying to the licence including furnishing of security; 52[circumstances in which penalty may be imposed on the licensee or licence may be suspended or revoked; appeals against the penalty or suspension or revocation of the licence.]\n\n22. Matters pertaining to any business for the regulation of which a notification may be issued under section 212; the accounts and records to be maintained, and the information to be furnished, by persons engaged in such business.\n\n53[22A.Reward under section217A.]\n\n23. Any other matter necessary for giving effect to the provisions of this Act.",
+        "text_offsets": [
+          2593,
+          5071
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_267",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_267",
+          "section": "clause_267",
+          "merged_clause_id": "clause_594",
+          "title": "Keeping of business record",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.060000000000000005,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "1[211. Keeping of business record.- 2[(1)] Every licensee, importer, exporter or their agents shall keep or cause to be kept such records as may be specified by the Board, for a period of three years.]\n(2) Every such person must, as and when required by an officer of Customs.-\n(a) make the records and accounts available to Customs;\n(b) provide copies of the records and accounts as required; and\n(c) answer any question relevant to the matters arising under this Act asked by any officer of Customs in respect of them.\n(3) Where for the purpose of complying with sub-section (2) of this section, information is recorded or stored by means of an electronic or other device, the licensee, importer, exporter, or its agent, shall, at the request of an officer of Customs, operate the device, or cause it to be operated, to fulfil the requirements of sub-sections (2).]\n3[(4) For the purposes of sub-section (2) and (3) the audit agencies appointed by the Government under section 25A and an employee of that agency shall be deemed to be the officers of Customs.]",
+        "text_offsets": [
+          0,
+          1061
+        ]
+      }
+    ],
+    "context_tokens": 2038,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 73.06,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 0,
+      "sdk_expanded_candidates": 0,
+      "date_windows": [
+        [
+          "1969-01-01",
+          "1969-12-31"
+        ]
+      ],
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 73.06,
+  "context_tokens": 2038,
+  "explanation": null,
+  "generation_ms": 6880.86,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2244,
+    "completion_tokens": 71,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 7,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

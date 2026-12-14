@@ -1,0 +1,22 @@
+{
+  "sdk_commit": "1f57df63f6f69d7388754f42d68a7a4a29744171",
+  "backend": "SQLiteStore",
+  "corpus_sha256": "3b4cb6f24025f14eefe98a02fd6803c65f5fc76213579f7a10017edf791a6177",
+  "extractor_signature": "3b4cb6f24025f14eefe98a02fd6803c65f5fc76213579f7a10017edf791a6177:8e5371fb1c10b06d7e4952e117831878819b84d566f658b555abae17c51676c2",
+  "covered_records": 4940,
+  "full_corpus": true,
+  "insertion_occurrences": {
+    "CONTAINS_PASSAGE": 4940,
+    "passages": 4940,
+    "unresolved_reference_occurrences": 543,
+    "REFERENCES": 891,
+    "NAMES_INSTRUMENT": 3223,
+    "REPEALS": 160,
+    "AMENDS": 246,
+    "CITES_HS_CODE": 129,
+    "REPLACES": 4
+  },
+  "seconds_this_invocation": 239.36,
+  "api_calls": 0,
+  "api_cost_usd": 0
+}

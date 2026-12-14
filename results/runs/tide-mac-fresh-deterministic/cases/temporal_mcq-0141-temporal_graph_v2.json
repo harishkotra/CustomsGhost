@@ -1,0 +1,238 @@
+{
+  "case_id": "temporal_mcq:141",
+  "task": "temporal_mcq",
+  "system": "temporal_graph_v2",
+  "thread_id": "cluster_00145_t1",
+  "question": {
+    "question": "Which legislation provides the government the authority to amend the Warehouse Licensing Rules 2024 in consultation with the National Board of Revenue?",
+    "options": [
+      "Customs Act 1969",
+      "Customs Act 2023",
+      "Freight Forwarders Rules 2008",
+      "AEO Committee Regulations 2024"
+    ]
+  },
+  "answer": "{\"reasoning\": \"The Customs Act 1969 provides the Commissioner of Customs the authority to license private warehouses and impose conditions, limitations, or restrictions on warehouse licensing. This aligns with the ability to amend the Warehouse Licensing Rules 2024 in consultation with the National Board of Revenue. The other options do not directly relate to warehouse licensing or amending rules in consultation with the National Board of Revenue.\", \"choice_index\": 0}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": 0,
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_graph_v2",
+    "query": "Which legislation provides the government the authority to amend the Warehouse Licensing Rules 2024 in consultation with the National Board of Revenue?",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_13",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_13",
+          "section": "clause_13",
+          "merged_clause_id": "clause_340",
+          "title": "Licensing of private warehouses",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.07861904761904762,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "2[\"13. Licensing of private warehouses.- (1) Subject to sub-section (2), at any warehousing station, the Commissioner of Customs (Bond) or any other Commissioner of Customs authorized by the Board may, license private warehouses wherein dutiable goods imported by or on behalf of the licensee, or any other imported goods in respect of which facilities for deposit in a public warehouse are not available, may be deposited.\n(2) The Board may, from time to time, by notification in the official Gazette, impose conditions, limitations or restrictions-\n(a) on granting licence for private warehouse;\n(b) on goods to be warehoused; and\n(c) on import entitlement of the warehouse.\n(3) The Commissioner of Customs (Bond) or any other Commissioner of Customs authorized by the Board may, suspend or cancel a licence granted under sub-section (1)-\n(a) if the licensee contravenes any provision of this Act or the rules made thereunder or commits breach of any of the conditions of the licence; or\n(b) in the case where, he deems fit, a license to be suspended or cancelled in the public interest:\nProvided that in case of cancellation of any licence, the licensee shall be served with a show cause notice of thirty days, and be given a reasonable opportunity of being heard. \"]",
+        "text_offsets": [
+          0,
+          1270
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_213-AIN_2024_65_Customs_২৯ মে, ২০২৪_clause_3",
+          "clause_id": "20240606_213-AIN_2024_65_Customs_২৯ মে, ২০২৪_clause_3",
+          "section": "clause_3",
+          "merged_clause_id": "clause_2829",
+          "title": "লাইসেন্স গ্রহণ",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:213/2024",
+          "document": "20240606_213-AIN_2024_65_Customs",
+          "source_file": "customs_sros_OCR/20240606_213-AIN_2024_65_Customs/20240606_213-AIN_2024_65_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_213-AIN_2024_65_Customs/20240606_213-AIN_2024_65_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.07172619047619049,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "৩। লাইসেন্স গ্রহণ।– সরাসরি রপ্তানিমুখী পোশাক শিল্প প্রতিষ্ঠানকে এই বিধিমালার অধীন প্রদত্ত সুবিধা ভোগ করিবার নিমিত্ত আইনের ধারা ১২ এবং ওয়্যারহাউস লাইসেন্সিং বিধিমালা, ২০২৪ এর আওতায় ওয়্যারহাউস লাইসেন্স প্রাপ্ত হইতে হইবে।",
+        "text_offsets": [
+          0,
+          218
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_212-AIN_2024_64_Customs_২৯ মে, ২০২৪_clause_3",
+          "clause_id": "20240606_212-AIN_2024_64_Customs_২৯ মে, ২০২৪_clause_3",
+          "section": "clause_3",
+          "merged_clause_id": "clause_2814",
+          "title": "লাইসেন্স গ্রহণ",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:212/2024",
+          "document": "20240606_212-AIN_2024_64_Customs",
+          "source_file": "customs_sros_OCR/20240606_212-AIN_2024_64_Customs/20240606_212-AIN_2024_64_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_212-AIN_2024_64_Customs/20240606_212-AIN_2024_64_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.06670454545454546,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "৩। লাইসেন্স গ্রহণ।— সরাসরি ও প্রচ্ছন্ন রপ্তানিমুখী (পোশাক শিল্প ব্যতীত) শিল্প প্রতিষ্ঠানকে এই বিধিমালার অধীন প্রদত্ত সুবিধা ভোগ করিবার নিমিত্ত আইনের ধারা ১২ এবং ওয়্যারহাউস লাইসেন্সিং বিধিমালা, ২০২৪ এর আওতায় ওয়্যারহাউস লাইসেন্স প্রাপ্ত হইতে হইবে।",
+        "text_offsets": [
+          0,
+          245
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_214-AIN_2024_66_Customs_২৯ মে, ২০২৪_clause_5",
+          "clause_id": "20240606_214-AIN_2024_66_Customs_২৯ মে, ২০২৪_clause_5",
+          "section": "clause_5",
+          "merged_clause_id": "clause_2853",
+          "title": "ওয়্যারহাউস লাইসেন্সধারী প্রতিষ্ঠানের বার্ষিক আমদানি প্রাপ্যতা নির্ধারণ",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:214/2024",
+          "document": "20240606_214-AIN_2024_66_Customs",
+          "source_file": "customs_sros_OCR/20240606_214-AIN_2024_66_Customs/20240606_214-AIN_2024_66_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_214-AIN_2024_66_Customs/20240606_214-AIN_2024_66_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.05927675585284281,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "৫। ওয়্যারহাউস লাইসেন্সধারী প্রতিষ্ঠানের বার্ষিক আমদানি প্রাপ্যতা নির্ধারণ।-\n(১) পুরাতন শিল্প প্রতিষ্ঠানের ক্ষেত্রে মেশিনের উৎপাদন ক্ষমতা পূর্বে নির্ধারিত না হইয়া থাকিলে ওয়্যারহাউস লাইসেন্স নবায়ন পর্যায়ে বিধি ৩ অনুযায়ী প্রতিষ্ঠানের বার্ষিক উৎপাদন ক্ষমতা নিরূপণ করিতে হইবে।\n(২) এই বিধিমালা জারি হইবার পূর্বে যে সকল প্রতিষ্ঠানের ওয়্যারহাউস লাইসেন্স প্রদান করা হইয়াছে এবং মেশিনের উৎপাদন ক্ষমতা নির্ধারণ করা হইয়াছে সেই সকল শিল্প প্রতিষ্ঠানের ওয়্যারহাউস লাইসেন্স নবায়নের সময় বার্ষিক আ",
+        "text_offsets": [
+          0,
+          478
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_93",
+          "clause_id": "metadata_8",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "অধ্যায়-৪ রিস্ক ম্যানেজমেন্ট এর ভিত্তিতে অডিটের জন্য ব্যক্তি/প্রতিষ্ঠান নির্বাচন কৌশল",
+          "kind": "metadata",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20230927",
+          "source_file": "customs_gos_OCR/20230927/20230927_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20230927/20230927_output.json",
+          "ocr_identifier_date": "2023-10-10",
+          "archive_date": "2023-09-27",
+          "publication_date": null,
+          "issuance_date": "2023-09-27",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.0585569105691057,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "কাস্টমস পোস্ট ক্লিয়ারেন্স অডিট ম্যানুয়াল, ২০২৩\nঅধ্যায়-৪\nরিস্ক ম্যানেজমেন্ট এর ভ",
+        "text_offsets": [
+          0,
+          82
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 386.8,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 34,
+      "sdk_expanded_candidates": 62,
+      "date_windows": [
+        [
+          "1969-01-01",
+          "1969-12-31"
+        ],
+        [
+          "2008-01-01",
+          "2008-12-31"
+        ],
+        [
+          "2023-01-01",
+          "2023-12-31"
+        ],
+        [
+          "2024-01-01",
+          "2024-12-31"
+        ]
+      ],
+      "ranked_candidates": 74,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": true
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 386.8,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 4222.74,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2225,
+    "completion_tokens": 93,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 1,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

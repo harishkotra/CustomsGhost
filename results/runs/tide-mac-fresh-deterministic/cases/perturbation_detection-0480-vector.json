@@ -1,0 +1,181 @@
+{
+  "case_id": "perturbation_detection:480",
+  "task": "perturbation_detection",
+  "system": "vector",
+  "thread_id": "cluster_00806_t1",
+  "question": {
+    "statement": "Under Section 207 of the Customs Act 1969, transit operators are required to execute a bond to guarantee faithful and honest conduct during their operations.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not contain any information regarding Section 207 of the Customs Act 1969 or any requirement for transit operators to execute a bond. The documents provided cover sections 101, 111, and other sections which do not match the statement's reference to Section 207.\", \"verdict\": \"INCORRECT\"}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "vector",
+    "query": "Under Section 207 of the Customs Act 1969, transit operators are required to execute a bond to guarantee faithful and honest conduct during their operations.",
+    "as_of": null,
+    "date_resolution": "unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_128",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_128",
+          "section": "clause_128",
+          "merged_clause_id": "clause_455",
+          "title": "Transmission of account of goods to officers at warehousing station of destination",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8459802269935608,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": "101. Transmission of account of goods to officers at warehousing station of destination.- (1) When permission is granted for the removal of any goods from one warehousing station to another under section 100, an account containing the particulars thereof shall be transmitted by the appropriate officer of the customs-station of removal to the appropriate officer of the customs- station of destination.\n(2) The person requiring the removal shall before such removal enter into a bond with one sufficient surety, in a sum equal at least to the duty chargeable on such goods, for the due arrival and re-warehousing thereof at the custom- station of destination, within such time, as the 1[Commissioner of Customs (Bond) or any other Commissioner of Customs authorised by the Board] directs.\n(3) Such bond may be taken by the appropriate officer either at the customs-station of removal or at the customs-station of destination as best suits the convenience of the owner.\n(4) If such bond is taken at customs-station of destination, a certificate thereof signed by the appropriate officer of such station shall at the time of the removal of such goods be produced to the appropriate officer at the customs- station of removal; and such bond shall not be discharged unless such goods are produced to the appropriate officer, and duly re-warehoused at the customs- station of destination within the time allowed for such removal or are otherwise accounted for to the satisfaction of such officer; nor until the full duty due upon any deficiency of such goods, not so accounted for, has been paid.\n2[(5) Notwithstanding anything contained in the aforesaid sub-sections, the 3[Commissioner of Customs (Bond) or any other Commissioner of Customs authorised by the Board] may prescribe such conditions as he deems fit for the removal of warehoused goods from special bonded warehouse.]",
+        "text_offsets": [
+          0,
+          1877
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_111",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_111",
+          "section": "clause_111",
+          "merged_clause_id": "clause_438",
+          "title": "Warehousing bond",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8453693985939026,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "86. Warehousing bond.- (1) When any such application has been made in respect of any goods, the owner of the goods to which it relates shall execute a bond, binding himself in a penalty of twice the amount of the duty assessed under section 80 or section 81 1[* *] on such goods,-\n(a) to observe all provisions of this Act and the rules in respect of such goods;\n(b) to pay on or before a date specified in a notice of demand all duties, rent and charges payable in respect of such goods together with interest on the same from the date so specified at the rate 2[to be determined by the Board, being a rate not less than the bank rate fixed by the Bangladesh Bank and not more than double the Bank rate so fixed]; and\n(c) to discharge all penalties incurred for violation of the provisions of this Act and the rules in respect of such goods.\n(2) Every such bond shall be in such form as is from time to time prescribed by the Board, and shall relate to the goods or portion of goods of one conveyance only.\n(3) Notwithstanding anything in sub-section (2), for the purposes of sub- section (1), the 3[Commissioner of Customs (Bond) or any other Commissioner of Customs authorised by the Board] may permit any importer to entry into a general bond in such amount and subject to such conditions, limitations or restrictions as the 3[Commissioner of Customs (Bond) or any other Commissioner of Customs authorised by the Board] may determine in respect of the warehousing of goods to be imported by such importer within a specified period.\n(4) A bond executed under this section by an importer in respect of any goods shall continue in force notwithstanding the transfer of the goods to any other person or the removal of the goods to another warehouse or warehousing station:\nProvided that, where the whole of the goods or any part thereof are transferred to another person, the appropriate officer may accept a fresh bond from the transferee in a sum equal to twice the amount of the duty assessed on the goods transferred and thereupon the bond executed by the transferer shall be deemed to be discharged to the extent to which the fresh bond has been executed by the transferee.",
+        "text_offsets": [
+          0,
+          2178
+        ]
+      },
+      {
+        "source": {
+          "id": "20220609_149-AIN_2022_97_Customs_১ জুন, ২০২২_clause_1",
+          "clause_id": "20220609_149-AIN_2022_97_Customs_১ জুন, ২০২২_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_2283",
+          "title": "এস,আর,ও নং ১৪৯-আইন/২০২২/৯৭/কাস্টমস",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:149/2022",
+          "document": "20220609_149-AIN_2022_97_Customs",
+          "source_file": "customs_sros_OCR/20220609_149-AIN_2022_97_Customs/20220609_149-AIN_2022_97_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20220609_149-AIN_2022_97_Customs/20220609_149-AIN_2022_97_Customs_output.json",
+          "ocr_identifier_date": "2022-06-01",
+          "archive_date": "2022-06-09",
+          "publication_date": null,
+          "issuance_date": "2022-06-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8377915620803833,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "এস,আর,ও নং ১৪৯-আইন/২০২২/৯৭/কাস্টমস।- Customs Act, 1969 (Act IV of 1969), অত:পর উক্ত Act বলিয়া উল্লিখিত, এর section 19 এর sub-section (1) এবং মূল্য সংযোজন কর ও সম্পূরক শুল্ক আইন, ২০১২ (২০১২ সনের ৪৭ নং আইন) এর ধারা ১২৬ এর উপ-ধারা (১) এ প্রদত্ত ক্ষমতাবলে সরকার, জাতীয় রাজস্ব বোর্ডের সহিত পরামর্শক্রমে, জনস্বার্থে, উক্ত Customs Act এর First Schedule ভুক্ত পণ্যসমূহের মধ্যে নিম্নবর্ণিত TABLE এর কলাম (1) ও (2) এ উল্লিখিত Heading এবং H.S.Code এর বিপরীতে কলাম (3) এ বর্ণিত equipment ও accessories কে, উহাদের উপর আরোপনীয় আমদানি শুল্ক, যেই পরিমাণে মূল্যভিত্তিক ৫% এর অতিরিক্ত হয়",
+        "text_offsets": [
+          0,
+          569
+        ]
+      },
+      {
+        "source": {
+          "id": "20160602_152-AIN_2016_14-Customs_২ জুন, ২০১৬_clause_4",
+          "clause_id": "20160602_152-AIN_2016_14-Customs_২ জুন, ২০১৬_clause_4",
+          "section": "clause_4",
+          "merged_clause_id": "clause_1606",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:152/2016",
+          "document": "20160602_152-AIN_2016_14-Customs",
+          "source_file": "customs_sros_OCR/20160602_152-AIN_2016_14-Customs/20160602_152-AIN_2016_14-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20160602_152-AIN_2016_14-Customs/20160602_152-AIN_2016_14-Customs_output.json",
+          "ocr_identifier_date": "2016-06-02",
+          "archive_date": "2016-06-02",
+          "publication_date": null,
+          "issuance_date": "2016-06-02",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8371091485023499,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": "(৩) আমদানিকৃত উপকরণ নিজস্ব শিল্প ব্যতীত অন্য কোথাও ব্যবহার করা হইবে না এবং আমদানিকৃত উপকরণ অনভিধ কাজে ব্যবহার বা হস্তান্তর করা হইলে আরোপণীয় শুল্ক-কর পরিশোধসহ Customs Act, 1969 এর অধীনে যে কোনো আইনানুগ শাস্তি মানিয়া নিতে বাধ্য থাকিবেন মর্মে আমদানিকার",
+        "text_offsets": [
+          0,
+          250
+        ]
+      }
+    ],
+    "context_tokens": 2046,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 23.37,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 23.37,
+  "context_tokens": 2046,
+  "explanation": null,
+  "generation_ms": 18466.65,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2247,
+    "completion_tokens": 82,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 2,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

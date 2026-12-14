@@ -1,0 +1,227 @@
+{
+  "case_id": "event_sorting:2",
+  "task": "event_sorting",
+  "system": "temporal_vector_v2",
+  "thread_id": "cluster_00001_t2",
+  "question": {
+    "question": "Arrange these events in chronological order based on the evolution of transit and transhipment procedures.",
+    "events_shuffled": [
+      "The customs authority mandates the use of electronic seal and lock systems for containerized transit, requiring verification of seal integrity and lock numbers at the destination.",
+      "Customs officers are required to secure transit and transhipment goods using physical seals signed by an official during vehicle transfers.",
+      "Detailed procedures for transit and transhipment are established, including the requirement for specific declaration on import manifests and the collection of fees based on cargo type and transport mode."
+    ]
+  },
+  "answer": "{\"ordered_indices\": [1, 0, 2]}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": [
+      1,
+      0,
+      2
+    ],
+    "method": "json_indices",
+    "format_failure": false,
+    "kendall_tau": -0.33333333333333337,
+    "pairwise_accuracy": 0.3333333333333333
+  },
+  "trace": {
+    "system": "temporal_vector_v2",
+    "query": "The customs authority mandates the use of electronic seal and lock systems for containerized transit, requiring verification of seal integrity and lock numbers at the destination.\nCustoms officers are required to secure transit and transhipment goods using physical seals signed by an official during vehicle transfers.\nDetailed procedures for transit and transhipment are established, including the requirement for specific declaration on import manifests and the collection of fees based on cargo type and transport mode.",
+    "as_of": null,
+    "date_resolution": "date unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "20100610_182-AIN_2010_2300-Customs_১০ জুন, ২০১০_clause_6",
+          "clause_id": "20100610_182-AIN_2010_2300-Customs_১০ জুন, ২০১০_clause_6",
+          "section": "clause_6",
+          "merged_clause_id": "clause_1253",
+          "title": "পণ্য পরিবহনের ক্ষেত্রে সুরক্ষা ব্যবস্থা",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:182/2010",
+          "document": "20100610_182-AIN_2010_2300-Customs",
+          "source_file": "customs_sros_OCR/20100610_182-AIN_2010_2300-Customs/20100610_182-AIN_2010_2300-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20100610_182-AIN_2010_2300-Customs/20100610_182-AIN_2010_2300-Customs_output.json",
+          "ocr_identifier_date": "2010-06-10",
+          "archive_date": "2010-06-10",
+          "publication_date": null,
+          "issuance_date": "2010-06-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.05,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "ত সীল দ্বারা সুরক্ষিত করিতে হইবে; এবং\n(খ) উক্ত পণ্য জাহাজে আমদানিকৃত হইলে সংশ্লিষ্ট কাস্টমস্ স্টেশন পণ্যের বিস্তারিত তথ্য পরবর্তী কাস্টমস্ স্টেশনে অগ্রীম প্রেরণ করিবে।\n(৩) ট্রানশিপমেন্ট বা ট্রানজিট পণ্যের বাহন পরবর্তী কাস্টমস্ স্টেশনে পৌঁছানোর পর কাস্টমস্ কর্মকর্তাগণ কন্টেইনার, কাভার্ড ভ্যান বা কাভার্ড ট্রাকের ক্ষেত্রে সীল এর অখন্ডতা (integrity) পরীক্ষা করিয়া দেখিবেন এবং জাহাজের ক্ষেত্রে পূর্ববর্ত",
+        "text_offsets": [
+          799,
+          1199
+        ]
+      },
+      {
+        "source": {
+          "id": "20150701_213-AIN_2015_50-Customs_১ জুলাই, ২০১৫_clause_2",
+          "clause_id": "20150701_213-AIN_2015_50-Customs_১ জুলাই, ২০১৫_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_1568",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:213/2015",
+          "document": "20150701_213-AIN_2015_50-Customs",
+          "source_file": "customs_sros_OCR/20150701_213-AIN_2015_50-Customs/20150701_213-AIN_2015_50-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20150701_213-AIN_2015_50-Customs/20150701_213-AIN_2015_50-Customs_output.json",
+          "ocr_identifier_date": "2015-07-01",
+          "archive_date": "2015-07-01",
+          "publication_date": null,
+          "issuance_date": "2015-07-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "(২) আমদানিকৃত যানবাহনের শুল্ক নিরূপন ও খালাসের সময় হাই-টেক পার্ক কর্তৃপক্ষের অনুমোদন ও তৎসংক্রান্ত প্রত্যয়নপত্র শুল্ক কর্তৃপক্ষের নিকট দাখিল করিতে হইবে।",
+        "text_offsets": [
+          0,
+          154
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_230-AIN_2025_52_Customs_২৯ মে, ২০২৫ খ্রিস্টাব্দ_clause_5",
+          "clause_id": "20250602_230-AIN_2025_52_Customs_২৯ মে, ২০২৫ খ্রিস্টাব্দ_clause_5",
+          "section": "clause_5",
+          "merged_clause_id": "clause_3141",
+          "title": "ট্রানজিট বা ট্রানশিপমেন্টের ক্ষেত্রে যানবাহন বা কার্গো ঘোষণা",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:230/2025",
+          "document": "20250602_230-AIN_2025_52_Customs",
+          "source_file": "customs_sros_OCR/20250602_230-AIN_2025_52_Customs/20250602_230-AIN_2025_52_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_230-AIN_2025_52_Customs/20250602_230-AIN_2025_52_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "৫। ট্রানজিট বা ট্রানশিপমেন্টের ক্ষেত্রে যানবাহন বা কার্গো ঘোষণা।─ ট্রানজিট বা ট্রানশিপমেন্টের ক্ষেত্রে যানবাহন বা কার্গো ঘোষণা যেই ট্রানজিট বা ট্রানশিপমেন্ট চুক্তির আওতায় হইবে সেই ট্রানজিট বা ট্রানশিপমেন্ট চুক্তি মোতাবেক বোর্ড কর্তৃক জারীকৃত আদেশের ভিত্তিতে নির্ধারিত হইবে।",
+        "text_offsets": [
+          0,
+          273
+        ]
+      },
+      {
+        "source": {
+          "id": "20240331_._._৩১ মার্চ, ২০২৪_clause_7",
+          "clause_id": "20240331_._._৩১ মার্চ, ২০২৪_clause_7",
+          "section": "clause_7",
+          "merged_clause_id": "clause_2557",
+          "title": "সেবা প্রদানকারীর দায়িত্ব",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": null,
+          "document": "20240331_._.",
+          "source_file": "customs_sros_OCR/20240331_._./20240331_._._output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240331_._./20240331_._._output.json",
+          "ocr_identifier_date": "2024-03-31",
+          "archive_date": "2024-03-31",
+          "publication_date": null,
+          "issuance_date": "2024-03-31",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.047619047619047616,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "৭। সেবা প্রদানকারীর দায়িত্ব।—সেবা প্রদানকারীর দায়িত্ব হইবে নিম্নরূপ, যথা:—\n(ক) সেবা প্রদানকারী প্রতিষ্ঠান উহার উপর প্রযোজ্য সংযোজন কর, আয়কর, অগ্রিম আয়কর, চার্জ ও ফি, ইত্যাদি যথাসময়ে চুক্তির শর্ত অনুযায়ী পরিশোধ করিবে;\n(খ) সেবা প্রদানকারী প্রতিষ্ঠানের ই-লক ডিভাইসটি পণ্যের নিরাপত্তার জন্য কন্টেইনার, কাভার্ডভ্যান, ট্রাক, রেলওয়ে ওয়াগন বা কার্গো ভেসেলের হ্যাচসহ সকল ধরনের পরিবহন মাধ্য",
+        "text_offsets": [
+          0,
+          388
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_128",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_128",
+          "section": "clause_128",
+          "merged_clause_id": "clause_455",
+          "title": "Transmission of account of goods to officers at warehousing station of destination",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.047619047619047616,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "101. Transmission of account of goods to officers at warehousing station of destination.- (1) When permission is granted for the removal of any goods from one warehousing station to another under section 100, an account containing the particulars thereof shall be transmitted by the appropriate officer of the customs-station of removal to the appropriate officer of the customs- station of destination.\n(2) The person requiring the removal shall before such removal enter into a bond with one",
+        "text_offsets": [
+          0,
+          493
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 40.08,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 3,
+      "sdk_seed_count": 0,
+      "sdk_expanded_candidates": 0,
+      "date_windows": [],
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 40.08,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 15172.99,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2282,
+    "completion_tokens": 14,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 4,
+  "gold_evidence_recall": 0.25,
+  "gold_evidence_hit": true,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

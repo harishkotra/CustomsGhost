@@ -1,0 +1,271 @@
+{
+  "case_id": "event_sorting:154",
+  "task": "event_sorting",
+  "system": "temporal_graph_v2",
+  "thread_id": "cluster_00485_t0",
+  "question": {
+    "question": "Arrange these events in chronological order (earliest first).",
+    "events_shuffled": [
+      "The National Board of Revenue mandates the use of a formal declaration template for lift manufacturing inputs.",
+      "The National Board of Revenue introduces standardized declaration templates for the production of prefabricated building structures and motorcycles.",
+      "The National Board of Revenue expands the standardized declaration template to include electronics such as air conditioners, ATMs, and CCTV cameras."
+    ]
+  },
+  "answer": "{\"ordered_indices\": [1, 0, 2]}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": [
+      1,
+      0,
+      2
+    ],
+    "method": "json_indices",
+    "format_failure": false,
+    "kendall_tau": 0.33333333333333337,
+    "pairwise_accuracy": 0.6666666666666666
+  },
+  "trace": {
+    "system": "temporal_graph_v2",
+    "query": "The National Board of Revenue mandates the use of a formal declaration template for lift manufacturing inputs.\nThe National Board of Revenue introduces standardized declaration templates for the production of prefabricated building structures and motorcycles.\nThe National Board of Revenue expands the standardized declaration template to include electronics such as air conditioners, ATMs, and CCTV cameras.",
+    "as_of": null,
+    "date_resolution": "date unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "20190530_157-AIN_2019_26_Customs_২০১৯-০৫-৩০_clause_2",
+          "clause_id": "20190530_157-AIN_2019_26_Customs_২০১৯-০৫-৩০_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_1924",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:157/2019",
+          "document": "20190530_157-AIN_2019_26_Customs",
+          "source_file": "customs_sros_OCR/20190530_157-AIN_2019_26_Customs/20190530_157-AIN_2019_26_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20190530_157-AIN_2019_26_Customs/20190530_157-AIN_2019_26_Customs_output.json",
+          "ocr_identifier_date": "2019-05-30",
+          "archive_date": "2019-05-30",
+          "publication_date": null,
+          "issuance_date": "2019-05-30",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.061000000000000006,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "১। আমদানিকারক প্রতিষ্ঠানকে অবশ্যই লিফট উৎপাদনকারী হিসাবে মূল্য সংযোজন কর আইন, ১৯৯১ এর অধীনে উৎপাদক হিসাবে নিবন্ধিত হইতে হইবে।",
+        "text_offsets": [
+          0,
+          125
+        ]
+      },
+      {
+        "source": {
+          "id": "20160602_155-AIN_2016_17-Customs_২ জুন, ২০১৬_clause_8",
+          "clause_id": "20160602_155-AIN_2016_17-Customs_২ জুন, ২০১৬_clause_8",
+          "section": "clause_8",
+          "merged_clause_id": "clause_1619",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:155/2016",
+          "document": "20160602_155-AIN_2016_17-Customs",
+          "source_file": "customs_sros_OCR/20160602_155-AIN_2016_17-Customs/20160602_155-AIN_2016_17-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20160602_155-AIN_2016_17-Customs/20160602_155-AIN_2016_17-Customs_output.json",
+          "ocr_identifier_date": "2016-06-02",
+          "archive_date": "2016-06-02",
+          "publication_date": null,
+          "issuance_date": "2016-06-02",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.061000000000000006,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "৭। জাতীয় রাজস্ব বোর্ডের প্রজ্ঞাপন এসআরও নং-২১৩-আইন/২০১০/৫৬২-মূসক, তারিখ- ১০/০৬/২০১০ তে যাহা কিছুই বলা থাকুক না কেন, এই প্রজ্ঞাপনের আওতায় স্থানীয়ভাবে মোটর সাইকেলের যন্ত্রাংশ উৎপাদনের লক্ষ্যে প্রয়োজনীয় যন্ত্রপাতি ও যন্ত্রাংশ প্রযোজ্য রেয়াতি হারে আমদানি করা যাইবে, তবে তদুদ্দেশে সকল কার্যক্রম যথাসময়ে সম্পন্ন করিতে হইবে।",
+        "text_offsets": [
+          0,
+          317
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_60",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_60",
+          "section": "clause_60",
+          "merged_clause_id": "clause_850",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.061000000000000006,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "১৫. সেন্টার স্বীকৃতি সনদ কার্যকর করার জন্য জাতীয় রাজস্ব বোর্ডের কাস্টমস অটোমেশন শাখা, সিস্টেমস ম্যানেজার, কাস্টমস রিস্ক ম্যানেজমেন্ট কমিশনারেট, সকল কাস্টমস হাউস এবং কাস্টমস স্টেশনকে পরিশিষ্ট-৬.৬ মোতাবেক অবহিত করবে।",
+        "text_offsets": [
+          0,
+          214
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_194-AIN_2025_16_Customs_২৯ মে, ২০২৫_clause_2",
+          "clause_id": "20250602_194-AIN_2025_16_Customs_২৯ মে, ২০২৫_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_3019",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:194/2025",
+          "document": "20250602_194-AIN_2025_16_Customs",
+          "source_file": "customs_sros_OCR/20250602_194-AIN_2025_16_Customs/20250602_194-AIN_2025_16_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_194-AIN_2025_16_Customs/20250602_194-AIN_2025_16_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05809523809523809,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "২। এই প্রজ্ঞাপনে উল্লেখিত অব্যাহতির সুযোগ গ্রহণের জন্য সংশ্লিষ্ট পণ্য উৎপাদনকারী প্রতিষ্ঠানকে অনুচ্ছেদ ১ এ উল্লেখিত শর্তাবলী পরিপালন করিতে হইবে এবং তদানুযায়ী প্রজ্ঞাপনে বর্ণিত উৎপাদন কার্যক্রম সম্পন্ন হইবে মর্মে ৩০০ (তিনশত) টাকার নন-জুডিসিয়াল স্ট্যাম্পে অঙ্গীকারনামা প্রদান পূর্বক আনুষাঙ্গিক দলিলাদিসহ জাতীয় রাজস্ব বোর্ডের নিকট আবেদন দাখিল করিতে হইবে।",
+        "text_offsets": [
+          0,
+          351
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_107",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_107",
+          "section": "clause_107",
+          "merged_clause_id": "clause_897",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05809523809523809,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "১৮. সংশ্লিষ্ট কাস্টমস স্টেশন কর্তৃপক্ষ দাখিলকৃত পণ্য ঘোষণা (বিল অব এন্ট্রি/বিল অব এক্সপোর্ট) অনুসারে সংশ্লিষ্ট স্বীকৃতিপ্রাপ্ত প্রতিষ্ঠানকে প্রযোজ্য শুল্ক ও কর (যদি থাকে) সরকারি কোষাগারে জমা প্রদান করার সুযোগ প্রদান করবে।",
+        "text_offsets": [
+          0,
+          221
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_209-AIN_2024_61_Customs_২৯ মে, ২০২৪_clause_19",
+          "clause_id": "20240606_209-AIN_2024_61_Customs_২৯ মে, ২০২৪_clause_19",
+          "section": "clause_19",
+          "merged_clause_id": "clause_2791",
+          "title": "কারখানা স্থানান্তর",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:209/2024",
+          "document": "20240606_209-AIN_2024_61_Customs",
+          "source_file": "customs_sros_OCR/20240606_209-AIN_2024_61_Customs/20240606_209-AIN_2024_61_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_209-AIN_2024_61_Customs/20240606_209-AIN_2024_61_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.05545454545454546,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 6,
+        "text": "১৯। কারখানা স্থান",
+        "text_offsets": [
+          0,
+          17
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [
+      {
+        "id": "relation:0e826f4c1fe4ff11f5fd3400",
+        "type": "REFERENCES",
+        "from": "sourcepassage:54db78e6e5f69537d6d1b14e",
+        "to": "instrumentidentifier:29a89dd40c2fddb385ef552f",
+        "event_time": null,
+        "source_id": "20160602_155-AIN_2016_17-Customs_২ জুন, ২০১৬_clause_8",
+        "target": "sro:213/2010",
+        "scope": "reference only",
+        "quote": "জাতীয় রাজস্ব বোর্ডের প্রজ্ঞাপন এসআরও নং-২১৩-আইন/২০১০/৫৬২-মূসক, তারিখ- ১০/০৬/২০১০ তে যাহা কিছুই বলা থাকুক না কেন, এই প্রজ্ঞাপনের আওতায় স্থানীয়ভাবে মোটর সাইকেলের যন্ত্রাংশ উৎপাদনের লক্ষ্যে প্রয়োজনীয় যন্ত্রপাতি ও যন্ত্রাংশ প্রযোজ্য রেয়াতি হারে আমদানি করা যাইবে, তবে তদুদ্দেশে সকল কার্যক্রম যথাসময়ে সম্পন্ন করিতে হইবে",
+        "target_in_corpus": false
+      }
+    ],
+    "excluded": [],
+    "latency_ms": 1003.92,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 3,
+      "sdk_seed_count": 108,
+      "sdk_expanded_candidates": 177,
+      "date_windows": [],
+      "ranked_candidates": 149,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 1003.92,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 636.06,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2233,
+    "completion_tokens": 14,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 5,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

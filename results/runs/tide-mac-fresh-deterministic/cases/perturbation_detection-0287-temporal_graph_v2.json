@@ -1,0 +1,221 @@
+{
+  "case_id": "perturbation_detection:287",
+  "task": "perturbation_detection",
+  "system": "temporal_graph_v2",
+  "thread_id": "cluster_00357_t0",
+  "question": {
+    "statement": "The 'Conveyance and Cargo Declaration and Pre-arrival Processing Rule 2025' introduced 'Form-K' as the standardized form for appointing an agent to submit declarations on behalf of the person in charge.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The provided document mentions 'ফরম-খ' which is translated to 'Form-K' and is used for authorizing an agent to submit declarations as per rule 6(2) of the Conveyance and Cargo Declaration and Pre-arrival Processing Rule 2025. This aligns with the statement provided.\", \"verdict\": \"CORRECT\"}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": "CORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_graph_v2",
+    "query": "The 'Conveyance and Cargo Declaration and Pre-arrival Processing Rule 2025' introduced 'Form-K' as the standardized form for appointing an agent to submit declarations on behalf of the person in charge.",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "metadata_1673",
+          "clause_id": "metadata_7",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "‘ফরম-খ’ [বিধি ৬(২) দ্রষ্টব্য]",
+          "kind": "metadata",
+          "instrument_type": "sros",
+          "instrument": "sro:230/2025",
+          "document": "20250602_230-AIN_2025_52_Customs",
+          "source_file": "customs_sros_OCR/20250602_230-AIN_2025_52_Customs/20250602_230-AIN_2025_52_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_230-AIN_2025_52_Customs/20250602_230-AIN_2025_52_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.08600000000000001,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "‘ফরম-খ’ \n[বিধি ৬(২) দ্রষ্টব্য]\nAuthorization for Appointing Agent \n\nRecord no: \nDate:\n\nTo \nCommissioner of Customs/ Customs Station Chief \n………….. Customs House/Customs Station \n\nAs per rule 6(2) of the Conveyance and Cargo declaration, and Pre-arrival Processing Rule 2025, I am authorizing (Name of the Agent, AIN, Carrier Code, if any, Address) the following person for submitting declaration of the following conveyance and/or cargo on behalf of me: \n\n(a) Lorry/Truck receipt No. and Date: \n(b) Lorry/Truck No. (can be submitted in attachment if not covered here): \n(c) Invoice No.: \n(d) L/C No., L/C opening date, Bank Name and branch: \n(e) Description of goods: \n(f) Quantity of goods: Weight: …... kg, No. of Packages: …..., Unit: …... \n(g) Consignor/ Exporter’s Name and Address: \n(h) Consignee/ Importer’s Name and Address: \n(i) Car pass (Should be attached with the authorization): \n(j) Any other relevant information, if any: \n\nCopy to: Agent (Name and Address) \n\nPerson in-charge/ Owner/Operator/Agent on behalf of the conveyance \n(Signature, Name, address, contract number and email, if any)",
+        "text_offsets": [
+          0,
+          1103
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_230-AIN_2025_52_Customs_২৯ মে, ২০২৫ খ্রিস্টাব্দ_clause_7",
+          "clause_id": "20250602_230-AIN_2025_52_Customs_২৯ মে, ২০২৫ খ্রিস্টাব্দ_clause_7",
+          "section": "clause_7",
+          "merged_clause_id": "clause_3143",
+          "title": "কাস্টমস কম্পিউটার সিস্টেমের আইডি ও পাসওয়ার্ড সংগ্রহ",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:230/2025",
+          "document": "20250602_230-AIN_2025_52_Customs",
+          "source_file": "customs_sros_OCR/20250602_230-AIN_2025_52_Customs/20250602_230-AIN_2025_52_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_230-AIN_2025_52_Customs/20250602_230-AIN_2025_52_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.07393772893772893,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "৭। কাস্টমস কম্পিউটার সিস্টেমের আইডি ও পাসওয়ার্ড সংগ্রহ।─ আইনের ধারা ২৪৩ এর আওতায় লাইসেন্সপ্রাপ্ত কোন ব্যক্তি কাস্টমস কম্পিউটার সিস্টেমে যানবাহন বা কার্গো ঘোষণা দাখিল করিতে চাহিলে তাহাকে উক্ত সিস্টেমের নিবন্ধিত ব্যবহারকারী হইতে হইবে এবং যথাযথ প্রক্রিয়া অনুসরণ করিয়া আইডি ও পাসওয়ার্ড সংগ্রহ করিতে হইবে।",
+        "text_offsets": [
+          0,
+          300
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_19",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_19",
+          "section": "clause_19",
+          "merged_clause_id": "clause_809",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.07071428571428572,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "১. অথরাইজড ইকোনমিক অপারেটর-এর স্বীকৃতির লক্ষ্যে আবেদন দাখিলের পূর্বে আবেদন দাখিলে ইচ্ছুক কোন ব্যক্তি বা প্রতিষ্ঠানের বা AEO সেন্টার ও কাস্টমস স্টেশনে কর্মরতদের অথরাইজড ইকোনমিক অপারেটর (স্বীকৃতি প্রদান ও পরিচালনা) বিধিমালা, ২০২৪ এর বিধি ৫-এ বর্ণিত বিষয়সমূহ সম্পর্কে সুস্পষ্ট ধারণা থাকতে হবে এবং আবেদন দাখিল ও প্রক্রিয়াকরণের ক্ষেত্রে উক্ত বিষয়সমূহ যথাযথভাবে অনুসরণ করতে হবে।",
+        "text_offsets": [
+          0,
+          372
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_120",
+          "clause_id": "metadata_8",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "অধ্যায়-০৩: আবেদন যোগ্যতা ও প্রাক-আবেদন প্রক্রিয়া",
+          "kind": "metadata",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.06789855072463769,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "অধ্যায়-০৩\nআবেদন যোগ্যতা ও প্রাক-আবেদন প্রক্রিয়া",
+        "text_offsets": [
+          0,
+          47
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_230-AIN_2025_52_Customs_২৯ মে, ২০২৫ খ্রিস্টাব্দ_clause_6",
+          "clause_id": "20250602_230-AIN_2025_52_Customs_২৯ মে, ২০২৫ খ্রিস্টাব্দ_clause_6",
+          "section": "clause_6",
+          "merged_clause_id": "clause_3142",
+          "title": "যানবাহনের রুটভিত্তিক যানবাহন বা কার্গো ঘোষণাকারী নির্ধারণ",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:230/2025",
+          "document": "20250602_230-AIN_2025_52_Customs",
+          "source_file": "customs_sros_OCR/20250602_230-AIN_2025_52_Customs/20250602_230-AIN_2025_52_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_230-AIN_2025_52_Customs/20250602_230-AIN_2025_52_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.0664247311827957,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "াহন বা কার্গো ঘোষণাকারী | বিবেচ্য বিষয় |\n| --- | --- | --- | --- |\n| ১. | সমুদ্রপথভিত্তিক কাস্টমস বন্দর | জাহাজের মাস্টার বা ভারপ্রাপ্ত ব্যক্তি (person-in-charge) অথবা তাহার পক্ষে উক্ত জাহাজের মালিক বা পরিচালনাকারী বা তাহার মনোনীত শিপিং এজেন্ট বা freight forwarders | সরাসরি বিদেশ হইতে সমুদ্রবন্দরে আগমনের প",
+        "text_offsets": [
+          255,
+          562
+        ]
+      }
+    ],
+    "context_tokens": 2046,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 302.52,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 35,
+      "sdk_expanded_candidates": 74,
+      "date_windows": [
+        [
+          "2025-01-01",
+          "2025-12-31"
+        ]
+      ],
+      "ranked_candidates": 86,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 302.52,
+  "context_tokens": 2046,
+  "explanation": null,
+  "generation_ms": 4014.24,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2238,
+    "completion_tokens": 80,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 3,
+  "gold_evidence_recall": 0.3333333333333333,
+  "gold_evidence_hit": true,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

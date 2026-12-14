@@ -1,0 +1,229 @@
+{
+  "case_id": "event_sorting:74",
+  "task": "event_sorting",
+  "system": "temporal_graph_v2",
+  "thread_id": "cluster_00115_t2",
+  "question": {
+    "question": "Arrange these events in chronological order (earliest first).",
+    "events_shuffled": [
+      "The customs authority mandates that customs guarantees are released only upon the fulfillment of all stipulated conditions and the payment of all applicable duties, taxes, charges, fees, interest, and penalties.",
+      "The national board of revenue establishes operational procedures for transit and transshipment goods, including requirements for electronic manifesto filing and the application of specific administrative fees and charges.",
+      "The director general of the authorized economic operator program is granted the authority to suspend or cancel recognition certificates based on violations such as document falsification, smuggling, or misuse of concessional imports.",
+      "The customs authority formalizes the requirement for importers to obtain and submit expert opinions from the university for machinery and materials used in vessel or dredger construction, covering all associated fees."
+    ]
+  },
+  "answer": "{\"ordered_indices\": [3, 1, 0, 2]}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "method": "json_indices",
+    "format_failure": false,
+    "kendall_tau": 1.0,
+    "pairwise_accuracy": 1.0
+  },
+  "trace": {
+    "system": "temporal_graph_v2",
+    "query": "The customs authority mandates that customs guarantees are released only upon the fulfillment of all stipulated conditions and the payment of all applicable duties, taxes, charges, fees, interest, and penalties.\nThe national board of revenue establishes operational procedures for transit and transshipment goods, including requirements for electronic manifesto filing and the application of specific administrative fees and charges.\nThe director general of the authorized economic operator program is granted the authority to suspend or cancel recognition certificates based on violations such as document falsification, smuggling, or misuse of concessional imports.\nThe customs authority formalizes the requirement for importers to obtain and submit expert opinions from the university for machinery and materials used in vessel or dredger construction, covering all associated fees.",
+    "as_of": null,
+    "date_resolution": "date unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "20240606_205-AIN_2024_57_Customs_২৯ মে, ২০২৪_clause_3",
+          "clause_id": "20240606_205-AIN_2024_57_Customs_২৯ মে, ২০২৪_clause_3",
+          "section": "clause_3",
+          "merged_clause_id": "clause_2729",
+          "title": "কাস্টমস গ্যারান্টির প্রযোজ্যতা",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:205/2024",
+          "document": "20240606_205-AIN_2024_57_Customs",
+          "source_file": "customs_sros_OCR/20240606_205-AIN_2024_57_Customs/20240606_205-AIN_2024_57_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_205-AIN_2024_57_Customs/20240606_205-AIN_2024_57_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.061000000000000006,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "৩। কাস্টমস গ্যারান্টির প্রযোজ্যতা।⎯ যে সকল ক্ষেত্রে এই আইন ও আইনের অধীন প্রণীত বিধি-বিধানে গ্যারান্টি গ্রহণের বিধান রাখা হইয়াছে কেবল সেই সকল ক্ষেত্রে কাস্টমস গ্যারান্টির ব্যবহার প্রযোজ্য হইবে।",
+        "text_offsets": [
+          0,
+          192
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_206-AIN_2024_58_Customs_২৯ মে, ২০২৪ খ্রিষ্টাব্দ_clause_5",
+          "clause_id": "20240606_206-AIN_2024_58_Customs_২৯ মে, ২০২৪ খ্রিষ্টাব্দ_clause_5",
+          "section": "clause_5",
+          "merged_clause_id": "clause_2737",
+          "title": "শুল্কায়ন",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:206/2024",
+          "document": "20240606_206-AIN_2024_58_Customs",
+          "source_file": "customs_sros_OCR/20240606_206-AIN_2024_58_Customs/20240606_206-AIN_2024_58_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_206-AIN_2024_58_Customs/20240606_206-AIN_2024_58_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.061000000000000006,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "৫। শুল্কায়ন।⎯ (১) আইনের ধারা ৮১ অনুযায়ী দাখিলকৃত পণ্য ঘোষণা ধারা ৯০ এর বিধান অনুযায়ী শুল্কায়ন করিতে হইবে।\n(২) শুল্কায়নের ক্ষেত্রে নিম্নবর্ণিত বিষয়সমূহ অনুসরণীয় হইবে, যথা:-\n(ক) আমদানিকারক বা রপ্তানিকারক বা তাহার মনোনীত এজেন্ট কর্তৃক বিধি ৪ অনুযায়ী পণ্য ঘোষণা সম্পর্কিত দলিলাদি নির্দিষ্ট সময়ের মধ্যে য",
+        "text_offsets": [
+          0,
+          299
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_144",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_144",
+          "section": "clause_144",
+          "merged_clause_id": "clause_934",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.061000000000000006,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "৫. স্বীকৃতি সনদ স্থগিত বা বাতিল করা সত্ত্বেও ইতিপূর্বে অথরাইজড ইকোনমিক অপারেটর সুবিধাপ্রাপ্ত পণ্যচালানের জন্য সেন্টার প্রয়োজন অনুসারে নিরীক্ষা কার্যক্রম বা অন্যান্য আইনানুগ ব্যবস্থা গ্রহণ করতে পারবে।",
+        "text_offsets": [
+          0,
+          199
+        ]
+      },
+      {
+        "source": {
+          "id": "20130606_150-AIN_2013_2437-Customs_2013-06-06_clause_4",
+          "clause_id": "20130606_150-AIN_2013_2437-Customs_2013-06-06_clause_4",
+          "section": "clause_4",
+          "merged_clause_id": "clause_1421",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:150/2013",
+          "document": "20130606_150-AIN_2013_2437-Customs",
+          "source_file": "customs_sros_OCR/20130606_150-AIN_2013_2437-Customs/20130606_150-AIN_2013_2437-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20130606_150-AIN_2013_2437-Customs/20130606_150-AIN_2013_2437-Customs_output.json",
+          "ocr_identifier_date": "2013-06-06",
+          "archive_date": "2013-06-06",
+          "publication_date": null,
+          "issuance_date": "2013-06-06",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.061000000000000006,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "(৪) প্রতিটি জাহাজ/ড্রেজার নির্মাণে আমদানিকৃত যন্ত্রপাতি ও উপকরণ কি পরিমাণে ব্যবহৃত হইয়াছে সেই বিষয়ে বাংলাদেশ প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (BUET) এর Naval Architect & Marine Department এর বিশেষজ্ঞ দলের (expert team) লিখিত মতামত গ্রহণপূর্বক উহা সংশ্লিষ্ট কাস্টম হাউস/স্টেশন এবং কাস্টমস্, এক্সাইজ ও ভ্যাট বিভাগীয় কর্মকর্তাকে আমদানিকারক কর্তৃক লিখিতভাবে অবহিত করিতে হ",
+        "text_offsets": [
+          0,
+          368
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_205-AIN_2024_57_Customs_২৯ মে, ২০২৪_clause_6",
+          "clause_id": "20240606_205-AIN_2024_57_Customs_২৯ মে, ২০২৪_clause_6",
+          "section": "clause_6",
+          "merged_clause_id": "clause_2732",
+          "title": "গ্যারান্টি অবমুক্তকরণ",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:205/2024",
+          "document": "20240606_205-AIN_2024_57_Customs",
+          "source_file": "customs_sros_OCR/20240606_205-AIN_2024_57_Customs/20240606_205-AIN_2024_57_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_205-AIN_2024_57_Customs/20240606_205-AIN_2024_57_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05809523809523809,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "৬। গ্যারান্টি অবমুক্তকরণ।- বিধি ৪ বা আইনের আওতায় গ্রহণকৃত কাস্টমস গ্যারান্তিতে বিধৃত শর্তাদি পরিপালিত হইলে এবং প্রযোজ্য শুল্ক ও কর, চার্জ, ফি, ক্ষেত্রমত, সুদ ও জরিমানা, এবং অন্যান্য চার্জ নির্দিষ্ট মেয়াদের মধ্যে পরিশোধিত হইলে উক্ত কাস্টমস গ্যারান্টি অবমুক্ত করা যাইবে।",
+        "text_offsets": [
+          0,
+          268
+        ]
+      }
+    ],
+    "context_tokens": 2022,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 1149.15,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 4,
+      "sdk_seed_count": 138,
+      "sdk_expanded_candidates": 266,
+      "date_windows": [],
+      "ranked_candidates": 292,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 1149.15,
+  "context_tokens": 2022,
+  "explanation": null,
+  "generation_ms": 793.85,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2278,
+    "completion_tokens": 17,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 4,
+  "gold_evidence_recall": 0.5,
+  "gold_evidence_hit": true,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

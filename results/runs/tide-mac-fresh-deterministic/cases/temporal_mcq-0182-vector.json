@@ -1,0 +1,186 @@
+{
+  "case_id": "temporal_mcq:182",
+  "task": "temporal_mcq",
+  "system": "vector",
+  "thread_id": "cluster_00330_t1",
+  "question": {
+    "question": "What specific eligibility criteria for vendors were established in the 2022 customs notifications?",
+    "options": [
+      "Only a 13-digit TIN",
+      "Industrial IRC holder and VAT compliant status",
+      "Registration with the Bangladesh Export Processing Zones Authority only",
+      "Proof of factory ownership for at least five years"
+    ]
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not contain specific information about eligibility criteria for vendors in the 2022 customs notifications. The documents focus on amendments to customs regulations and do not mention vendor eligibility criteria.\", \"choice_index\": -1}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": null,
+    "format_failure": true
+  },
+  "trace": {
+    "system": "vector",
+    "query": "What specific eligibility criteria for vendors were established in the 2022 customs notifications?",
+    "as_of": null,
+    "date_resolution": "unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "20230601_128-AIN_2023_172_Customs_২১ মে, ২০২৩_clause_1",
+          "clause_id": "20230601_128-AIN_2023_172_Customs_২১ মে, ২০২৩_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_2502",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:128/2023",
+          "document": "20230601_128-AIN_2023_172_Customs",
+          "source_file": "customs_sros_OCR/20230601_128-AIN_2023_172_Customs/20230601_128-AIN_2023_172_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20230601_128-AIN_2023_172_Customs/20230601_128-AIN_2023_172_Customs_output.json",
+          "ocr_identifier_date": "2023-05-21",
+          "archive_date": "2023-06-01",
+          "publication_date": null,
+          "issuance_date": "2023-05-21",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8373034000396729,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": "এস.আর.ও. নং- ১২৮-আইন/২০২৩/১৭২/কাস্টমস- Customs Act, 1969 (Act No. IV of 1969) এর section 19 এর sub-section (1) এবং মূল্য সংযোজন কর ও সম্পূরক শুল্ক আইন, ২০১২ (২০১২ সনের ৪৭ নং আইন) এর ধারা ১২৬ এর উপ-ধারা (১) এ প্রদত্ত ক্ষমতাবলে সরকার, জাতীয় রাজস্ব বোর্ডের সহিত পরামর্শক্রমে, জনস্বার্থে, ২৮ জুন, ২০২২ খ্রিস্টাব্দ মোতাবেক ১৪ আষাঢ়, ১৪২৯ তারিখে জারিকৃত প্রজ্ঞাপন এস,আর,ও নং ২০০-আইন/২০২২/১০৮/কাস্টমস এর নিম্নরূপ সংশোধন করিল, যথা:-\n\nউপরি-উক্ত প্রজ্ঞাপনের শর্তাবলীর শর্ত (২) এ উল্লিখিত “অনুমোদ",
+        "text_offsets": [
+          0,
+          484
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_1350",
+          "clause_id": "metadata_3",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "এস,আর,ও নং- ১৩০-আইন/২০২৩/১৭৪/কাস্টমস।—",
+          "kind": "metadata",
+          "instrument_type": "sros",
+          "instrument": "sro:130/2023",
+          "document": "20230601_130-AIN_2023_174_Customs",
+          "source_file": "customs_sros_OCR/20230601_130-AIN_2023_174_Customs/20230601_130-AIN_2023_174_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20230601_130-AIN_2023_174_Customs/20230601_130-AIN_2023_174_Customs_output.json",
+          "ocr_identifier_date": "2023-05-21",
+          "archive_date": "2023-06-01",
+          "publication_date": null,
+          "issuance_date": "2023-05-21",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.833356499671936,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "এস,আর,ও নং- ১৩০-আইন/২০২৩/১৭৪/কাস্টমস।— Customs Act, 1969 (Act No. IV of 1969) এর section 19 এর sub-section (1) এবং মূল্য সংযোজন কর ও সম্পূরক শুল্ক আইন, ২০১২ (২০১২ সনের ৪৭ নং আইন) এর ধারা ১২৬ এর উপ-ধারা (১) এ প্রদত্ত ক্ষমতাবলে সরকার, জনস্বার্থে, জাতীয় রাজস্ব বোর্ডের সহিত পরামর্শক্রমে, ২৮ জুন, ২০২২ খ্রিষ্টাব্দ মোতাবেক ১৪ আষাঢ়, ১৪২৯ বঙ্গাব্দ তারিখে জারীকৃত প্রজ্ঞাপন এস,আর,ও নং ২০২-আইন/২০২২/১১০/কাস্টমস এর নিম্নরূপ সংশোধন করিল, যথা:-",
+        "text_offsets": [
+          0,
+          433
+        ]
+      },
+      {
+        "source": {
+          "id": "20230601_127-AIN_2023_171_Customs_২১ মে, ২০২৩_clause_1",
+          "clause_id": "20230601_127-AIN_2023_171_Customs_২১ মে, ২০২৩_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_2500",
+          "title": "এস.আর.ও. নং- ১২৭-আইন/২০২৩/১৭১/কাস্টমস",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:127/2023",
+          "document": "20230601_127-AIN_2023_171_Customs",
+          "source_file": "customs_sros_OCR/20230601_127-AIN_2023_171_Customs/20230601_127-AIN_2023_171_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20230601_127-AIN_2023_171_Customs/20230601_127-AIN_2023_171_Customs_output.json",
+          "ocr_identifier_date": "2023-05-21",
+          "archive_date": "2023-06-01",
+          "publication_date": null,
+          "issuance_date": "2023-05-21",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8317133188247681,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "এস.আর.ও. নং- ১২৭-আইন/২০২৩/১৭১/কাস্টমস।- Customs Act, 1969 (Act No. IV of 1969) এর section 19 এর sub-section (1) এবং মূল্য সংযোজন কর ও সম্পূরক শুল্ক আইন, ২০১২ (২০১২ সনের ৪৭ নং আইন) এর ধারা ১২৬ এর উপ-ধারা (১) এ প্রদত্ত ক্ষমতাবলে সরকার, জাতীয় রাজস্ব বোর্ডের সহিত পরামর্শক্রমে, জনস্বার্থে, ১ জুন, ২০২২ খ্রিষ্টাব্দ মোতাবেক ১৮ জ্যৈষ্ঠ, ১৪২৯ তারিখে জারিকৃত প্রজ্ঞাপন এস,আর,ও নং ১২২-আইন/২০২২/৭০/কাস্টমস এর নিম্নরূপ সংশোধন করিল, যথা:-\n\nউপরি-উক্ত প্রজ্ঞাপনের শর্তাবলির শর্ত (২) এ উল্লিখিত “অনুমোদন প",
+        "text_offsets": [
+          0,
+          489
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_167-AIN_2024_19_Customs_২৯ মে, ২০২৪_clause_8",
+          "clause_id": "20240606_167-AIN_2024_19_Customs_২৯ মে, ২০২৪_clause_8",
+          "section": "clause_8",
+          "merged_clause_id": "clause_2591",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:167/2024",
+          "document": "20240606_167-AIN_2024_19_Customs",
+          "source_file": "customs_sros_OCR/20240606_167-AIN_2024_19_Customs/20240606_167-AIN_2024_19_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_167-AIN_2024_19_Customs/20240606_167-AIN_2024_19_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8313904404640198,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": "২। ২৯ জুন, ২০২২",
+        "text_offsets": [
+          0,
+          15
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 16.67,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 16.67,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 17245.12,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2247,
+    "completion_tokens": 52,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 4,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

@@ -1,0 +1,274 @@
+{
+  "case_id": "perturbation_detection:423",
+  "task": "perturbation_detection",
+  "system": "vector",
+  "thread_id": "cluster_00771_t1",
+  "question": {
+    "statement": "Under section 215A of the Customs Act, 1969, the Commissioner of Customs or an authorized officer must deliver a certified true copy of a decision to an interested applicant within 30 days of the application.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The statement mentions a 30-day period for delivery of a certified true copy of a decision, but according to section 215A of the Customs Act, 1969, the Commissioner of Customs or an authorized officer must deliver the copy within 15 days of the application, not 30 days.\", \"verdict\": \"INCORRECT\"}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "vector",
+    "query": "Under section 215A of the Customs Act, 1969, the Commissioner of Customs or an authorized officer must deliver a certified true copy of a decision to an interested applicant within 30 days of the application.",
+    "as_of": null,
+    "date_resolution": "unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_272",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_272",
+          "section": "clause_272",
+          "merged_clause_id": "clause_599",
+          "title": "Supply of information and copy of decisions",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.9184899926185608,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": "3[215A. Supply of information and copy of decisions.- (1) Upon an application of a person directly interested in a decision taken by a customs officer under this Act, the Commissioner of Customs or an officer authorised by him shall, subject to payment by the applicant of a fee specified by the Board, deliver within 15 (fifteen) days of the application, a true copy of that decision with a certificate that it is a true copy :\n\nProvided that a copy or other copy or reproduction of the certified copy shall not be admissible as evidence or otherwise accepted in any court of law.\n\n(2) Upon an application of a person directly interested in a decision taken or omitted to have been taken by a customs officer, the Commissioner of Customs shall inform that person in writing within a period of 60 days of the application the reasons for such decision or omission.]",
+        "text_offsets": [
+          0,
+          864
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_241",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_241",
+          "section": "clause_241",
+          "merged_clause_id": "clause_568",
+          "title": "Appeal to the High Court Division",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8716393709182739,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "1[2[196D. Appeal to the High Court Division.- The Commissioner of Customs or the other party may, within 3[ninety] days of the date upon which he is served with notice of an order under section 196B, by an application, prefer an appeal to the High Court Division against such order.]",
+        "text_offsets": [
+          0,
+          283
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_231",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_231",
+          "section": "clause_231",
+          "merged_clause_id": "clause_558",
+          "title": "Appeals to Commissioner (Appeal)",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8665182590484619,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "1[193. Appeals to Commissioner (Appeal).- (1) Any person aggrieved by any decision or order passed under this Act, not being a decision or order passed under section 82 or section 98, by an officer of customs lower in rank than a Commissioner of Customs, may appeal to the Commissioner (Appeal) within three months from the date of communication to him of such decision or order:\nProvided that the Commissioner (Appeal) may, if he is satisfied that the appellant was prevented by sufficient causes from presenting the appeal within the aforesaid period of three months, allow it to be presented within a further period of two months.\n(2) Every appeal under this section, shall be in such form and shall be verified in such manner as may be specified by rules made in this behalf.]",
+        "text_offsets": [
+          0,
+          780
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_171-AIN_2024_23_Customs_২৯ মে, ২০২৪_clause_7",
+          "clause_id": "20240606_171-AIN_2024_23_Customs_২৯ মে, ২০২৪_clause_7",
+          "section": "clause_7",
+          "merged_clause_id": "clause_2615",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:171/2024",
+          "document": "20240606_171-AIN_2024_23_Customs",
+          "source_file": "customs_sros_OCR/20240606_171-AIN_2024_23_Customs/20240606_171-AIN_2024_23_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_171-AIN_2024_23_Customs/20240606_171-AIN_2024_23_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8627310395240784,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": "(৬) পণ্য খালাস হওয়ার ৩০ (ত্রিশ) দিনের মধ্যে স্থানীয় কাস্টমস, এক্সাইজ ও ভ্যাট বিভাগ হইতে পরিশিষ্ট-৪ অনুযায়ী একটি প্রত্যয়নপত্র সংশ্লিষ্ট কমিশনার অব কাস্টমস বরাবরে দাখিল করিতে হইবে;",
+        "text_offsets": [
+          0,
+          178
+        ]
+      },
+      {
+        "source": {
+          "id": "20240613_217-_2024_67_০৪ জুন, ২০২৪_clause_7",
+          "clause_id": "20240613_217-_2024_67_০৪ জুন, ২০২৪_clause_7",
+          "section": "clause_7",
+          "merged_clause_id": "clause_2873",
+          "title": "আবেদন প্রক্রিয়াকরণ",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": null,
+          "document": "20240613_217-_2024_67",
+          "source_file": "customs_sros_OCR/20240613_217-_2024_67/20240613_217-_2024_67_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240613_217-_2024_67/20240613_217-_2024_67_output.json",
+          "ocr_identifier_date": "2024-06-04",
+          "archive_date": "2024-06-13",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8605717420578003,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 5,
+        "text": "৭। আবেদন প্রক্রিয়াকরণ।—(১) বিধি ৬ অনুযায়ী পূর্ণাঙ্গ আবেদন প্রাপ্তির পর অথরাইজড ইকোনমিক অপারেটরদের স্বীকৃতির প্রাপ্তির যোগ্যতা ও শর্তাবলি মূল্যায়নের প্রক্রিয়া উদ্যোগ গ্রহণ করিতে হইবে।\n(২) অথরাইজড ইকোনমিক অপারেটরের স্বীকৃতির প্রাপ্তির যোগ্যতা ও শর্তাবলি মূল্যায়ন করিবার লক্ষ্যে মহাপরিচালক, সেন্টার প্রয়োজনীয় সংখ্যক কর্মকর্তার সমন্বয়ে এক বা একাধিক মূল্যায়নকারী টিম গঠন করিবে।\n(৩) মহাপরিচালক, সেন্টার প্রতিটি আবেদন প্রক্রিয়াকরণের জন্য উপ-বিধি (২) এর আওতায় গঠিত কোনো ম",
+        "text_offsets": [
+          0,
+          474
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_38",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_38",
+          "section": "clause_38",
+          "merged_clause_id": "clause_365",
+          "title": "Retention of documents and goods obtained during search",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8598924875259399,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 6,
+        "text": "26D. Retention of documents and goods obtained during search.- Where an officer of Customs or an authorized person carries out any lawful search, inspection, audit, or examination under this Act, and has reasonable cause to believe that any document or goods coming into his possession during such search, inspection, audit, or examination are evidence of the commission of an offence under this Act, or are intended to be used for the purpose of committing any offence under this Act, the officer or his authorized person may take possession of and retain the documents or goods, as the case may be.\n(2) Where an officer of Customs or his authorized person takes possession of a document under sub-section (1) of this section, he shall, at the request of the person otherwise entitled to the document, provide that person with a copy of the document certified by or on behalf of the Custom officer under the seal of the Customs as a true copy.\n(3) Every copy so certified shall be admissible in evidence in Courts as if it were the original.]",
+        "text_offsets": [
+          0,
+          1043
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_259",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_259",
+          "section": "clause_259",
+          "merged_clause_id": "clause_586",
+          "title": "Issue of certificate and duplicates of customs' document",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8596954345703125,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 7,
+        "text": " of certificate and duplicates of customs' document.- A certificate or a duplicate of any certificate, manifest, bill or other customs' document may, 43[on payment of such fee as the Board may determine for this purpose], be furnished, at the discretion of an officer of customs not below the rank of an 10[Assistant Commissioner of Customs], to any person applying for the same, if the said officer is satisfied that no fraud has been committed or is intended to be committed by the applicant.",
+        "text_offsets": [
+          10,
+          504
+        ]
+      }
+    ],
+    "context_tokens": 2044,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 23.56,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 23.56,
+  "context_tokens": 2044,
+  "explanation": null,
+  "generation_ms": 17193.22,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2261,
+    "completion_tokens": 82,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 3,
+  "gold_evidence_recall": 0.6666666666666666,
+  "gold_evidence_hit": true,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

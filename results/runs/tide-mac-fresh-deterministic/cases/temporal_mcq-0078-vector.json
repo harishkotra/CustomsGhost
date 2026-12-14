@@ -1,0 +1,186 @@
+{
+  "case_id": "temporal_mcq:78",
+  "task": "temporal_mcq",
+  "system": "vector",
+  "thread_id": "cluster_00059_t0",
+  "question": {
+    "question": "When were electronic records, signatures, and payment systems formally defined for customs documentation purposes?",
+    "options": [
+      "2016-06-02",
+      "2024-06-06",
+      "2025-01-21",
+      "2025-03-10"
+    ]
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not specify a date for the formal definition of electronic records, signatures, and payment systems for customs documentation purposes. However, the most recent document provided is from 2024-06-06, which suggests that any regulations related to electronic systems would likely be more recent or at least not older than this date. Given the options, 2024-06-06 is the most plausible date for such a formal definition.\", \"choice_index\": 1}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": 1,
+    "format_failure": false
+  },
+  "trace": {
+    "system": "vector",
+    "query": "When were electronic records, signatures, and payment systems formally defined for customs documentation purposes?",
+    "as_of": null,
+    "date_resolution": "unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "20180628_214-AIN_2018_37_Customs_28 June, 2018_clause_6",
+          "clause_id": "20180628_214-AIN_2018_37_Customs_28 June, 2018_clause_6",
+          "section": "clause_6",
+          "merged_clause_id": "clause_1882",
+          "title": "আবেদন দাখিল ও আনুষঙ্গিক বিষয়াদি",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:214/2018",
+          "document": "20180628_214-AIN_2018_37_Customs",
+          "source_file": "customs_sros_OCR/20180628_214-AIN_2018_37_Customs/20180628_214-AIN_2018_37_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20180628_214-AIN_2018_37_Customs/20180628_214-AIN_2018_37_Customs_output.json",
+          "ocr_identifier_date": "2018-06-28",
+          "archive_date": "2018-06-28",
+          "publication_date": null,
+          "issuance_date": "2018-06-28",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8276098966598511,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": ", the name, address and approved identification number of the representative, for example, customs broker, should be included by the EO [Yes / No] c) Does the EO represent other persons in customs formalities? If Yes, who and how (directly or indirectly)? (The most significant clients should be named.) [Yes / No] |\n| 2.1.1 | Have infringements of customs and taxation rules been detected in respect of the EO, in the last three years? If so, they should be briefly described by the EO with reference to the following factors: Minor infringements / repeated infringements / serious infringements a) How were the infringements notified by the EO, to customs / tax authority / relevant governmental agencies? b) What quality assurance measures were introduced by the EO to avoid a recurrence of such infringements? c) Are notes kept by the EO of these quality assurance measures? d) Are there written procedures in place to cater for a), b) and c)? If Yes, a brief description of the procedures should be provided by the EO or a reference to the name(s) / number(s) of the related documents should be provided by the EO. If No, what arrangements has the EO put in place to deal with the matter of infringements? [Yes / No] |\n| 2.1.2 | Has the EO been convicted of any serious infringement(s) of criminal laws related to its business activities? If Yes, describe the infringement(s) and when committed. Reference should also be made to any court sentence [Yes / No] |\n| 3.1.1 | Does the accounting system facilitate a full audit trail of customs activities or tax-relevant movement of goods? If Yes, describe the essential features of this audit trail. If No, the application for AEO recognition might be rejected by customs. [Yes / No] |\n| 3.2.1 | a) What computer system (hardware / software) is used for the EO’s business activities and customs matters in particular? b) Information on the following should be provided by the EO in relation to the extent of; - separation of functions between development, testing and operation, - separation of functions between users, - access controls (which ones / to whom), - traceability between business system and the customs declaration system. |\n| 3.2.2 | Can the logistical system of the EO distinguish between different categories of goods, for example, duty paid and duty suspended, and indicate their locations If Yes",
+        "text_offsets": [
+          4475,
+          6840
+        ]
+      },
+      {
+        "source": {
+          "id": "20250216_SRO-217-Ain-2024-67-Customs_৬ জুন, ২০২৪_clause_5",
+          "clause_id": "20250216_SRO-217-Ain-2024-67-Customs_৬ জুন, ২০২৪_clause_5",
+          "section": "clause_5",
+          "merged_clause_id": "clause_1070",
+          "title": "অথরাইজড ইকোনোমিক অপারেটর (AEO) হিসাবে আবেদনের যোগ্যতা",
+          "kind": "clause",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20250216_SRO-217-Ain-2024-67-Customs",
+          "source_file": "customs_rules_OCR/20250216_SRO-217-Ain-2024-67-Customs/20250216_SRO-217-Ain-2024-67-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20250216_SRO-217-Ain-2024-67-Customs/20250216_SRO-217-Ain-2024-67-Customs_output.json",
+          "ocr_identifier_date": "2024-06-06",
+          "archive_date": "2025-02-16",
+          "publication_date": null,
+          "issuance_date": "2024-06-04",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8249497413635254,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": " EO.] |  |\n| 1.2.4 | An estimate of the amount paid should be provided, for each of the last three years for the following:— - Customs duty; - Excise duty; - Import; - VAT; and - Other relevant import charges. If the EO is operating for less than three years, details for the period of operation should be provided. [If a new business, “Not Applicable” (“N/A”) should be stated by the EO.] |  |\n| 1.3.1 (a) | Does the EO perform customs formalities in its own name and for its own account? | Yes / No |\n| 1.3.1 (b) | Is the EO being represented by someone regarding customs formalities? If Yes, the name, address and approved identification number of the representative, for example, customs broker, should be included by the EO. | Yes / No |\n| 1.3.1 (c) | Does the EO represent other persons in customs formalities? If Yes, who and how (directly or indirectly)? (The most significant clients should be named.) | Yes / No |\n| 2.1.1 | Have infringements of customs and taxation rules been detected in respect of the EO, in the last three years? If so, they should be briefly described by the EO with reference to the following factors:— Minor infringements / repeated infringements / serious infringements. (a) How were the infringements notified by the EO, to customs / tax authority / relevant governmental agencies? (b) What quality assurance measures were introduced by the EO to avoid a recurrence of such infringements? (c) Are notes kept by the EO of these quality assurance measures? (d) Are there written procedures in place to cater for (a), (b) and (c)? If Yes, a brief description of the procedures should be provided by the EO or a reference to the name(s) / number(s) of the related documents should be provided by the EO. If No, what arrangements has the EO put in place to deal with the matter of infringements? | Yes / No |\n| 2.1.2 | Has the EO been convicted of any serious infringement(s) of criminal laws related to its business activities? If Yes, describe the infringement(s) and when committed. Reference should also be made to any court sentence. | Yes / No |\n| 2.2.1 | Does the applicant has",
+        "text_offsets": [
+          24176,
+          26291
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_157",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_157",
+          "section": "clause_157",
+          "merged_clause_id": "clause_484",
+          "title": "Clearance for exportation",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8202835321426392,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "131. Clearance for exportation.- 2[1] No goods shall be loaded for exportation until-\n(a) in the case of goods other than passengers' baggage and mail bag-\n3[(i) the owner has delivered to the appropriate officer or, if the owner is a registered user, he has transmitted to the Customs computer system, a bill of export in such for in and manner and containing such particulars as the Board may, by order, direct from time to time 4[:\nProvided that the Commissioner of Customs may within a period of six months require the owner who has electronically transmitted a bill of export to the Customs computer system to submit to the appropriate officer a paper bill of export duly signed by him or his authorized agent containing such information as the said Commissioner may specify;]\n(ii) such owner has paid the duties payable on such goods;\n(iii) such bill has been passed by the appropriate officer; and\n(b) in the case of passengers' baggage or mail bags, the appropriate officer has permitted them to be exported :\nProvided that the Board may in the case of any customs-station or wharf, by notification in the official Gazette, and subject to such restrictions and conditions, if any, as it thinks fit, exempt any specified goods or class of goods or any specified person or class of persons, from all or any of the provisions of this section5[:\nProvided further that where the appropriate officer, in a particular case, has reason to believe that exportation of any goods in respect of which exemption has been notified under the first proviso should be intervened before its loading for exportation, he may, upon recording reasons, examine the goods or the bill of export or both, and may take other necessary action under this Act.]\n1[(2) In a case where exemption has been allowed under the proviso to sub-section (1) and any goods have been exported subject of any conditions or under any guarantee or undertaking, the exporter shall forthwith fulfil such conditions or, as the case may be, the terms of the guarantee or undertaking and submit to the appropriate officer documents relating thereto, including proceeds realisation certificate or such other documentary evidence showing the remittance to Bangladesh of the sale proceeds of the goods exported as may be acceptable to the Board.]",
+        "text_offsets": [
+          0,
+          2301
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_260",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_260",
+          "section": "clause_260",
+          "merged_clause_id": "clause_587",
+          "title": "Supply of information pertaining to customs law, etc",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8198652863502502,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": "1[204A. Supply of information pertaining to customs law, etc.- On an application by any interested person the Board may, within a reasonable period and on payment of such fee as the Board may determine for this purpose, provide him with information pertaining to including in electronic form of uptodate Customs Laws including Rules, notifications, circulars, orders and other instruments issued for general use under this Act.]",
+        "text_offsets": [
+          0,
+          428
+        ]
+      }
+    ],
+    "context_tokens": 2037,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 46.6,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 46.6,
+  "context_tokens": 2037,
+  "explanation": null,
+  "generation_ms": 14818.25,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2257,
+    "completion_tokens": 109,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 6,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

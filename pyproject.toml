@@ -1,0 +1,28 @@
+[project]
+name = "customsghost"
+version = "0.1.0"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+  "selfgraph[tokenizer]",
+  "numpy",
+  "onnxruntime",
+  "tokenizers",
+  "scipy",
+  "scikit-learn",
+  "tiktoken",
+  "httpx",
+  "fastapi",
+  "uvicorn",
+  "python-dotenv",
+  "tqdm",
+]
+
+[dependency-groups]
+dev = ["pytest"]
+
+[tool.uv.sources]
+selfgraph = { git = "https://github.com/hydra-db/selfgraph", rev = "1f57df63f6f69d7388754f42d68a7a4a29744171" }
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

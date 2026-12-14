@@ -1,0 +1,260 @@
+{
+  "case_id": "event_sorting:64",
+  "task": "event_sorting",
+  "system": "temporal_vector_v2",
+  "thread_id": "cluster_00079_t0",
+  "question": {
+    "question": "Arrange these events in chronological order (earliest first).",
+    "events_shuffled": [
+      "The government introduced a tiered fee structure for importers to pay inspection agencies based on the CIF value of their shipments.",
+      "The regulations governing the responsibilities of importers under the pre-shipment inspection system were updated, requiring importers to specify their chosen inspection agency when opening a Letter of Credit.",
+      "Formalized selectivity criteria including Red, Yellow, Blue, and Green lanes were established for automated risk management of goods.",
+      "The focus of customs compliance shifted from pre-shipment inspection to post-clearance audit and risk-based selection criteria for importers."
+    ]
+  },
+  "answer": "{\"ordered_indices\": [0, 1, 2, 3]}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "method": "json_indices",
+    "format_failure": false,
+    "kendall_tau": 0.3333333333333334,
+    "pairwise_accuracy": 0.6666666666666666
+  },
+  "trace": {
+    "system": "temporal_vector_v2",
+    "query": "The government introduced a tiered fee structure for importers to pay inspection agencies based on the CIF value of their shipments.\nThe regulations governing the responsibilities of importers under the pre-shipment inspection system were updated, requiring importers to specify their chosen inspection agency when opening a Letter of Credit.\nFormalized selectivity criteria including Red, Yellow, Blue, and Green lanes were established for automated risk management of goods.\nThe focus of customs compliance shifted from pre-shipment inspection to post-clearance audit and risk-based selection criteria for importers.",
+    "as_of": null,
+    "date_resolution": "date unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_33",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_33",
+          "section": "clause_33",
+          "merged_clause_id": "clause_360",
+          "title": "Pre-shipment inspection service charge",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.05,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "25C. Pre-shipment inspection service charge.- The Government may, by notification in the official Gazette, impose pre-shipment inspection service charge on imported goods required to be inspected by pre-shipment inspection agencies at a rate not exceeding one percent of the value of such goods and this charge shall be collected as if it were a customs duty leviable under section 18(1).];",
+        "text_offsets": [
+          0,
+          390
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_109",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_109",
+          "section": "clause_109",
+          "merged_clause_id": "clause_899",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "২০. নিজস্ব অজ্ঞানে আমদানি পণ্য বা রপ্তানি পণ্য কায়িক পরীক্ষা করার অনুমতি প্রদান করা হলে কাস্টমস স্টেশনের দায়িত্বপ্রাপ্ত কর্মকর্তা সংশ্লিষ্ট কাস্টমস, এক্সাইজ ও ভ্যাট বিভাগ বরাবর পরিশিষ্ট ৭.৩ মোতাবেক কায়িক পরীক্ষা সম্পাদনের জন্য লিখিত অনুরোধ প্রেরণ করবে।",
+        "text_offsets": [
+          0,
+          252
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_90",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_90",
+          "section": "clause_90",
+          "merged_clause_id": "clause_880",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.05,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "১. ঝুঁকি ব্যবস্থাপনা পদ্ধতির প্রয়োগের মাধ্যমে কাস্টমস রিস্ক ম্যানেজমেন্ট কমিশনারেট AEO সনদপ্রাপ্ত আমদানিকারক অথবা রপ্তানিকারক প্রতিষ্ঠানের কেবল সুনির্দিষ্ট সংখ্যক পণ্যচালান কায়িক পরীক্ষণ বা ক্ষেত্রমতে, পরিদর্শনের জন্য রেড লেন (Red Lane)-এ নির্বাচন করবে এবং সংশ্লিষ্ট কাস্টমস স্টেশন উক্ত নির্বাচিত পণ্যচালান কায়িক পরীক্ষণ বা ক্ষেত্র মতো",
+        "text_offsets": [
+          0,
+          335
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_222",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_222",
+          "section": "clause_222",
+          "merged_clause_id": "clause_549",
+          "title": "Definition and Scope of Disputes for ADR",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.05,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "192C. Definition and Scope of Disputes for ADR.- (1) For the purposes of this chapter, \"dispute\" means any case or proceeding pending before any customs authority or any court including Supreme Court of Bangladesh in respect of the levy, assessment, classification collection or refund of duty and taxes and/or, for imposition of fine and/or, penalty, it also includes an assessment objected to in writing to the concerned commissioner by the concerned importer in relation to the determination of customs valuation of that assessment.\n(2) The following disputes may be dealt with ADR,-\n(a) Subject to the provision of section 25 sub-section (1),(2),(4),(5) and(6) customs valuation related disputes, falling under the pre- shipment inspection system or otherwise, arising out of customs assessment and disputes pending with any customs or appellate authority or before any court including the Supreme Court of Bangladesh shall fall under this category; and\n(b) Any other disputes, arising out of submission of Bill of Entry or Bill of Export in case of import or export, as the case may be, or issuance of Demand Notice or show cause Notice in relation to any Bill of Entry or Bill of Export by the concerned customs authorities and pending with any customs or Appellate authority or court including the Supreme Court of Bangladesh falling under this Act, excluding the following-\n(i) fraud or criminal cases and disputes;\n(ii) disputes involving seizure and confiscation of prohibited, restricted, smuggled goods;\n(iii) disputes involving allegations of money laundering;\n[]\n(v) disputes on alleged evasion of duties and taxes through the resort to misdeclaration of [] name and quantity of goods, fraud of documents,",
+        "text_offsets": [
+          0,
+          1719
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_110",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_110",
+          "section": "clause_110",
+          "merged_clause_id": "clause_900",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.047619047619047616,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "২১. কাস্টমস স্টেশনের অনুরোধের পরিপ্রেক্ষিতে অনুরোধ প্রাপ্তির ২ (দুই) কার্যদিবসের মধ্যে কাস্টমস, এক্সাইজ ও ভ্যাট বিভাগের সংশ্লিষ্ট বিভাগীয় কর্মকর্তা পরিশিষ্ট ৭.৪ মোতাবেক প্রতিষ্ঠানের নিজস্ব আমদানী পণ্য বা রপ্তানি পণ্য কায়িক পরীক্ষা করার জন্য এক বা একাধিক কায়িক পরীক্ষণ কর্মকর্তা মনোনয়ন প্রদান করবে।",
+        "text_offsets": [
+          0,
+          297
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_192-AIN_2025_14_Customs_২৯ মে, ২০২৫_clause_2",
+          "clause_id": "20250602_192-AIN_2025_14_Customs_২৯ মে, ২০২৫_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_3000",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:192/2025",
+          "document": "20250602_192-AIN_2025_14_Customs",
+          "source_file": "customs_sros_OCR/20250602_192-AIN_2025_14_Customs/20250602_192-AIN_2025_14_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_192-AIN_2025_14_Customs/20250602_192-AIN_2025_14_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.047619047619047616,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 6,
+        "text": "২। আমদানি ও শুল্কায়ন সংক্রান্ত অন্যান্য বিষয়সহ উপরিবর্ণিত শর্তাবলির দফা (ক) ও (খ) পরিপালন করা হইয়াছে কিনা তাহা সংশ্লিষ্ট শুল্ক",
+        "text_offsets": [
+          0,
+          126
+        ]
+      }
+    ],
+    "context_tokens": 2046,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 46.72,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 4,
+      "sdk_seed_count": 0,
+      "sdk_expanded_candidates": 0,
+      "date_windows": [],
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 46.72,
+  "context_tokens": 2046,
+  "explanation": null,
+  "generation_ms": 14981.32,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2274,
+    "completion_tokens": 17,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 4,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

@@ -1,0 +1,226 @@
+{
+  "case_id": "temporal_mcq:230",
+  "task": "temporal_mcq",
+  "system": "temporal_vector_v2",
+  "thread_id": "cluster_00451_t0",
+  "question": {
+    "question": "Under the 2021-08-29 regulations, what was the primary criteria for determining the committee structure for managing perishable goods?",
+    "options": [
+      "The seniority of the Commissioner",
+      "The value threshold of the consignment",
+      "The geographic location of the Customs Station",
+      "The type of transportation used for import"
+    ]
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not specify the criteria for determining the committee structure for managing perishable goods under the 2021-08-29 regulations. However, the most likely option would be related to the value or nature of the goods, which could influence the committee's composition and responsibilities.\", \"choice_index\": 1}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": 1,
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_vector_v2",
+    "query": "Under the 2021-08-29 regulations, what was the primary criteria for determining the committee structure for managing perishable goods?",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_234",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_234",
+          "section": "clause_234",
+          "merged_clause_id": "clause_561",
+          "title": "Review Committee",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.050031254883575564,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "2[3[193C, Review Committee.- 4[(1) There shall be a Review Committee consisting of such number of members as the Board may determine for the purposes of reviewing any matter related to the Clean Report of Findings (CRF) issued by the pre-shipment inspection agencies appointed by the Government under section 25A.]\n(2) Any person aggrieved by any decision of the Review Committee may prefer an appeal to the Appellate Tribunal constituted under section 196.\n(3) The Appellate Tribunal may, after making such enquiry as it considers necessary and after giving the Commissioner or his authorised representative, the local representative of the concerned pre-shipment inspection agency, and the importer an opportunity of being heard, if they so desire, pass such order as it thinks fit, including fixing the price of the subject goods for the purpose of final assessment.\n(4) No fee shall be payable for an appeal under this section.]",
+        "text_offsets": [
+          0,
+          932
+        ]
+      },
+      {
+        "source": {
+          "id": "20180628_214-AIN_2018_37_Customs_28 June, 2018_clause_6",
+          "clause_id": "20180628_214-AIN_2018_37_Customs_28 June, 2018_clause_6",
+          "section": "clause_6",
+          "merged_clause_id": "clause_1882",
+          "title": "আবেদন দাখিল ও আনুষঙ্গিক বিষয়াদি",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:214/2018",
+          "document": "20180628_214-AIN_2018_37_Customs",
+          "source_file": "customs_sros_OCR/20180628_214-AIN_2018_37_Customs/20180628_214-AIN_2018_37_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20180628_214-AIN_2018_37_Customs/20180628_214-AIN_2018_37_Customs_output.json",
+          "ocr_identifier_date": "2018-06-28",
+          "archive_date": "2018-06-28",
+          "publication_date": null,
+          "issuance_date": "2018-06-28",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.048250360750360745,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": " EO should be provided:- a) Full details of the owners or main shareholders, including the percentage shareholding held. b) Full details of the board members and / or managers. c) Full details of the advisory board, if any, and board of directors. d) Full details of the person in charge of, or exercising control over the management of the EO’s business activities. (Details should include full names and addresses, dates of birth and Identification Numbers (“IDs”) or National Insurance Numbers of the persons concerned.) |\n| 1.1.3 | Details of the person in charge of customs matters within the EO’s business should be provided by the EO. (The details should include full name and address, date of birth and ID or National Insurance Number.) |\n| 1.1.4 | The (commercial) business activities being undertaken by the EO and its role in the ISC (exporter, manufacturer of goods, importer, customs broker, carrier, forwarder, consolidator, warehouse-keeperand temporary storage operator.) should be described briefly (by the EO). If the EO has more than one role, each role should be included and briefly described (by the EO). |\n| 1.1.5 | a) The location(s) involved in customs activities, in this and third countries, should be specified by the EO b) Address (es), including email(s), if applicable, name(s) and telephone number(s) of contact point(s) should also be listed by the EO c) A brief description of (commercial) business activities, if any, conducted by the EO, in third countries should be provided, as follows;- I. the individual locations of the EO’s business and approximate number of employees in each department, II. the site(s) where business activities, outsourced by the EO, are carried out by a third party. |\n| 1.1.6 | The internal organizational structure of the EO’s business and the tasks / responsibilities of each department should be provided by the EO. |\n| 1.1.7 | The number of people employed in the EO’s business should be provided and one of following options (as defined internationally) selected by the EO: Micro / Small / Medium / Large |\n| 1.2.1 | a) The annual turnover figures for the last three sets of completed annual accounts should be provided by the EO. [If a new business, “Not Applicable” (“N/A”) should be stated by the EO.] b) The annual",
+        "text_offsets": [
+          1133,
+          3420
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_39",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_39",
+          "section": "clause_39",
+          "merged_clause_id": "clause_366",
+          "title": "Abatement of duty on damaged, deteriorated, lost, or destroyed goods",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.04548580033812102,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "1[27. Abatement of duty on damaged, deteriorated, lost, or destroyed goods.- 14(1)Where, at the time of first examination, of any imported goods, it is shown by the owner in writing to the satisfaction of an officer not below the rank of an 2[Assistant Commissioner of Customs]-\n(a) that the goods had been damaged or had deteriorated at any time before or during their landing; or\n(b) that the goods 3[* *] had been damaged, at any time after landing but before such examination, by accident and not due to any wilful act, negligence or default of the importer or his agents;\nthe value of such goods shall, on a written application made by the owner of the goods, be appraised by an appropriate officer of Customs, and the owner shall be allowed abatement of duty in proportion to the diminution in value of the gods as so appraised.\n(2) Where it is shown, in writing by the owner of any imported goods to the satisfaction of the 4[Commissioner of Customs] that the goods have been 5[damaged, deteriorated, lost or destroyed] by an accident or force majeure, after importation but before clearance thereof for home consumption, the Commissioner may, on an application made by the owner, furnishing all particulars necessary to establish the fact of such 6[damage, deterioration, loss or destruction], remit or repay any duty chargeable or paid on such goods.\nExplanation.-For the purpose of this sub-section \"force majeure\" means an act of god.]\n7[(3) Where it is shown to the satisfaction of the 4[Commissioner of Customs] that any warehoused goods had been damaged at any time before clearance for home-consumption by an accident or force majeure, the 4[Commissioner of Customs] may, on an application from the owner of the goods furnishing all particulars necessary to establish the fact of such damage, allow the value of such goods to be appraised by an appropriate officer of customs and the owner of the goods shall be allowed abatement of duty in proportion to the diminution in value of the goods as so appraised.]",
+        "text_offsets": [
+          0,
+          2024
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_131",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_131",
+          "section": "clause_131",
+          "merged_clause_id": "clause_458",
+          "title": "Clearance of bonded goods for home-consumption",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.04350951575314078,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "104. Clearance of bonded goods for home-consumption.- Any owner of warehoused goods may, at any time within the period of their warehousing under section 98, clear such goods for home-consumption by paying-\n(a) the duty assessed on such goods under the provisions of this Act; and\n(b) all rent, penalties, interest and other charges payable in respect of such goods6[:\nProvided that necessary permission will have to be taken from 1[Commissioner of Customs (Bond) or any other Commissioner of Customs authorised by the Board] fifteen days in advance in case of Special Bonded Warehouse for special purposes to be determined by the 1[Commissioner of Customs (Bond) or any other Commissioner of Customs authorised by the Board].]",
+        "text_offsets": [
+          0,
+          727
+        ]
+      },
+      {
+        "source": {
+          "id": "20211220_২০ ডিসেম্বর, ২০২১_clause_23",
+          "clause_id": "20211220_২০ ডিসেম্বর, ২০২১_clause_23",
+          "section": "clause_23",
+          "merged_clause_id": "clause_649",
+          "title": "ধ্বংসযোগ্য পণ্যের নিষ্পত্তি প্রক্রিয়া",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20211220",
+          "source_file": "customs_gos_OCR/20211220/20211220_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20211220/20211220_output.json",
+          "ocr_identifier_date": "2021-12-20",
+          "archive_date": "2021-12-20",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.04265734265734266,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "২৩ । ধ্বংসযোগ্য পণ্যের নিষ্পত্তি প্রক্রিয়া:\n\n(১) যে সকল পণ্য ধ্বংসযোগ্য হিসেবে বিবেচিত বা আমদানি নিষিদ্ধ পণ্য তা গুদামের পৃথক স্থানে সংরক্ষণপূর্বক উহার তথ্যাদি সদর দপ্তরের নিলাম বা ধ্বংস কমিটিকে অবহিত করতে হবে।",
+        "text_offsets": [
+          0,
+          211
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 40.24,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 0,
+      "sdk_expanded_candidates": 0,
+      "date_windows": [
+        [
+          "2021-08-29",
+          "2021-08-29"
+        ]
+      ],
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 40.24,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 7155.95,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2262,
+    "completion_tokens": 74,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 1,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

@@ -1,0 +1,243 @@
+{
+  "case_id": "perturbation_detection:116",
+  "task": "perturbation_detection",
+  "system": "vector",
+  "thread_id": "cluster_00079_t0",
+  "question": {
+    "statement": "Under the 2013-06-06 SRO, importers are required to specify their chosen inspection agency only after the goods have arrived at the customs port.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not contain any information related to an SRO from 2013-06-06 or any regulation that specifies importers must choose an inspection agency after goods have arrived at the customs port. The documents provided are from different dates and do not mention such a requirement.\", \"verdict\": \"INCORRECT\"}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "vector",
+    "query": "Under the 2013-06-06 SRO, importers are required to specify their chosen inspection agency only after the goods have arrived at the customs port.",
+    "as_of": "2013-06-06",
+    "date_resolution": "single dated reference",
+    "evidence": [
+      {
+        "source": {
+          "id": "20100610_194-AIN_2010_2312-Customs_১০ জুন, ২০১০_clause_1",
+          "clause_id": "20100610_194-AIN_2010_2312-Customs_১০ জুন, ২০১০_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_1270",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:194/2010",
+          "document": "20100610_194-AIN_2010_2312-Customs",
+          "source_file": "customs_sros_OCR/20100610_194-AIN_2010_2312-Customs/20100610_194-AIN_2010_2312-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20100610_194-AIN_2010_2312-Customs/20100610_194-AIN_2010_2312-Customs_output.json",
+          "ocr_identifier_date": "2010-06-10",
+          "archive_date": "2010-06-10",
+          "publication_date": null,
+          "issuance_date": "2010-06-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8608633279800415,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": "১। শুধুমাত্র বাংলাদেশে চলাচলকারী ভিন্ন দেশের বিমান সংস্থা কর্তৃক আমদানিয় পণ্য এই প্রজ্ঞাপনে বর্ণিত সুবিধা পাইবে;",
+        "text_offsets": [
+          0,
+          113
+        ]
+      },
+      {
+        "source": {
+          "id": "20150701_213-AIN_2015_50-Customs_১ জুলাই, ২০১৫_clause_5",
+          "clause_id": "20150701_213-AIN_2015_50-Customs_১ জুলাই, ২০১৫_clause_5",
+          "section": "clause_5",
+          "merged_clause_id": "clause_1571",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:213/2015",
+          "document": "20150701_213-AIN_2015_50-Customs",
+          "source_file": "customs_sros_OCR/20150701_213-AIN_2015_50-Customs/20150701_213-AIN_2015_50-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20150701_213-AIN_2015_50-Customs/20150701_213-AIN_2015_50-Customs_output.json",
+          "ocr_identifier_date": "2015-07-01",
+          "archive_date": "2015-07-01",
+          "publication_date": null,
+          "issuance_date": "2015-07-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8606889247894287,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "(৫) হাই-টেক পার্কে অবস্থিত কোন শিল্প প্রতিষ্ঠান এই প্রজ্ঞাপনের আওতায় কেবলমাত্র একবার যানবাহন আমদানি করিতে পারিবে।",
+        "text_offsets": [
+          0,
+          114
+        ]
+      },
+      {
+        "source": {
+          "id": "20210603_119-AIN_2021_08_Customs_২৪ মে, ২০২১ খ্রিস্টাব্দ_clause_2",
+          "clause_id": "20210603_119-AIN_2021_08_Customs_২৪ মে, ২০২১ খ্রিস্টাব্দ_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_2083",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:119/2021",
+          "document": "20210603_119-AIN_2021_08_Customs",
+          "source_file": "customs_sros_OCR/20210603_119-AIN_2021_08_Customs/20210603_119-AIN_2021_08_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20210603_119-AIN_2021_08_Customs/20210603_119-AIN_2021_08_Customs_output.json",
+          "ocr_identifier_date": "2021-05-24",
+          "archive_date": "2021-06-03",
+          "publication_date": null,
+          "issuance_date": "2021-05-24",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8564498424530029,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "২। সংশ্লিষ্ট মূল্য সংযোজন কর কর্তৃপক্ষ এই প্রজ্ঞাপনের অধীন আমদানিকৃত পণ্য যথাযথ উদ্দেশ্যে ব্যবহার করা হইয়াছে কিনা তাহা যাচাইপূর্বক পণ্যচালান আমদানির ৬ (ছয়) মাসের মধ্যে সংশ্লিষ্ট কাস্টম হাউস বা কাস্টমস স্টেশন এর কমিশনার বরাবর একটি প্রতিবেদন প্রেরণ করিবেন।",
+        "text_offsets": [
+          0,
+          254
+        ]
+      },
+      {
+        "source": {
+          "id": "20160602_152-AIN_2016_14-Customs_২ জুন, ২০১৬_clause_4",
+          "clause_id": "20160602_152-AIN_2016_14-Customs_২ জুন, ২০১৬_clause_4",
+          "section": "clause_4",
+          "merged_clause_id": "clause_1606",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:152/2016",
+          "document": "20160602_152-AIN_2016_14-Customs",
+          "source_file": "customs_sros_OCR/20160602_152-AIN_2016_14-Customs/20160602_152-AIN_2016_14-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20160602_152-AIN_2016_14-Customs/20160602_152-AIN_2016_14-Customs_output.json",
+          "ocr_identifier_date": "2016-06-02",
+          "archive_date": "2016-06-02",
+          "publication_date": null,
+          "issuance_date": "2016-06-02",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8561372756958008,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": "(৩) আমদানিকৃত উপকরণ নিজস্ব শিল্প ব্যতীত অন্য কোথাও ব্যবহার করা হইবে না এবং আমদানিকৃত উপকরণ অনভিধ কাজে ব্যবহার বা হস্তান্তর করা হইলে আরোপণীয় শুল্ক-কর পরিশোধসহ Customs Act, 1969 এর অধীনে যে কোনো আইনানুগ শাস্তি মানিয়া নিতে বাধ্য থাকিবেন মর্মে আমদানিকারক কর্তৃক যথাযথ মূল্যমানের নন-জুডিশিয়াল স্ট্যাম্পে পরিশিষ্ট-২ অনুযায়ী একটি অঙ্গীকারনামা সংশ্লিষ্ট কাস্টমস কর্তৃপক্ষের নিকট দাখিল করিতে হইবে।",
+        "text_offsets": [
+          0,
+          390
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_109",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_109",
+          "section": "clause_109",
+          "merged_clause_id": "clause_899",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.855280876159668,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 5,
+        "text": "২০. নিজস্ব অজ্ঞানে আমদানি পণ্য বা রপ্তানি পণ্য কায়িক পরীক্ষা করার অনুমতি প্রদান করা হলে কাস্টমস স্টেশনের দায়িত্বপ্রাপ্ত কর্মকর্তা সংশ্লিষ্ট কাস্টমস, এক্সাইজ ও ভ্যাট বিভাগ বরাবর পরিশিষ্ট ৭.৩ মোতাবেক কায়িক পরীক্ষা সম্পাদনের জন্য লিখিত অনুরোধ প্রেরণ করবে।",
+        "text_offsets": [
+          0,
+          252
+        ]
+      },
+      {
+        "source": {
+          "id": "20160602_148-AIN_2016_10-Customs_২ জুন, ২০১৬_clause_9",
+          "clause_id": "20160602_148-AIN_2016_10-Customs_২ জুন, ২০১৬_clause_9",
+          "section": "clause_9",
+          "merged_clause_id": "clause_1598",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:148/2016",
+          "document": "20160602_148-AIN_2016_10-Customs",
+          "source_file": "customs_sros_OCR/20160602_148-AIN_2016_10-Customs/20160602_148-AIN_2016_10-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20160602_148-AIN_2016_10-Customs/20160602_148-AIN_2016_10-Customs_output.json",
+          "ocr_identifier_date": "2016-06-02",
+          "archive_date": "2016-06-02",
+          "publication_date": null,
+          "issuance_date": "2016-06-02",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8497119545936584,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 6,
+        "text": "(৮) কোন আমদানিকারক এই প্রজ্ঞাপনে প্রদত্ত রেয়াতি সুবিধার অপব্যবহার করিয়াছেন বা করিতেছেন মর্মে ৭ নং শর্তে উল্লিখিত কর্তৃপক্ষ হইতে সুন",
+        "text_offsets": [
+          0,
+          133
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 17.05,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 17.05,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 18193.12,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2243,
+    "completion_tokens": 76,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 2,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

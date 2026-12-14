@@ -1,0 +1,223 @@
+{
+  "case_id": "event_sorting:2",
+  "task": "event_sorting",
+  "system": "vector",
+  "thread_id": "cluster_00001_t2",
+  "question": {
+    "question": "Arrange these events in chronological order based on the evolution of transit and transhipment procedures.",
+    "events_shuffled": [
+      "The customs authority mandates the use of electronic seal and lock systems for containerized transit, requiring verification of seal integrity and lock numbers at the destination.",
+      "Customs officers are required to secure transit and transhipment goods using physical seals signed by an official during vehicle transfers.",
+      "Detailed procedures for transit and transhipment are established, including the requirement for specific declaration on import manifests and the collection of fees based on cargo type and transport mode."
+    ]
+  },
+  "answer": "{\"ordered_indices\": [1, 2, 0]}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": [
+      1,
+      2,
+      0
+    ],
+    "method": "json_indices",
+    "format_failure": false,
+    "kendall_tau": 0.33333333333333337,
+    "pairwise_accuracy": 0.6666666666666666
+  },
+  "trace": {
+    "system": "vector",
+    "query": "The customs authority mandates the use of electronic seal and lock systems for containerized transit, requiring verification of seal integrity and lock numbers at the destination.\nCustoms officers are required to secure transit and transhipment goods using physical seals signed by an official during vehicle transfers.\nDetailed procedures for transit and transhipment are established, including the requirement for specific declaration on import manifests and the collection of fees based on cargo type and transport mode.",
+    "as_of": null,
+    "date_resolution": "unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_58",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_58",
+          "section": "clause_58",
+          "merged_clause_id": "clause_385",
+          "title": "Signature and contents of import manifest and amendment thereof",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8605479598045349,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": "45. Signature and contents of import manifest and amendment thereof.- (1) Every manifest delivered under section 43 or section 44 shall be signed by the person-in-charge of the conveyance or his duly authorised agent and shall specify all goods imported in such conveyance showing separately all goods, if any, intended to be landed, transhipped, transited or taken on to another customs-station or to a destination outside 1[Bangladesh] and stores intended for consumption at the customs-station or in the outward voyage or journey, and shall be made out in such form and contain such further particulars as the Board may from time to time direct 2[:]\n3[Provided that the manifest transmitted to the Customs computer system by a registered user shall be deemed to have been signed by him.]\n(2) The appropriate officer shall permit the person-in-charge of a conveyance or his duly authorised agent to correct any obvious error in the import manifest or to supply any omission which in the opinion of such officer results from accident or inadvertence, by furnishing an amended or supplementary import manifest and shall levy thereon such fees as the Board from time to time directs.\n4[(3) Notwithstanding anything contained in sub-section (2), the Board may specify, by special Order, the manner, conditions, limitations or restrictions under which the appropriate officer shall permit the person-in-charge of a conveyance, or his duly authorised agent, to submit an amended or supplementary import manifest in special circumstances and shall levy thereon such fees as the Board may direct.]",
+        "text_offsets": [
+          0,
+          1591
+        ]
+      },
+      {
+        "source": {
+          "id": "20240331_._._৩১ মার্চ, ২০২৪_clause_7",
+          "clause_id": "20240331_._._৩১ মার্চ, ২০২৪_clause_7",
+          "section": "clause_7",
+          "merged_clause_id": "clause_2557",
+          "title": "সেবা প্রদানকারীর দায়িত্ব",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": null,
+          "document": "20240331_._.",
+          "source_file": "customs_sros_OCR/20240331_._./20240331_._._output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240331_._./20240331_._._output.json",
+          "ocr_identifier_date": "2024-03-31",
+          "archive_date": "2024-03-31",
+          "publication_date": null,
+          "issuance_date": "2024-03-31",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.857514500617981,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "৭। সেবা প্রদানকারীর দায়িত্ব।—সেবা প্রদানকারীর দায়িত্ব হইবে নিম্নরূপ, যথা:—\n(ক) সেবা প্রদানকারী প্রতিষ্ঠান উহার উপর প্রযোজ্য সংযোজন কর, আয়কর, অগ্রিম আয়কর, চার্জ ও ফি, ইত্যাদি যথাসময়ে চুক্তির শর্ত অনুযায়ী পরিশোধ করিবে;\n(খ) সেবা প্রদানকারী প্রতিষ্ঠানের ই-লক ডিভাইসটি পণ্যের নিরাপত্তার জন্য কন্টেইনার, কাভার্ডভ্যান, ট্রাক, রেলওয়ে ওয়াগন বা কার্গো ভেসেলের হ্যাচসহ সকল ধরনের পরিবহন মাধ্যমে ব্যবহার উপযোগী হইতে হইবে ও অন্তর্নিহিত ব্যাটারির (built-in battery) ব্যবস্থা থাকিতে হইবে এবং কার্যাবলি সম্পাদনে",
+        "text_offsets": [
+          0,
+          502
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_66",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_66",
+          "section": "clause_66",
+          "merged_clause_id": "clause_393",
+          "title": "Application for port-clearance of vessels",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.851417601108551,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "53. Application for port-clearance of vessels.- (1) Every application for port-clearance Shall be made by the master of a vessel at least twenty-four hours before the intended departure of the vessel:\nProvided that the 1[Commissioner of Customs] or an officer authorised by him in this behalf may for special reasons to be recorded allow a shorter period for the delivery of the said application2[:]\n3[Provided further that when the master is a registered user, he may make the application under this sub-section by transmitting it to the Customs computer system, and an application so transmitted shall be deemed to have been duly signed by him.]\n(2) The master shall, at the time of applying for port-clearance,-\n(a) deliver to the appropriate officer an export manifest in duplicate in such form as may from time to time be prescribed by the Board signed by such master specifying all goods to be exported in the vessel and showing separately all goods and stores entered in the import manifest, and not landed or consumed on board or transhipped;\n(b) deliver to the appropriate officer such bills of export or other documents as such officer acting under the general instructions of the 1[Commissioner of Customs] requires; and\n(c) answer such questions respecting the departure and destination of the vessel as are put to him by the appropriate officer2[:\nProvided that if the master is a registered user, he may transmit to the Customs computer system the export manifest and other documents specified at clauses (b) and (c) and the documents so transmitted shall be deemed to have been signed by him for the purposes of this section.]\n(3) The provisions of section 45, relating to the amendment of import manifest shall, mutatis mutandis, apply also to export manifest delivered under this section or under section 54.",
+        "text_offsets": [
+          0,
+          1825
+        ]
+      },
+      {
+        "source": {
+          "id": "20250217_2024_2024-06-06_clause_25",
+          "clause_id": "20250217_2024_2024-06-06_clause_25",
+          "section": "clause_25",
+          "merged_clause_id": "clause_1138",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20250217_2024",
+          "source_file": "customs_rules_OCR/20250217_2024/20250217_2024_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20250217_2024/20250217_2024_output.json",
+          "ocr_identifier_date": "2024-06-06",
+          "archive_date": "2025-02-17",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8509622812271118,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": "5.4.2 (a) The measures put in place to prevent unauthorized access to and / or tampering with cargo units, particularly in open storage areas, should be described by the EO. Examples include:—\n- constant supervision,\n- training staff and making them aware of risks,\n- proper use of seals,\n- instructions on procedures to follow in the case of unauthorized entry.\n\n(b) Are these measures set down in instructions for the staff of the EO?\nIf Yes, a brief description of the instructions or a reference to its name / number should be provided by the EO.\nIf No, an explanation should be required from the EO as to how unauthorized access to and / or tampering with cargo units, particularly in open storage areas is controlled.\nYes No",
+        "text_offsets": [
+          0,
+          730
+        ]
+      },
+      {
+        "source": {
+          "id": "20250216_SRO-217-Ain-2024-67-Customs_৬ জুন, ২০২৪_clause_5",
+          "clause_id": "20250216_SRO-217-Ain-2024-67-Customs_৬ জুন, ২০২৪_clause_5",
+          "section": "clause_5",
+          "merged_clause_id": "clause_1070",
+          "title": "অথরাইজড ইকোনোমিক অপারেটর (AEO) হিসাবে আবেদনের যোগ্যতা",
+          "kind": "clause",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20250216_SRO-217-Ain-2024-67-Customs",
+          "source_file": "customs_rules_OCR/20250216_SRO-217-Ain-2024-67-Customs/20250216_SRO-217-Ain-2024-67-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20250216_SRO-217-Ain-2024-67-Customs/20250216_SRO-217-Ain-2024-67-Customs_output.json",
+          "ocr_identifier_date": "2024-06-06",
+          "archive_date": "2025-02-16",
+          "publication_date": null,
+          "issuance_date": "2024-06-04",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8488059639930725,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 5,
+        "text": " If Yes, a brief description of the requirements or a reference to the name(s) / number(s) of the related instructions should be provided by the EO. If such instructions are detailed elsewhere, a reference to the specific sub-section is sufficient. If No, how are particular security and safety requirements for goods imported / exported catered for by the EO? | Yes / No |\n| 5.1.8 (a) | Is a security service provider used by the EO? If so, the usual details should be provided by the EO. | Yes / No |\n| 5.1.8 (b) | Has this (security) service provider made a threat assessment of the business activities of the EO? If Yes, the identified security risks,",
+        "text_offsets": [
+          35556,
+          36211
+        ]
+      }
+    ],
+    "context_tokens": 2044,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 46.14,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 46.14,
+  "context_tokens": 2044,
+  "explanation": null,
+  "generation_ms": 15666.57,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2285,
+    "completion_tokens": 14,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 4,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

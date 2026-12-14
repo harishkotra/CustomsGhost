@@ -1,0 +1,194 @@
+{
+  "case_id": "event_sorting:36",
+  "task": "event_sorting",
+  "system": "vector",
+  "thread_id": "cluster_00035_t0",
+  "question": {
+    "question": "Arrange these events in chronological order (earliest first).",
+    "events_shuffled": [
+      "Authorities gain the power to suspend the Business Identification Number and operational licenses of entities that fail to submit required documentation or undergo audits.",
+      "Customs officials are mandated to verify the authenticity of the Business Identification Number using online databases to prevent processing delays during customs clearance.",
+      "The Business Identification Number is introduced as a required data field for applicants seeking an advance ruling on the classification of goods.",
+      "Errors in the Business Identification Number within cargo declarations are formally classified as serious procedural violations requiring senior official approval."
+    ]
+  },
+  "answer": "{\"ordered_indices\": [2, 1, 3, 0]}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": [
+      2,
+      1,
+      3,
+      0
+    ],
+    "method": "json_indices",
+    "format_failure": false,
+    "kendall_tau": 0.6666666666666669,
+    "pairwise_accuracy": 0.8333333333333334
+  },
+  "trace": {
+    "system": "vector",
+    "query": "Authorities gain the power to suspend the Business Identification Number and operational licenses of entities that fail to submit required documentation or undergo audits.\nCustoms officials are mandated to verify the authenticity of the Business Identification Number using online databases to prevent processing delays during customs clearance.\nThe Business Identification Number is introduced as a required data field for applicants seeking an advance ruling on the classification of goods.\nErrors in the Business Identification Number within cargo declarations are formally classified as serious procedural violations requiring senior official approval.",
+    "as_of": null,
+    "date_resolution": "unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_39",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_39",
+          "section": "clause_39",
+          "merged_clause_id": "clause_366",
+          "title": "Abatement of duty on damaged, deteriorated, lost, or destroyed goods",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8472409248352051,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": "1[27. Abatement of duty on damaged, deteriorated, lost, or destroyed goods.- 14(1)Where, at the time of first examination, of any imported goods, it is shown by the owner in writing to the satisfaction of an officer not below the rank of an 2[Assistant Commissioner of Customs]-\n(a) that the goods had been damaged or had deteriorated at any time before or during their landing; or\n(b) that the goods 3[* *] had been damaged, at any time after landing but before such examination, by accident and not due to any wilful act, negligence or default of the importer or his agents;\nthe value of such goods shall, on a written application made by the owner of the goods, be appraised by an appropriate officer of Customs, and the owner shall be allowed abatement of duty in proportion to the diminution in value of the gods as so appraised.\n(2) Where it is shown, in writing by the owner of any imported goods to the satisfaction of the 4[Commissioner of Customs] that the goods have been 5[damaged, deteriorated, lost or destroyed] by an accident or force majeure, after importation but before clearance thereof for home consumption, the Commissioner may, on an application made by the owner, furnishing all particulars necessary to establish the fact of such 6[damage, deterioration, loss or destruction], remit or repay any duty chargeable or paid on such goods.\nExplanation.-For the purpose of this sub-section \"force majeure\" means an act of god.]\n7[(3) Where it is shown to the satisfaction of the 4[Commissioner of Customs] that any warehoused goods had been damaged at any time before clearance for home-consumption by an accident or force majeure, the 4[Commissioner of Customs] may, on an application from the owner of the goods furnishing all particulars necessary to establish the fact of such damage, allow the value of such goods to be appraised by an appropriate officer of customs and the owner of the goods shall be allowed abatement of duty in proportion to the diminution in value of the goods as so appraised.]",
+        "text_offsets": [
+          0,
+          2024
+        ]
+      },
+      {
+        "source": {
+          "id": "20250216_SRO-217-Ain-2024-67-Customs_৬ জুন, ২০২৪_clause_5",
+          "clause_id": "20250216_SRO-217-Ain-2024-67-Customs_৬ জুন, ২০২৪_clause_5",
+          "section": "clause_5",
+          "merged_clause_id": "clause_1070",
+          "title": "অথরাইজড ইকোনোমিক অপারেটর (AEO) হিসাবে আবেদনের যোগ্যতা",
+          "kind": "clause",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20250216_SRO-217-Ain-2024-67-Customs",
+          "source_file": "customs_rules_OCR/20250216_SRO-217-Ain-2024-67-Customs/20250216_SRO-217-Ain-2024-67-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20250216_SRO-217-Ain-2024-67-Customs/20250216_SRO-217-Ain-2024-67-Customs_output.json",
+          "ocr_identifier_date": "2024-06-06",
+          "archive_date": "2025-02-16",
+          "publication_date": null,
+          "issuance_date": "2024-06-04",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8463453054428101,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": ") | How does it cover the following risks? (i) Incorrect and / or incomplete recording of transactions in the accounting system. (ii) Use of incorrect, permanent or out-of-date data, such as, number of articles and tariff codes. (iii) Inadequate control of the processes within the business. |  |\n| 3.4.1 | (a) Is there a procedure, put in place by the EO for the registration procedure (physically and in the records) of the flow of goods starting from their arrival, storage, manufacture and shipment, who keeps the records, and where the records are kept? (b) If Yes, the procedure should be described briefly or a reference made to its name / number provided by the EO. (c) If No, how is the registration carried out by the EO? | Yes / No |\n| 3.4.2 | (a) Is there a procedure put in place by the EO for checking stock levels, including the frequency of those checks and how discrepancies are handled, for example, stocktaking and inventory? (b) If Yes, the procedure should be described briefly by the EO or a reference made to its name / number should be provided by the EO. (c) If No, how are stock levels, stocktaking, discrepancies, etc. carried out by the EO? | Yes / No |\n| 3.5.1 | (a) Are there documented procedures, in place by the EO, for verifying the accuracy of customs declarations, including those submitted, for example, by a customs broker or a freight forwarder? (b) If Yes, the procedures should be described briefly by the EO or a reference made to their names / numbers should be provided by the EO. (c) If No, how is the accuracy of customs declarations verified by the EO? | Yes / No |\n| 3.5.2 (a) | Are there instructions in place by the EO, relating to the notification of irregularities, (suspicion of theft, burglary or smuggling connected with customs-related goods), to customs or other OGAs? If No, how are irregularities notified by the EO to customs or other OGAs? | Yes / No |\n| 3.5.2 (b) | Are these instructions documented (work instructions, manuals, guidance material)? If Yes, the instructions should be described briefly or a reference made to their names / numbers should be provided by the EO. | Yes / No |\n|",
+        "text_offsets": [
+          29557,
+          31710
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_104",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_104",
+          "section": "clause_104",
+          "merged_clause_id": "clause_431",
+          "title": "Clearance for home-consumption",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8463354110717773,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "83. Clearance for home-consumption.- 3[1] When the owner of any goods entered for home-consumption and assessed under section 80 has paid the import duty and other charges, if any in respect of the same, the appropriate officer, if he is satisfied that the import of the goods is not prohibited or in breach of any restrictions or conditions applying to the importer of such goods, may make an order for the clearance of the same.\n3[(2) Notwithstanding anything contained in sub-section (1) the importer or a class of importers for any goods, notified under section 80(3), shall be allowed clearance without any formal order under sub-section(1) of this section and such goods shall be deemed to have been duly allowed to pass.]\n25[(3) The Board may, by special order, in the public interest, allow any government or semi-government organization or statutory public authority to take clearance of goods without paying the import duty and other charges on submission of a guarantee that such duty and charges shall be paid within specific period to be determined by the Board.]",
+        "text_offsets": [
+          0,
+          1076
+        ]
+      },
+      {
+        "source": {
+          "id": "20180628_214-AIN_2018_37_Customs_28 June, 2018_clause_6",
+          "clause_id": "20180628_214-AIN_2018_37_Customs_28 June, 2018_clause_6",
+          "section": "clause_6",
+          "merged_clause_id": "clause_1882",
+          "title": "আবেদন দাখিল ও আনুষঙ্গিক বিষয়াদি",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:214/2018",
+          "document": "20180628_214-AIN_2018_37_Customs",
+          "source_file": "customs_sros_OCR/20180628_214-AIN_2018_37_Customs/20180628_214-AIN_2018_37_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20180628_214-AIN_2018_37_Customs/20180628_214-AIN_2018_37_Customs_output.json",
+          "ocr_identifier_date": "2018-06-28",
+          "archive_date": "2018-06-28",
+          "publication_date": null,
+          "issuance_date": "2018-06-28",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.845913290977478,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": " the EO or a reference made to its name / number should be provided by the EO If No, the EO should describe how the computer files are checked [Yes / No] b) How does it cover the following risks? i) Incorrect and / or incomplete recording of transactions in the accounting system. ii) Use of incorrect, permanent or out-of-date data, such as, number of articles and tariff codes. iii) Inadequate control of the processes within the business. |\n| 3.4.1 | a) Is there a procedure, put in place by the EO for the registration procedure (physically and in the records) of the flow of goods starting from their arrival, storage, manufacture and shipment, who keeps the records, and where the records are kept? b) If Yes, the procedure should be described briefly or a reference made to its name / number provided by the EO. c) If No, how is the registration carried out by the EO? [Yes / No] |\n| 3.4.2 | A) Is there a procedure put in place by the EO for checking stock levels, including the frequency of those checks and how discrepancies are handled, for example, stocktaking and inventory? b) If Yes, the procedure should be described briefly by the EO or a reference made to its name / number should be provided by the EO. c) If No, how are stock levels, stocktaking, discrepancies, etc. carried out by the EO? [Yes / No] |\n| 3.5.1 | a) Are there documented procedures, in place by the EO, for verifying the accuracy of customs declarations, including those submitted, for example, by a customs broker or a freight forwarder? b) If Yes, the procedures should be described briefly by the EO or a reference made to their names /",
+        "text_offsets": [
+          8888,
+          10513
+        ]
+      }
+    ],
+    "context_tokens": 2044,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 54.92,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 54.92,
+  "context_tokens": 2044,
+  "explanation": null,
+  "generation_ms": 14842.43,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2290,
+    "completion_tokens": 17,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 4,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

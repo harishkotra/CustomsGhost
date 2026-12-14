@@ -1,0 +1,212 @@
+{
+  "case_id": "perturbation_detection:245",
+  "task": "perturbation_detection",
+  "system": "vector",
+  "thread_id": "cluster_00300_t1",
+  "question": {
+    "statement": "The appropriate officer of customs has the authority to refuse port clearance to a vessel only if the owner fails to pay the required taxes.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not contain specific information about the authority of the appropriate officer to refuse port clearance based on the failure to pay required taxes. The documents focus on penalties for departure without authority or failure to bring-to, and other administrative procedures. The statement makes an assumption about tax payment requirements that is not directly addressed in the given documents.\", \"verdict\": \"INCORRECT\"}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "vector",
+    "query": "The appropriate officer of customs has the authority to refuse port clearance to a vessel only if the owner fails to pay the required taxes.",
+    "as_of": null,
+    "date_resolution": "unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_210",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_210",
+          "section": "clause_210",
+          "merged_clause_id": "clause_537",
+          "title": "Levy of penalty for departure without authority or failure to bring-to",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8677345514297485,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": "183. Levy of penalty for departure without authority or failure to bring-to.- (1) If any conveyance actually departs without a port clearance or permission in writing or, in the case of a vessel, after having failed to bring-to when required at any station appointed under section 14, the penalty to which the person-in-charge of such conveyance is liable may be adjudged by the appropriate officer of any customs-station, to which such conveyance proceeds, or in which it for the time being is.\n(2) A certificate in respect of such departure or failure to bring-to when required, purporting to be signed by the appropriate officer of the customs-station from which the conveyance is stated to have so departed, shall be prima facie proof of the fact so stated.",
+        "text_offsets": [
+          0,
+          761
+        ]
+      },
+      {
+        "source": {
+          "id": "20160602_148-AIN_2016_10-Customs_২ জুন, ২০১৬_clause_9",
+          "clause_id": "20160602_148-AIN_2016_10-Customs_২ জুন, ২০১৬_clause_9",
+          "section": "clause_9",
+          "merged_clause_id": "clause_1598",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:148/2016",
+          "document": "20160602_148-AIN_2016_10-Customs",
+          "source_file": "customs_sros_OCR/20160602_148-AIN_2016_10-Customs/20160602_148-AIN_2016_10-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20160602_148-AIN_2016_10-Customs/20160602_148-AIN_2016_10-Customs_output.json",
+          "ocr_identifier_date": "2016-06-02",
+          "archive_date": "2016-06-02",
+          "publication_date": null,
+          "issuance_date": "2016-06-02",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8645824193954468,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "(৮) কোন আমদানিকারক এই প্রজ্ঞাপনে প্রদত্ত রেয়াতি সুবিধার অপব্যবহার করিয়াছেন বা করিতেছেন মর্মে ৭ নং শর্তে উল্লিখিত কর্তৃপক্ষ হইতে সুনির্দিষ্ট প্রামাণিক অভিযোগ পাওয়া গেলে সংশ্লিষ্ট কাস্টম হাউস বা কাস্টমস স্টেশন কর্তৃপক্ষ উক্ত অভিযোগের নিষ্পত্তি না হওয়া পর্যন্ত উক্ত আমদানিকারকগণকে এই প্রজ্ঞাপনের অধীন রেয়াতি সুবিধা প্রদান স্থগিত রাখিবেন।",
+        "text_offsets": [
+          0,
+          339
+        ]
+      },
+      {
+        "source": {
+          "id": "20190820_Special_১৯/০৮/২০১৯_clause_1",
+          "clause_id": "20190820_Special_১৯/০৮/২০১৯_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_626",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20190820_Special",
+          "source_file": "customs_gos_OCR/20190820_Special/20190820_Special_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20190820_Special/20190820_Special_output.json",
+          "ocr_identifier_date": null,
+          "archive_date": "2019-08-20",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.853943943977356,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "২। এমতাবস্থায়, The Customs Act, 1969 এর section 20 এবং মূল্য সংযোজন কর ও সম্পূরক শুল্ক আইন, ২০১২ এর ধারা ১২৬ (১) এ প্রদত্ত ক্ষমতাবলে আমদানিকৃত গাড়িটি (Toyota Land cruiser-v8 Chasis: JTMHV05JX04271792, Model: 2018) খালাসের ক্ষেত্রে প্রযোজ্য সমুদয় আমদানি শুল্ক, মূল্য সংযোজন কর ও সম্পূরক শুল্ক হইতে নিম্নলিখিত শর্তসাপেক্ষে অব্যাহতি প্রদান করা হলো।\n\nশর্ত\n\n(১) আমদানিকৃত গাড়ী আমদানির পরবর্তী পাঁচ বৎসরের মধ্যে অন্যত্র হস্তান্তর বা বিক্রয় করা যাইবে না। তবে শর্ত থাকে যে, গাড়ী আমদানির পর পাঁচ বৎসর অতিবাহিত হইবার পূর্বে উক্ত গাড়",
+        "text_offsets": [
+          0,
+          522
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_164-AIN_2024_16_Customs_২৯ মে, ২০২৪_clause_6",
+          "clause_id": "20240606_164-AIN_2024_16_Customs_২৯ মে, ২০২৪_clause_6",
+          "section": "clause_6",
+          "merged_clause_id": "clause_2579",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:164/2024",
+          "document": "20240606_164-AIN_2024_16_Customs",
+          "source_file": "customs_sros_OCR/20240606_164-AIN_2024_16_Customs/20240606_164-AIN_2024_16_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_164-AIN_2024_16_Customs/20240606_164-AIN_2024_16_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8527766466140747,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": "৬। কোনো আমদানিকারক এই প্রজ্ঞাপনে প্রদত্ত রেয়াতি সুবিধার অপব্যবহার করিয়াছেন বা করিতেছেন মর্মে দফা (৫) এ উল্লিখিত কর্তৃপক্ষ হইতে সুনির্দিষ্ট প্রামাণিক তথ্য সংবলিত অভিযোগ পাওয়া গেলে সংশ্লিষ্ট কাস্টম হাউস বা কাস্টমস স্টেশন কর্তৃপক্ষ উক্ত অভিযোগের নিষ্পত্তি না হওয়া পর্যন্ত উক্ত আমদানিকারকগণকে এই প্রজ্ঞাপনের অধীন রেয়াতি সুবিধা প্রদান স্থগিত রাখিবে।",
+        "text_offsets": [
+          0,
+          344
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_104",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_104",
+          "section": "clause_104",
+          "merged_clause_id": "clause_431",
+          "title": "Clearance for home-consumption",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8525063991546631,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 5,
+        "text": "83. Clearance for home-consumption.- 3[1] When the owner of any goods entered for home-consumption and assessed under section 80 has paid the import duty and other charges, if any in respect of the same, the appropriate officer, if he is satisfied that the import of the goods is not prohibited or in breach of any restrictions or conditions applying to the importer of such goods, may make an order for the clearance of the same.\n3[(2) Notwithstanding anything contained in sub-section (1) the importer or a class of importers for any goods, notified under section 80(3), shall be allowed clearance without any formal order under sub-section(1) of this section and such goods shall be deemed to have been duly allowed to pass.]\n25[(3) The Board may, by special order, in the",
+        "text_offsets": [
+          0,
+          775
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 18.9,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 18.9,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 17960.28,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2228,
+    "completion_tokens": 82,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 4,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

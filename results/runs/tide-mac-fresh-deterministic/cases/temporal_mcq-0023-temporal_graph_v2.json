@@ -1,0 +1,195 @@
+{
+  "case_id": "temporal_mcq:23",
+  "task": "temporal_mcq",
+  "system": "temporal_graph_v2",
+  "thread_id": "cluster_00018_t0",
+  "question": {
+    "question": "What was the frequency of audits for an Authorized Economic Operator's activities as mandated by the AEO Rules 2018?",
+    "options": [
+      "Annually",
+      "Every two years",
+      "Every three years",
+      "Every five years"
+    ]
+  },
+  "answer": "{\"reasoning\": \"The document states that the committee can undertake an audit of the Authorized Economic Operator's activities every 3 years or at any time as needed.\", \"choice_index\": 2}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": 2,
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_graph_v2",
+    "query": "What was the frequency of audits for an Authorized Economic Operator's activities as mandated by the AEO Rules 2018?",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "20180628_214-AIN_2018_37_Customs_28 June, 2018_clause_6",
+          "clause_id": "20180628_214-AIN_2018_37_Customs_28 June, 2018_clause_6",
+          "section": "clause_6",
+          "merged_clause_id": "clause_1882",
+          "title": "আবেদন দাখিল ও আনুষঙ্গিক বিষয়াদি",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:214/2018",
+          "document": "20180628_214-AIN_2018_37_Customs",
+          "source_file": "customs_sros_OCR/20180628_214-AIN_2018_37_Customs/20180628_214-AIN_2018_37_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20180628_214-AIN_2018_37_Customs/20180628_214-AIN_2018_37_Customs_output.json",
+          "ocr_identifier_date": "2018-06-28",
+          "archive_date": "2018-06-28",
+          "publication_date": null,
+          "issuance_date": "2018-06-28",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.07766666666666666,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": ", the name, address and approved identification number of the representative, for example, customs broker, should be included by the EO [Yes / No] c) Does the EO represent other persons in customs formalities? If Yes, who and how (directly or indirectly)? (The most significant clients should be named.) [Yes / No] |\n| 2.1.1 | Have infringements of customs and taxation rules been detected in respect of the EO, in the last three years? If so, they should be briefly described by the EO with reference to the following factors: Minor infringements / repeated infringements / serious infringements a) How were the infringements notified by the EO, to customs / tax authority / relevant governmental agencies? b) What quality assurance measures were introduced by the EO to avoid a recurrence of such infringements? c) Are notes kept by the EO of these quality assurance measures? d) Are there written procedures in place to cater for a), b) and c)? If Yes, a brief description of the procedures should be provided by the EO or a reference to the name(s) / number(s) of the related documents should be provided by the EO. If No, what arrangements has the EO put in place to deal with the matter of infringements? [Yes / No] |\n| 2.1.2 | Has the EO been convicted of any serious infringement(s) of criminal laws related to its business activities? If Yes, describe the infringement(s) and when committed. Reference should also be made to any court sentence [Yes / No] |\n| 3.1.1 | Does the accounting system facilitate a full audit trail of customs activities or tax-relevant movement of goods? If Yes, describe the essential features of this audit trail. If No, the application for AEO recognition might be rejected by customs. [Yes / No] |\n| 3.2.1 | a) What computer system (hardware / software) is used for the EO’s business activities and customs matters in particular? b) Information on the following should be provided by the EO in relation to the extent of; - separation of functions between development, testing and operation, - separation of functions between users, - access controls (which ones / to whom), - traceability between business system and the customs declaration system. |\n| 3.2.2 | Can the logistical system of the EO distinguish between different categories of goods, for example, duty paid and duty suspended, and indicate their locations If Yes",
+        "text_offsets": [
+          4475,
+          6840
+        ]
+      },
+      {
+        "source": {
+          "id": "20180628_214-AIN_2018_37_Customs_28 June, 2018_clause_10",
+          "clause_id": "20180628_214-AIN_2018_37_Customs_28 June, 2018_clause_10",
+          "section": "clause_10",
+          "merged_clause_id": "clause_1886",
+          "title": "অথরাইজড ইকোনমিক অপারেটর (AEO) এর কার্যক্রম অডিট",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:214/2018",
+          "document": "20180628_214-AIN_2018_37_Customs",
+          "source_file": "customs_sros_OCR/20180628_214-AIN_2018_37_Customs/20180628_214-AIN_2018_37_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20180628_214-AIN_2018_37_Customs/20180628_214-AIN_2018_37_Customs_output.json",
+          "ocr_identifier_date": "2018-06-28",
+          "archive_date": "2018-06-28",
+          "publication_date": null,
+          "issuance_date": "2018-06-28",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.07547619047619047,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "১০। অথরাইজড ইকোনমিক অপারেটর (AEO) এর কার্যক্রম অডিট।— কমিটি প্রতি ৩ (তিন) বৎসর অন্তর বা, প্রয়োজন অনুসারে, যে কোন সময় অথরাইজড ইকোনমিক অপারেটর (AEO) এর কার্যক্রম অডিটের ব্যবস্থা গ্রহণ করিতে পারিবেন।",
+        "text_offsets": [
+          0,
+          198
+        ]
+      },
+      {
+        "source": {
+          "id": "20180628_214-AIN_2018_37_Customs_28 June, 2018_clause_4",
+          "clause_id": "20180628_214-AIN_2018_37_Customs_28 June, 2018_clause_4",
+          "section": "clause_4",
+          "merged_clause_id": "clause_1880",
+          "title": "কমিটির কার্যপরিধি",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:214/2018",
+          "document": "20180628_214-AIN_2018_37_Customs",
+          "source_file": "customs_sros_OCR/20180628_214-AIN_2018_37_Customs/20180628_214-AIN_2018_37_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20180628_214-AIN_2018_37_Customs/20180628_214-AIN_2018_37_Customs_output.json",
+          "ocr_identifier_date": "2018-06-28",
+          "archive_date": "2018-06-28",
+          "publication_date": null,
+          "issuance_date": "2018-06-28",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.06357142857142857,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "৪। কমিটির কার্যপরিধি।— কমিটির কার্যপরিধি হইবে নিম্নরূপ, যথা:—\n(ক) আবেদন যাচাই-বাছাইকরণ;\n(খ) স্বীকৃতি সনদ প্রদানের বিষয়ে সুপারিশ প্রণয়ন;\n(গ) স্বীকৃতি সনদ স্থগিত বা বাতিলের বিষয়ে সুপারিশ প্রণয়ন;\n(ঘ) অথরাইজড ইকোনমিক অপারেটর (AEO) দের কার্যক্রম নিয়মিতভাবে পরিবীক্ষণ (monitoring);\n(ঙ) স্টেকহোল্ডার ও বিশেষজ্ঞদের সহিত আলোচনাকরণ; এবং\n(চ) ত্রৈমাসিক ভিত্তিতে অথরাইজড ইকোনমিক অপারেটর (AEO) দের কার্যক্রম সম্পর্কে বোর্ডের সংশ্লিষ্ট সদস্য বরাবর প্রতিবেদন প্রেরণ।",
+        "text_offsets": [
+          0,
+          455
+        ]
+      },
+      {
+        "source": {
+          "id": "20180628_214-AIN_2018_37_Customs_28 June, 2018_clause_12",
+          "clause_id": "20180628_214-AIN_2018_37_Customs_28 June, 2018_clause_12",
+          "section": "clause_12",
+          "merged_clause_id": "clause_1888",
+          "title": "স্বীকৃতি সনদ স্থগিত বা বাতিল",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:214/2018",
+          "document": "20180628_214-AIN_2018_37_Customs",
+          "source_file": "customs_sros_OCR/20180628_214-AIN_2018_37_Customs/20180628_214-AIN_2018_37_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20180628_214-AIN_2018_37_Customs/20180628_214-AIN_2018_37_Customs_output.json",
+          "ocr_identifier_date": "2018-06-28",
+          "archive_date": "2018-06-28",
+          "publication_date": null,
+          "issuance_date": "2018-06-28",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.061592244418331374,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "১২। স্বীকৃতি সনদ স্থগিত বা বাতিল।— (১) কমিশনার, কমিটির সুপারিশ সাপেক্ষে, অথরাইজড ইকোনমিক অপারেটর (AEO) এর বিরুদ্ধে নিম্নবর্ণিত এক বা একাধিক অভিযোগ বা কারণ থাকিলে স্বীকৃতি সনদ স্থগিত বা বাতিল করিতে পারিবেন, যথা:—\n(ক) আবেদনের সহিত দাখিলকৃত কোন দলিল বা তথ্য অসত্য প্রমাণিত হইলে;\n(খ) আমদানি বা রপ্ত",
+        "text_offsets": [
+          0,
+          294
+        ]
+      }
+    ],
+    "context_tokens": 2046,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 341.84,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 29,
+      "sdk_expanded_candidates": 74,
+      "date_windows": [
+        [
+          "2018-01-01",
+          "2018-12-31"
+        ]
+      ],
+      "ranked_candidates": 86,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 341.84,
+  "context_tokens": 2046,
+  "explanation": null,
+  "generation_ms": 1894.77,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2242,
+    "completion_tokens": 41,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 5,
+  "gold_evidence_recall": 0.4,
+  "gold_evidence_hit": true,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

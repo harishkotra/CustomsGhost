@@ -1,0 +1,345 @@
+{
+  "case_id": "perturbation_detection:424",
+  "task": "perturbation_detection",
+  "system": "temporal_vector_v2",
+  "thread_id": "cluster_00771_t1",
+  "question": {
+    "statement": "An officer of customs must hold a rank of at least Deputy Commissioner to exercise the discretionary authority to issue duplicate customs documents under the Customs Act, 1969.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"According to clause 204 of the Customs Act, 1969, an officer of customs must hold a rank of at least Assistant Commissioner of Customs to exercise the discretionary authority to issue duplicate customs documents. The statement incorrectly specifies the rank as Deputy Commissioner of Customs, which is higher than necessary.\", \"verdict\": \"INCORRECT\"}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_vector_v2",
+    "query": "An officer of customs must hold a rank of at least Deputy Commissioner to exercise the discretionary authority to issue duplicate customs documents under the Customs Act, 1969.",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_259",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_259",
+          "section": "clause_259",
+          "merged_clause_id": "clause_586",
+          "title": "Issue of certificate and duplicates of customs' document",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.07,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "204. Issue of certificate and duplicates of customs' document.- A certificate or a duplicate of any certificate, manifest, bill or other customs' document may, 43[on payment of such fee as the Board may determine for this purpose], be furnished, at the discretion of an officer of customs not below the rank of an 10[Assistant Commissioner of Customs], to any person applying for the same, if the said officer is satisfied that no fraud has been committed or is intended to be committed by the applicant.",
+        "text_offsets": [
+          0,
+          504
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_5",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_5",
+          "section": "clause_5",
+          "merged_clause_id": "clause_332",
+          "title": "Delegation of Powers",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.06761904761904762,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "1[5. Delegation of Powers.- The Board may, by notification in the official Gazette, and subject to such limitations or conditions, if any, as may be specified therein, empower by name or designation-\n8[(a) any Additional Commissioner of Customs to exercise any of the powers of a Commissioner of Customs specified in clauses (a), (b), (c) and (d) of section 3];\n(b) any 5[Joint Commissioner of Customs] to exercise the powers of an 2[Additional Commissioner of Customs] or a 3[Commissioner of Customs 4[specified at clauses (a), (c) and (d) of section 3]];\n(c) any 6[Deputy Commissioner of Customs] to exercise any of the powers of a 5[Joint Commissioner of Customs] or an 2[Additional Commissioner of Customs];\n(d) any 7[Assistant Commissioner of Customs] to exercise any of the powers of a 6[Deputy Commissioner of Customs];\n(e) any other officer of Customs to exercise any of the powers of an 7[Assistant Commissioner of Customs].",
+        "text_offsets": [
+          0,
+          933
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_47",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_47",
+          "section": "clause_47",
+          "merged_clause_id": "clause_374",
+          "title": "Power to give credit for, and keep account-current of, duties and charges",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.06347826086956522,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "34. Power to give credit for, and keep account-current of, duties and charges.- An officer of customs, not below the rank of 5[Assistant Commissioner of Customs] may, in the case of any mercantile firm or public body, if he so thinks fit, instead of requiring payment of customs-duties or charges as and when they become due, keep with such firm or body an account-current of such duties and charges, which account shall be settled at intervals of not exceeding one month, and such firm or body shall make a deposit or furnish a security sufficient in the opinion of that officer to cover the amount which may at any time be payable by it in respect of such duties or charges.",
+        "text_offsets": [
+          0,
+          676
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_261",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_261",
+          "section": "clause_261",
+          "merged_clause_id": "clause_588",
+          "title": "Amendment of documents",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.05846153846153847,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "44[205. Amendment of documents.- Except in the case provided for by sections 29, 45, 53 and 88, an officer of customs not below the rank of an Assistant Commissioner of Customs may, in his discretion, on payment of such fee as the Board may determined for this purpose, authorize any document, after it has been presented at the customs house, to be amended.]",
+        "text_offsets": [
+          0,
+          359
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_35",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_35",
+          "section": "clause_35",
+          "merged_clause_id": "clause_362",
+          "title": "Further powers in relation to documents",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.05703703703703704,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "26A. Further powers in relation to documents.- An officer of Customs not below the rank of Joint Commissioner may, by notice in writing, require any person (including any officer employed in or in connection with any Government department, Corporation, or local authority, or any officer employed in or in connection with any bank), as and when required to-\n(a) produce for inspection by an officer of Customs any documents or records that the Joint Commissioner considers necessary or relevant to an investigation or audit under this Act;\n(b) allow the officer of Customs to make copies of or extracts from any such documents or records;\n(c) appear before the Joint Commissioner of Customs and answer all questions put to him concerning any goods or any transactions relating to those goods that are the subject of any such investigation, or concerning the documents or records that are relevant to any such investigation.",
+        "text_offsets": [
+          0,
+          923
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_143",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_143",
+          "section": "clause_143",
+          "merged_clause_id": "clause_470",
+          "title": "Power to decide where goods may be deposited in warehouse, and on what terms",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.055714285714285716,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 6,
+        "text": "118. Power to decide where goods may be deposited in 3[warehouse], and on what terms.- The 4[Commissioner of Customs (Bond) or any other Commissioner of Customs authorised by the Board] may from time to time determine in what division of any 5[warehouse], and in what manner, and on what terms, any goods may be deposited, and what sort of goods may be deposited in any such warehouse.",
+        "text_offsets": [
+          0,
+          385
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_34",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_34",
+          "section": "clause_34",
+          "merged_clause_id": "clause_361",
+          "title": "Requisition to produce documents",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.05448275862068966,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 7,
+        "text": "2[26. Requisition to produce documents.- (1) Where-\n(a) an officer of Customs has reasons to believe that goods have been unlawfully imported, exported, under valued or overvalued, entered, removed, or otherwise unlawfully dealt with by any person contrary to this Act or that any person attempts to import, export, under or overvalue, enter, remove or otherwise deal with any goods; or\n(b) goods have been seized under this Act, an officer of Customs not below the rank of an Assistant Commissioner may, by notice in writing, require that person or any person whom the officer suspects to be or to have been the owner, importer or exporter of those goods, or agent thereof, as the case may be, as and when required, to produce and deliver to the officer or to any other specified Customs officer all books of account, invoice books, or other books, records or documents in which any entry or memorandum appears or may be supposed to appear in respect of the purchase, importation, exportation, cost, or value of, or payment for, the goods and any other goods so imported or exported or otherwise dealt with within a period of three years preceding the date of the notice.\n(2) In addition to the requirements of sub-section (1) of this section, an officer of Customs not below the rank of an Assistant Commissioner may require the owner or importer or exporter of those goods, or agent thereof, as the case may be, as and 3[when necessary], to-\n(a) produce for the inspection of the officer or any specified Customs officer, and allow the officer to make copies of or extracts from, any of the documents, books, or records referred to in sub-section (1), 4[* *]\n4[(aa) transmit or send, by electronic or other means, the information contained in those documents, books or records, and]\n(b) answer any question concerning those documents, books, or records.",
+        "text_offsets": [
+          0,
+          1856
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_4",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_4",
+          "section": "clause_4",
+          "merged_clause_id": "clause_331",
+          "title": "Powers and duties of officers of customs",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.05333333333333334,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 8,
+        "text": "4. Powers and duties of officers of customs.- An officer of customs appointed under section 3 shall exercise such powers and discharge such duties as are conferred or imposed on him by or under this Act; and he shall also be competent to exercise all powers and discharge all duties conferred or imposed upon any officer subordinate to him:\nProvided that, notwithstanding anything contained in this Act or the rules, the Board may, by general or special order, impose such limitations or conditions on the exercise of such powers and discharge of such duties as it thinks fit.",
+        "text_offsets": [
+          0,
+          576
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_39",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_39",
+          "section": "clause_39",
+          "merged_clause_id": "clause_366",
+          "title": "Abatement of duty on damaged, deteriorated, lost, or destroyed goods",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.051250000000000004,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 9,
+        "text": " of first examination, of any imported goods, it is shown by the owner in writing to the satisfaction of an officer not below the rank of an 2[Assistant Commissioner of Customs]-\n(a) that the goods had been damaged or had deteriorated at any time before or during their landing; or\n(b) that",
+        "text_offsets": [
+          100,
+          390
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 33.61,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 0,
+      "sdk_expanded_candidates": 0,
+      "date_windows": [
+        [
+          "1969-01-01",
+          "1969-12-31"
+        ]
+      ],
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 33.61,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 15081.12,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2256,
+    "completion_tokens": 77,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 3,
+  "gold_evidence_recall": 0.6666666666666666,
+  "gold_evidence_hit": true,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "case_id": "perturbation_detection:50",
+  "task": "perturbation_detection",
+  "system": "temporal_graph_v2",
+  "thread_id": "cluster_00013_t2",
+  "question": {
+    "statement": "The Customs Authority requires an unconditional and continuous bank guarantee for transit or transshipment shipments, which must be released within 10 working days after the process is completed.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not specify a requirement for an unconditional and continuous bank guarantee for transit or transshipment shipments nor do they mention a 10 working day release period. The documents mention Bank Guarantee in the context of releasing documents after certain verifications, but do not provide the specific details mentioned in the statement.\", \"verdict\": \"INCORRECT\"}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_graph_v2",
+    "query": "The Customs Authority requires an unconditional and continuous bank guarantee for transit or transshipment shipments, which must be released within 10 working days after the process is completed.",
+    "as_of": null,
+    "date_resolution": "date unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "20230425_২৪ এপ্রিল, ২০২৩_clause_4",
+          "clause_id": "20230425_২৪ এপ্রিল, ২০২৩_clause_4",
+          "section": "clause_4",
+          "merged_clause_id": "clause_667",
+          "title": "ট্রানজিট অপারেটর হিসাবে তালিকাভুক্তকরণ",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20230425",
+          "source_file": "customs_gos_OCR/20230425/20230425_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20230425/20230425_output.json",
+          "ocr_identifier_date": "2023-04-24",
+          "archive_date": "2023-04-25",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.061000000000000006,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "৫। ট্রানজিট অপারেটর হিসাবে তালিকাভুক্তকরণ: (১) ট্রানজিট বা ট্রানশিপমেন্ট পণ্যের অপারেটর হিসাবে তালিকাভুক্তির লক্ষ্যে অনুচ্ছেদ ৫(ক) এ বর্ণিত অনুমোদিত ব্যক্তি নিম্নবর্ণিত দলিলাদিসহ কাস্টম হাউসের লাইসেন্সিং কর্তৃপক্ষ বরাবরে আবেদন করিবেন:\nক) পরিশিষ্ট-৪ অনুযায়ী আবেদন;\nখ) ক্লিয়ারিং ও ফরওয়ার্ডিং এজেন্ট লাইসেন্সের হালনাগাদ নবায়িত সত্যায়িত অনুলিপি;\nগ) তথ্য প্রযুক্তি সক্ষমতার বিবরণী;\n(২) লাইসেন্সিং কর্তৃপক্ষ লাইসেন্স শাখায় সংরক্ষিত তথ্য এবং কাস্টমস কম্পিউটার সিস্টেম হইতে প্রাপ্ত তথ্যের ভিত্ত",
+        "text_offsets": [
+          0,
+          492
+        ]
+      },
+      {
+        "source": {
+          "id": "20250929_২৫ সেপ্টেম্বর, ২০২৫_clause_4",
+          "clause_id": "20250929_২৫ সেপ্টেম্বর, ২০২৫_clause_4",
+          "section": "clause_4",
+          "merged_clause_id": "clause_3207",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:384/2025",
+          "document": "20250929",
+          "source_file": "customs_sros_OCR/20250929/20250929_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250929/20250929_output.json",
+          "ocr_identifier_date": "2025-09-25",
+          "archive_date": "2025-09-29",
+          "publication_date": null,
+          "issuance_date": "2025-09-25",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.05809523809523809,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "৪। সংশ্লিষ্ট কাস্টমস, এক্সাইজ ও ভ্যাট কমিশনারেট কর্তৃক উক্ত দলিলাদি যাচাইপূর্বক রপ্তানি নিশ্চিত হওয়া সাপেক্ষে একটি অনাপত্তিপত্র ইস্যু করিবেন এবং তৎপ্রেক্ষিতে কাস্টমস হাউজ বা শুল্ক স্টেশন রপ্তানি কারক প্রতিষ্ঠানের দাখিলকৃত Bank Guarantee অবমুক্ত করিবেন।",
+        "text_offsets": [
+          0,
+          252
+        ]
+      },
+      {
+        "source": {
+          "id": "20240613_217-_2024_67_০৪ জুন, ২০২৪_clause_7",
+          "clause_id": "20240613_217-_2024_67_০৪ জুন, ২০২৪_clause_7",
+          "section": "clause_7",
+          "merged_clause_id": "clause_2873",
+          "title": "আবেদন প্রক্রিয়াকরণ",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": null,
+          "document": "20240613_217-_2024_67",
+          "source_file": "customs_sros_OCR/20240613_217-_2024_67/20240613_217-_2024_67_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240613_217-_2024_67/20240613_217-_2024_67_output.json",
+          "ocr_identifier_date": "2024-06-04",
+          "archive_date": "2024-06-13",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.05545454545454546,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "প্রাসঙ্গিক আইনের আওতায় কোনো অপরাধ সংঘটনের তথ্য, আমদানি বা রপ্তানি সংশ্লিষ্ট তথ্য, শুল্ক-কর বকেয়া, জরিমানা বা অর্থদণ্ড, দাবিনামা এবং অন্যান্য প্রাসঙ্গিক তথ্যাদি সংগ্রহ ও বিশ্লেষণ করিবে।\n(৭)  উপ-বিধি (৬) এর আওতায় সংগৃহীত তথ্য-উপাত্তের অতিরিক্ত কোনো তথ্য বা দলিলাদির প্রয়োজন হইলে উক্ত মূল্যায়নকারী টিম প্রয়োজনীয় তথ্য-উপাত্ত সংগ্রহের জন্য সংশ্লিষ্ট কাস্টমস বা কাস্টমস, এক্সাইজ ও ভ্যাট দপ্তর বা অন্য কোনো সরকারি দপ্তর, সংস্থা, authority বা প্রতিষ্ঠান বরাবর লিখিত অনুরোধ প্রেরণ করিবে।\n(৮",
+        "text_offsets": [
+          1740,
+          2228
+        ]
+      },
+      {
+        "source": {
+          "id": "20250929_২৫ সেপ্টেম্বর, ২০২৫_clause_1",
+          "clause_id": "20250929_২৫ সেপ্টেম্বর, ২০২৫_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_3204",
+          "title": "এস.আর.ও. নং ৩৮৪-আইন/২০২৫/১০৬/কাস্টমস",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:384/2025",
+          "document": "20250929",
+          "source_file": "customs_sros_OCR/20250929/20250929_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250929/20250929_output.json",
+          "ocr_identifier_date": "2025-09-25",
+          "archive_date": "2025-09-29",
+          "publication_date": null,
+          "issuance_date": "2025-09-25",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.05304347826086957,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "নাম অন্তর্ভুক্ত করিয়া নিতে হইবে;\n(গ) লিয়েন ব্যাংক হইতে শিল্প প্রতিষ্ঠান কর্তৃক আমদানিকৃত শর্ত (ক) তে বর্ণিত রপ্তানি আদেশ সংশ্লিষ্ট পণ্যচালানের উপর আরোপিত বা প্রযোজ্য শুল্ক-করাদির সমপরিমাণ মূল্যের নিঃশর্ত ও অব্যাহত Bank Guarantee কাস্টমস হাউস বা স্টেশনে দাখিল করিতে হইবে;\n(ঘ) র",
+        "text_offsets": [
+          1066,
+          1342
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 428.28,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 36,
+      "sdk_expanded_candidates": 70,
+      "date_windows": [],
+      "ranked_candidates": 82,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 428.28,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 3670.27,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2249,
+    "completion_tokens": 77,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 8,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

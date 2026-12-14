@@ -1,0 +1,221 @@
+{
+  "case_id": "perturbation_detection:352",
+  "task": "perturbation_detection",
+  "system": "temporal_graph_v2",
+  "thread_id": "cluster_00491_t1",
+  "question": {
+    "statement": "When a licensee is approved to operate at a secondary customs station under the 2015-07-01 policy, the registration is valid for a new 5-year term.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not contain information about a specific policy from 2015-07-01 or any details regarding the validity period of a licensee's registration at a secondary customs station. The documents mention a license validity period of 5 years but do not specify the context of a secondary customs station or a 2015 policy. Therefore, the statement cannot be verified as accurate based on the given documents.\", \"verdict\": \"INCORRECT\"}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_graph_v2",
+    "query": "When a licensee is approved to operate at a secondary customs station under the 2015-07-01 policy, the registration is valid for a new 5-year term.",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "20160605_CF_Agents_licensing_Rules_2016_2 June, 2016_clause_7",
+          "clause_id": "20160605_CF_Agents_licensing_Rules_2016_2 June, 2016_clause_7",
+          "section": "clause_7",
+          "merged_clause_id": "clause_1024",
+          "title": "লাইসেন্সের মেয়াদ",
+          "kind": "clause",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20160605_CF_Agents_licensing_Rules_2016",
+          "source_file": "customs_rules_OCR/20160605_CF_Agents_licensing_Rules_2016/20160605_CF_Agents_licensing_Rules_2016_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20160605_CF_Agents_licensing_Rules_2016/20160605_CF_Agents_licensing_Rules_2016_output.json",
+          "ocr_identifier_date": "2016-06-02",
+          "archive_date": "2016-06-05",
+          "publication_date": null,
+          "issuance_date": "2016-06-02",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.06304359673024523,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "৭। লাইসেন্সের মেয়াদ।— এই বিধিমালার অধীন প্রদত্ত লাইসেন্সের মেয়াদ হইবে লাইসেন্স প্রদানের তারিখ হইতে পরবর্তী ৫ (পাঁচ) বৎসর।",
+        "text_offsets": [
+          0,
+          121
+        ]
+      },
+      {
+        "source": {
+          "id": "20160602_174-AIN_2016_36-Customs_২ জুন, ২০১৬ খ্রিস্টাব্দ (2 June 2016)_clause_7",
+          "clause_id": "20160602_174-AIN_2016_36-Customs_২ জুন, ২০১৬ খ্রিস্টাব্দ (2 June 2016)_clause_7",
+          "section": "clause_7",
+          "merged_clause_id": "clause_1663",
+          "title": "লাইসেন্সের মেয়াদ",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:174/2016",
+          "document": "20160602_174-AIN_2016_36-Customs",
+          "source_file": "customs_sros_OCR/20160602_174-AIN_2016_36-Customs/20160602_174-AIN_2016_36-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20160602_174-AIN_2016_36-Customs/20160602_174-AIN_2016_36-Customs_output.json",
+          "ocr_identifier_date": "2016-06-02",
+          "archive_date": "2016-06-02",
+          "publication_date": null,
+          "issuance_date": "2016-06-02",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.06013883482548332,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "৭। লাইসেন্সের মেয়াদ।— এই বিধিমালার অধীন প্রদত্ত লাইসেন্সের মেয়াদ হইবে লাইসেন্স প্রদানের তারিখ হইতে পরবর্তী ৫ (পাঁচ) বৎসর।",
+        "text_offsets": [
+          0,
+          121
+        ]
+      },
+      {
+        "source": {
+          "id": "20210603_119-AIN_2021_08_Customs_২৪ মে, ২০২১ খ্রিস্টাব্দ_clause_2",
+          "clause_id": "20210603_119-AIN_2021_08_Customs_২৪ মে, ২০২১ খ্রিস্টাব্দ_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_2083",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:119/2021",
+          "document": "20210603_119-AIN_2021_08_Customs",
+          "source_file": "customs_sros_OCR/20210603_119-AIN_2021_08_Customs/20210603_119-AIN_2021_08_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20210603_119-AIN_2021_08_Customs/20210603_119-AIN_2021_08_Customs_output.json",
+          "ocr_identifier_date": "2021-05-24",
+          "archive_date": "2021-06-03",
+          "publication_date": null,
+          "issuance_date": "2021-05-24",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05579795204795205,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "২। সংশ্লিষ্ট মূল্য সংযোজন কর কর্তৃপক্ষ এই প্রজ্ঞাপনের অধীন আমদানিকৃত পণ্য যথাযথ উদ্দেশ্যে ব্যবহার করা হইয়াছে কিনা তাহা যাচাইপূর্বক পণ্যচালান আমদানির ৬ (ছয়) মাসের মধ্যে সংশ্লিষ্ট কাস্টম হাউস বা কাস্টমস স্টেশন এর কমিশনার বরাবর একটি প্রতিবেদন প্রেরণ করিবেন।",
+        "text_offsets": [
+          0,
+          254
+        ]
+      },
+      {
+        "source": {
+          "id": "20250217_2024_2024-06-06_clause_5",
+          "clause_id": "20250217_2024_2024-06-06_clause_5",
+          "section": "clause_5",
+          "merged_clause_id": "clause_1118",
+          "title": "অথরাইজড ইকোনমিক অপারেটর (AEO) হিসাবে আবেদনের যোগ্যতা",
+          "kind": "clause",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20250217_2024",
+          "source_file": "customs_rules_OCR/20250217_2024/20250217_2024_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20250217_2024/20250217_2024_output.json",
+          "ocr_identifier_date": "2024-06-06",
+          "archive_date": "2025-02-17",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.05322568293745626,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "ের জন্য আবেদনকারীকে অবশ্যই বাংলাদেশে সুপ্রতিষ্ঠিত হইতে হইবে এবং এতদুদ্দেশ্যে, আবেদনকারীকে যে সকল প্রমাণক উপস্থাপন করিতে হইবে তাহার মধ্যে নিম্নবর্ণিত প্রমাণক উল্লেখযোগ্য, যথা:—\n(১) হালনাগাদ ট্রেড লাইসেন্সের কপি;\n(২) মূল্য সংযোজন কর নিবন্ধন এবং আয়কর নিবন্ধন সনদের কপি;\n(৩) আবেদনকারী প্রতিষ্ঠানটি কোম্পানী আইন, ১৯৯৪ (১৯৯৪ সালের ১৮ নং আইন) এর আওতায় কোম্পানি হইলে বা Partnership Act, 1932 (Act No. IX of 1932) এর আওতায় অংশীদারি প্রতিষ্ঠান হইলে বা Societies Registration Act, 1860 (Act No. XXI of 1860) এর আওতায় সমিতি হইলে যৌথ মূলধন কো",
+        "text_offsets": [
+          1226,
+          1755
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_213-AIN_2024_65_Customs_২৯ মে, ২০২৪_clause_14",
+          "clause_id": "20240606_213-AIN_2024_65_Customs_২৯ মে, ২০২৪_clause_14",
+          "section": "clause_14",
+          "merged_clause_id": "clause_2840",
+          "title": "কাঁচামালের স্থায়ী আন্তঃবন্ড স্থানান্তর",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:213/2024",
+          "document": "20240606_213-AIN_2024_65_Customs",
+          "source_file": "customs_sros_OCR/20240606_213-AIN_2024_65_Customs/20240606_213-AIN_2024_65_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_213-AIN_2024_65_Customs/20240606_213-AIN_2024_65_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.05106164383561644,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "১৪। কাঁচামালের স্থায়ী আন্তঃবন্ড স্থানান্তর।– কাঁচামালের বন্ডিং মেয়াদ থাকা সাপেক্ষে রপ্তানি প্রক্রিয়াকরণ অঞ্চল, অর্থনৈতিক অঞ্চল এবং স্থানীয় ট্যারিফ এলাকার যে কোনো স্থানে অবস্থিত দুইটি ওয়্যারহাউস লাইসেন্সধারী প্রতিষ্ঠানের মধ্যে পারস্পরিক চুক্তির ভিত্তিতে নিম্নলিখিত শর্ত পূরণ",
+        "text_offsets": [
+          0,
+          273
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 356.7,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 35,
+      "sdk_expanded_candidates": 69,
+      "date_windows": [
+        [
+          "2015-07-01",
+          "2015-07-01"
+        ]
+      ],
+      "ranked_candidates": 81,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 356.7,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 4613.49,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2225,
+    "completion_tokens": 102,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 1,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

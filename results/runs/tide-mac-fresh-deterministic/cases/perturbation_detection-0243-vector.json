@@ -1,0 +1,274 @@
+{
+  "case_id": "perturbation_detection:243",
+  "task": "perturbation_detection",
+  "system": "vector",
+  "thread_id": "cluster_00300_t1",
+  "question": {
+    "statement": "The Customs Act, 1969, serves as the foundational legal authority for customs control in Bangladesh and officially came into force on January 1, 1970.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The statement claims that the Customs Act, 1969, is the foundational legal authority for customs control in Bangladesh, which is accurate based on the provided documents. However, the specific date of January 1, 1970, for the Act coming into force is not explicitly stated in the documents. The Act states that it shall come into force on such date as the Government may appoint by notification in the official Gazette. Therefore, the exact date of January 1, 1970, cannot be confirmed from the given information.\", \"verdict\": \"INCORRECT\"}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "vector",
+    "query": "The Customs Act, 1969, serves as the foundational legal authority for customs control in Bangladesh and officially came into force on January 1, 1970.",
+    "as_of": null,
+    "date_resolution": "unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_1",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_328",
+          "title": "Short title, extent and commencement",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8656230568885803,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": "1. Short title, extent and commencement.- (1) This Act may be called the Customs Act, 1969.\n(2) It extends to the whole of 1[Bangladesh].\n(3) It shall come into force on such date2 as the 3[Government] may, by notification in the official Gazette, appoint.",
+        "text_offsets": [
+          0,
+          256
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_2",
+          "clause_id": "metadata_7",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "তফসিল-....",
+          "kind": "metadata",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "Customs-act-1969-amend-2022-2023",
+          "source_file": "customs_acts_OCR/Customs-act-1969-amend-2022-2023/Customs-act-1969-amend-2022-2023_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/Customs-act-1969-amend-2022-2023/Customs-act-1969-amend-2022-2023_output.json",
+          "ocr_identifier_date": null,
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8535990715026855,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "তফসিল-.... \n[ অর্থ আইন, ২০২২ এর ধারা ..... দ্রষ্টব্য ]\n[Customs Act, 1969 (Act No. IV of 1969) Gi FIRST SCHEDULE এর প্রতিস্থাপন]\nFIRST SCHEDULE\n[ Bangladesh Customs Tariff ]\n(See Section 18)",
+        "text_offsets": [
+          0,
+          190
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_63",
+          "clause_id": "metadata_3",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "",
+          "kind": "metadata",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20190121",
+          "source_file": "customs_gos_OCR/20190121/20190121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20190121/20190121_output.json",
+          "ocr_identifier_date": null,
+          "archive_date": "2019-01-21",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8524901866912842,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "আমদানিকৃত বা রপ্তানিকৃত অখালাসকৃত বা চোরাচালানের অভিযোগে আটককৃত এবং রাষ্ট্রের অনুকূলে বাজেয়াপ্তকৃত পণ্যের নিষ্পত্তি সংক্রান্ত ইতোপূর্বের সকল আদেশ বাতিলপূর্বক Customs Act, 1969 এর Section 219 (B) এ প্রদত্ত ক্ষমতাবলে এ আদেশ জারি করা হলো।",
+        "text_offsets": [
+          0,
+          236
+        ]
+      },
+      {
+        "source": {
+          "id": "20211220_২০ ডিসেম্বর, ২০২১_clause_1",
+          "clause_id": "20211220_২০ ডিসেম্বর, ২০২১_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_627",
+          "title": "শিরোনাম",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20211220",
+          "source_file": "customs_gos_OCR/20211220/20211220_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20211220/20211220_output.json",
+          "ocr_identifier_date": "2021-12-20",
+          "archive_date": "2021-12-20",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.849859893321991,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": "০১ । শিরোনাম: The Customs Act, 1969 এর বিধানবলে আটককৃত ও বাজেয়াপ্তকৃত পণ্য সামগ্রী নিয়মমাফিকভাবে সংরক্ষণ ও হস্তান্তরের উদ্দেশ্যে The Customs Act, 1969 এর Section 219 ক্ষমতাবলে জাতীয় রাজস্ব বোর্ড হতে নিম্নরূপ আদেশ জারি করা হলো যা শুল্ক গুদামে পণ্য রক্ষণাবেক্ষণ ও গুদাম ব্যবস্থাপনা সংক্রান্ত স্থায়ী আদেশ, ২০২১ নামে অভিহিত করা হবে।",
+        "text_offsets": [
+          0,
+          332
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_1",
+          "clause_id": "metadata_2",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "Customs Act, 1969 (Act No. IV of 1969) এর সংশোধন",
+          "kind": "metadata",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "Customs-act-1969-amend-2022-2023",
+          "source_file": "customs_acts_OCR/Customs-act-1969-amend-2022-2023/Customs-act-1969-amend-2022-2023_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/Customs-act-1969-amend-2022-2023/Customs-act-1969-amend-2022-2023_output.json",
+          "ocr_identifier_date": null,
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8487050533294678,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 5,
+        "text": "------ অধ্যায়\nCustoms Act, 1969 (Act No. IV of 1969) এর সংশোধন",
+        "text_offsets": [
+          0,
+          63
+        ]
+      },
+      {
+        "source": {
+          "id": "20171115_235_2017_Customs_১৫ নভেম্বর, ২০১৭_clause_1",
+          "clause_id": "20171115_235_2017_Customs_১৫ নভেম্বর, ২০১৭_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_617",
+          "title": "আদেশ নং-২৩৫/২০১৭/কাস্টমস",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20171115_235_2017_Customs",
+          "source_file": "customs_gos_OCR/20171115_235_2017_Customs/20171115_235_2017_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20171115_235_2017_Customs/20171115_235_2017_Customs_output.json",
+          "ocr_identifier_date": "2017-11-15",
+          "archive_date": "2017-11-15",
+          "publication_date": null,
+          "issuance_date": "2017-11-15",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8481312990188599,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 6,
+        "text": "আদেশ নং-২৩৫/২০১৭/কাস্টমস।- Customs Act, 1969 (Act No. IV of 1969) এর section 6 এর sub-section (1) এ প্রদত্ত ক্ষমতাবলে বোর্ড, জনস্বার্থে, নিম্নবর্ণিত শর্ত এবং সীমা আরোপ সাপেক্ষে বাংলাদেশ পুলিশ এর উপ-পরিদর্শক এর নিম্নে নয় এইরূপ কর্মকর্তাদের তাহাদের এক্তিয়ারভুক্ত এলাকার মধ্যে চোরাচালান বিরোধী কার্যক্রম পরিচালনার লক্ষ্যে Customs Act এর section 158, 159, 160, 161, 163, 164, 168, 171 এর ক্ষমতা অর্পণ করিল:\n\nশর্তাবলী:\n\n(ক) আইনের section 6 এর sub-section (2) এর বিধান অনুযায়ী এই ক্ষমতা অর্পণ Customs Act এর অধীনে ঘোষিত কাস্টমস বন্দর/ বিমানবন্দর/ স্থল কাস্টমস স্টেশন/ ইনল্যান",
+        "text_offsets": [
+          0,
+          572
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_534",
+          "clause_id": "metadata_2",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "প্রজ্ঞাপন",
+          "kind": "metadata",
+          "instrument_type": "sros",
+          "instrument": "sro:140/2014",
+          "document": "20140605_140-AIN_2014_2504-Customs",
+          "source_file": "customs_sros_OCR/20140605_140-AIN_2014_2504-Customs/20140605_140-AIN_2014_2504-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20140605_140-AIN_2014_2504-Customs/20140605_140-AIN_2014_2504-Customs_output.json",
+          "ocr_identifier_date": "2014-06-05",
+          "archive_date": "2014-06-05",
+          "publication_date": null,
+          "issuance_date": "2014-06-05",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.847984790802002,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 7,
+        "text": "১৪২১ বঙ্গাব্দ/০৫ জুন, ২০১৪ খ্রিষ্টাব্দ।\n\nএস,আর,ও নং- ১৪০-আইন/২০১৪/২৫০৪/কাস্টমস।- Customs Act, 1969 (Act No. IV of 1969) এর section 219 এর sub-section (1), THIRD SCHEDULE এর Item 21 এর সহিত পঠিতব্য, এ প্রদত্ত ক্ষমতাবলে জাতীয় রাজস্ব বোর",
+        "text_offsets": [
+          98,
+          333
+        ]
+      }
+    ],
+    "context_tokens": 2046,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 16.88,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 16.88,
+  "context_tokens": 2046,
+  "explanation": null,
+  "generation_ms": 20781.38,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2260,
+    "completion_tokens": 127,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 4,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

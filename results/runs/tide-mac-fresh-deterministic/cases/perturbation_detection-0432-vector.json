@@ -1,0 +1,212 @@
+{
+  "case_id": "perturbation_detection:432",
+  "task": "perturbation_detection",
+  "system": "vector",
+  "thread_id": "cluster_00773_t0",
+  "question": {
+    "statement": "The evolution of furniture policy in Bangladesh shows a shift from passive import regulation to industrial sector recognition between 2024 and 2025.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not contain specific information about the evolution of furniture policy in Bangladesh. The documents discuss customs regulations, authorized economic operator (AEO) systems, and risk management for audits, but do not provide details about the shift in furniture import regulation or recognition of the industrial sector between 2024 and 2025. Therefore, the statement cannot be verified as accurate based on the given documents.\", \"verdict\": \"INCORRECT\"}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "vector",
+    "query": "The evolution of furniture policy in Bangladesh shows a shift from passive import regulation to industrial sector recognition between 2024 and 2025.",
+    "as_of": null,
+    "date_resolution": "unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "20240606_213-AIN_2024_65_Customs_২৯ মে, ২০২৪_clause_3",
+          "clause_id": "20240606_213-AIN_2024_65_Customs_২৯ মে, ২০২৪_clause_3",
+          "section": "clause_3",
+          "merged_clause_id": "clause_2829",
+          "title": "লাইসেন্স গ্রহণ",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:213/2024",
+          "document": "20240606_213-AIN_2024_65_Customs",
+          "source_file": "customs_sros_OCR/20240606_213-AIN_2024_65_Customs/20240606_213-AIN_2024_65_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_213-AIN_2024_65_Customs/20240606_213-AIN_2024_65_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8489885926246643,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": "৩। লাইসেন্স গ্রহণ।– সরাসরি রপ্তানিমুখী পোশাক শিল্প প্রতিষ্ঠানকে এই বিধিমালার অধীন প্রদত্ত সুবিধা ভোগ করিবার নিমিত্ত আইনের ধারা ১২ এবং ওয়্যারহাউস লাইসেন্সিং বিধিমালা, ২০২৪ এর আওতায় ওয়্যারহাউস লাইসেন্স প্রাপ্ত হইতে হইবে।",
+        "text_offsets": [
+          0,
+          218
+        ]
+      },
+      {
+        "source": {
+          "id": "20240924_২৩-০৯-২০২৪_clause_2",
+          "clause_id": "20240924_২৩-০৯-২০২৪_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_790",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20240924",
+          "source_file": "customs_gos_OCR/20240924/20240924_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20240924/20240924_output.json",
+          "ocr_identifier_date": null,
+          "archive_date": "2024-09-24",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8382238149642944,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "২। সাব-কন্ট্রাক্ট বা চুক্তিভিত্তিক পণ্য উৎপাদনপূর্বক রপ্তানি সংক্রান্ত এ আদেশ জনস্বার্থে কাস্টমস আইন ২০২৩ এর ধারা ২৬৬ এ প্রদত্ত ক্ষমতাবলে জারি করা হইলো এবং অবিলম্বে তা কার্যকর হইবে।",
+        "text_offsets": [
+          0,
+          181
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_116",
+          "clause_id": "metadata_4",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "ভূমিকা",
+          "kind": "metadata",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8363810777664185,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "ভূমিকা\nঅথরাইজড ইকোনমিক অপারেটর (AEO) ব্যবস্থা হলো কাস্টমস এবং ব্যবসায়ের মধ্যে একটি সহযোগিতামূলক অংশীদারিত্ব যেখানে দীর্ঘদিন ধরে উত্তমচর্চাকারী ও বিশ্বস্ত প্রতিষ্ঠানের আমদানি ও রপ্তানি পণ্যচালান খালাস ও ছাড়ের ক্ষেত্রে বিশেষ সুবিধা প্রদান করা হয়ে থাকে। World Customs Organization প্রণীত SAFE Framework of Standard এর Pillar II: Customs to Business হলো অথরাইজড ইকোনমিক অপারেটর ব্যবস্থার মূল ভিত্তি। এছাড়া, World Trade Organization-Trade Facilitation Agreement (TFA) এর Article 7.7: Authorized Operator-এ উক্ত ব্যবস্থার আওতায় প্রযোজ্য পরিচালন শর্তাবলি, সুবিধাদি ও অন্যান্য বিষয়াদি বর্ণনা করা হয়েছে। বাংলাদেশ উক্ত আন্তর্জাতিক দলিল (instrument",
+        "text_offsets": [
+          0,
+          637
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_93",
+          "clause_id": "metadata_8",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "অধ্যায়-৪ রিস্ক ম্যানেজমেন্ট এর ভিত্তিতে অডিটের জন্য ব্যক্তি/প্রতিষ্ঠান নির্বাচন কৌশল",
+          "kind": "metadata",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20230927",
+          "source_file": "customs_gos_OCR/20230927/20230927_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20230927/20230927_output.json",
+          "ocr_identifier_date": "2023-10-10",
+          "archive_date": "2023-09-27",
+          "publication_date": null,
+          "issuance_date": "2023-09-27",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8349454402923584,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": "কাস্টমস পোস্ট ক্লিয়ারেন্স অডিট ম্যানুয়াল, ২০২৩\nঅধ্যায়-৪\nরিস্ক ম্যানেজমেন্ট এর ভিত্তিতে অডিটের জন্য ব্যক্তি/প্রতিষ্ঠান নির্বাচন কৌশল",
+        "text_offsets": [
+          0,
+          134
+        ]
+      },
+      {
+        "source": {
+          "id": "20240613_217-_2024_67_০৪ জুন, ২০২৪_clause_5",
+          "clause_id": "20240613_217-_2024_67_০৪ জুন, ২০২৪_clause_5",
+          "section": "clause_5",
+          "merged_clause_id": "clause_2871",
+          "title": "অথরাইজড ইকোনমিক অপারেটর (AEO) হিসাবে আবেদনের যোগ্যতা",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": null,
+          "document": "20240613_217-_2024_67",
+          "source_file": "customs_sros_OCR/20240613_217-_2024_67/20240613_217-_2024_67_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240613_217-_2024_67/20240613_217-_2024_67_output.json",
+          "ocr_identifier_date": "2024-06-04",
+          "archive_date": "2024-06-13",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.834534227848053,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 5,
+        "text": "ইজড ইকোনমিক অপারেটরের স্বীকৃতি প্রাপ্তির জন্য আবেদনের ক্ষেত্রে হিসাব-সংক্রান্ত, প্রশাসনিক, বাণিজ্যিক ও পরিবহন সংশ্লিষ্ট দলিলাদির ব্যবস্থাপনা সংক্রান্ত পরিপালনযোগ্যতার শর্তাবলি হইবে নিম্নরূপ, যথা:—\n(ক) নিরীক্ষাভিত্তিক কাস্টমস নিয়ন্ত্রণ প্রতিষ্ঠার জন্য প্রতিষ্ঠান কর্তৃক Generally Accepted Accounting Principle (GAAP) এবং International Financial Reporting Standard (IFRS) এর মানদণ্ডের সহিত সামঞ্জস্যপূর্ণ হিসাব-পদ্ধতি রাখিতে হইবে;\n(খ) ব্যবসায়",
+        "text_offsets": [
+          6833,
+          7275
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 27.23,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 27.23,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 18918.27,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2235,
+    "completion_tokens": 99,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 3,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

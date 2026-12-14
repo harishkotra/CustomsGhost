@@ -1,0 +1,176 @@
+{
+  "case_id": "temporal_mcq:77",
+  "task": "temporal_mcq",
+  "system": "temporal_vector_v2",
+  "thread_id": "cluster_00059_t0",
+  "question": {
+    "question": "Which instrument first introduced the requirement for Customs Agents to submit documents using either electronic or manual methods?",
+    "options": [
+      "Customs Act 2023",
+      "Customs Agent Licensing Rules 2016",
+      "Customs (Electronic Submission) Rules 2024",
+      "AEO Rules 2025"
+    ]
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not contain specific information about the introduction of electronic or manual submission methods for Customs Agents. However, the Customs (Electronic Submission) Rules 2024 seems the most relevant option as it likely pertains to the method of document submission.\", \"choice_index\": 2}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": 2,
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_vector_v2",
+    "query": "Which instrument first introduced the requirement for Customs Agents to submit documents using either electronic or manual methods?",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "20250216_SRO-217-Ain-2024-67-Customs_৬ জুন, ২০২৪_clause_5",
+          "clause_id": "20250216_SRO-217-Ain-2024-67-Customs_৬ জুন, ২০২৪_clause_5",
+          "section": "clause_5",
+          "merged_clause_id": "clause_1070",
+          "title": "অথরাইজড ইকোনোমিক অপারেটর (AEO) হিসাবে আবেদনের যোগ্যতা",
+          "kind": "clause",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20250216_SRO-217-Ain-2024-67-Customs",
+          "source_file": "customs_rules_OCR/20250216_SRO-217-Ain-2024-67-Customs/20250216_SRO-217-Ain-2024-67-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20250216_SRO-217-Ain-2024-67-Customs/20250216_SRO-217-Ain-2024-67-Customs_output.json",
+          "ocr_identifier_date": "2024-06-06",
+          "archive_date": "2025-02-16",
+          "publication_date": null,
+          "issuance_date": "2024-06-04",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.061369047619047615,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": " been detected in respect of the EO, in the last three years? If so, they should be briefly described by the EO with reference to the following factors:— Minor infringements / repeated infringements / serious infringements. (a) How were the infringements notified by the EO, to customs / tax authority / relevant governmental agencies? (b) What quality assurance measures were introduced by the EO to avoid a recurrence of such infringements? (c) Are notes kept by the EO of these quality assurance measures? (d) Are there written procedures in place to cater for (a), (b) and (c)? If Yes, a brief description of the procedures should be provided by the EO or a reference to the name(s) / number(s) of the related documents should be provided by the EO. If No, what arrangements has the EO put in place to deal with the matter of infringements? | Yes / No |\n| 2.1.2 | Has the EO been convicted of any serious infringement(s) of criminal laws related to its business activities? If Yes, describe the infringement(s) and when committed. Reference should also be made to any court sentence. | Yes / No |\n| 2.2.1 | Does the applicant has previous record of refusal / revocation / suspension of AEO status? | Yes / No |\n| 3.1.1 | Does the accounting system facilitate a full audit trail of customs activities or tax-relevant movement of goods? If Yes, describe the essential features of this audit trail. If No, the application for AEO recognition might be rejected by customs. | Yes / No |\n| 3.2.1 | (a) What computer system (hardware/software) is used for the EO’s business activities and customs matters in particular? (b) Information on the following should be provided by the EO in relation to the extent of— - separation of functions between development, testing and operation, - separation of functions between users, - access controls (which ones/to whom), - traceability between business system and the customs declaration system. |  |\n| 3.2.2 | Can the logistical system of the EO distinguish between different categories of goods, for example, duty paid and duty suspended, and indicate their locations? If Yes, details should be provided by the EO. If No, how does the EO distinguish between the different categories of goods and indicate their locations? | Yes / No |\n| 3.2.3 (a) | At",
+        "text_offsets": [
+          25158,
+          27450
+        ]
+      },
+      {
+        "source": {
+          "id": "20250216_SRO-217-Ain-2024-67-Customs_৬ জুন, ২০২৪_clause_23",
+          "clause_id": "20250216_SRO-217-Ain-2024-67-Customs_৬ জুন, ২০২৪_clause_23",
+          "section": "clause_23",
+          "merged_clause_id": "clause_1088",
+          "title": "Self-Assessment Questionnaire (SAQ)",
+          "kind": "clause",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20250216_SRO-217-Ain-2024-67-Customs",
+          "source_file": "customs_rules_OCR/20250216_SRO-217-Ain-2024-67-Customs/20250216_SRO-217-Ain-2024-67-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20250216_SRO-217-Ain-2024-67-Customs/20250216_SRO-217-Ain-2024-67-Customs_output.json",
+          "ocr_identifier_date": "2024-06-06",
+          "archive_date": "2025-02-16",
+          "publication_date": null,
+          "issuance_date": "2024-06-04",
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.057228260869565215,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": " Requirements\nSub-section 5.1: General Information on Safety and Security\n5.1.1 The name and the position of the person, within the EO’s business, responsible for dealing with all aspects of security and safety, should be provided by the EO.\n5.1.2 (a) Has a risk and threat assessment for the business activities of the EO been carried out?\nIf Yes, the related report should be made available for the information of customs or a reference to its name / number should be provided, by the EO.\nYes / No\n(b) Is there a security plan in place for each location of the EO’s business activities?\nIf Yes, how often is the report [see (a)] and/or plan [see (b)] reviewed and updated by the EO?\nIf Yes, the plan should be made available for the information of customs or a reference to its name/number should be provided, by the EO.\nYes / No\nIf the answer is No to either (a) or (b), the application for AEO recognition might be rejected by customs.\n5.1.3 The identified security risks (within the business activities of the EO or in the EO’s business dealings with customers, suppliers and external service providers), should be briefly described by the EO or a reference made to the related document name/number should be provided (by the EO).\n5.1.4 How are security measures implemented and coordinated within the business activities of the EO and who is responsible for them?\n5.1.5 Where there are several premises operating within the scope of the business activities of the EO, is the implementation of the security measures harmonized in all of these premises?\nIf Yes, the security measures should be described or a reference made to the name(s) / number(s) of the related documents be provided by the EO.\nIf No, the differences should be described and / or the measures applying at each premises set down by the EO.\nYes / No\n5.1.6 (a) Have there been any security incidents over the last year within the EO’s business?\nIf Yes, a brief description of the incidents and measures taken to prevent a recurrence should be given by the EO.\nYes / No\n(b) Are records of security incidents kept and are details of measures taken provided by the EO?\nIf Yes, a reference should be made to the records by the EO.\nIf No, the reasoning behind not maintaining such records should be explained by the EO.\nYes / No\n(c) Has the",
+        "text_offsets": [
+          5627,
+          7934
+        ]
+      },
+      {
+        "source": {
+          "id": "20240613_217-_2024_67_০৪ জুন, ২০২৪_clause_23",
+          "clause_id": "20240613_217-_2024_67_০৪ জুন, ২০২৪_clause_23",
+          "section": "clause_23",
+          "merged_clause_id": "clause_2889",
+          "title": "Self-Assessment Questionnaire (SAQ)",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": null,
+          "document": "20240613_217-_2024_67",
+          "source_file": "customs_sros_OCR/20240613_217-_2024_67/20240613_217-_2024_67_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240613_217-_2024_67/20240613_217-_2024_67_output.json",
+          "ocr_identifier_date": "2024-06-04",
+          "archive_date": "2024-06-13",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.050666666666666665,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": " customs declarations, including those submitted, for example, by a customs broker or a freight forwarder?\n(b) If Yes, the procedures should be described briefly by the EO or a reference made to their names / numbers should be provided by the EO.\n(c) If No, how is the accuracy of customs declarations verified by the EO? Yes No\n3.5.2 (a) Are there instructions in place by the EO, relating to the notification of irregularities, (suspicion of theft, burglary or smuggling connected with customs-related goods), to customs or other OGAs?\nIf No, how are irregularities notified by the EO to customs or other OGAs? Yes No\n(b) Are these instructions documented (work instructions, manuals, guidance material)?\nIf Yes, the instructions should be described briefly or a reference made to their names / numbers should be provided by the EO. Yes No\n(c) Over the last year, have there been any (presumed) irregularities detected by the EO, and notified to customs or OGA?\nIf Yes, details should be provided by the EO. Yes No\nSection 4: Financial solvency\nSub-section 4.1: Bankruptcy / Insolvency\n4.1.1 Have any bankruptcy or insolvency proceedings been initiated in respect of the assets of the EO in the last three years?\nIf Yes, please provide details. Yes No\nSub-section 4.2: Financial Standing\n4.2.1 Has the EO had a consistently good financial standing sufficient to meet financial commitments, over the last three years?\nIf Yes,—\n- evidence should be provided by the EO, such as a letter from the auditors or audited report, a copy of finalized accounts (including management accounts), etc.\n- if the accounts have not been audited, evidence should be provided by the EO from the related bank or financial institution.\nIf No, full details should be provided by the EO. Yes No\n4.2.2 If a newly established business, all records and information in relation to the financial status should be provided, for example, latest cash flow, balance sheet, profit and loss forecasts, approved by the directors / partners / sole proprietor.\n4.2.3 Is there anything that could impact on the financial solvency of the EO’s business in the foreseeable future?\nIf Yes, details should be provided by the EO. Yes No\nSection 5: Safety and Security Requirements\nSub-section 5.1: General Information on Safety and",
+        "text_offsets": [
+          3367,
+          5656
+        ]
+      }
+    ],
+    "context_tokens": 1971,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 67.74,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 0,
+      "sdk_expanded_candidates": 0,
+      "date_windows": [
+        [
+          "2016-01-01",
+          "2016-12-31"
+        ],
+        [
+          "2023-01-01",
+          "2023-12-31"
+        ],
+        [
+          "2024-01-01",
+          "2024-12-31"
+        ],
+        [
+          "2025-01-01",
+          "2025-12-31"
+        ]
+      ],
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 67.74,
+  "context_tokens": 1971,
+  "explanation": null,
+  "generation_ms": 13030.05,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2184,
+    "completion_tokens": 65,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 6,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

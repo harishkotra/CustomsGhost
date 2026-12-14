@@ -1,0 +1,217 @@
+{
+  "case_id": "temporal_mcq:29",
+  "task": "temporal_mcq",
+  "system": "vector",
+  "thread_id": "cluster_00018_t2",
+  "question": {
+    "question": "Which instrument mandated the use of electronic seals and locks on containers for Authorized Economic Operators?",
+    "options": [
+      "AEO Rules 2024",
+      "Audit Guidelines 2023",
+      "Standing Order 2025",
+      "Customs Act 1969"
+    ]
+  },
+  "answer": "{\"reasoning\": \"None of the provided documents mention electronic seals and locks on containers for Authorized Economic Operators. However, given the context of customs regulations and the options provided, the AEO Rules 2024 seem the most likely to mandate such specific requirements for Authorized Economic Operators.\", \"choice_index\": 0}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": 0,
+    "format_failure": false
+  },
+  "trace": {
+    "system": "vector",
+    "query": "Which instrument mandated the use of electronic seals and locks on containers for Authorized Economic Operators?",
+    "as_of": null,
+    "date_resolution": "unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "20250216_SRO-217-Ain-2024-67-Customs_৬ জুন, ২০২৪_clause_23",
+          "clause_id": "20250216_SRO-217-Ain-2024-67-Customs_৬ জুন, ২০২৪_clause_23",
+          "section": "clause_23",
+          "merged_clause_id": "clause_1088",
+          "title": "Self-Assessment Questionnaire (SAQ)",
+          "kind": "clause",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20250216_SRO-217-Ain-2024-67-Customs",
+          "source_file": "customs_rules_OCR/20250216_SRO-217-Ain-2024-67-Customs/20250216_SRO-217-Ain-2024-67-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20250216_SRO-217-Ain-2024-67-Customs/20250216_SRO-217-Ain-2024-67-Customs_output.json",
+          "ocr_identifier_date": "2024-06-06",
+          "archive_date": "2025-02-16",
+          "publication_date": null,
+          "issuance_date": "2024-06-04",
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8318824768066406,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": " the grounds or buildings of the EO’s premises, should be briefly described by the EO.\n(b) How is this procedure communicated to staff, for example, by way of manual, working guidelines, training?\n(c) Is the procedure documented by the EO for these arrangements?\nIf Yes, a brief description of the procedure or a reference to its name / number should be provided by the EO.\nIf No, an explanation should be required from the EO as to how an unauthorized person / vehicle, detected on the EO’s premises, is dealt with.\nYes / No\n5.3.3 A site plan for each location, involved in customs-related activities of the EO, such as a draft lay-out, from which the boundaries, access routes and the location of the buildings can be identified should be made available, by the EO, for the information of customs.\n5.3.4 Details of other entities, co-located at the same premises / site as the EO, should be provided by the EO.\n\nSub-section 5.4: Cargo Units (containers, transport boxes)\n5.4.1 (a) Is access to cargo units subject to restrictions / regulation imposed by the EO?\nIf yes, how are such restrictions / regulation enforced?\nYes / No\n(b) Are there written instructions put in place by the EO to deal with the restrictions / regulation?\nIf Yes, a brief description of the instructions should be provided by the EO or a reference to its name / number should be provided by the EO.\nIf No, an explanation is required as to how access to cargo units is restricted or regulated (especially in the open air) by the EO.\nYes / No\n5.4.2 (a) The measures put in place to prevent unauthorized access to and / or tampering with cargo units, particularly in open storage areas, should be described by the EO. Examples include:—\n- constant supervision,\n- training staff and making them aware of risks,\n- proper use of seals,\n- instructions on procedures to follow in the case of unauthorized entry.\n(b) Are these measures set down in instructions for the staff of the EO?\nIf Yes, a brief description of the instructions or a reference to its name / number should be provided by the EO.\nIf No, an explanation should be required from the EO as to how unauthorized access to and / or tampering with cargo units, particularly in open storage areas is controlled.\nYes / No\n5.4.3 (a) Are seals used by the EO to prevent unauthorized tam",
+        "text_offsets": [
+          12440,
+          14751
+        ]
+      },
+      {
+        "source": {
+          "id": "20250217_2024_2024-06-06_clause_25",
+          "clause_id": "20250217_2024_2024-06-06_clause_25",
+          "section": "clause_25",
+          "merged_clause_id": "clause_1138",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20250217_2024",
+          "source_file": "customs_rules_OCR/20250217_2024/20250217_2024_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20250217_2024/20250217_2024_output.json",
+          "ocr_identifier_date": "2024-06-06",
+          "archive_date": "2025-02-17",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8271316885948181,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "5.4.2 (a) The measures put in place to prevent unauthorized access to and / or tampering with cargo units, particularly in open storage areas, should be described by the EO. Examples include:—\n- constant supervision,\n- training staff and making them aware of risks,\n- proper use of seals,\n- instructions on procedures to follow in the case of unauthorized entry.\n\n(b) Are these measures set down in instructions for the staff of the EO?\nIf Yes, a brief description of the instructions or a reference to its name / number should be provided by the EO.\nIf No, an explanation should be required from the EO as to how unauthorized access to and / or tampering with cargo units, particularly in open storage areas is controlled.\nYes No",
+        "text_offsets": [
+          0,
+          730
+        ]
+      },
+      {
+        "source": {
+          "id": "20250217_2024_2024-06-06_clause_26",
+          "clause_id": "20250217_2024_2024-06-06_clause_26",
+          "section": "clause_26",
+          "merged_clause_id": "clause_1139",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20250217_2024",
+          "source_file": "customs_rules_OCR/20250217_2024/20250217_2024_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20250217_2024/20250217_2024_output.json",
+          "ocr_identifier_date": "2024-06-06",
+          "archive_date": "2025-02-17",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8263146281242371,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "5.4.3 (a) Are seals used by the EO to prevent unauthorized tampering with goods?\nIf Yes, what kind? Do they satisfy specific standards (ISO)?\nYes No\n\n(b) If No, how does the EO ensure that goods are not tampered with, (if seals are not used)?\n\n(c) Are there written instructions put in place by the EO for the arrangements at (a) and (b)?\nIf Yes, a brief description of the instructions or a reference to their name / number should be given by the EO.\nYes No",
+        "text_offsets": [
+          0,
+          458
+        ]
+      },
+      {
+        "source": {
+          "id": "20180628_214-AIN_2018_37_Customs_28 June, 2018_clause_6",
+          "clause_id": "20180628_214-AIN_2018_37_Customs_28 June, 2018_clause_6",
+          "section": "clause_6",
+          "merged_clause_id": "clause_1882",
+          "title": "আবেদন দাখিল ও আনুষঙ্গিক বিষয়াদি",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:214/2018",
+          "document": "20180628_214-AIN_2018_37_Customs",
+          "source_file": "customs_sros_OCR/20180628_214-AIN_2018_37_Customs/20180628_214-AIN_2018_37_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20180628_214-AIN_2018_37_Customs/20180628_214-AIN_2018_37_Customs_output.json",
+          "ocr_identifier_date": "2018-06-28",
+          "archive_date": "2018-06-28",
+          "publication_date": null,
+          "issuance_date": "2018-06-28",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8226411938667297,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": " | a) The procedure for dealing with an unauthorized person / vehicle, discovered on the grounds or buildings of the EO’s premises, should be briefly described by the EO? b) How is this procedure communicated to staff, for example, by way of manual, working guidelines, training)? c) Is the procedure documented by the EO for these arrangements? If Yes, a brief description of the procedure or a reference to its name / number should be provided by the EO If No, an explanation should be required from the EO as to how an unauthorized person / vehicle, detected on the EO’s premises, is dealt with. [Yes / No] |\n| 5.3.3 | A site plan for each location, involved in customs-related activities of the EO, such as a draft lay-out, from which the boundaries, access routes and the location of the buildings can be identified should be made available, by the EO, for the information of customs |\n| 5.3.4 | Details of other entities, co-located at the same premises / site as the EO, should be provided by the EO |\n| 5.4.1 | a) Is access to cargo units subject to restrictions / regulation imposed by the EO? If yes, how are such restrictions / regulation enforced? [Yes / No] b) Are there written instructions put in place by the EO to deal with the restrictions / regulation? If Yes, a brief description of the instructions should be provided by the EO or a reference to its name / number should be provided by the EO If No, an explanation is required as to how access to cargo units is restricted or regulated (especially in the open air) by the EO. [Yes / No] |\n| 5.4.2 | a) The measures put in place to prevent unauthorized access to and / or tampering with cargo units, particularly in open storage areas, should be described by the EO. Examples include; constant supervision, training staff and making them aware of risks, proper use of seals, instructions on procedures to follow in the case of unauthorized entry b) Are these measures set down in instructions for the staff of the EO? If Yes, a brief description of the instructions or a reference to its name / number should be provided by the EO If No, an explanation should be required from the EO as to how unauthorized access to and / or tampering with cargo units, particularly in open storage areas is controlled. [Yes / No] |\n| 5.4.3 | a)",
+        "text_offsets": [
+          19113,
+          21412
+        ]
+      },
+      {
+        "source": {
+          "id": "20240613_217-_2024_67_০৪ জুন, ২০২৪_clause_23",
+          "clause_id": "20240613_217-_2024_67_০৪ জুন, ২০২৪_clause_23",
+          "section": "clause_23",
+          "merged_clause_id": "clause_2889",
+          "title": "Self-Assessment Questionnaire (SAQ)",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": null,
+          "document": "20240613_217-_2024_67",
+          "source_file": "customs_sros_OCR/20240613_217-_2024_67/20240613_217-_2024_67_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240613_217-_2024_67/20240613_217-_2024_67_output.json",
+          "ocr_identifier_date": "2024-06-04",
+          "archive_date": "2024-06-13",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8212922811508179,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 5,
+        "text": " be provided by the EO.\nIf No, an explanation is required as to how access to cargo units is restricted or regulated (especially in the open air) by the EO. Yes No\n5.4.2 (a) The measures put in place to prevent unauthorized access to and / or tampering with cargo units, particularly in open storage areas, should be described by the EO. Examples include:—\n- constant supervision,\n- training staff and making them aware of risks,\n- proper use of seals,\n- instructions on procedures to follow in the case of unauthorized entry.\n(b) Are these measures set down in instructions for the staff of the EO?\nIf Yes, a brief description of the instructions or a reference to its name / number should be provided by the EO.\nIf No, an explanation should be required from the EO as to how unauthorized access to and / or",
+        "text_offsets": [
+          13711,
+          14519
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 42.18,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 42.18,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 17655.56,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2250,
+    "completion_tokens": 66,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 18,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

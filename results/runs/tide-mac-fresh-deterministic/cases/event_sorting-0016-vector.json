@@ -1,0 +1,194 @@
+{
+  "case_id": "event_sorting:16",
+  "task": "event_sorting",
+  "system": "vector",
+  "thread_id": "cluster_00010_t0",
+  "question": {
+    "question": "Arrange these milestones in the evolution of industrial duty concessions in chronological order.",
+    "events_shuffled": [
+      "The government introduces a multi-table structure for specific industrial raw material concessions.",
+      "The government mandates a three percent cap on ad valorem duty for specific imports.",
+      "The government transitions the legal framework for industrial concessions to the Customs Act.",
+      "The government standardizes a five percent excess duty exemption for industrial inputs."
+    ]
+  },
+  "answer": "{\"ordered_indices\": [2, 1, 3, 0]}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": [
+      2,
+      1,
+      3,
+      0
+    ],
+    "method": "json_indices",
+    "format_failure": false,
+    "kendall_tau": 0.0,
+    "pairwise_accuracy": 0.5
+  },
+  "trace": {
+    "system": "vector",
+    "query": "The government introduces a multi-table structure for specific industrial raw material concessions.\nThe government mandates a three percent cap on ad valorem duty for specific imports.\nThe government transitions the legal framework for industrial concessions to the Customs Act.\nThe government standardizes a five percent excess duty exemption for industrial inputs.",
+    "as_of": null,
+    "date_resolution": "unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "20250602_193-AIN_2025_15_Customs_২৯ মে, ২০২৫_clause_6",
+          "clause_id": "20250602_193-AIN_2025_15_Customs_২৯ মে, ২০২৫_clause_6",
+          "section": "clause_6",
+          "merged_clause_id": "clause_3014",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:193/2025",
+          "document": "20250602_193-AIN_2025_15_Customs",
+          "source_file": "customs_sros_OCR/20250602_193-AIN_2025_15_Customs/20250602_193-AIN_2025_15_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_193-AIN_2025_15_Customs/20250602_193-AIN_2025_15_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8473629355430603,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": "৫। ই-বাইক ও ই-বাইক এক্সেসরিজ উৎপাদনকারী কর্তৃক প্রতি একক ই-বাইক উৎপাদনের জন্য সম্ভাব্য বা যৌক্তিক অপচয়সহ কী কী উপকরণ কী পরিমাণে আবশ্যক (উপকরণ-উৎপাদ সহগ) সে সম্পর্কিত তথ্য পরিশিষ্ট-২ অনুযায়ী ৩ (তিন) কপি পণ্য আমদানির পূর্বেই সংশ্লিষ্ট ভ্যাট কমিশনারেট এর কমিশনার বরাবর দাখিল করিতে হইবে এবং কমিশনার উক্ত উপকরণ-উৎপাদ সহগ অনুমোদনপূর্বক প্রতিস্বাক্ষর করিবেন এবং একটি কপি অফিসের রেকর্ডহিসাবে সংরক্ষণ করিবেন, দ্বিতীয় কপি জাতীয় রাজস্ব বোর্ডের সদস্য (কাস্টমস নীতি) বরাবরে প্রেরণ করিবেন এবং অপর ক",
+        "text_offsets": [
+          0,
+          484
+        ]
+      },
+      {
+        "source": {
+          "id": "20160602_148-AIN_2016_10-Customs_২ জুন, ২০১৬_clause_1",
+          "clause_id": "20160602_148-AIN_2016_10-Customs_২ জুন, ২০১৬_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_1590",
+          "title": "এস.আর.ও. নং ১৪৮-আইন/২০১৬/১০/কাস্টমস",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:148/2016",
+          "document": "20160602_148-AIN_2016_10-Customs",
+          "source_file": "customs_sros_OCR/20160602_148-AIN_2016_10-Customs/20160602_148-AIN_2016_10-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20160602_148-AIN_2016_10-Customs/20160602_148-AIN_2016_10-Customs_output.json",
+          "ocr_identifier_date": "2016-06-02",
+          "archive_date": "2016-06-02",
+          "publication_date": null,
+          "issuance_date": "2016-06-02",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8466996550559998,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "8302.60.10 | Automatic door closers imported by VAT registered fire resistant door manufacturers | 15 | 0 |\n| 8504.90.40 | UPS case imported by VAT registered UPS manufacturers | 15 | 0 |\n| 9403.20.20 | Racks of a kind used in the pharmaceutical laboratory imported by VAT registered pharmaceutical industries | 15 | 0 |\n| 9403.60.10 | Furniture of a kind used in the pharmaceutical laboratory imported by VAT registered pharmaceutical industries | 15 | 0 |\n\n\nTABLE-5\n\n| H.S. Code | Description | CD (%) | SD (%) |\n| --- | --- | --- | --- |\n| 1901.90.91 | Other malt extract, food preparation of flour, grouts, meal, starch or malt extract imported in bulk by VAT registered food processing industries | 25 | 0 |\n| 2915.70.31 | Sodium salt of palmitic acid (soap noodle) imported by VAT registered soap manufacturers | 25 | 0 |\n| 2917.32.10 | Dioctyl orthophthalates imported under block list by VAT registered pharmaceutical industry | 25 | 0 |\n| 3208.10.10 | Paints and varnishes imported by Bangladesh Biman, flying club, concerned Government department and VAT registered manufacturer as raw material for their product | 25 | 0 |\n| 3208.20.10 | Paints and varnishes imported by Bangladesh Biman, flying club, concerned Government department and VAT registered manufacturer as raw material for their product | 25 | 0 |\n| 3208.90.10 | Paints and varnishes imported by Bangladesh Biman, flying club, concerned Government department and VAT registered manufacturer as raw material for their product | 25 | 0 |\n| 3209.10.10 | Paints and varnishes imported by Bangladesh Biman, flying club, concerned Government department and VAT registered manufacturer as raw material for their product | 25 | 0 |\n| 3209.90.10 | Paints and varnishes imported by Bangladesh Biman, flying club, concerned Government department",
+        "text_offsets": [
+          22062,
+          23870
+        ]
+      },
+      {
+        "source": {
+          "id": "20220609_119-AIN_2022_67_Customs_১ জুন, ২০২২ খ্রিষ্টাব্দ_clause_1",
+          "clause_id": "20220609_119-AIN_2022_67_Customs_১ জুন, ২০২২ খ্রিষ্টাব্দ_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_2174",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:119/2022",
+          "document": "20220609_119-AIN_2022_67_Customs",
+          "source_file": "customs_sros_OCR/20220609_119-AIN_2022_67_Customs/20220609_119-AIN_2022_67_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20220609_119-AIN_2022_67_Customs/20220609_119-AIN_2022_67_Customs_output.json",
+          "ocr_identifier_date": "2022-06-01",
+          "archive_date": "2022-06-09",
+          "publication_date": null,
+          "issuance_date": "2022-06-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8456057906150818,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": " apparatus of Heading 85.28 Imported by Industrial IRC holder VAT compliant TV manufacturing industry | 15 | 0 |\n| 9403.20.20 | Racks of a kind used in the pharmaceutical laboratory imported by Industrial IRC holder VAT compliant pharmaceutical industries | 15 | 0 |\n| 9403.60.10 | Furniture of a kind used in pharmaceutical laboratory imported by Industrial IRC holder VAT compliant pharmaceutical industries | 15 | 0 |\n\n\nTABLE-5\n\n| H.S. Code | Description of goods | CD (%) | SD (%) |\n| --- | --- | --- | --- |\n| 1901.90.20 | Dry Mixed Ingredient of food preparation in bulk imported by Industrial IRC holder VAT compliant food processing industries | 25 | 0 |\n| 1901.90.91 | Other malt extract, food preparation of flour, grouts, meal, starch or malt extract imported in bulk by Industrial IRC holder VAT compliant food processing industries | 25 | 0 |\n| 2915.70.31 | Sodium salt of palmitic acid (soap noodle) imported by Industrial IRC holder VAT compliant soap manufacturing industry | 25 | 0 |\n| 2917.32.10 | Dioctyl orthophthalates imported under block list by Industrial IRC holder VAT compliant pharmaceutical industry | 25 | 0 |\n| 3208.10.10 | Paints and varnishes imported by Bangladesh Biman, flying club, concerned Government department and Industrial IRC holder VAT compliant manufacturing industry as raw material for their product | 25 | 0 |\n| 3208.20.10 | Paints and varnishes imported by Bangladesh Biman, flying club, concerned Government department and Industrial IRC holder VAT compliant manufacturing industry as raw material for their product | 25 | 0 |\n| 3208.90.10 | Paints and varnishes imported by Bangladesh Biman, flying club, concerned Government department and Industrial IRC holder VAT compliant manufacturing industry as raw material for their product | 25 | 0 |\n| 3209.10.10 | Paints and varnishes imported by Bangladesh Biman, flying club, concerned Government department and Industrial IRC holder VAT compliant manufacturing industry as raw material for their product",
+        "text_offsets": [
+          35549,
+          37553
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_19",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_19",
+          "section": "clause_19",
+          "merged_clause_id": "clause_346",
+          "title": "Imposition of countervailing duty",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8442190289497375,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 5,
+        "text": " section shall be in addition to any other duty imposed under this Act or any other law for the",
+        "text_offsets": [
+          4226,
+          4321
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 42.09,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 42.09,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 14586.71,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2251,
+    "completion_tokens": 17,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 4,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

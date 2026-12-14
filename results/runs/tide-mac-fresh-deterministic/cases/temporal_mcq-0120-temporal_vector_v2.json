@@ -1,0 +1,226 @@
+{
+  "case_id": "temporal_mcq:120",
+  "task": "temporal_mcq",
+  "system": "temporal_vector_v2",
+  "thread_id": "cluster_00092_t1",
+  "question": {
+    "question": "According to the Customs Act 1969, within what timeframe must an agent submit the export manifest after receiving port clearance or departure permission based on their security?",
+    "options": [
+      "Within five days",
+      "Within ten days",
+      "Within fifteen days",
+      "Within thirty days"
+    ]
+  },
+  "answer": "{\"reasoning\": \"According to the Customs Act 1969, clause 57, the agent must furnish security to the appropriate officer for duly delivering the export manifest and other documents within ten days from the date of grant of port clearance or permission for departure. This matches Option 1.\", \"choice_index\": 1}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": 1,
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_vector_v2",
+    "query": "According to the Customs Act 1969, within what timeframe must an agent submit the export manifest after receiving port clearance or departure permission based on their security?",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_66",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_66",
+          "section": "clause_66",
+          "merged_clause_id": "clause_393",
+          "title": "Application for port-clearance of vessels",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.07,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "53. Application for port-clearance of vessels.- (1) Every application for port-clearance Shall be made by the master of a vessel at least twenty-four hours before the intended departure of the vessel:\nProvided that the 1[Commissioner of Customs] or an officer authorised by him in this behalf may for special reasons to be recorded allow a shorter period for the delivery of the said application2[:]\n3[Provided further that when the master is a registered user, he may make the application under this sub-section by transmitting it to the Customs computer system, and an application so transmitted shall be deemed to have been duly signed by him.]\n(2) The master shall, at the time of applying for port-clearance,-\n(a) deliver to the appropriate officer an export manifest in duplicate in such form as may from time to time be prescribed by the Board signed by such master specifying all goods to be exported in the vessel and showing separately all goods and stores entered in the import manifest, and not landed or consumed on board or transhipped;\n(b) deliver to the appropriate officer such bills of export or other documents as such officer acting under the general instructions of the 1[Commissioner of Customs] requires; and\n(c) answer such questions respecting the departure and destination of the vessel as are put to him by the appropriate officer2[:\nProvided that if the master is a registered user, he may transmit to the Customs computer system the export manifest and other documents specified at clauses (b) and (c) and the documents so transmitted shall be deemed to have been signed by him for the purposes of this section.]\n(3) The provisions of section 45, relating to the amendment of import manifest shall, mutatis mutandis, apply also to export manifest delivered under this section or under section 54.",
+        "text_offsets": [
+          0,
+          1825
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_70",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_70",
+          "section": "clause_70",
+          "merged_clause_id": "clause_397",
+          "title": "Grant of port-clearance or permission for departure on security of agent",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.06761904761904762,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "57. Grant of port-clearance or permission for departure on security of agent.- Notwithstanding anything contained in section 55 or section 56 and subject to rules, the appropriate officer may grant a port-clearance in respect of a vessel or permission for departure in respect of any other conveyance, if the agent furnishes such security as such officer deems sufficient for duly delivering within ten days from the date of such grant, the export manifest and other documents specified in section 53 or section 54, as the case may be.",
+        "text_offsets": [
+          0,
+          535
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_157",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_157",
+          "section": "clause_157",
+          "merged_clause_id": "clause_484",
+          "title": "Clearance for exportation",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.06545454545454546,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "131. Clearance for exportation.- 2[1] No goods shall be loaded for exportation until-\n(a) in the case of goods other than passengers' baggage and mail bag-\n3[(i) the owner has delivered to the appropriate officer or, if the owner is a registered user, he has transmitted to the Customs computer system, a bill of export in such for in and manner and containing such particulars as the Board may, by order, direct from time to time 4[:\nProvided that the Commissioner of Customs may within a period of six months require the owner who has electronically transmitted a bill of export to the Customs computer system to submit to the appropriate officer a paper bill of export duly signed by him or his authorized agent containing such information as the said Commissioner may specify;]\n(ii) such owner has paid the duties payable on such goods;\n(iii) such bill has been passed by the appropriate officer; and\n(b) in the case of passengers' baggage or mail bags, the appropriate officer has permitted them to be exported :\nProvided that the Board may in the case of any customs-station or wharf, by notification in the official Gazette, and subject to such restrictions and conditions, if any, as it thinks fit, exempt any specified goods or class of goods or any specified person or class of persons, from all or any of the provisions of this section5[:\nProvided further that where the appropriate officer, in a particular case, has reason to believe that exportation of any goods in respect of which exemption has been notified under the first proviso should be intervened before its loading for exportation, he may, upon recording reasons, examine the goods or the bill of export or both, and may take other necessary action under this Act.]\n1[(2) In a case where exemption has been allowed under the proviso to sub-section (1) and any goods have been exported subject of any conditions or under any guarantee or undertaking, the exporter shall forthwith fulfil such conditions or, as the case may be, the terms of the guarantee or undertaking and submit to the appropriate officer documents relating thereto, including proceeds realisation certificate or such other documentary evidence showing the remittance to Bangladesh of the sale proceeds of the goods exported as may be acceptable to the Board.]",
+        "text_offsets": [
+          0,
+          2301
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_56",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_56",
+          "section": "clause_56",
+          "merged_clause_id": "clause_383",
+          "title": "Delivery of import manifest in respect of a vessel",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.06347826086956522,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "43. Delivery of import manifest in respect of a vessel.- (1) The Board may, by notification in the official Gazette, fix a place in any river or port beyond which no vessel arriving shall pass until an import manifest has been delivered to the pilot, 1[officer of customs, or other person duly authorised to receive the same, or as the case may be, until the manifest has been transmitted to the Customs computer system by a registered user].\n(2) If in any river or port wherein a place has been fixed by the Board under this section, the master of any vessel arriving remains outside or below the place so fixed, such master shall, nevertheless, within twenty-four hours after the vessel anchors, deliver an import manifest to the pilot, officer of customs or other person duly authorised to receive the same.\n(3) If any vessel arrives at any customs-port in which a place has not been so fixed, the master of such vessel shall, within twenty-four hours after such vessel has anchored within the limits of the port, deliver an import manifest to the pilot, officer of customs or other person authorised to receive the same 2[:\nProvided that if any officer not below the rank of 19[Revenue Officer] is satisfied that the master of the vessel was prevented by circumstances beyond his control from delivering the import manifest within twenty-four hours after the vessel anchored outside or below the place fixed by the Board under sub-section (1), allow it to be delivered within a further period of twenty-four hours or immediately after the first lighter vessel takes berth, whichever is earlier.]\n(4) Notwithstanding anything hereinbefore contained, the appropriate officer may allow an import manifest to be delivered in anticipation of the arrival of a vessel.",
+        "text_offsets": [
+          0,
+          1765
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_58",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_58",
+          "section": "clause_58",
+          "merged_clause_id": "clause_385",
+          "title": "Signature and contents of import manifest and amendment thereof",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.06166666666666667,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "45. Signature and contents of import manifest and amendment thereof.- (1) Every manifest delivered under section 43 or section 44 shall be signed by the person-in-charge of the conveyance or his duly authorised agent and shall specify all goods imported in such conveyance showing separately all goods, if any, intended to be landed, transhipped, transited or taken on to another customs-station or to a destination outside 1[Bangladesh] and stores intended for consumption at the customs-station or in the outward voyage or journey, and shall be made out in such form and contain such further particulars as the Board may from time to time direct 2[:]\n3[Provided that the manifest transmitted to the Customs computer system by a registered user shall be deemed to have been signed by him.]\n(2) The appropriate officer shall permit the person-in-charge of a conveyance or his duly authorised agent to correct any obvious error in the import manifest or to supply any omission which in the opinion of such officer results from accident or inadvertence, by furnishing an amended or supplementary import manifest and shall levy thereon such fees as the Board from time to time directs.\n4[(3) Notwithstanding anything contained in sub-section (2), the Board may specify, by special Order, the manner, conditions, limitations or restrictions under which the appropriate officer shall permit the person-in-charge of a conveyance, or his duly authorised agent, to submit an amended or supplementary import manifest in special circumstances and shall levy thereon such fees as the Board may direct.]",
+        "text_offsets": [
+          0,
+          1591
+        ]
+      }
+    ],
+    "context_tokens": 1986,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 33.79,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 0,
+      "sdk_expanded_candidates": 0,
+      "date_windows": [
+        [
+          "1969-01-01",
+          "1969-12-31"
+        ]
+      ],
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 33.79,
+  "context_tokens": 1986,
+  "explanation": null,
+  "generation_ms": 3231.85,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2190,
+    "completion_tokens": 69,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 7,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

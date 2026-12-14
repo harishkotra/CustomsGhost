@@ -1,0 +1,109 @@
+{
+  "split": "heldout",
+  "task": "event_sorting",
+  "selection_seed": 42,
+  "answer_model": "qwen2.5-1.5b-instruct-q4_k_m",
+  "evidence_system": "temporal_graph_v2",
+  "evidence_tokens": 576,
+  "per_task": 24,
+  "max_output_tokens": 192,
+  "excluded_cases_file": "configs/event-evidence-excluded-cases.json",
+  "prior_runs_excluded_by_thread": [
+    "heldout-deterministic",
+    "heldout-retrieval",
+    "temporal-heldout-answers",
+    "temporal-heldout-retrieval"
+  ],
+  "policies": [
+    "direct",
+    "anchored"
+  ],
+  "case_ids": [
+    "event_sorting:38",
+    "event_sorting:31",
+    "event_sorting:108",
+    "event_sorting:113",
+    "event_sorting:175",
+    "event_sorting:168",
+    "event_sorting:176",
+    "event_sorting:150",
+    "event_sorting:155",
+    "event_sorting:70",
+    "event_sorting:40",
+    "event_sorting:171",
+    "event_sorting:186",
+    "event_sorting:153",
+    "event_sorting:11",
+    "event_sorting:99",
+    "event_sorting:44",
+    "event_sorting:43",
+    "event_sorting:205",
+    "event_sorting:90",
+    "event_sorting:19",
+    "event_sorting:122",
+    "event_sorting:4",
+    "event_sorting:179"
+  ],
+  "development_case_ids": [
+    "event_sorting:103",
+    "event_sorting:129",
+    "event_sorting:136",
+    "event_sorting:142",
+    "event_sorting:147",
+    "event_sorting:183",
+    "event_sorting:187",
+    "event_sorting:188",
+    "event_sorting:29",
+    "event_sorting:42"
+  ],
+  "development": {
+    "direct": {
+      "exact_correct": 0,
+      "mean_pairwise_accuracy": 0.36666666666666664,
+      "copied_input_order": 9,
+      "model_calls": 10,
+      "usable_anchors": 0,
+      "anchor_reorders": 0
+    },
+    "pairwise": {
+      "exact_correct": 0,
+      "mean_pairwise_accuracy": 0.3833333333333333,
+      "copied_input_order": 3,
+      "model_calls": 10,
+      "usable_anchors": 0,
+      "anchor_reorders": 0
+    },
+    "timeline": {
+      "exact_correct": 0,
+      "mean_pairwise_accuracy": 0.39999999999999997,
+      "copied_input_order": 8,
+      "model_calls": 10,
+      "usable_anchors": 0,
+      "anchor_reorders": 0
+    },
+    "anchored": {
+      "exact_correct": 2,
+      "mean_pairwise_accuracy": 0.5666666666666667,
+      "copied_input_order": 5,
+      "model_calls": 10,
+      "usable_anchors": 7,
+      "anchor_reorders": 1
+    },
+    "pairwise_binary": {
+      "exact_correct": 0,
+      "mean_pairwise_accuracy": 0.48333333333333334,
+      "copied_input_order": 4,
+      "model_calls": 10,
+      "usable_anchors": 0,
+      "anchor_reorders": 0
+    },
+    "pairwise_local": {
+      "exact_correct": 0,
+      "mean_pairwise_accuracy": 0.3833333333333333,
+      "copied_input_order": 2,
+      "model_calls": 48,
+      "usable_anchors": 0,
+      "anchor_reorders": 0
+    }
+  }
+}

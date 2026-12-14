@@ -1,0 +1,254 @@
+{
+  "case_id": "event_sorting:98",
+  "task": "event_sorting",
+  "system": "vector",
+  "thread_id": "cluster_00213_t2",
+  "question": {
+    "question": "Arrange these events in chronological order (earliest first).",
+    "events_shuffled": [
+      "The requirement for an officer not below the rank of Assistant Commissioner to oversee the supervision of physical examination for temporary imports was established.",
+      "The authority for an officer not below the rank of Assistant Commissioner to manage baggage declarations for passengers who failed to declare upon arrival was introduced.",
+      "The mandate for an officer not below the rank of Assistant Commissioner to serve as the head of a management committee for perishable goods valued under a specific threshold was implemented."
+    ]
+  },
+  "answer": "{\"ordered_indices\": [0, 1, 2]}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": [
+      0,
+      1,
+      2
+    ],
+    "method": "json_indices",
+    "format_failure": false,
+    "kendall_tau": -0.33333333333333337,
+    "pairwise_accuracy": 0.3333333333333333
+  },
+  "trace": {
+    "system": "vector",
+    "query": "The requirement for an officer not below the rank of Assistant Commissioner to oversee the supervision of physical examination for temporary imports was established.\nThe authority for an officer not below the rank of Assistant Commissioner to manage baggage declarations for passengers who failed to declare upon arrival was introduced.\nThe mandate for an officer not below the rank of Assistant Commissioner to serve as the head of a management committee for perishable goods valued under a specific threshold was implemented.",
+    "as_of": null,
+    "date_resolution": "unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_39",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_39",
+          "section": "clause_39",
+          "merged_clause_id": "clause_366",
+          "title": "Abatement of duty on damaged, deteriorated, lost, or destroyed goods",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8626152873039246,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": "1[27. Abatement of duty on damaged, deteriorated, lost, or destroyed goods.- 14(1)Where, at the time of first examination, of any imported goods, it is shown by the owner in writing to the satisfaction of an officer not below the rank of an 2[Assistant Commissioner of Customs]-\n(a) that the goods had been damaged or had deteriorated at any time before or during their landing; or\n(b) that the goods 3[* *] had been damaged, at any time after landing but before such examination, by accident and not due to any wilful act, negligence or default of the importer or his agents;\nthe value of such goods shall, on a written application made by the owner of the goods, be appraised by an appropriate officer of Customs, and the owner shall be allowed abatement of duty in proportion to the diminution in value of the gods as so appraised.\n(2) Where it is shown, in writing by the owner of any imported goods to the satisfaction of the 4[Commissioner of Customs] that the goods have been 5[damaged, deteriorated, lost or destroyed] by an accident or force majeure, after importation but before clearance thereof for home consumption, the Commissioner may, on an application made by the owner, furnishing all particulars necessary to establish the fact of such 6[damage, deterioration, loss or destruction], remit or repay any duty chargeable or paid on such goods.\nExplanation.-For the purpose of this sub-section \"force majeure\" means an act of god.]\n7[(3) Where it is shown to the satisfaction of the 4[Commissioner of Customs] that any warehoused goods had been damaged at any time before clearance for home-consumption by an accident or force majeure, the 4[Commissioner of Customs] may, on an application from the owner of the goods furnishing all particulars necessary to establish the fact of such damage, allow the value of such goods to be appraised by an appropriate officer of customs and the owner of the goods shall be allowed abatement of duty in proportion to the diminution in value of the goods as so appraised.]",
+        "text_offsets": [
+          0,
+          2024
+        ]
+      },
+      {
+        "source": {
+          "id": "20100610_194-AIN_2010_2312-Customs_১০ জুন, ২০১০_clause_3",
+          "clause_id": "20100610_194-AIN_2010_2312-Customs_১০ জুন, ২০১০_clause_3",
+          "section": "clause_3",
+          "merged_clause_id": "clause_1272",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:194/2010",
+          "document": "20100610_194-AIN_2010_2312-Customs",
+          "source_file": "customs_sros_OCR/20100610_194-AIN_2010_2312-Customs/20100610_194-AIN_2010_2312-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20100610_194-AIN_2010_2312-Customs/20100610_194-AIN_2010_2312-Customs_output.json",
+          "ocr_identifier_date": "2010-06-10",
+          "archive_date": "2010-06-10",
+          "publication_date": null,
+          "issuance_date": "2010-06-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8610579371452332,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "৩। এই প্রজ্ঞাপনের আওতায় আমদানিকৃত পণ্য সামগ্রী প্রতিষ্ঠানের নিজের কাজে ব্যবহৃত হইবে মর্মে ভিন্ন দেশের বিমান সংস্থাকে বেসরকারি বিমান পরিবহন ও পর্যটন মন্ত্রণালয়ের যুগ্ম-সচিব পদমর্যাদার নিম্নে নহেন এমন কর্মকর্তার নিকট হইতে পরিশিষ্ট-১ মোতাবেক একটি প্রত্যয়নপত্র সংশ্লিষ্ট শুল্ক ভবনের কমিশনারের নিকট দাখিল করিতে হইবে।",
+        "text_offsets": [
+          0,
+          313
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_253",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_253",
+          "section": "clause_253",
+          "merged_clause_id": "clause_580",
+          "title": "Power to take sample of goods",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8515772819519043,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "199. Power to take sample of goods.- (1) The appropriate officer may, on the entry or clearance of any goods or at any time while such goods are being passed through the customs-area, take samples of such goods in the presence of the owner thereof or his agent, for examination or testing or for ascertaining the value thereof or for any other necessary purpose.\n\n(2) After the purpose for which a sample was taken in carried out, such sample shall, if practicable, be restored to the owner, but if the owner fails to take delivery of the sample within one month of the date on which he is asked in writing to take its delivery, it may be disposed of in such manner as the 2[Commissioner of Customs] may direct.\n\n(3) In the case of goods which consist of drugs or articles intended for consumption as food, and in respect of which the taking of samples for the purposes of this sub-section may have been authorised by a general or special order of the 3[Government], the appropriate officer may also in like circumstances take samples thereof for submission to, and examination by such officer of Government or of a local authority as may be specified in such order.\n\n4[(4) The owner of any imported or exportable goods or his authorized representative may draw samples before presentation or transmission of bill of entry or bill of export thereof, as the case may be, subject to the conditions laid down by an officer of customs not below the rank of Assistant Commissioner.]",
+        "text_offsets": [
+          0,
+          1477
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_261",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_261",
+          "section": "clause_261",
+          "merged_clause_id": "clause_588",
+          "title": "Amendment of documents",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8510547280311584,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": "44[205. Amendment of documents.- Except in the case provided for by sections 29, 45, 53 and 88, an officer of customs not below the rank of an Assistant Commissioner of Customs may, in his discretion, on payment of such fee as the Board may determined for this purpose, authorize any document, after it has been presented at the customs house, to be amended.]",
+        "text_offsets": [
+          0,
+          359
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_183",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_183",
+          "section": "clause_183",
+          "merged_clause_id": "clause_510",
+          "title": "Extent of confiscation",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8507778644561768,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 5,
+        "text": "157. Extent of confiscation.- (1) Confiscation of any goods under this Act includes any package in which they are found, and all other contents thereof.\n(2) Every conveyance of whatever kind used in the removal of any goods liable to confiscation under this Act shall also be liable to confiscation;\n5[Provided that, where a conveyance liable to confiscation has been seized by an officer of customs, 6[7[an officer not below the rank of Assistant Commissioner of Customs] may, in such circumstances as may be prescribed by rules, order its release, pending the adjudication of the case involving its confiscation, if the owner of the conveyance furnishes him,-\n(a) in the case of the conveyance being a bus, minibus or truck or any other motor vehicle, with a personal undertaking properly attested and duly stamped by the concerned associations of vehicle owners recognised by the Government and registered with any authority specified by the Government in this behalf;\n(b) in the case of any other conveyance, with such bank guarantee from a scheduled bank as may be acceptable to 1[2[an officer not below the rank of Assistant Commissioner of Customs], for the due production of the conveyance at any time and place it is required by 1[2[an officer not below the rank of Assistant Commissioner of Customs] to be produced; and upon such order the conveyance to which the order relates shall be released within seventy two hours of such undertaking or guarantee, as the case may be.]\n(3) Confiscation of any vessel under this Act includes her tackle, apparel and furniture.",
+        "text_offsets": [
+          0,
+          1575
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_187",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_187",
+          "section": "clause_187",
+          "merged_clause_id": "clause_514",
+          "title": "Power to screen or X-Ray bodies of suspected persons for detecting secreted goods",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.850769579410553,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 6,
+        "text": " person and produce him without unnecessary delay before an officer of customs not below the rank of an 2[Assistant Commissioner of Customs].\n(2) The aforesaid officer, if he has reasonable",
+        "text_offsets": [
+          277,
+          466
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 29.06,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 29.06,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 14570.25,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2277,
+    "completion_tokens": 14,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 3,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

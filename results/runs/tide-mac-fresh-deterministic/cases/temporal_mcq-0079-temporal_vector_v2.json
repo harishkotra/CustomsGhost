@@ -1,0 +1,195 @@
+{
+  "case_id": "temporal_mcq:79",
+  "task": "temporal_mcq",
+  "system": "temporal_vector_v2",
+  "thread_id": "cluster_00059_t0",
+  "question": {
+    "question": "Under the AEO Rules of 2025-01-21, what is the requirement for consignments cleared through the Green Lane?",
+    "options": [
+      "Physical submission of all documents is mandatory",
+      "Mandatory electronic submission of declarations and documents",
+      "Exemption from all documentation requirements",
+      "Submission only after final assessment"
+    ]
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not explicitly mention the requirement for consignments cleared through the Green Lane. However, given the context of automated risk management systems and the emphasis on electronic processes, it is reasonable to infer that electronic submission of declarations and documents is likely the requirement.\", \"choice_index\": 1}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": 1,
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_vector_v2",
+    "query": "Under the AEO Rules of 2025-01-21, what is the requirement for consignments cleared through the Green Lane?",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_102",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_102",
+          "section": "clause_102",
+          "merged_clause_id": "clause_892",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.06591173054587689,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "১৩. স্বীকৃতিপ্রাপ্ত লজিস্টিকস অপারেটর (AEO-LO) এর ক্ষেত্রে কোনো অনিয়ম বা শুল্ক ও কর ফাঁকি উদ্ঘাটিত হলে তার জন্য প্রযোজ্য সুবিধা বাতিলের লক্ষ্যে কাস্টমস স্টেশন হতে সেন্টার, কাস্টমস রিস্ক ম্যানেজমেন্ট কমিশনারেট বা প্রযোজ্য ক্ষেত্রে, কাস্টমস অটোমেশন শাখাকে পরিশিষ্ট ৭.১ অবহিত করতে হবে এবং উক্ত স্বীকৃতিপ্রাপ্ত লজিস্টিকস অপারেটর এর জন্য প্রযোজ্য সুবিধা স্ব স্ব দপ্তর স্থগিত করবে। তবে, নন-AEO প্রতিষ্ঠানের ন্যায় উক্ত প্রতিষ্ঠানের কাস্টমস সংক্রান্ত কার্যাবলি সংশ্লিষ্ট দপ্তরসমূহ সম্পাদন করবে।",
+        "text_offsets": [
+          0,
+          486
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_19",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_19",
+          "section": "clause_19",
+          "merged_clause_id": "clause_809",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.06374722838137473,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "১. অথরাইজড ইকোনমিক অপারেটর-এর স্বীকৃতির লক্ষ্যে আবেদন দাখিলের পূর্বে আবেদন দাখিলে ইচ্ছুক কোন ব্যক্তি বা প্রতিষ্ঠানের বা AEO সেন্টার ও কাস্টমস স্টেশনে কর্মরতদের অথরাইজড ইকোনমিক অপারেটর (স্বীকৃতি প্রদান ও পরিচালনা) বিধিমালা, ২০২৪ এর বিধি ৫-এ বর্ণিত বিষয়সমূহ সম্পর্কে সুস্পষ্ট ধারণা থাকতে হবে এবং আবেদন দাখিল ও প্রক্রিয়াকরণের ক্ষেত্রে উক্ত বিষয়সমূহ যথাযথভাবে অনুসরণ করতে হবে।",
+        "text_offsets": [
+          0,
+          372
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_100",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_100",
+          "section": "clause_100",
+          "merged_clause_id": "clause_890",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.06177094379639449,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "১১. কাস্টমস রিস্ক ম্যানেজমেন্ট কমিশনারেট বা প্রযোজ্য ক্ষেত্রে, কাস্টমস অটোমেশন শাখা উদ্ঘাটিত অনিয়ম বা শুল্ক ও কর ফাঁকির বিষয়ে অবহিত হওয়ার পর অনতিবিলম্বে অটোমেটেড রিস্ক ম্যানেজমেন্ট সিস্টেমে বা কাস্টমস কম্পিউটার সিস্টেমে কেন্দ্রীয়ভাবে প্রযোজ্য Green Lane সুবিধা সকল কাস্টমস স্টেশনের জন্য স্থগিত করবে। একইসাথে, উক্ত প্রতিষ্ঠানের অন্য পণ্যচালানের বিষয়ে সতর্কতামূলক ব্যবস্থা গ্রহণের জন্য কাস্টমস রিস্ক ম্যানেজমেন্ট কমিশনারেট বা প্রযোজ্য ক্ষেত্রে, কাস্টমস অটোমেশন শাখা বা স্ব স্ব কাস্টমস স্টেশন কর্তৃপক্ষ",
+        "text_offsets": [
+          0,
+          499
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_95",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_95",
+          "section": "clause_95",
+          "merged_clause_id": "clause_885",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.055329719963866306,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "৬. স্বয়ংক্রিয়ভাবে শুল্কায়নপূর্বক খালাসের (Green Lane) সুবিধাপ্রাপ্ত পণ্যচালানের ক্ষেত্রে উক্ত পণ্যচালান খালাসের পূর্বে আমদানিকারক বা প্রতিনিধির মাধ্যমে পণ্য ঘোষণা এবং এর সাথে দাখিলযোগ্য দলিলাদির একটি সেট সংশ্লিষ্ট কাস্টমস স্ট",
+        "text_offsets": [
+          0,
+          225
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 27.83,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 0,
+      "sdk_expanded_candidates": 0,
+      "date_windows": [
+        [
+          "2025-01-21",
+          "2025-01-21"
+        ]
+      ],
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 27.83,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 17730.84,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2227,
+    "completion_tokens": 66,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 2,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

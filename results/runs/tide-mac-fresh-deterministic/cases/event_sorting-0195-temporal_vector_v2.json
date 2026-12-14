@@ -1,0 +1,229 @@
+{
+  "case_id": "event_sorting:195",
+  "task": "event_sorting",
+  "system": "temporal_vector_v2",
+  "thread_id": "cluster_00781_t0",
+  "question": {
+    "question": "Arrange these events in chronological order (earliest first).",
+    "events_shuffled": [
+      "The Ministry of Industries representative is explicitly listed as a mandatory member of the application review committee alongside a representative from a public university.",
+      "The Ministry of Industries Secretary acts as the primary authority responsible for receiving applications and granting approvals for import and local production.",
+      "A committee model is introduced where the National Board of Revenue leads the review process, with the Ministry of Industries providing a representative to participate in site verification.",
+      "The committee composition is refined to specify the Ministry of Industries representative as a standard member alongside National Board of Revenue officials for refrigerator and freezer industry applications."
+    ]
+  },
+  "answer": "{\"ordered_indices\": [2, 1, 3, 0]}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": [
+      2,
+      1,
+      3,
+      0
+    ],
+    "method": "json_indices",
+    "format_failure": false,
+    "kendall_tau": 0.6666666666666669,
+    "pairwise_accuracy": 0.8333333333333334
+  },
+  "trace": {
+    "system": "temporal_vector_v2",
+    "query": "The Ministry of Industries representative is explicitly listed as a mandatory member of the application review committee alongside a representative from a public university.\nThe Ministry of Industries Secretary acts as the primary authority responsible for receiving applications and granting approvals for import and local production.\nA committee model is introduced where the National Board of Revenue leads the review process, with the Ministry of Industries providing a representative to participate in site verification.\nThe committee composition is refined to specify the Ministry of Industries representative as a standard member alongside National Board of Revenue officials for refrigerator and freezer industry applications.",
+    "as_of": null,
+    "date_resolution": "date unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "20250602_193-AIN_2025_15_Customs_২৯ মে, ২০২৫_clause_4",
+          "clause_id": "20250602_193-AIN_2025_15_Customs_২৯ মে, ২০২৫_clause_4",
+          "section": "clause_4",
+          "merged_clause_id": "clause_3012",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:193/2025",
+          "document": "20250602_193-AIN_2025_15_Customs",
+          "source_file": "customs_sros_OCR/20250602_193-AIN_2025_15_Customs/20250602_193-AIN_2025_15_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_193-AIN_2025_15_Customs/20250602_193-AIN_2025_15_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "৩। অনুচ্ছেদ ২ এর অধীন আবেদন প্রাপ্তির পর জাতীয় রাজস্ব কর্তৃক নিম্নরূপ একটি কমিটি গঠিত হইবে, যথা-\n(ক) দ্বিতীয় সচিব (কাস্টমস নীতি), জাতীয় রাজস্ব বোর্ড, ঢাকা;\n(খ) সংশ্লিষ্ট বিভাগীয় কর্মকর্তা;\n(গ) শিল্প মন্ত্রণালয়ের একজন প্রতিনিধি;\n(ঘ) বাংলাদেশের যেকোনো পাবলিক বিশ্ববিদ্যালয়ের একজন যথোপযুক্ত প্রতিনিধি।",
+        "text_offsets": [
+          0,
+          298
+        ]
+      },
+      {
+        "source": {
+          "id": "20250929_২৫ সেপ্টেম্বর, ২০২৫_clause_3",
+          "clause_id": "20250929_২৫ সেপ্টেম্বর, ২০২৫_clause_3",
+          "section": "clause_3",
+          "merged_clause_id": "clause_3206",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:384/2025",
+          "document": "20250929",
+          "source_file": "customs_sros_OCR/20250929/20250929_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250929/20250929_output.json",
+          "ocr_identifier_date": "2025-09-25",
+          "archive_date": "2025-09-29",
+          "publication_date": null,
+          "issuance_date": "2025-09-25",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "৩। রপ্তানি শেষে শিল্প প্রতিষ্ঠান এই প্রজ্ঞাপনের আওতায় কাঁচামাল আমদানি ও তদ্দ্বারা উৎপাদিত পণ্য রপ্তানি সংশ্লিষ্ট দলিলাদি সংশ্লিষ্ট কাস্টমস, এক্সাইজ ও ভ্যাট কমিশনারেট এর নিকট দাখিল করিবেন।",
+        "text_offsets": [
+          0,
+          187
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_209-AIN_2024_61_Customs_২৯ মে, ২০২৪_clause_19",
+          "clause_id": "20240606_209-AIN_2024_61_Customs_২৯ মে, ২০২৪_clause_19",
+          "section": "clause_19",
+          "merged_clause_id": "clause_2791",
+          "title": "কারখানা স্থানান্তর",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:209/2024",
+          "document": "20240606_209-AIN_2024_61_Customs",
+          "source_file": "customs_sros_OCR/20240606_209-AIN_2024_61_Customs/20240606_209-AIN_2024_61_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_209-AIN_2024_61_Customs/20240606_209-AIN_2024_61_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.05,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "১৯। কারখানা স্থানান্তর।— (১) কারখানা ভাড়ার চুক্তিপত্র বা মালিকানা দলিলের সত্যায়িত কপি, লে-আউট-প্ল্যান ও কারখানার অনুমোদিত নকশা, ট্রেড লাইসেন্স, Bangladesh Economic Zones Authority (BEZA) বা Bangladesh Export Processing Zones Authority (BEPZA) এর অনুমতি পত্র (প্রযোজ্য ক্ষেত্রে), লিয়েন ব্যাংকের অনাপত্তিপত্র এবং কারখানা স্থানান্তরকালে মেশিনারিজ, কাঁচামাল ও উৎপাদিত পণ্যের কোনোরূপ ক্ষয়ক্ষতি হইলে উহার দায়",
+        "text_offsets": [
+          0,
+          402
+        ]
+      },
+      {
+        "source": {
+          "id": "20220609_120-AIN_2022_68_Customs_১ জুন, ২০২২_clause_4",
+          "clause_id": "20220609_120-AIN_2022_68_Customs_১ জুন, ২০২২_clause_4",
+          "section": "clause_4",
+          "merged_clause_id": "clause_2180",
+          "title": "(৩)",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:120/2022",
+          "document": "20220609_120-AIN_2022_68_Customs",
+          "source_file": "customs_sros_OCR/20220609_120-AIN_2022_68_Customs/20220609_120-AIN_2022_68_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20220609_120-AIN_2022_68_Customs/20220609_120-AIN_2022_68_Customs_output.json",
+          "ocr_identifier_date": "2022-06-01",
+          "archive_date": "2022-06-09",
+          "publication_date": null,
+          "issuance_date": "2022-06-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "(৩) রেফ্রিজারেটর ও ফ্রিজার উৎপাদনকারী অথবা ভেন্ডর কর্তৃক প্রতি একক রেফ্রিজারেটর ও ফ্রিজার বা রেফ্রিজারেটর ও ফ্রিজার এর যন্ত্র বা যন্ত্রাংশ উৎপাদনের জন্য সম্ভাব্য বা যৌক্তিক অপচয়সহ কী কী উপকরণ কী পরিমাণে আবশ্যক (উপকরণ-উৎপাদ সহগ) সে সম্পর্কিত তথ্য ‘‘পরিশিষ্ট-২’’ অনুযায়ী ৩ (তিন) কপি পণ্য আমদানির পূর্বেই সংশ্লিষ্ট ভ্যাট কমিশনারেট",
+        "text_offsets": [
+          0,
+          327
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_194-AIN_2025_16_Customs_২৯ মে, ২০২৫_clause_3",
+          "clause_id": "20250602_194-AIN_2025_16_Customs_২৯ মে, ২০২৫_clause_3",
+          "section": "clause_3",
+          "merged_clause_id": "clause_3020",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:194/2025",
+          "document": "20250602_194-AIN_2025_16_Customs",
+          "source_file": "customs_sros_OCR/20250602_194-AIN_2025_16_Customs/20250602_194-AIN_2025_16_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_194-AIN_2025_16_Customs/20250602_194-AIN_2025_16_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.047619047619047616,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "৩। অনুচ্ছেদ ২ এর অধীন আবেদন প্রাপ্তির পর জাতীয় রাজস্ব কর্তৃক নিম্নরূপ একটি কমিটি গঠিত হইবে, যথা:-\n(ক) দ্বিতীয় সচিব (কাস্টমস নীতি), জাতীয় রাজস্ব বোর্ড, ঢাকা;\n(খ) সংশ্লিষ্ট বিভাগীয় কর্মকর্তা;\n(গ) শিল্প মন্ত্রণালয়ের একজন প্রতিনিধি;\n(ঘ) বাংলাদ",
+        "text_offsets": [
+          0,
+          239
+        ]
+      }
+    ],
+    "context_tokens": 2046,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 79.69,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 4,
+      "sdk_seed_count": 0,
+      "sdk_expanded_candidates": 0,
+      "date_windows": [],
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 79.69,
+  "context_tokens": 2046,
+  "explanation": null,
+  "generation_ms": 15083.73,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2269,
+    "completion_tokens": 17,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 4,
+  "gold_evidence_recall": 0.25,
+  "gold_evidence_hit": true,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

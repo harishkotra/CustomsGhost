@@ -1,0 +1,186 @@
+{
+  "case_id": "temporal_mcq:98",
+  "task": "temporal_mcq",
+  "system": "vector",
+  "thread_id": "cluster_00066_t0",
+  "question": {
+    "question": "What was the primary focus of the Customs Computerised Entry Processing System as defined in the 2010-06-10 Clause 8?",
+    "options": [
+      "Automated risk management lanes",
+      "Electronic manifest submission",
+      "Deferred payment schemes for AEOs",
+      "Physical inspection and manual verification"
+    ]
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not contain specific information about the primary focus of the Customs Computerised Entry Processing System as of 2010-06-10 Clause 8. However, based on the context of the documents, the system seems to be primarily concerned with the electronic transmission of documents such as bills of export and export manifests, which aligns with electronic manifest submission. The other options are not directly supported by the given text.\", \"choice_index\": 1}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": 1,
+    "format_failure": false
+  },
+  "trace": {
+    "system": "vector",
+    "query": "What was the primary focus of the Customs Computerised Entry Processing System as defined in the 2010-06-10 Clause 8?",
+    "as_of": null,
+    "date_resolution": "unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_2",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_329",
+          "title": "Definitions",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8401942253112793,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": "\" means a bill of export delivered under section 131, and includes an electronically transmitted bill of export in such cases and in such manner containing such particulars as the Board may specify;\n2[(e)\"Board\" means the National Board of Revenue constituted under the National Board of Revenue Order, 1972 (P.O. No. 76 of 1972);]\n(f) \"coastal goods\" means goods transported in a vessel from one port in 3[Bangladesh] to another, but dose not include imported goods on which customs duty has not been paid;\n4[(ff) \"container\" means a receptacle of permanent nature, having an internal volume of one meter or more, full or partially enclosed to constitute a compartment for containing goods and specially designed to facilitate carriage of goods by one or more modes of transport, without intermediate reloading, and ready handling, particularly when transferred from one mode of transport to another and strong enough for repeated use;\n(fff) \"controlling authority\", in relating to any customs-airport, customs-port, customs-inland container depot or customs- station, means the owner or legal occupier thereof or any person having legal control thereof;]\n(g) \"conveyance\" means any means of transport used for carrying goods or passengers such as a vessel, aircraft, vehicle or animal;\n(h) \"customs-airport\" means any airport declared under section 9 to be a customs-airport;\n(i) \"customs-area\" means the limits of the customs-station specified under section 10 and includes any area in which imported goods or goods for export are ordinarily kept before clearance by the customs authorities;\n5[(ii) \"Customs computer system\" means the customs computerized entry processing system established by the Board for the purposes of this Act;]\n6[7[(iii)]\"customs-inland container depot\" means any place declared under section 9 to be a customs-inland container depot;]\n(j) \"customs-port\" means any place declared under section 9 to be a port for the shipment and landing of goods;\n(k) \"customs-station\" means any customs-port, customs-airport or any land customs- station;\n2(kk) \"export manifest\" means an export manifest delivered under section 53, and includes electronically transmitted export manifest in such cases and in such manner containing such particulars as the board may specify;\n(l) \"goods\" means all movable goods and includes-\n(i) conveyances,\n(ii",
+        "text_offsets": [
+          1052,
+          3410
+        ]
+      },
+      {
+        "source": {
+          "id": "Customs-act-1969-amend-2022-2023_২০২২_clause_2",
+          "clause_id": "Customs-act-1969-amend-2022-2023_২০২২_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_2",
+          "title": "Act No. IV of 1969 এর section 156 এর সংশোধন",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "Customs-act-1969-amend-2022-2023",
+          "source_file": "customs_acts_OCR/Customs-act-1969-amend-2022-2023/Customs-act-1969-amend-2022-2023_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/Customs-act-1969-amend-2022-2023/Customs-act-1969-amend-2022-2023_output.json",
+          "ocr_identifier_date": null,
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8399549722671509,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "--। Act No. IV of 1969 এর section 156 এর সংশোধন।- উক্ত Act এর section 156 এর sub-section (1) এর Table এর column 1 এ বর্ণিত-\n(ক) ক্রমিক নম্বর 10, 24, 25, 26, 27, 28, 29, 32, 33, 34, 40, 43, 43A, 44, 45, 49, 54, 56, 59, 61, 63, 64, 65, 71 ও 75 এ বর্ণিত Offences এর বিপরীতে column 2 এ বর্ণিত Penalties এ উল্লিখিত “fifty thousand Taka” শব্দগুলির পরিবর্তে “two lakh Taka” শব্দগুলি প্রতিস্থাপিত হইবে;\n(খ) ক্রমিক 47A এর পরিবর্তে নিম্নবর্ণিত ক্রমিক 47A প্রতিস্থাপিত হইবে, যথা:-\n\n| “47A. If any person- (i) without lawful authority gains access to, or attempts to gain access to, any Customs computerised entry processing system; or | such person shall be liable to a penalty not exceeding twice the amount of duty taxes involved or five lakh Taka whichever is higher; and on conviction before a Magistrate, shall be further liable to imprisonment for a term not exceeding two years, or to a fine not exceeding five lakh Taka, or to both. | 79B |\n| (ii) without lawful authority gains access to, or attempts to gain access to, any Customs computerised entry processing system or any trade or",
+        "text_offsets": [
+          0,
+          1082
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_182",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_182",
+          "section": "clause_182",
+          "merged_clause_id": "clause_509",
+          "title": "Punishment for offences",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8315613269805908,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": " so as to deceive the officer of customs, | the owner of the goods and every person who aids or abets such packing shall be liable to a penalty not exceeding 1[fifty thousand taka]; and such goods shall also be liable to confiscation. | 79 & 131 |\n| 45. If any goods have been declared on a bill of entry or bill of export, as the case may be, and it is found that goods not so declared have been concealed in, or mixed with, the goods so declared, | the owner of such goods and every person who aids or abets such concealment of mixing of goods shall be liable to a penalty not exceeding 1[fifty thousand taka]; and both the goods so declared and the goods not so declared shall be liable to confiscation. | 79 & 131 |\n| 46. If, when goods are passed by bale or by package, any omission or mis-description thereof tending to injure the revenue be discovered, | the person guilty of such omission or misdescription shall be liable to a penalty not exceeding ten times the amount of duty which might have been lost to Government by such omission or mis-description, unless it be proved to the satisfaction of the officer-in-charge of the custom-house that the variance was accidental. | 79 & 88 |\n| 47. If without entry duly made, any goods are taken or passed out of any customs station, | the person so taking or passing such goods, shall, in every such case, be liable to a penalty not exceeding five times the value of goods; and such goods shall also be liable to confiscation. | 79 |\n| 1[47A If any person- (i) without lawful authority gains access to, or attempts to gain access to, any Customs computerized entry processing system; or (ii) without lawful authority gains access to, or attempts to gain access to, any Customs computerized entry processing system, uses or discloses information obtained from such a computer system for a purpose that is not authorized; or (iii) having lawful access to any Customs computerized entry pro-cessing system, uses or discloses information obtained from such a computer system for a purpose that is not authorized; or (iv) who is not authorized to do so, receives information obtained from any Customs computerized entry processing system, and uses, discloses, publishes or authorizes dissemination of such information. | such",
+        "text_offsets": [
+          24020,
+          26295
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_97",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_97",
+          "section": "clause_97",
+          "merged_clause_id": "clause_424",
+          "title": "Use of unique user identifier",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8282734751701355,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": "79E. Use of unique user identifier.- (1) Where information is transmitted to a 3[Customs computer] system using a unique user identifier issued to a registered user by the Commissioner of Customs for that purpose, the transmission of that information shall, in the absence of proof to the contrary, be sufficient evidence that the registered user to whom the unique user identifier has been issued has transmitted that information.\n(2) Where a unique user identifier is used by an individual who is not entitled to use it, sub-section (1) of this section does not apply if the registered user to whom the unique user identifier was issued has, prior to the unauthorized use of the unique user identifier, notified the Commissioner of Customs in writing that the unique user identifier is no longer secure.",
+        "text_offsets": [
+          0,
+          805
+        ]
+      }
+    ],
+    "context_tokens": 1994,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 28.73,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 28.73,
+  "context_tokens": 1994,
+  "explanation": null,
+  "generation_ms": 19448.51,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2204,
+    "completion_tokens": 102,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 1,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

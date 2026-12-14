@@ -1,0 +1,181 @@
+{
+  "case_id": "perturbation_detection:60",
+  "task": "perturbation_detection",
+  "system": "vector",
+  "thread_id": "cluster_00023_t0",
+  "question": {
+    "statement": "The Transit/Transshipment Rules 2025, introduced on 2025-05-18, mandate that the standard duration for completing transit or transshipment through Bangladesh is 14 days from the time the consignment leaves the port of entry.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The statement claims that the standard duration for completing transit or transshipment through Bangladesh is 14 days from the time the consignment leaves the port of entry. However, according to the provided document (20250518_._২৭ মে, ২০২১_clause_4), the standard duration is 7 days, not 14 days, unless there is a different provision in a related agreement or protocol. Therefore, the statement is incorrect regarding the duration.\", \"verdict\": \"INCORRECT\"}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "vector",
+    "query": "The Transit/Transshipment Rules 2025, introduced on 2025-05-18, mandate that the standard duration for completing transit or transshipment through Bangladesh is 14 days from the time the consignment leaves the port of entry.",
+    "as_of": "2025-05-18",
+    "date_resolution": "single dated reference",
+    "evidence": [
+      {
+        "source": {
+          "id": "20250518_._২৭ মে, ২০২১_clause_4",
+          "clause_id": "20250518_._২৭ মে, ২০২১_clause_4",
+          "section": "clause_4",
+          "merged_clause_id": "clause_2977",
+          "title": "ট্রানজিট বা ট্রান্সশিপমেন্ট মেয়াদ",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": null,
+          "document": "20250518_.",
+          "source_file": "customs_sros_OCR/20250518_./20250518_._output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250518_./20250518_._output.json",
+          "ocr_identifier_date": "2021-05-27",
+          "archive_date": "2025-05-18",
+          "publication_date": null,
+          "issuance_date": "2021-05-25",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8770694136619568,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": "৪। ট্রানজিট বা ট্রান্সশিপমেন্ট মেয়াদ।—(১) সংশ্লিষ্ট চুক্তি, প্রটোকল বা স্ট্যান্ডার্ড অপারেটিং প্রসিডিউর এ ভিন্নতর কোনো কিছু উল্লেখ না থাকিলে, ট্রানজিট বা ট্রান্সশিপমেন্টের মেয়াদ হইবে কোনো ট্রানজিট বা ট্রান্সশিপমেন্ট পণ্যচালান বাংলাদেশের অভ্যন্তরীণ প্রবেশ বন্দর (port of entry) ত্যাগ করিবার পর হইতে ৭ (সাত) দিন।\n(২) কোনো দৈব-দুর্বিপাক (act of God) বা অন্য কোনো যুক্তিসঙ্গত কারণে উপ-বিধি (১) এ উল্লিখিত সময়ের মধ্যে ট্রানজিট বা ট্রান্সশিপমেন্ট সম্পন্ন করা সম্ভব না হইলে অনুমোদিত ব্যক্তি বিলম্বের কারণ উল্লেখ",
+        "text_offsets": [
+          0,
+          507
+        ]
+      },
+      {
+        "source": {
+          "id": "20230425_২৪ এপ্রিল, ২০২৩_clause_5",
+          "clause_id": "20230425_২৪ এপ্রিল, ২০২৩_clause_5",
+          "section": "clause_5",
+          "merged_clause_id": "clause_668",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20230425",
+          "source_file": "customs_gos_OCR/20230425/20230425_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20230425/20230425_output.json",
+          "ocr_identifier_date": "2023-04-24",
+          "archive_date": "2023-04-25",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8633217215538025,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "৬। বাংলাদেশ এবং ভারতের মধ্যে সম্পাদিত চুক্তির আওতায় ভারতীয় ট্রানজিট পণ্যের কাস্টমস ছাড় প্রদানের ক্ষেত্রে নিম্নরূপ পদ্ধতি অনুসরণ করিতে হইবে:\n\n(ক) কার্গো ম্যানিফেস্ট দাখিল:\n(i) ট্রানজিট বা ট্রানশিপমেন্ট পণ্য বহনকারী জাহাজ বাংলাদেশের প্রবেশ বন্দরে (Port of entry) আগমনের ২৪ ঘণ্টার মধ্যে The Customs Act, 1969 এর Section-43 এর sub section (2) এর বিধান অনুযায়ী কাস্টমস কম্পিউটার সিস্টেমে জাহাজের মাস্টার অথবা ম্যানিফেস্ট দাখিলের জন্য ক্ষমতাপ্রাপ্ত ব্যক্তি কর্তৃক ইলেকট্রনিক পদ্ধতিতে ম্যানিফেস্ট দাখিল করিতে হইবে। তবে, আইনের Section-43 এর sub section (5) এবং এ",
+        "text_offsets": [
+          0,
+          558
+        ]
+      },
+      {
+        "source": {
+          "id": "20230425_২৪ এপ্রিল, ২০২৩_clause_4",
+          "clause_id": "20230425_২৪ এপ্রিল, ২০২৩_clause_4",
+          "section": "clause_4",
+          "merged_clause_id": "clause_667",
+          "title": "ট্রানজিট অপারেটর হিসাবে তালিকাভুক্তকরণ",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20230425",
+          "source_file": "customs_gos_OCR/20230425/20230425_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20230425/20230425_output.json",
+          "ocr_identifier_date": "2023-04-24",
+          "archive_date": "2023-04-25",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8592654466629028,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "৫। ট্রানজিট অপারেটর হিসাবে তালিকাভুক্তকরণ: (১) ট্রানজিট বা ট্রানশিপমেন্ট পণ্যের অপারেটর হিসাবে তালিকাভুক্তির লক্ষ্যে অনুচ্ছেদ ৫(ক) এ বর্ণিত অনুমোদিত ব্যক্তি নিম্নবর্ণিত দলিলাদিসহ কাস্টম হাউসের লাইসেন্সিং কর্তৃপক্ষ বরাবরে আবেদন করিবেন:\nক) পরিশিষ্ট-৪ অনুযায়ী আবেদন;\nখ) ক্লিয়ারিং ও ফরওয়ার্ডিং এজেন্ট লাইসেন্সের হালনাগাদ নবায়িত সত্যায়িত অনুলিপি;\nগ) তথ্য প্রযুক্তি সক্ষমতার বিবরণী;\n(২) লাইসেন্সিং কর্তৃপক্ষ লাইসেন্স শাখায় সংরক্ষিত তথ্য এবং কাস্টমস কম্পিউটার সিস্টেম হইতে প্রাপ্ত তথ্যের ভিত্ত",
+        "text_offsets": [
+          0,
+          492
+        ]
+      },
+      {
+        "source": {
+          "id": "20250518_._২৭ মে, ২০২১_clause_10",
+          "clause_id": "20250518_._২৭ মে, ২০২১_clause_10",
+          "section": "clause_10",
+          "merged_clause_id": "clause_2983",
+          "title": "ট্রানজিট বা ট্রান্সশিপমেন্ট গ্যারান্টি",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": null,
+          "document": "20250518_.",
+          "source_file": "customs_sros_OCR/20250518_./20250518_._output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250518_./20250518_._output.json",
+          "ocr_identifier_date": "2021-05-27",
+          "archive_date": "2025-05-18",
+          "publication_date": null,
+          "issuance_date": "2021-05-25",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8577401638031006,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": "১০। ট্রানজিট বা ট্রান্সশিপমেন্ট গ্যার",
+        "text_offsets": [
+          0,
+          37
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 28.44,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 28.44,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 20190.55,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2278,
+    "completion_tokens": 123,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 16,
+  "gold_evidence_recall": 0.125,
+  "gold_evidence_hit": true,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

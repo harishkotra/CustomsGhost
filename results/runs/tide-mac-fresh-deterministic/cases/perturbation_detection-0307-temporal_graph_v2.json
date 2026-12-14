@@ -1,0 +1,283 @@
+{
+  "case_id": "perturbation_detection:307",
+  "task": "perturbation_detection",
+  "system": "temporal_graph_v2",
+  "thread_id": "cluster_00389_t1",
+  "question": {
+    "statement": "According to the 2023-09-27 PCA Audit Guidelines, the final audit report must be submitted to the National Board of Revenue for review.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not contain specific information about the requirement to submit a final audit report to the National Board of Revenue for review as per the 2023-09-27 PCA Audit Guidelines. The documents focus on customs post clearance audit procedures and authorized economic operator (AEO) details but do not mention the submission of a final audit report to the National Board of Revenue.\", \"verdict\": \"INCORRECT\"}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_graph_v2",
+    "query": "According to the 2023-09-27 PCA Audit Guidelines, the final audit report must be submitted to the National Board of Revenue for review.",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "metadata_97",
+          "clause_id": "metadata_12",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "অধ্যায়-৮ কাস্টমস পোস্ট ক্লিয়ারেন্স অডিট পরবর্তী পদক্ষেপ",
+          "kind": "metadata",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20230927",
+          "source_file": "customs_gos_OCR/20230927/20230927_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20230927/20230927_output.json",
+          "ocr_identifier_date": "2023-10-10",
+          "archive_date": "2023-09-27",
+          "publication_date": null,
+          "issuance_date": "2023-09-27",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.06541176470588235,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "কাস্টমস পোস্ট ক্লিয়ারেন্স অডিট ম্যানুয়াল, ২০২৩\nঅধ্যায়-৮\nকাস্টমস পোস্ট ক্লিয়ারেন্স অডিট পরবর্তী পদক্ষেপ",
+        "text_offsets": [
+          0,
+          106
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_121",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_121",
+          "section": "clause_121",
+          "merged_clause_id": "clause_911",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.061973196464214425,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "৬. নিরীক্ষাকালে যতদূর সম্ভব কাস্টমস পোস্ট ক্লিয়ারেন্স অডিট ম্যানুয়াল, ২০২৩ অনুসরণ করতে হবে।",
+        "text_offsets": [
+          0,
+          91
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_96",
+          "clause_id": "metadata_11",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "অধ্যায়-৭ অথরাইজড ইকোনমিক অপারেটর (AEO)",
+          "kind": "metadata",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20230927",
+          "source_file": "customs_gos_OCR/20230927/20230927_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20230927/20230927_output.json",
+          "ocr_identifier_date": "2023-10-10",
+          "archive_date": "2023-09-27",
+          "publication_date": null,
+          "issuance_date": "2023-09-27",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.05939024390243903,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "কাস্টমস পোস্ট ক্লিয়ারেন্স অডিট ম্যানুয়াল, ২০২৩\nঅধ্যায়-৭\nঅথরাইজড ইকোনমিক অপারেটর (AEO)",
+        "text_offsets": [
+          0,
+          88
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_192-AIN_2025_14_Customs_২৯ মে, ২০২৫_clause_8",
+          "clause_id": "20250602_192-AIN_2025_14_Customs_২৯ মে, ২০২৫_clause_8",
+          "section": "clause_8",
+          "merged_clause_id": "clause_3006",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:192/2025",
+          "document": "20250602_192-AIN_2025_14_Customs",
+          "source_file": "customs_sros_OCR/20250602_192-AIN_2025_14_Customs/20250602_192-AIN_2025_14_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_192-AIN_2025_14_Customs/20250602_192-AIN_2025_14_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05835614001035197,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "৮। অনুচ্ছেদ ৬ এ উল্লিখিত অভিযোগ চূড়ান্তভাবে প্রমাণিত হইলে অপব্যবহারজনিত রেয়াতের সহিত সংশ্লিষ্ট শুল্ক ও কর আদায় ছাড়াও কাস্টমস আইন, ২০২৩ এর ধারা ১৭১ এর উপ-ধারা (১) এর টেবিল এর ক্রমিক ৮ এর বিধান অনুযায়ী ব্যবস্থা গ্রহণ করা যাইবে।",
+        "text_offsets": [
+          0,
+          225
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_194-AIN_2025_16_Customs_২৯ মে, ২০২৫_clause_7",
+          "clause_id": "20250602_194-AIN_2025_16_Customs_২৯ মে, ২০২৫_clause_7",
+          "section": "clause_7",
+          "merged_clause_id": "clause_3024",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:194/2025",
+          "document": "20250602_194-AIN_2025_16_Customs",
+          "source_file": "customs_sros_OCR/20250602_194-AIN_2025_16_Customs/20250602_194-AIN_2025_16_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_194-AIN_2025_16_Customs/20250602_194-AIN_2025_16_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05555871212121212,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "৭। অনুচ্ছেদ ৬ এর অধীন মূল্য সংযোজন কর কমিশনার কর্তৃক যাচাইকালে যদি তাহার নিকট প্রতীয়মান হয় যে, উক্ত প্রতিষ্ঠান এই প্রজ্ঞাপনের শর্তলঙ্ঘন করিয়াছে, তাহা হইলে উহার বিরুদ্ধে মূল্য সংযোজন কর ও সম্পূরক শুল্ক আইন, ২০১২ ও কাস্টমস আইন, ২০২৩ এর বিধান অনুযায়ী প্রয়োজনীয় ব্যবস্থা গ্রহণ করা যাইবে এবং বোর্ড মূল্য সংযোজন কর অব্যাহতির সুবিধা বাতিল করিতে পারিবে।",
+        "text_offsets": [
+          0,
+          345
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_164-AIN_2024_16_Customs_২৯ মে, ২০২৪_clause_8",
+          "clause_id": "20240606_164-AIN_2024_16_Customs_২৯ মে, ২০২৪_clause_8",
+          "section": "clause_8",
+          "merged_clause_id": "clause_2581",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:164/2024",
+          "document": "20240606_164-AIN_2024_16_Customs",
+          "source_file": "customs_sros_OCR/20240606_164-AIN_2024_16_Customs/20240606_164-AIN_2024_16_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_164-AIN_2024_16_Customs/20240606_164-AIN_2024_16_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05500553359683795,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 6,
+        "text": "৮। দফা (৬) এ উল্লিখিত অভিযোগ চূড়ান্তভবে প্রমাণিত হইলে অপব্যবহারজনিত রেয়াতের সহিত সংশ্লিষ্ট শুল্ক ও কর আদায় ছাড়াও কাস্টমস আইন, ২০২৩ এর ধারা ১৭১ এর উপ-ধারা (১) এর টেবিল এর ক্রমিক ৮ এর বিধান অনুযায়ী ব্যবস্থা গ্রহণ করিতে হইবে।",
+        "text_offsets": [
+          0,
+          222
+        ]
+      },
+      {
+        "source": {
+          "id": "20230927_১০ অক্টোবর, ২০২৩_clause_3",
+          "clause_id": "20230927_১০ অক্টোবর, ২০২৩_clause_3",
+          "section": "clause_3",
+          "merged_clause_id": "clause_674",
+          "title": "কার্যপদ্ধতি অনুসরণে শৈথিল্য প্রদর্শন রোধ",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20230927",
+          "source_file": "customs_gos_OCR/20230927/20230927_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20230927/20230927_output.json",
+          "ocr_identifier_date": "2023-10-10",
+          "archive_date": "2023-09-27",
+          "publication_date": null,
+          "issuance_date": "2023-09-27",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05386970172684459,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 7,
+        "text": "৩। এখানে আরও উল্লেখ্য যে, ম্যান",
+        "text_offsets": [
+          0,
+          31
+        ]
+      }
+    ],
+    "context_tokens": 2046,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 385.56,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 36,
+      "sdk_expanded_candidates": 59,
+      "date_windows": [
+        [
+          "2023-09-27",
+          "2023-09-27"
+        ]
+      ],
+      "ranked_candidates": 71,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 385.56,
+  "context_tokens": 2046,
+  "explanation": null,
+  "generation_ms": 4371.09,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2223,
+    "completion_tokens": 94,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 1,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

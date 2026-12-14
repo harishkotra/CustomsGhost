@@ -1,0 +1,212 @@
+{
+  "case_id": "perturbation_detection:349",
+  "task": "perturbation_detection",
+  "system": "vector",
+  "thread_id": "cluster_00491_t1",
+  "question": {
+    "statement": "Under the 2015-07-01 policy, licensees wishing to operate at an additional customs station must submit a formal application along with a fee of 10,000 Taka.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not contain information about a specific policy dated 2015-07-01. The documents mention a fee of 10,000 Taka for obtaining a license copy when the original is lost or damaged, but do not specify a requirement for operating at an additional customs station. Therefore, the statement cannot be verified as accurate based on the given documents.\", \"verdict\": \"INCORRECT\"}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "vector",
+    "query": "Under the 2015-07-01 policy, licensees wishing to operate at an additional customs station must submit a formal application along with a fee of 10,000 Taka.",
+    "as_of": null,
+    "date_resolution": "unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "20250217_2024_1_২৯ মে, ২০২৪_clause_7",
+          "clause_id": "20250217_2024_1_২৯ মে, ২০২৪_clause_7",
+          "section": "clause_7",
+          "merged_clause_id": "clause_1202",
+          "title": "লাইসেন্সের অনুলিপি প্রদান",
+          "kind": "clause",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20250217_2024_1",
+          "source_file": "customs_rules_OCR/20250217_2024_1/20250217_2024_1_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20250217_2024_1/20250217_2024_1_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2025-02-17",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8495658040046692,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": "৭। লাইসেন্সের অনুলিপি প্রদান।— লাইসেন্স হারাইয়া গেলে বা কোনো প্রকারে নষ্ট হইয়া গেলে সংশ্লিষ্ট এক্সপ্রেস সার্ভিস প্রতিষ্ঠান কর্তৃক ১০ (দশ) হাজার টাকার এ-চালান লাইসেন্সিং কর্তৃপক্ষ বরাবর দাখিলপূর্বক লিখিত আবেদন করা হইলে লাইসেন্সিং কর্তৃপক্ষ লাইসেন্সের একটি অবিকল নকল প্রদান করিবে।",
+        "text_offsets": [
+          0,
+          278
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_207-AIN_2024_59_Customs_২৯ মে, ২০২৪_clause_7",
+          "clause_id": "20240606_207-AIN_2024_59_Customs_২৯ মে, ২০২৪_clause_7",
+          "section": "clause_7",
+          "merged_clause_id": "clause_2746",
+          "title": "লাইসেন্সের অনুলিপি প্রদান",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:207/2024",
+          "document": "20240606_207-AIN_2024_59_Customs",
+          "source_file": "customs_sros_OCR/20240606_207-AIN_2024_59_Customs/20240606_207-AIN_2024_59_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_207-AIN_2024_59_Customs/20240606_207-AIN_2024_59_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8495658040046692,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "৭। লাইসেন্সের অনুলিপি প্রদান।— লাইসেন্স হারাইয়া গেলে বা কোনো প্রকারে নষ্ট হইয়া গেলে সংশ্লিষ্ট এক্সপ্রেস সার্ভিস প্রতিষ্ঠান কর্তৃক ১০ (দশ) হাজার টাকার এ-চালান লাইসেন্সিং কর্তৃপক্ষ বরাবর দাখিলপূর্বক লিখিত আবেদন করা হইলে লাইসেন্সিং কর্তৃপক্ষ লাইসেন্সের একটি অবিকল নকল প্রদান করিবে।",
+        "text_offsets": [
+          0,
+          278
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_7",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_7",
+          "section": "clause_7",
+          "merged_clause_id": "clause_797",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.844591498374939,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "৭. প্রত্যেক কাস্টমস স্টেশনে বিধিমালার বিধি ১০ অনুসারে স্বীকৃতিপ্রাপ্ত প্রতিষ্ঠানের জন্য প্রযোজ্য কী কী সুবিধা বাস্তবে প্রদান করা হচ্ছে এবং সুবিধা প্রদানের ক্ষেত্রে কোনো প্রতিবন্ধকতা রয়েছে কি না এবং কোনো প্রতিবন্ধকতা থাকলে তা থেকে উত্তরণের উপায় পরিশিষ্ট-১ অনুসারে মাসভিত্তির পরবর্তী মাসের ১৫ তারিখের মধ্যে কাস্টমস হাউস/কাস্টমস, এক্সাইজ ও ভ্যাট কমিশনারেট হতে সেন্টারের বরাবর প্রেরণ করতে হবে।",
+        "text_offsets": [
+          0,
+          389
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_122",
+          "clause_id": "metadata_10",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "অধ্যায়-০৫: আবেদন প্রক্রিয়াকরণ",
+          "kind": "metadata",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8428329825401306,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": "অধ্যায়-০৫\nআবেদন প্রক্রিয়াকরণ\nঅথরাইজড ইকোনমিক অপারেটর-এর স্বীকৃতি প্রাপ্তির আবেদন নিম্নোক্ত পদ্ধতিতে প্রক্রিয়াকরণ করতে হবে:",
+        "text_offsets": [
+          0,
+          122
+        ]
+      },
+      {
+        "source": {
+          "id": "20160602_174-AIN_2016_36-Customs_২ জুন, ২০১৬ খ্রিস্টাব্দ (2 June 2016)_clause_5",
+          "clause_id": "20160602_174-AIN_2016_36-Customs_২ জুন, ২০১৬ খ্রিস্টাব্দ (2 June 2016)_clause_5",
+          "section": "clause_5",
+          "merged_clause_id": "clause_1661",
+          "title": "লাইসেন্স প্রদান",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:174/2016",
+          "document": "20160602_174-AIN_2016_36-Customs",
+          "source_file": "customs_sros_OCR/20160602_174-AIN_2016_36-Customs/20160602_174-AIN_2016_36-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20160602_174-AIN_2016_36-Customs/20160602_174-AIN_2016_36-Customs_output.json",
+          "ocr_identifier_date": "2016-06-02",
+          "archive_date": "2016-06-02",
+          "publication_date": null,
+          "issuance_date": "2016-06-02",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8421255350112915,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 5,
+        "text": "র;\n(৩) ই-টিআইএন সনদপত্র [E-Taxpayer Identification Number (e-TIN)];\n(৪) আয়কর কর্তৃপক্ষ কর্তৃক প্রদত্ত সর্বশেষ নিরূপিত আয়ের সার্টিফিকেট বা আয়কর নির্ধারণী আদেশের (আই,টি-৮৮) কপি;\n(৫) ট্রেড লাইসেন্সের হালনাগাদ সত্যায়িত কপি;\n(৬) Customs Act, 1969, মূল্য সংযোজন কর আইন, ১৯৯১, আমদানি ও রপ্তানি নীতি এবং কাস্টমস প্রক্রিয়া সম্প",
+        "text_offsets": [
+          557,
+          875
+        ]
+      }
+    ],
+    "context_tokens": 2046,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 19.25,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 19.25,
+  "context_tokens": 2046,
+  "explanation": null,
+  "generation_ms": 18724.18,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2234,
+    "completion_tokens": 96,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 1,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

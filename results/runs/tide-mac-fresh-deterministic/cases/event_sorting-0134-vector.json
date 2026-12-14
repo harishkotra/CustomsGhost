@@ -1,0 +1,223 @@
+{
+  "case_id": "event_sorting:134",
+  "task": "event_sorting",
+  "system": "vector",
+  "thread_id": "cluster_00389_t1",
+  "question": {
+    "question": "Arrange these events in chronological order (earliest first).",
+    "events_shuffled": [
+      "Customs stations, VAT commissionerates, and intelligence units are mandated to input risk-related information for cargo consignments and outcomes of preventive actions into the ARMS software.",
+      "Customs houses and commissionerates are empowered to issue office orders to determine the appropriate authorities for import manifest submission and to establish supporting business processes.",
+      "Audit teams are required to prepare and submit a detailed report to the audit supervisor after incorporating responses and objections from the auditee entity regarding post-clearance audit findings."
+    ]
+  },
+  "answer": "{\"ordered_indices\": [1, 2, 0]}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": [
+      1,
+      2,
+      0
+    ],
+    "method": "json_indices",
+    "format_failure": false,
+    "kendall_tau": 0.33333333333333337,
+    "pairwise_accuracy": 0.6666666666666666
+  },
+  "trace": {
+    "system": "vector",
+    "query": "Customs stations, VAT commissionerates, and intelligence units are mandated to input risk-related information for cargo consignments and outcomes of preventive actions into the ARMS software.\nCustoms houses and commissionerates are empowered to issue office orders to determine the appropriate authorities for import manifest submission and to establish supporting business processes.\nAudit teams are required to prepare and submit a detailed report to the audit supervisor after incorporating responses and objections from the auditee entity regarding post-clearance audit findings.",
+    "as_of": null,
+    "date_resolution": "unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "20130606_150-AIN_2013_2437-Customs_2013-06-06_clause_4",
+          "clause_id": "20130606_150-AIN_2013_2437-Customs_2013-06-06_clause_4",
+          "section": "clause_4",
+          "merged_clause_id": "clause_1421",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:150/2013",
+          "document": "20130606_150-AIN_2013_2437-Customs",
+          "source_file": "customs_sros_OCR/20130606_150-AIN_2013_2437-Customs/20130606_150-AIN_2013_2437-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20130606_150-AIN_2013_2437-Customs/20130606_150-AIN_2013_2437-Customs_output.json",
+          "ocr_identifier_date": "2013-06-06",
+          "archive_date": "2013-06-06",
+          "publication_date": null,
+          "issuance_date": "2013-06-06",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8561869859695435,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": "(৪) প্রতিটি জাহাজ/ড্রেজার নির্মাণে আমদানিকৃত যন্ত্রপাতি ও উপকরণ কি পরিমাণে ব্যবহৃত হইয়াছে সেই বিষয়ে বাংলাদেশ প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (BUET) এর Naval Architect & Marine Department এর বিশেষজ্ঞ দলের (expert team) লিখিত মতামত গ্রহণপূর্বক উহা সংশ্লিষ্ট কাস্টম হাউস/স্টেশন এবং কাস্টমস্, এক্সাইজ ও ভ্যাট বিভাগীয় কর্মকর্তাকে আমদানিকারক কর্তৃক লিখিতভাবে অবহিত করিতে হইবে এবং এই ক্ষেত্রে প্রযোজ্য চার্জ/ফি সহ সকল ব্যয় আমদানিকারককে বহন করিতে হইবে।",
+        "text_offsets": [
+          0,
+          446
+        ]
+      },
+      {
+        "source": {
+          "id": "20200611_130-AIN_2020_81_Customs_৩ জুন, ২০২০_clause_1",
+          "clause_id": "20200611_130-AIN_2020_81_Customs_৩ জুন, ২০২০_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_2022",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:130/2020",
+          "document": "20200611_130-AIN_2020_81_Customs",
+          "source_file": "customs_sros_OCR/20200611_130-AIN_2020_81_Customs/20200611_130-AIN_2020_81_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20200611_130-AIN_2020_81_Customs/20200611_130-AIN_2020_81_Customs_output.json",
+          "ocr_identifier_date": "2020-06-03",
+          "archive_date": "2020-06-11",
+          "publication_date": null,
+          "issuance_date": "2020-06-03",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8535102605819702,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "6.10 | 7610.10.00 | Door, window |\n| 84.83 | 8483.10.00 | Transmission shafts (including cam shafts and crank shafts) and cranks |\n| 84.87 | 8487.10.00 | Ships' or boats' propellers and blades therefor |\n| 85.30 | 8530.80.00 | Signaling equipment |\n| 85.37 | 8537.10.99 | Electric panel |\n| 89.06 | 8906.90.00 | Life boat |\n| 89.07 | 8907.10.00 | Rafts |\n| 94.05 | 9405.40.90 | Navigation light |\n\n\nTABLE-2\n\n| Heading (1) | H.S. Code (2) | Description (3) |\n| --- | --- | --- |\n| 72.29 | 7229.90.00 | Mooring wire |\n| 84.24 | 8424.10.00 | Fire fighting equipment |\n| 85.26 | 8526.10.00 | Navigation equipment |\n| 85.27 | 8527.19.00 | Radio broadcasting equipment used in ship. |\n\n\nশর্তাবলি:\n\n(১) আমদানিকারক প্রতিষ্ঠানকে অবশ্যই Industrial IRC Holder ও VAT Compliant সমুদ্রগামী অথবা অভ্যন্তরীণ পণ্যবাহী অথবা যাত্রীবাহী জাহাজ অথবা ড্রেজার প্রস্তুতকারী প্রতিষ্ঠান হইতে হইবে;\n\nব্যাখ্যা।",
+        "text_offsets": [
+          2573,
+          3454
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_113",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_113",
+          "section": "clause_113",
+          "merged_clause_id": "clause_903",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8533152937889099,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "২৪. কাস্টমস, এক্সাইজ ও ভ্যাট বিভাগের দায়িত্বপ্রাপ্ত কর্মকর্তা আমদানিকারক বা রপ্তানিকারকের অজ্ঞানে কায়িক পরীক্ষার জন্য মনোনীত যথোপযুক্ত কাস্টমস কর্মকর্তার যাতায়াত ও আনুষঙ্গিক ব্যয় এবং মার্চেন্ডাইজ ওভারটাইম (MOT) ক্ষেত্রমতো, আমদানিকারক বা রপ্তানিকারক কর্তৃক বহনের জন্য নির্দেশনা প্রদান করতে পারবে।",
+        "text_offsets": [
+          0,
+          295
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_133",
+          "clause_id": "metadata_21",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "শব্দ সংক্ষেপ (List of Abbreviations)",
+          "kind": "metadata",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.850837230682373,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": "শব্দ সংক্ষেপ (List of Abbreviations)\n\nAEO= Authorized Economic Operator\nAEO-LO= Authorized Economic Operator-Logistics Operator\nAIN= Agent Identification Number\nBCT= Bangladesh Customs Tariff\nBIN= Business Identification Number\nCEN= Customs Enforcement Network\nCIC= Central Intelligence Cell\nCIID= Customs Intelligence and Investigation Directorate\nCPC= Customs Procedure Code\nCRMC= Customs Risk Management Commissionerate\nCVIAC= Customs Valuation and Internal Audit Commissionerate\nERP= Enterprise Resources Planning\nESPIN= Express Service Provider Identification Number\nFCL= Full Container Load\nFOB= Free on Board\nGAAP= Generally Accepted Accounting Principle\nICIS= Independent Commodity Intelligence Services\nIFRS= International Financial Reporting Standard\nIVAS= Integrated VAT Administration System\nLCL= Less-than-Container Load\nMIS= Management Information Systems\nMOT= Merchandise Overtime\nMRA= Mutual Recognition Agreement\nSOP= Standard Operating Procedure\nPCA= Post Clerance Audit\nRILO= Regional Intelligence Liaison Office\nRJSC= Registrar of Joint Stock Companies and Firms\nSAP= System Analysis Program (Development)\nSAQ= Self-Assessment Questionnaire\nTIN= Tax Identification Number\nUD= Utilization Declaration\nUP= Utilization Permission",
+        "text_offsets": [
+          0,
+          1246
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_39",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_39",
+          "section": "clause_39",
+          "merged_clause_id": "clause_366",
+          "title": "Abatement of duty on damaged, deteriorated, lost, or destroyed goods",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8496037721633911,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 7,
+        "text": " the goods, be appraised by an appropriate officer of Customs, and the owner shall be allowed abatement of duty",
+        "text_offsets": [
+          653,
+          764
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 28.01,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 28.01,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 14419.67,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2267,
+    "completion_tokens": 14,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 3,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "case_id": "perturbation_detection:60",
+  "task": "perturbation_detection",
+  "system": "temporal_graph_v2",
+  "thread_id": "cluster_00023_t0",
+  "question": {
+    "statement": "The Transit/Transshipment Rules 2025, introduced on 2025-05-18, mandate that the standard duration for completing transit or transshipment through Bangladesh is 14 days from the time the consignment leaves the port of entry.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The statement claims that the standard duration for completing transit or transshipment through Bangladesh is 14 days from the time the consignment leaves the port of entry. However, according to the provided document, the standard duration is 7 days, not 14 days, as per clause 4(1).\", \"verdict\": \"INCORRECT\"}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_graph_v2",
+    "query": "The Transit/Transshipment Rules 2025, introduced on 2025-05-18, mandate that the standard duration for completing transit or transshipment through Bangladesh is 14 days from the time the consignment leaves the port of entry.",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "20250602_230-AIN_2025_52_Customs_২৯ মে, ২০২৫ খ্রিস্টাব্দ_clause_6",
+          "clause_id": "20250602_230-AIN_2025_52_Customs_২৯ মে, ২০২৫ খ্রিস্টাব্দ_clause_6",
+          "section": "clause_6",
+          "merged_clause_id": "clause_3142",
+          "title": "যানবাহনের রুটভিত্তিক যানবাহন বা কার্গো ঘোষণাকারী নির্ধারণ",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:230/2025",
+          "document": "20250602_230-AIN_2025_52_Customs",
+          "source_file": "customs_sros_OCR/20250602_230-AIN_2025_52_Customs/20250602_230-AIN_2025_52_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_230-AIN_2025_52_Customs/20250602_230-AIN_2025_52_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.07766666666666666,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "৬। যানবাহনের রুটভিত্তিক যানবাহন বা কার্গো ঘোষণাকারী নির্ধারণ।─ (১) বাংলাদেশের বাহির হইতে বাংলাদেশে আগমন করিবে এইরূপ যানবাহনের রুট (যেমন, সমুদ্রপথ, স্থলপথ, আকাশপথ, রেলপথ, প্রভৃতি) ভিত্তিক কার্গোঘোষণাকারী নিম্নরূপ হইবে:\n\nবটববল\n\n| ক্রম | যানবাহনের রুট | যানবাহন বা কার্গো ঘোষণাকারী | বিবেচ্য বিষয় |\n| --- | --- | --- | --- |\n| ১. | সমুদ্রপথভিত্তিক কাস্টমস বন্দর | জাহাজের মাস্টার বা ভারপ্রাপ্ত ব্যক্তি (person-in-charge) অথবা তাহার পক্ষে উক্ত জাহাজের মালিক বা পরিচালনাকারী বা তাহার মনোনীত শিপিং এজেন্ট বা freight forwarders | সরাসরি বিদেশ হইতে সমু",
+        "text_offsets": [
+          0,
+          544
+        ]
+      },
+      {
+        "source": {
+          "id": "20250518_._২৭ মে, ২০২১_clause_4",
+          "clause_id": "20250518_._২৭ মে, ২০২১_clause_4",
+          "section": "clause_4",
+          "merged_clause_id": "clause_2977",
+          "title": "ট্রানজিট বা ট্রান্সশিপমেন্ট মেয়াদ",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": null,
+          "document": "20250518_.",
+          "source_file": "customs_sros_OCR/20250518_./20250518_._output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250518_./20250518_._output.json",
+          "ocr_identifier_date": "2021-05-27",
+          "archive_date": "2025-05-18",
+          "publication_date": null,
+          "issuance_date": "2021-05-25",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.07422619047619047,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "৪। ট্রানজিট বা ট্রান্সশিপমেন্ট মেয়াদ।—(১) সংশ্লিষ্ট চুক্তি, প্রটোকল বা স্ট্যান্ডার্ড অপারেটিং প্রসিডিউর এ ভিন্নতর কোনো কিছু উল্লেখ না থাকিলে, ট্রানজিট বা ট্রান্সশিপমেন্টের মেয়াদ হইবে কোনো ট্রানজিট বা ট্রান্সশিপমেন্ট পণ্যচালান বাংলাদেশের অভ্যন্তরীণ প্রবেশ বন্দর (port of entry) ত্যাগ করিবার পর হইতে ৭ (সাত) দিন।\n(২) কোনো দৈব-দুর্বিপাক (act of God) বা অন্য কোনো যুক্তিসঙ্গত কারণে উপ-বিধি (১) এ উল্লিখিত সময়ের মধ্যে ট্রানজিট বা ট্রান্সশিপমেন্ট সম্পন্ন করা সম্ভব না হইলে অনুমোদিত ব্যক্তি বিলম্বের কারণ উল্লেখ",
+        "text_offsets": [
+          0,
+          507
+        ]
+      },
+      {
+        "source": {
+          "id": "20250518_._২৭ মে, ২০২১_clause_10",
+          "clause_id": "20250518_._২৭ মে, ২০২১_clause_10",
+          "section": "clause_10",
+          "merged_clause_id": "clause_2983",
+          "title": "ট্রানজিট বা ট্রান্সশিপমেন্ট গ্যারান্টি",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": null,
+          "document": "20250518_.",
+          "source_file": "customs_sros_OCR/20250518_./20250518_._output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250518_./20250518_._output.json",
+          "ocr_identifier_date": "2021-05-27",
+          "archive_date": "2025-05-18",
+          "publication_date": null,
+          "issuance_date": "2021-05-25",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.06722826086956521,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "১০। ট্রানজিট বা ট্রান্সশিপমেন্ট গ্যারান্টি।—(১) সংশ্লিষ্ট চুক্তি, প্রটোকল বা স্ট্যান্ডার্ড অপারেটিং প্রসিডিউর এ ভিন্নতর কোনো কিছু উল্লেখ না থাকিলে, ট্রানজিট বা ট্রান্সশিপমেন্ট পণ্য চালানের রাজস্ব ঝুঁকি হ্রাস এবং অন্যবিধ অনিয়মের আশঙ্কা রোধকল্পে প্রতিটি ট্রানজিট বা ট্রান্সশিপমেন্ট চালানের ক্ষেত্রে বাংলাদেশের কোনো তফসিলি ব্যাংক হইতে প্রযোজ্য শুল্ক-করের সমপরিমাণ অর্থের নিঃশর্ত ও অব্যাহত ব্যাংক গ্যারান্টি দাখিল করিতে হইবে।\n(২) সংশ্লিষ্ট চুক্তি বা প্রটোকল বা স্ট্যান্ডার্ড অপারেটিং প্রসিডিউর",
+        "text_offsets": [
+          0,
+          490
+        ]
+      }
+    ],
+    "context_tokens": 1980,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 334.36,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 35,
+      "sdk_expanded_candidates": 73,
+      "date_windows": [
+        [
+          "2025-01-01",
+          "2025-12-31"
+        ],
+        [
+          "2025-05-18",
+          "2025-05-18"
+        ]
+      ],
+      "ranked_candidates": 85,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 334.36,
+  "context_tokens": 1980,
+  "explanation": null,
+  "generation_ms": 3650.07,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2211,
+    "completion_tokens": 78,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 16,
+  "gold_evidence_recall": 0.125,
+  "gold_evidence_hit": true,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

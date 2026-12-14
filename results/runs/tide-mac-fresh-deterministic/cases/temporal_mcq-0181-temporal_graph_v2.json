@@ -1,0 +1,221 @@
+{
+  "case_id": "temporal_mcq:181",
+  "task": "temporal_mcq",
+  "system": "temporal_graph_v2",
+  "thread_id": "cluster_00330_t1",
+  "question": {
+    "question": "Which instrument introduced the requirement for a formal committee-led site verification process for motorcycle manufacturers and vendors?",
+    "options": [
+      "SRO 2017 (2017-06-01)",
+      "SRO 2022 (2022-06-28)",
+      "SRO 2022 (2022-06-09)",
+      "None of the above"
+    ]
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not contain information about a formal committee-led site verification process for motorcycle manufacturers and vendors. The closest document to this topic is Document 1, which mentions motorcycle manufacturers and vendors needing to be registered under the valuation act, but it does not mention a committee-led site verification process. The other documents do not seem to relate to this specific requirement either.\", \"choice_index\": 3}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": 3,
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_graph_v2",
+    "query": "Which instrument introduced the requirement for a formal committee-led site verification process for motorcycle manufacturers and vendors?",
+    "as_of": null,
+    "date_resolution": "date unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "20170601_155-AIN__1 June, 2017_clause_2",
+          "clause_id": "20170601_155-AIN__1 June, 2017_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_1799",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:155/2017",
+          "document": "20170601_155-AIN_",
+          "source_file": "customs_sros_OCR/20170601_155-AIN_/20170601_155-AIN__output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20170601_155-AIN_/20170601_155-AIN__output.json",
+          "ocr_identifier_date": "2017-06-01",
+          "archive_date": "2017-06-01",
+          "publication_date": null,
+          "issuance_date": "2017-06-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.061000000000000006,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "১। আমদানিকারক প্রতিষ্ঠানকে অবশ্যই মোটরসাইকেল উৎপাদনকারী অথবা মোটরসাইকেলের পার্টস উৎপাদনকারী, অতঃপর ভেন্ডর নামে অভিহিত, হিসাবে মূল্য সংযোজন কর আইনের অধীনে উৎপাদক হিসাবে নিবন্ধিত হইতে হইবে।",
+        "text_offsets": [
+          0,
+          187
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_15",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_15",
+          "section": "clause_15",
+          "merged_clause_id": "clause_805",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.05809523809523809,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "৭. সভার নোটিশ প্রাপ্তির পর কাস্টমস গোয়েন্দা ও তদন্ত অধিদপ্তর (CIID), কাস্টমস রিস্ক ম্যানেজমেন্ট কমিশনারেট (CRMC), কাস্টমস মূল্যায়ন ও অভ্যন্তরীণ নিরীক্ষা কমিশনারেট (CVIAC), সেন্ট্রাল ইন্টেলিজেন্স সেল (CIC) এর প্রতিনিধিগণ স্ব স্ব দপ্তরে রক্ষিত গোয়েন্দা তথ্য-উপাত্ত, রেকর্ড, ঝুঁকি বিশ্লেষণ, প্রভৃতি পর্যালোচনা করে পরিশিষ্ট ২.১ মোতাবেক আবেদনকারী প্রতিষ্ঠানের বিষয়ে একটি প্রতিবেদন প্রস্তুত করে সংশ্লিষ্ট কমিশনার বা মহাপরিচালকের অনুস্বাক্ষর গ্রহণপূর্বক কমিটির সদস্য সচিব বরাবর প্রেরণ করবে।",
+        "text_offsets": [
+          0,
+          484
+        ]
+      },
+      {
+        "source": {
+          "id": "20210603_128-AIN_2021_17_Customs_২৪ মে, ২০২১_clause_1",
+          "clause_id": "20210603_128-AIN_2021_17_Customs_২৪ মে, ২০২১_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_2117",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:128/2021",
+          "document": "20210603_128-AIN_2021_17_Customs",
+          "source_file": "customs_sros_OCR/20210603_128-AIN_2021_17_Customs/20210603_128-AIN_2021_17_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20210603_128-AIN_2021_17_Customs/20210603_128-AIN_2021_17_Customs_output.json",
+          "ocr_identifier_date": "2021-05-24",
+          "archive_date": "2021-06-03",
+          "publication_date": null,
+          "issuance_date": "2021-05-24",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.05545454545454546,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": " | Polycarbonates |\n| 39.08 | 3908.10.00 | Polyamide |\n|  | 3908.90.00 | Glass filled (GF) nylon |\n| 39.09 | 3909.40.90 | Phenolic resin |\n|  | 3909.50.00 | Polyurethanes |\n| 39.10 | 3910.00.00 | Silicones in primary forms |\n| 39.17 | 3917.23.10 | PVC shrinkable tube (plain) |\n| 40.02 | 4002.31.00 | Isobutene-isoprene (Butyl) |\n|  | 4002.49.00 | Chloroprene rubber |\n|  | 4002.99.00 | Other synthetic rubber |\n| 72.08 | 7208.10.90 | Hot rolled Sheet |\n|  | 7208.52.10 | Hot rolled Sheet |\n|  | 7208.53.10 | Hot rolled Sheet |\n| 72.09 | 7209.15.00 | Cold rolled sheet |\n| 72.12 | 7212.50.00 | Otherwise plated or coated iron or non-alloy steel |\n| 72.15 | 7215.10.00 | Non-alloy bar |\n|  | 7215.90.00 | Other bar |\n| 72.21 | 7221.00.00 | Stainless steel bars and rods |\n| 72.24 | 7224.90.00 | Semifinished alloy product |\n| 72.25 | 7225.92.00 | Zinc plated or coated flat rolled products |\n| 72.27 | 7227.90.00 | Other bars and rods |\n| 73.15 | 7315.19.00 | Parts of chain |\n| 7",
+        "text_offsets": [
+          2448,
+          3427
+        ]
+      },
+      {
+        "source": {
+          "id": "20190530_158-AIN_2019_27_Customs_৩০ মে, ২০১৯_clause_2",
+          "clause_id": "20190530_158-AIN_2019_27_Customs_৩০ মে, ২০১৯_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_1933",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:158/2019",
+          "document": "20190530_158-AIN_2019_27_Customs",
+          "source_file": "customs_sros_OCR/20190530_158-AIN_2019_27_Customs/20190530_158-AIN_2019_27_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20190530_158-AIN_2019_27_Customs/20190530_158-AIN_2019_27_Customs_output.json",
+          "ocr_identifier_date": "2019-05-30",
+          "archive_date": "2019-05-30",
+          "publication_date": null,
+          "issuance_date": "2019-05-30",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05304347826086957,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "১। আমদানিকারক প্রতিষ্ঠানকে অবশ্যই কম্প্রেসর উৎপাদনকারী হিসাবে মূল্য সংযোজন কর আইন, ১৯৯১ এর অধীনে নিবন্ধিত হইতে হইবে।",
+        "text_offsets": [
+          0,
+          116
+        ]
+      },
+      {
+        "source": {
+          "id": "20220609_139-AIN_2022_87_Customs_১ জুন, ২০২২_clause_2",
+          "clause_id": "20220609_139-AIN_2022_87_Customs_১ জুন, ২০২২_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_2240",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:139/2022",
+          "document": "20220609_139-AIN_2022_87_Customs",
+          "source_file": "customs_sros_OCR/20220609_139-AIN_2022_87_Customs/20220609_139-AIN_2022_87_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20220609_139-AIN_2022_87_Customs/20220609_139-AIN_2022_87_Customs_output.json",
+          "ocr_identifier_date": "2022-06-01",
+          "archive_date": "2022-06-09",
+          "publication_date": null,
+          "issuance_date": "2022-06-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.05083333333333333,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "তির আওতায় অথবা স্থানীয়ভাবে সরবরাহ করিয়া থাকে;\n\n(ই) ‘‘গুরুত্বপূর্ণ পার্টস’’ অর্থ Swing arm, wheel, fuel tank, handle bar এবং muffler (cylencer);\n\n(খ) এই প্রজ্ঞাপনের আওতায় পণ্য আমদানি ও খালাসের লক্ষ্যে প্র",
+        "text_offsets": [
+          1544,
+          1747
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 345.27,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 35,
+      "sdk_expanded_candidates": 62,
+      "date_windows": [],
+      "ranked_candidates": 74,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 345.27,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 4030.1,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2265,
+    "completion_tokens": 86,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 5,
+  "gold_evidence_recall": 0.2,
+  "gold_evidence_hit": true,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

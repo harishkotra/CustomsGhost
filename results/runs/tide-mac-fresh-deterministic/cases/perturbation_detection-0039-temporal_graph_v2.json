@@ -1,0 +1,322 @@
+{
+  "case_id": "perturbation_detection:39",
+  "task": "perturbation_detection",
+  "system": "temporal_graph_v2",
+  "thread_id": "cluster_00009_t1",
+  "question": {
+    "statement": "The Customs Act 2023, specifically Section 25(1), is cited in SRO 215/2025 as the legal authority for issuing customs-related notifications.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The statement mentions Section 25(1) of the Customs Act 2023 as the legal authority for issuing customs-related notifications in SRO 215/2025. However, the provided documents do not mention Section 25(1) of the Customs Act 2023. Instead, they refer to Section 266 of the Customs Act 2023 as the authority for issuing certain notifications. Therefore, the specific section mentioned in the statement does not match the information provided in the documents.\", \"verdict\": \"INCORRECT\"}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_graph_v2",
+    "query": "The Customs Act 2023, specifically Section 25(1), is cited in SRO 215/2025 as the legal authority for issuing customs-related notifications.",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "20240924_২৩-০৯-২০২৪_clause_2",
+          "clause_id": "20240924_২৩-০৯-২০২৪_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_790",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20240924",
+          "source_file": "customs_gos_OCR/20240924/20240924_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20240924/20240924_output.json",
+          "ocr_identifier_date": null,
+          "archive_date": "2024-09-24",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.06238422818791947,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "২। সাব-কন্ট্রাক্ট বা চুক্তিভিত্তিক পণ্য উৎপাদনপূর্বক রপ্তানি সংক্রান্ত এ আদেশ জনস্বার্থে কাস্টমস আইন ২০২৩ এর ধারা ২৬৬ এ প্রদত্ত ক্ষমতাবলে জারি করা হইলো এবং অবিলম্বে তা কার্যকর হইবে।",
+        "text_offsets": [
+          0,
+          181
+        ]
+      },
+      {
+        "source": {
+          "id": "20240912_১২-০৯-২০২৪_clause_4",
+          "clause_id": "20240912_১২-০৯-২০২৪_clause_4",
+          "section": "clause_4",
+          "merged_clause_id": "clause_786",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20240912",
+          "source_file": "customs_gos_OCR/20240912/20240912_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20240912/20240912_output.json",
+          "ocr_identifier_date": null,
+          "archive_date": "2024-09-12",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05953754578754579,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "৪। কাস্টমস আইন, ২০২৩ (২০২৩ সনের ৫৭ নং আইন) এর ধারা ২৬৬ এ প্রদত্ত ক্ষমতাবলে এ আদেশ জারী করা হল।",
+        "text_offsets": [
+          0,
+          94
+        ]
+      },
+      {
+        "source": {
+          "id": "20240829_২৯ আগস্ট ২০২৪_clause_2",
+          "clause_id": "20240829_২৯ আগস্ট ২০২৪_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_2966",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:297/2024",
+          "document": "20240829",
+          "source_file": "customs_sros_OCR/20240829/20240829_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240829/20240829_output.json",
+          "ocr_identifier_date": "2024-08-29",
+          "archive_date": "2024-08-29",
+          "publication_date": null,
+          "issuance_date": "2024-08-27",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05823232323232323,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "২। ৩১ অক্টোবর, ২০২৩ খ্রিষ্টাব্দ তারিখে জারীকৃত প্রজ্ঞাপন এস. আর. ও. নং-২৯৬-আইন/২০২৩/১৯৭/কাস্টমস এতদ্বারা রহিত করা হইল।",
+        "text_offsets": [
+          0,
+          118
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_215-AIN_2025_37_Customs_২৯ মে, ২০২৫_clause_2",
+          "clause_id": "20250602_215-AIN_2025_37_Customs_২৯ মে, ২০২৫_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_3087",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:215/2025",
+          "document": "20250602_215-AIN_2025_37_Customs",
+          "source_file": "customs_sros_OCR/20250602_215-AIN_2025_37_Customs/20250602_215-AIN_2025_37_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_215-AIN_2025_37_Customs/20250602_215-AIN_2025_37_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": "2025-06-02",
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.055855212811535104,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "২। এই প্রজ্ঞাপন ২ জুন, ২০২৫ তারিখে কার্যকর হইবে।",
+        "text_offsets": [
+          0,
+          48
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_213-AIN_2024_65_Customs_২৯ মে, ২০২৪_clause_13",
+          "clause_id": "20240606_213-AIN_2024_65_Customs_২৯ মে, ২০২৪_clause_13",
+          "section": "clause_13",
+          "merged_clause_id": "clause_2839",
+          "title": "সাব-কন্ট্রাক্ট",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:213/2024",
+          "document": "20240606_213-AIN_2024_65_Customs",
+          "source_file": "customs_sros_OCR/20240606_213-AIN_2024_65_Customs/20240606_213-AIN_2024_65_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_213-AIN_2024_65_Customs/20240606_213-AIN_2024_65_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.055398550724637674,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "১৩। সাব-কন্ট্রাক্ট।– (১) কাঁচামালের বন্ডিং মেয়াদ থাকা সাপেক্ষে রপ্তানি প্রক্রিয়াকরণ অঞ্চল, অর্থনৈতিক অঞ্চল এবং স্থানীয় ট্যারিফ এলাকার যে কোনো স্থানে অবস্থিত দুইটি বন্ড লাইসেন্সধারী প্রতিষ্ঠানের মধ্যে পারস্পরিক চুক্তির ভিত্তিতে (সাব-কন্ট্রাক্ট) নিম্নবর্ণিত শর্ত পূরণ সাপেক্ষে কাঁচামালের আন্তঃবন্ড স্থানান্তর অনুমোদন করা যাইবে, যথা:-\n(ক) আমদানিকৃত উপকরণের মূল স্বত্বাধিকারী এবং চুক্তিবদ্ধ উৎপাদনকারীর মধ্যে সম্পাদিত চুক্তি দেশে বলবৎ The Contract Act, 1872 (Act No. IX OF 1872) এর বিধি বিধান অনুসরণপূর্বক সম্প",
+        "text_offsets": [
+          0,
+          506
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_200-AIN_2025_22_Customs_২৯ মে, ২০২৫_clause_2",
+          "clause_id": "20250602_200-AIN_2025_22_Customs_২৯ মে, ২০২৫_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_3040",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:200/2025",
+          "document": "20250602_200-AIN_2025_22_Customs",
+          "source_file": "customs_sros_OCR/20250602_200-AIN_2025_22_Customs/20250602_200-AIN_2025_22_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_200-AIN_2025_22_Customs/20250602_200-AIN_2025_22_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05402107432522271,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 6,
+        "text": "২। ২১ মে, ২০২৩ খ্রিষ্টাব্দে জারীকৃত প্রজ্ঞাপন এস.আর.ও. নং ১২১-আইন/২০২৩/১৬৫/কাস্টমস এতদ্দ্বারা রহিত করা হইল।",
+        "text_offsets": [
+          0,
+          107
+        ]
+      },
+      {
+        "source": {
+          "id": "20240708_236-_2024_78_২৬ জুন, ২০২৪_clause_2",
+          "clause_id": "20240708_236-_2024_78_২৬ জুন, ২০২৪_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_2943",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:236/2024",
+          "document": "20240708_236-_2024_78",
+          "source_file": "customs_sros_OCR/20240708_236-_2024_78/20240708_236-_2024_78_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240708_236-_2024_78/20240708_236-_2024_78_output.json",
+          "ocr_identifier_date": "2024-06-26",
+          "archive_date": "2024-07-08",
+          "publication_date": null,
+          "issuance_date": "2024-06-26",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.052405769230769235,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 7,
+        "text": "২। ৩০ মে, ২০২৪ খ্রিষ্টাব্দ তারিখ জারীকৃত প্রজ্ঞাপন এস.আর.ও. নং ১৯৯-আইন/২০২৪/৫১/কাস্টমস এতদ্বারা রহিত করা হইল।",
+        "text_offsets": [
+          0,
+          109
+        ]
+      }
+    ],
+    "context_tokens": 1989,
+    "relationships": [
+      {
+        "id": "relation:a0d4570625a0594c8f788287",
+        "type": "REPEALS",
+        "from": "sourcepassage:68135eb8da0332d3ad3f76a3",
+        "to": "instrumentidentifier:faf0d670dfb75468fb114b9e",
+        "event_time": null,
+        "source_id": "20240829_২৯ আগস্ট ২০২৪_clause_2",
+        "target": "sro:296/2023",
+        "scope": "unresolved or partial",
+        "quote": "৩১ অক্টোবর, ২০২৩ খ্রিষ্টাব্দ তারিখে জারীকৃত প্রজ্ঞাপন এস. আর. ও. নং-২৯৬-আইন/২০২৩/১৯৭/কাস্টমস এতদ্বারা রহিত করা হইল",
+        "target_in_corpus": false
+      },
+      {
+        "id": "relation:2ff0f2154983e40cc93080d9",
+        "type": "REPEALS",
+        "from": "sourcepassage:3c81510e1881d935853b46f5",
+        "to": "instrumentidentifier:f71ba10b315a05f73d5d96bf",
+        "event_time": null,
+        "source_id": "20250602_200-AIN_2025_22_Customs_২৯ মে, ২০২৫_clause_2",
+        "target": "sro:121/2023",
+        "scope": "unresolved or partial",
+        "quote": "২১ মে, ২০২৩ খ্রিষ্টাব্দে জারীকৃত প্রজ্ঞাপন এস.আর.ও. নং ১২১-আইন/২০২৩/১৬৫/কাস্টমস এতদ্দ্বারা রহিত করা হইল",
+        "target_in_corpus": true
+      },
+      {
+        "id": "relation:6a1141fc087b6fbe6691b7a2",
+        "type": "REPEALS",
+        "from": "sourcepassage:49fe9f3fc435f93ef9e63338",
+        "to": "instrumentidentifier:d02c80a92737fe4cdb44826f",
+        "event_time": null,
+        "source_id": "20240708_236-_2024_78_২৬ জুন, ২০২৪_clause_2",
+        "target": "sro:199/2024",
+        "scope": "unresolved or partial",
+        "quote": "৩০ মে, ২০২৪ খ্রিষ্টাব্দ তারিখ জারীকৃত প্রজ্ঞাপন এস.আর.ও. নং ১৯৯-আইন/২০২৪/৫১/কাস্টমস এতদ্বারা রহিত করা হইল",
+        "target_in_corpus": true
+      }
+    ],
+    "excluded": [],
+    "latency_ms": 533.64,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 35,
+      "sdk_expanded_candidates": 26,
+      "date_windows": [
+        [
+          "2023-01-01",
+          "2023-12-31"
+        ]
+      ],
+      "ranked_candidates": 38,
+      "evidence_top_k": 10,
+      "identified_instruments": [
+        "sro:215/2025"
+      ],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 533.64,
+  "context_tokens": 1989,
+  "explanation": null,
+  "generation_ms": 16022.25,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2201,
+    "completion_tokens": 127,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 11,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

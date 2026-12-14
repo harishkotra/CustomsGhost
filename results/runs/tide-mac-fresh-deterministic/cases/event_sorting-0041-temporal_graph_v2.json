@@ -1,0 +1,258 @@
+{
+  "case_id": "event_sorting:41",
+  "task": "event_sorting",
+  "system": "temporal_graph_v2",
+  "thread_id": "cluster_00047_t3",
+  "question": {
+    "question": "Arrange these events in chronological order (earliest first).",
+    "events_shuffled": [
+      "The timeframe for submitting a baggage declaration due to error or unavoidable circumstances is set to seven days from the arrival date.",
+      "The timeframe for submitting a baggage declaration due to error or unavoidable circumstances is set to twenty-one days from the arrival date.",
+      "The timeframe for submitting a baggage declaration due to error or unavoidable circumstances is set to three days from the arrival date."
+    ]
+  },
+  "answer": "{\"ordered_indices\": [0, 2, 1]}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": [
+      0,
+      2,
+      1
+    ],
+    "method": "json_indices",
+    "format_failure": false,
+    "kendall_tau": -1.0,
+    "pairwise_accuracy": 0.0
+  },
+  "trace": {
+    "system": "temporal_graph_v2",
+    "query": "The timeframe for submitting a baggage declaration due to error or unavoidable circumstances is set to seven days from the arrival date.\nThe timeframe for submitting a baggage declaration due to error or unavoidable circumstances is set to twenty-one days from the arrival date.\nThe timeframe for submitting a baggage declaration due to error or unavoidable circumstances is set to three days from the arrival date.",
+    "as_of": null,
+    "date_resolution": "date unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "20160602_148-AIN_2016_10-Customs_২ জুন, ২০১৬_clause_9",
+          "clause_id": "20160602_148-AIN_2016_10-Customs_২ জুন, ২০১৬_clause_9",
+          "section": "clause_9",
+          "merged_clause_id": "clause_1598",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:148/2016",
+          "document": "20160602_148-AIN_2016_10-Customs",
+          "source_file": "customs_sros_OCR/20160602_148-AIN_2016_10-Customs/20160602_148-AIN_2016_10-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20160602_148-AIN_2016_10-Customs/20160602_148-AIN_2016_10-Customs_output.json",
+          "ocr_identifier_date": "2016-06-02",
+          "archive_date": "2016-06-02",
+          "publication_date": null,
+          "issuance_date": "2016-06-02",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.061000000000000006,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "(৮) কোন আমদানিকারক এই প্রজ্ঞাপনে প্রদত্ত রেয়াতি সুবিধার অপব্যবহার করিয়াছেন বা করিতেছেন মর্মে ৭ নং শর্তে উল্লিখিত কর্তৃপক্ষ হইতে সুনির্দিষ্ট প্রামাণিক অভিযোগ পাওয়া গেলে সংশ্লিষ্ট কাস্টম হাউস বা কাস্টমস স্টেশন কর্তৃপক্ষ উক্ত অভিযোগের নিষ্পত্তি না হওয়া পর্যন্ত উক্ত আমদানিকারকগণকে এই প্রজ্ঞাপনের অধীন রেয়াতি সুবিধা প্রদান স্থগিত রাখিবেন।",
+        "text_offsets": [
+          0,
+          339
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_92",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_92",
+          "section": "clause_92",
+          "merged_clause_id": "clause_419",
+          "title": "Entry for home-consumption or warehousing",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.061000000000000006,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": " in such form and manner and containing such particulars as the Board may direct:\nProvided that, if the owner makes and subscribes a declaration before the appropriate officer to the effect that he is unable, for want of 3[such information as is essential for submitting a bill of entry], then the said officer shall permit him, previous to the entry thereof, to examine the goods in the presence of an officer of customs or to deposit such goods in a public warehouse appointed under section 12 without warehousing the same, pending the production of such information.\n4[(1A) The Commissioner of Customs may within the period specified in sub-section (2) require the owner who has delivered or transmitted a bill of entry in electronic form to submit to the appropriate officer a paper bill of entry duly signed by the owner or his authorized agent, containing such information and documents as the said Commissioner may specify;]\n5[(2) A bill of entry under sub-section (1) may be presented and the goods be cleared at any time within 20[thirty] days of the date of unloading thereof at a customs-port or a land customs-station or customs-inland container depot or 21[within twenty one days of] the date of unloading thereof at a customs- airport or within such extended period as the 6[Commissioner of Customs] may deem fit:\n7[Provided that the Commissioner of Customs may permit a bill of entry to be presented even before the delivery of the manifest if the vessel or the aircraft by which the goods have been shipped for importation into Bangladesh is expected to arrive within thirty days from the date of such presentation.]\n(3) If the 6[Commissioner of Customs] is satisfied that the rate of customs-duty is not adversely affected and that there was no intention to defraud, he may in exceptional circumstances and for reasons to be recorded in writing permit substitution of a bill of entry for home-consumption for a bill of entry for warehousing or vice versa.",
+        "text_offsets": [
+          249,
+          2221
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_25",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_25",
+          "section": "clause_25",
+          "merged_clause_id": "clause_815",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.061000000000000006,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "৫. আবেদনকারী তথ্য-উপাত্ত প্রদানে বিলম্ব করলে আবেদন প্রক্রিয়াকরণের জন্য বরাদ্দকৃত সময়ের মধ্যে উক্ত বিলম্বজনিত সময় গণনা করা হবে না।",
+        "text_offsets": [
+          0,
+          129
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_120",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_120",
+          "section": "clause_120",
+          "merged_clause_id": "clause_910",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05809523809523809,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "৫. বরাদ্দকৃত সময়ের (৪৫ দিন) মধ্যে কোনো কারণে নিরীক্ষা সম্পন্ন না করা গেলে অডিট টিমের অনুরোধের পরিপ্রেক্ষিতে প্রয়োজনীয়তা যথাযথ কারণ উল্লেখপূর্বক মহাপরিচালক, সেন্টার অডিট সম্পন্নের জন্য আরও ৭ (সাত) দিন সময় বর্ধিত করতে পারবে।",
+        "text_offsets": [
+          0,
+          222
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_171-AIN_2024_23_Customs_২৯ মে, ২০২৪_clause_7",
+          "clause_id": "20240606_171-AIN_2024_23_Customs_২৯ মে, ২০২৪_clause_7",
+          "section": "clause_7",
+          "merged_clause_id": "clause_2615",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:171/2024",
+          "document": "20240606_171-AIN_2024_23_Customs",
+          "source_file": "customs_sros_OCR/20240606_171-AIN_2024_23_Customs/20240606_171-AIN_2024_23_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_171-AIN_2024_23_Customs/20240606_171-AIN_2024_23_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05809523809523809,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "(৬) পণ্য খালাস হওয়ার ৩০ (ত্রিশ) দিনের মধ্যে স্থানীয় কাস্টমস, এক্সাইজ ও ভ্যাট বিভাগ হইতে পরিশিষ্ট-৪ অনুযায়ী একটি প্রত্যয়নপত্র সংশ্লিষ্ট কমিশনার অব কাস্টমস বরাবরে দাখিল করিতে হইবে;",
+        "text_offsets": [
+          0,
+          178
+        ]
+      },
+      {
+        "source": {
+          "id": "20211220_২০ ডিসেম্বর, ২০২১_clause_32",
+          "clause_id": "20211220_২০ ডিসেম্বর, ২০২১_clause_32",
+          "section": "clause_32",
+          "merged_clause_id": "clause_658",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20211220",
+          "source_file": "customs_gos_OCR/20211220/20211220_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20211220/20211220_output.json",
+          "ocr_identifier_date": "2021-12-20",
+          "archive_date": "2021-12-20",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05545454545454546,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 6,
+        "text": "৩২ । এই আদেশটি জারির তারিখ হতে কার্যকর হয়েছে মর্মে গণ্য হবে।",
+        "text_offsets": [
+          0,
+          61
+        ]
+      }
+    ],
+    "context_tokens": 2004,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 1106.35,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 3,
+      "sdk_seed_count": 105,
+      "sdk_expanded_candidates": 186,
+      "date_windows": [],
+      "ranked_candidates": 167,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 1106.35,
+  "context_tokens": 2004,
+  "explanation": null,
+  "generation_ms": 675.95,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2197,
+    "completion_tokens": 14,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 3,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

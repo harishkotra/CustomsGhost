@@ -1,0 +1,186 @@
+{
+  "case_id": "temporal_mcq:77",
+  "task": "temporal_mcq",
+  "system": "vector",
+  "thread_id": "cluster_00059_t0",
+  "question": {
+    "question": "Which instrument first introduced the requirement for Customs Agents to submit documents using either electronic or manual methods?",
+    "options": [
+      "Customs Act 2023",
+      "Customs Agent Licensing Rules 2016",
+      "Customs (Electronic Submission) Rules 2024",
+      "AEO Rules 2025"
+    ]
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not contain information about the Customs Act 2023, Customs Agent Licensing Rules 2016, or AEO Rules 2025. However, the Customs (Electronic Submission) Rules 2024 is mentioned in the context of requiring electronic submission of bills of entry, which aligns with the requirement for Customs Agents to submit documents using either electronic or manual methods.\", \"choice_index\": 2}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": 2,
+    "format_failure": false
+  },
+  "trace": {
+    "system": "vector",
+    "query": "Which instrument first introduced the requirement for Customs Agents to submit documents using either electronic or manual methods?",
+    "as_of": null,
+    "date_resolution": "unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "20180628_214-AIN_2018_37_Customs_28 June, 2018_clause_6",
+          "clause_id": "20180628_214-AIN_2018_37_Customs_28 June, 2018_clause_6",
+          "section": "clause_6",
+          "merged_clause_id": "clause_1882",
+          "title": "আবেদন দাখিল ও আনুষঙ্গিক বিষয়াদি",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:214/2018",
+          "document": "20180628_214-AIN_2018_37_Customs",
+          "source_file": "customs_sros_OCR/20180628_214-AIN_2018_37_Customs/20180628_214-AIN_2018_37_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20180628_214-AIN_2018_37_Customs/20180628_214-AIN_2018_37_Customs_output.json",
+          "ocr_identifier_date": "2018-06-28",
+          "archive_date": "2018-06-28",
+          "publication_date": null,
+          "issuance_date": "2018-06-28",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8427317142486572,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": ", the name, address and approved identification number of the representative, for example, customs broker, should be included by the EO [Yes / No] c) Does the EO represent other persons in customs formalities? If Yes, who and how (directly or indirectly)? (The most significant clients should be named.) [Yes / No] |\n| 2.1.1 | Have infringements of customs and taxation rules been detected in respect of the EO, in the last three years? If so, they should be briefly described by the EO with reference to the following factors: Minor infringements / repeated infringements / serious infringements a) How were the infringements notified by the EO, to customs / tax authority / relevant governmental agencies? b) What quality assurance measures were introduced by the EO to avoid a recurrence of such infringements? c) Are notes kept by the EO of these quality assurance measures? d) Are there written procedures in place to cater for a), b) and c)? If Yes, a brief description of the procedures should be provided by the EO or a reference to the name(s) / number(s) of the related documents should be provided by the EO. If No, what arrangements has the EO put in place to deal with the matter of infringements? [Yes / No] |\n| 2.1.2 | Has the EO been convicted of any serious infringement(s) of criminal laws related to its business activities? If Yes, describe the infringement(s) and when committed. Reference should also be made to any court sentence [Yes / No] |\n| 3.1.1 | Does the accounting system facilitate a full audit trail of customs activities or tax-relevant movement of goods? If Yes, describe the essential features of this audit trail. If No, the application for AEO recognition might be rejected by customs. [Yes / No] |\n| 3.2.1 | a) What computer system (hardware / software) is used for the EO’s business activities and customs matters in particular? b) Information on the following should be provided by the EO in relation to the extent of; - separation of functions between development, testing and operation, - separation of functions between users, - access controls (which ones / to whom), - traceability between business system and the customs declaration system. |\n| 3.2.2 | Can the logistical system of the EO distinguish between different categories of goods, for example, duty paid and duty suspended, and indicate their locations If Yes",
+        "text_offsets": [
+          4475,
+          6840
+        ]
+      },
+      {
+        "source": {
+          "id": "20250216_SRO-217-Ain-2024-67-Customs_৬ জুন, ২০২৪_clause_5",
+          "clause_id": "20250216_SRO-217-Ain-2024-67-Customs_৬ জুন, ২০২৪_clause_5",
+          "section": "clause_5",
+          "merged_clause_id": "clause_1070",
+          "title": "অথরাইজড ইকোনোমিক অপারেটর (AEO) হিসাবে আবেদনের যোগ্যতা",
+          "kind": "clause",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20250216_SRO-217-Ain-2024-67-Customs",
+          "source_file": "customs_rules_OCR/20250216_SRO-217-Ain-2024-67-Customs/20250216_SRO-217-Ain-2024-67-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20250216_SRO-217-Ain-2024-67-Customs/20250216_SRO-217-Ain-2024-67-Customs_output.json",
+          "ocr_identifier_date": "2024-06-06",
+          "archive_date": "2025-02-16",
+          "publication_date": null,
+          "issuance_date": "2024-06-04",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8407958745956421,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": " been detected in respect of the EO, in the last three years? If so, they should be briefly described by the EO with reference to the following factors:— Minor infringements / repeated infringements / serious infringements. (a) How were the infringements notified by the EO, to customs / tax authority / relevant governmental agencies? (b) What quality assurance measures were introduced by the EO to avoid a recurrence of such infringements? (c) Are notes kept by the EO of these quality assurance measures? (d) Are there written procedures in place to cater for (a), (b) and (c)? If Yes, a brief description of the procedures should be provided by the EO or a reference to the name(s) / number(s) of the related documents should be provided by the EO. If No, what arrangements has the EO put in place to deal with the matter of infringements? | Yes / No |\n| 2.1.2 | Has the EO been convicted of any serious infringement(s) of criminal laws related to its business activities? If Yes, describe the infringement(s) and when committed. Reference should also be made to any court sentence. | Yes / No |\n| 2.2.1 | Does the applicant has previous record of refusal / revocation / suspension of AEO status? | Yes / No |\n| 3.1.1 | Does the accounting system facilitate a full audit trail of customs activities or tax-relevant movement of goods? If Yes, describe the essential features of this audit trail. If No, the application for AEO recognition might be rejected by customs. | Yes / No |\n| 3.2.1 | (a) What computer system (hardware/software) is used for the EO’s business activities and customs matters in particular? (b) Information on the following should be provided by the EO in relation to the extent of— - separation of functions between development, testing and operation, - separation of functions between users, - access controls (which ones/to whom), - traceability between business system and the customs declaration system. |  |\n| 3.2.2 | Can the logistical system of the EO distinguish between different categories of goods, for example, duty paid and duty suspended, and indicate their locations? If Yes, details should be provided by the EO. If No, how does the EO distinguish between the different categories of goods and indicate their locations? | Yes / No |\n| 3.2.3 (a) | At",
+        "text_offsets": [
+          25158,
+          27450
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_92",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_92",
+          "section": "clause_92",
+          "merged_clause_id": "clause_419",
+          "title": "Entry for home-consumption or warehousing",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8340736031532288,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "79. Entry for home-consumption or warehousing.- (1) The owner of any imported goods shall make entry of such goods for home-consumption or warehousing or for any other approved purpose by delivering to the appropriate officer a bill of entry thereof in such form and manner and containing such particulars as the Board may direct:\nProvided that, if the owner makes and subscribes a declaration before the appropriate officer to the effect that he is unable, for want of 3[such information as is essential for submitting a bill of entry], then the said officer shall permit him, previous to the entry thereof, to examine the goods in the presence of an officer of customs or to deposit such goods in a public warehouse appointed under section 12 without warehousing the same, pending the production of such information.\n4[(1A) The Commissioner of Customs may within the period specified in sub-section (2) require the owner who has delivered or transmitted a bill of entry in electronic form to submit to the appropriate officer a paper bill of entry duly signed by the owner or his authorized agent, containing such information and documents as the said Commissioner may specify;]\n5[(2) A bill of entry under sub-section (1) may be presented and the goods be cleared at any time within 20[thirty] days of the date of unloading thereof at a customs-port or a land customs-station or customs-inland container depot or 21[within twenty one days of] the date of unloading thereof at a customs- airport or within such extended period as the 6[Commissioner of Customs] may deem fit:\n7[Provided that the Commissioner of Customs may permit a bill of entry to be presented even before the delivery of the manifest if the vessel or the aircraft by which the goods have been shipped for importation into Bangladesh is expected to arrive within thirty days from the date of such presentation.]\n(3) If the 6[Commissioner of Customs] is satisfied that the rate of customs-duty is not adversely affected and that there was no intention to defraud, he may in exceptional circumstances and for reasons to be recorded in writing permit substitution of a bill of entry for home-consumption for a bill of entry for warehousing or vice versa.",
+        "text_offsets": [
+          0,
+          2221
+        ]
+      },
+      {
+        "source": {
+          "id": "20250216_SRO-217-Ain-2024-67-Customs_৬ জুন, ২০২৪_clause_23",
+          "clause_id": "20250216_SRO-217-Ain-2024-67-Customs_৬ জুন, ২০২৪_clause_23",
+          "section": "clause_23",
+          "merged_clause_id": "clause_1088",
+          "title": "Self-Assessment Questionnaire (SAQ)",
+          "kind": "clause",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20250216_SRO-217-Ain-2024-67-Customs",
+          "source_file": "customs_rules_OCR/20250216_SRO-217-Ain-2024-67-Customs/20250216_SRO-217-Ain-2024-67-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20250216_SRO-217-Ain-2024-67-Customs/20250216_SRO-217-Ain-2024-67-Customs_output.json",
+          "ocr_identifier_date": "2024-06-06",
+          "archive_date": "2025-02-16",
+          "publication_date": null,
+          "issuance_date": "2024-06-04",
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8328006267547607,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": "\n3.5.1 (a) Are there documented procedures, in place by the EO, for verifying the accuracy of customs declarations, including those submitted",
+        "text_offsets": [
+          3292,
+          3433
+        ]
+      }
+    ],
+    "context_tokens": 2044,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 51.58,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 51.58,
+  "context_tokens": 2044,
+  "explanation": null,
+  "generation_ms": 10613.61,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2257,
+    "completion_tokens": 97,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 6,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

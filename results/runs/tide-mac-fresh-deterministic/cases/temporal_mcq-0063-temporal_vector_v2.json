@@ -1,0 +1,350 @@
+{
+  "case_id": "temporal_mcq:63",
+  "task": "temporal_mcq",
+  "system": "temporal_vector_v2",
+  "thread_id": "cluster_00052_t2",
+  "question": {
+    "question": "Under the 2021-08-16 SRO, what is the deadline for an exporter to file an application for duty drawback after exporting goods?",
+    "options": [
+      "Within 3 months",
+      "Within 6 months",
+      "Within 12 months",
+      "Within 30 days"
+    ]
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not contain specific information about the 2021-08-16 SRO or a deadline for filing an application for duty drawback. However, based on the context of the documents, particularly clause 41 which mentions a declaration by parties claiming drawback, it is reasonable to infer that the timeframe for claiming drawback would be within a reasonable period after exportation, likely not exceeding one year as per standard customs practices.\", \"choice_index\": 2}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": 2,
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_vector_v2",
+    "query": "Under the 2021-08-16 SRO, what is the deadline for an exporter to file an application for duty drawback after exporting goods?",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_44",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_44",
+          "section": "clause_44",
+          "merged_clause_id": "clause_371",
+          "title": "Date for determination of export duty",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.05003127606338616,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "3[31. Date for determination of export duty.- The rate of duty applicable to, and the rate of exchange for computation of the value of, any goods exported shall be the rate of duty or, as the case may be, the rate of exchange prevailing on the date of the delivery of the bill of export under section 131:\nProvided that where the export of any goods is permitted without a bill of export or in anticipation of the delivery of such a bill, the rate of duty applicable to, and the rate of exchange for the computation of the value of, such goods shall be the rate of duty or, as the case may be, the rate of exchange applicable on the date on which loading of the goods on the outgoing conveyance commences.]",
+        "text_offsets": [
+          0,
+          706
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_49",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_49",
+          "section": "clause_49",
+          "merged_clause_id": "clause_376",
+          "title": "Drawback on goods taken into use between importation and exportation",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.04765032368243377,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "36. Drawback on goods taken into use between importation and exportation.- Notwithstanding anything contended in section 35, the repayment of duty as drawback in respect of goods which have been taken into use between their importation and subsequent exportation shall be made in accordance with the provisions of the rules made in that behalf.",
+        "text_offsets": [
+          0,
+          344
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_48",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_48",
+          "section": "clause_48",
+          "merged_clause_id": "clause_375",
+          "title": "Drawback of the export on imported goods",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.04548582151793161,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "35. Drawback of the export on imported goods.- Subject to the subsequent provisions of this Chapter and the rules, when any goods, capable of being easily identified, which have been imported into 1[Bangladesh] and upon which customs-duties have been paid on importation, are exported to any place outside 1[Bangladesh] or as provisions or stores for use on board a conveyance proceeding to any foreign territory, 2[such duties, not exceeding seven-eights thereof] shall be repaid as drawback, subject to the following conditions, namely:-\n(1) the goods are identified to the satisfaction of an officer of customs not below the rank of 3[Assistant Commissioner of Customs] at the customs-station, to be the same as had been imported, and\n(2) the goods are entered for export within two years of the date of their importation, as shown by the records of the custom-house or if such time is extended by the Board or the 4[Commissioner of Customs] for sufficient cause within such extended time:\nProvided that the 4[Commissioner of Customs] shall not extend the time beyond three years of the importation of such goods.\nExplanation.- For the purposes of this section, the goods shall be deemed to have been entered for export on the date on which the bill of export is delivered to the appropriate officer under section 131.",
+        "text_offsets": [
+          0,
+          1321
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_54",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_54",
+          "section": "clause_54",
+          "merged_clause_id": "clause_381",
+          "title": "Declaration by parties claiming drawback",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.04350953693295137,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "41. Declaration by parties claiming drawback.- Every person, or his duly authorized agent, claiming drawback on any goods duly exported shall make and subscribe a declaration that such goods have been actually exported and have not relanded and are not intended to be relanded at any place in 4[Bangladesh] and that such person was at the time of entry outwards and export and continues to be entitled to drawback thereon.",
+        "text_offsets": [
+          0,
+          422
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_50",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_50",
+          "section": "clause_50",
+          "merged_clause_id": "clause_377",
+          "title": "Drawback on goods used in the manufacture of goods which are exported",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.04169794273005282,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "37. Drawback on goods used in the manufacture of goods which are exported.- Where it appears to the Board that in respect of goods of any class or description manufactured in 1[Bangladesh] and exported to any place outside 1[Bangladesh], a drawback of customs-duties should be allowed on any imported goods of a class or description used in the manufacture of such exported goods, the Board may, by notification in the official Gazette, direct that drawback shall be allowed in respect of such imported goods to such extent and subject to such condition as may be provided in the rules.",
+        "text_offsets": [
+          0,
+          586
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_42",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_42",
+          "section": "clause_42",
+          "merged_clause_id": "clause_369",
+          "title": "Date for determination of rate of duty, value and exchange rate for imported goods",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.040031276063386155,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 6,
+        "text": "1[\"30. Date for determination of rate of duty, value and exchange rate for imported goods- The rate of duty, 8[value and exchange rate applicable to any imported goods, shall be the rate of duty, value and exchange rate] in force, -\n(a) in the case of goods cleared for home consumption under section 79, on the date a bill of entry is presented under that section and a bill of entry number is allocated thereto;\n(b) in the case of goods cleared from a warehouse for home consumption under section 104, on the date 15[a bill of entry was presented under section 79 and the bill of entry number was allocated thereto]; and\n(c) in the case of any other goods, on the date of payment of duty:\nProvided that if a bill of entry is presented in anticipation of arrival of a conveyance by which the goods are imported, the relevant date for the purpose of this section shall be the date on which the manifest of the conveyance is delivered after its arrival.\"]",
+        "text_offsets": [
+          0,
+          954
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_103",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_103",
+          "section": "clause_103",
+          "merged_clause_id": "clause_430",
+          "title": "Procedure in case of goods not assessed or out-passed by Customs after presentation of the related bill of entry within a specified period",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.03849281452492462,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 7,
+        "text": "82A. Procedure in case of goods not assessed or out-passed by Customs after presentation of the related bill of entry within a specified period.- If any goods, other than goods detained, seized, confiscated, under adjudication or appeal under the provisions of this Act, for which a bill of entry has duly been presented, are not assessed and out-passed within seven working days the owner of such goods may serve a notice upon the Commissioner to finalize the Customs formalities within three working days enabling him to pay duty and taxes and clear the goods, and the said Commissioner or any officer authorized on his behalf shall do so, if the import is in order, or issue a show cause notice if the import is not in order.\nExplanation.- For the purpose of this section \"detained goods\" include goods detained for chemical examination, radiation test, reference for resolution disputes on of classification, value, ITC aspect or any other legal disputes.]",
+        "text_offsets": [
+          0,
+          960
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_171",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_171",
+          "section": "clause_171",
+          "merged_clause_id": "clause_498",
+          "title": "Rate of duty in respect of goods imported or exported by post",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.03706831310042319,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 8,
+        "text": "145. Rate of duty in respect of goods imported or exported by post.- (1) The rate of duty, if any, applicable to any goods imported by post shall be the rate in force on the date on which the postal authorities present to the appropriate officer the declaration or label referred to in section 144 for the purpose of assessing the duty thereon.\n(2) The rate of duty, if any, applicable to any goods exported by the post shall be the rate in force on the date on which the exporter delivers such goods to the postal authorities for exportation.",
+        "text_offsets": [
+          0,
+          543
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_160",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_160",
+          "section": "clause_160",
+          "merged_clause_id": "clause_487",
+          "title": "Notice of non-loading or relanding and return of duty thereon",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.035745561777671866,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 9,
+        "text": "134. Notice of non-loading or relanding and return of duty thereon.- (1) If any goods mentioned in a bill of export or manifest be not loaded or be loaded and afterwards relanded, the owner shall before the expiration of fifteen clear working days after the conveyance on which such goods were intended to be loaded or from which they were relanded has left the customs-station, give information of such short-loading or relanding to the appropriate officer save where the latter has occasioned the short-loading or relanding.\n(2) Upon an application being made to the appropriate officer within one year of such",
+        "text_offsets": [
+          0,
+          612
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 32.08,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 0,
+      "sdk_expanded_candidates": 0,
+      "date_windows": [
+        [
+          "2021-08-16",
+          "2021-08-16"
+        ]
+      ],
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 32.08,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 4920.29,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2256,
+    "completion_tokens": 103,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 4,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

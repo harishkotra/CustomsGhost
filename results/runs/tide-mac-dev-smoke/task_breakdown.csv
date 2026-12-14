@@ -1,0 +1,10 @@
+system,task,processed,answered,evaluated,answer_accuracy,mean_event_pairwise_accuracy,failures,format_failures,evidence_cases,evidence_recall,correct_source_hit,mean_context_tokens,retrieval_ms,generation_ms,answer_estimated_usd,judge_estimated_usd
+vector,temporal_mcq,1,1,1,1.0,,0,0,1,0.3333333333333333,1,2045,"{'p50': 25.47, 'p95': 25.47}","{'p50': 20907.98, 'p95': 20907.98}",0.0,0
+vector,event_sorting,1,1,1,1.0,1.0,0,0,1,0.0,0,2045,"{'p50': 41.92, 'p95': 41.92}","{'p50': 14886.05, 'p95': 14886.05}",0.0,0
+vector,perturbation_detection,1,1,1,1.0,,0,0,1,1.0,1,2045,"{'p50': 18.49, 'p95': 18.49}","{'p50': 17766.32, 'p95': 17766.32}",0.0,0
+temporal_vector_v2,temporal_mcq,1,1,1,1.0,,0,0,1,1.0,1,2046,"{'p50': 36.19, 'p95': 36.19}","{'p50': 18126.17, 'p95': 18126.17}",0.0,0
+temporal_vector_v2,event_sorting,1,1,1,1.0,1.0,0,0,1,0.0,0,1981,"{'p50': 42.74, 'p95': 42.74}","{'p50': 14289.44, 'p95': 14289.44}",0.0,0
+temporal_vector_v2,perturbation_detection,1,1,1,1.0,,0,0,1,1.0,1,2045,"{'p50': 66.8, 'p95': 66.8}","{'p50': 27209.72, 'p95': 27209.72}",0.0,0
+temporal_graph_v2,temporal_mcq,1,1,1,1.0,,0,0,1,1.0,1,2046,"{'p50': 2541.29, 'p95': 2541.29}","{'p50': 4515.64, 'p95': 4515.64}",0.0,0
+temporal_graph_v2,event_sorting,1,1,1,1.0,1.0,0,0,1,0.0,0,1981,"{'p50': 1293.91, 'p95': 1293.91}","{'p50': 649.39, 'p95': 649.39}",0.0,0
+temporal_graph_v2,perturbation_detection,1,1,1,1.0,,0,0,1,1.0,1,2045,"{'p50': 366.3, 'p95': 366.3}","{'p50': 13054.94, 'p95': 13054.94}",0.0,0

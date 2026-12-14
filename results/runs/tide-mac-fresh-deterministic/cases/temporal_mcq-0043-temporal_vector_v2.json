@@ -1,0 +1,226 @@
+{
+  "case_id": "temporal_mcq:43",
+  "task": "temporal_mcq",
+  "system": "temporal_vector_v2",
+  "thread_id": "cluster_00035_t0",
+  "question": {
+    "question": "What was the status of the BIN enforcement mechanism prior to the 2022 electronic verification mandate?",
+    "options": [
+      "It was linked to license suspension for audit failures.",
+      "It was classified as a serious procedural violation.",
+      "It was primarily a passive data field in application forms.",
+      "It was verified manually by the National Board of Revenue."
+    ]
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not explicitly mention the status of the BIN enforcement mechanism prior to the 2022 electronic verification mandate. However, given the context of customs regulations and the shift towards electronic verification, it is plausible that the BIN was manually verified by the National Board of Revenue before the introduction of electronic verification. This suggests that the BIN was a critical component of the customs process but was handled through manual checks rather than automated systems.\", \"choice_index\": 3}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": 3,
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_vector_v2",
+    "query": "What was the status of the BIN enforcement mechanism prior to the 2022 electronic verification mandate?",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "metadata_1285",
+          "clause_id": "metadata_2",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "বাংলাদেশ গেজেট",
+          "kind": "metadata",
+          "instrument_type": "sros",
+          "instrument": "sro:252/2022",
+          "document": "20220822_252-Act_2022_132_Customs",
+          "source_file": "customs_sros_OCR/20220822_252-Act_2022_132_Customs/20220822_252-Act_2022_132_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20220822_252-Act_2022_132_Customs/20220822_252-Act_2022_132_Customs_output.json",
+          "ocr_identifier_date": "2022-07-20",
+          "archive_date": "2022-08-22",
+          "publication_date": null,
+          "issuance_date": "2022-07-20",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.07500000000000001,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "বাংলাদেশ গেজেট\nঅতিরিক্ত সংখ্যা\nকর্তৃপক্ষ কর্তৃক প্রকাশিত\nবৃহস্পতি বার, জুলাই ২১, ২০২২",
+        "text_offsets": [
+          0,
+          85
+        ]
+      },
+      {
+        "source": {
+          "id": "20220628_201-_2022_109_২৮ জুন, ২০২২_clause_1",
+          "clause_id": "20220628_201-_2022_109_২৮ জুন, ২০২২_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_2306",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:201/2022",
+          "document": "20220628_201-_2022_109",
+          "source_file": "customs_sros_OCR/20220628_201-_2022_109/20220628_201-_2022_109_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20220628_201-_2022_109/20220628_201-_2022_109_output.json",
+          "ocr_identifier_date": "2022-06-28",
+          "archive_date": "2022-06-28",
+          "publication_date": null,
+          "issuance_date": "2022-06-28",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.05202702702702703,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": " সংযোজন কর হইতে নিম্নবর্ণিত শর্তাবলি পূরণসাপেক্ষে অব্যাহতি প্রদান করিল, যথা:-\n\nTABLE-1\n\n| Heading\n(1) | H. S. Code\n(2) | Description\n(3) |\n| --- | --- | --- |\n| 39.07 | 3907.40.10 | Polycarbonates |\n|  | 3907.40.10 | PBT |\n| 76.06 | 7606.11.10 | Non-alloyed aluminium rectangular (including square) plates, sheets and strips |\n|  | 7606.92.10 | Other Aluminium alloy plate, sheet and strips |\n| 85.39 | 8539.90.31 | Metal CAP B22/E27 |\n|  | 8539.90.31 | LED Driver |\n|  | 8539.90.31 | PCB |\n|  | 8539.90.31 | LED CHIPS |\n\n\nTABLE-2\n\n| Heading\n(1) | H. S. Code\n(2) | Description\n(3) |\n| --- | --- | --- |\n| 85.04 | 8504.90.29 | Electro Magnetic Coil |\n|  | 8504.90.29 | Inverter coil |\n|  | 8504.90.90 | Coil Bobbin |\n|  | 8504.90.90 | E Core (Ferrite Core) |\n|  | 8504.90.90 | O Core (Ferrite Core) |\n|  | 8504.90.90 | Torrodial Coil |\n| 85.32 | 8532.10.00 8532.30.00 | Mylar Capacitor |\n|  | All H. S. Code | Surface",
+        "text_offsets": [
+          793,
+          1709
+        ]
+      },
+      {
+        "source": {
+          "id": "20240924_২৩-০৯-২০২৪_clause_1",
+          "clause_id": "20240924_২৩-০৯-২০২৪_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_789",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20240924",
+          "source_file": "customs_gos_OCR/20240924/20240924_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20240924/20240924_output.json",
+          "ocr_identifier_date": null,
+          "archive_date": "2024-09-24",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.04824121956474897,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "রপ্তানি বাণিজ্য প্রসার ত্বরান্বিত করার স্বার্থে ওয়্যারহাউজ ব্যবস্থাপনার অধিকতর সংস্কার ও আধুনিকায়নের লক্ষ্যে পোশাক শিল্প ব্যতীত সরাসরি রপ্তানিমুখী প্রতিষ্ঠানের শিল্প প্রতিষ্ঠানসমূহের সাব-কন্ট্রাক্ট এর ভিত্তিতে পণ্য উৎপাদনপূর্বক রপ্তানি কার্যক্রম সম্পাদনের ক্ষেত্রে নিম্নলিখিত শর্ত পূরণ সাপেক্ষে কাঁচামালের আন্তঃবন্ড স্থানান্তর অনুমোদন করা যাইবে, যথা:-\n\n(ক) আমদানিকৃত উপকরণের মূল স্বত্বাধিকারী এবং চুক্তিভিত্তিক উৎপাদনকারীর মধ্যে সম্পাদিত চুক্তি দেশে বলবৎ The Contract Act, 1872 (ACT No.IX OF 1872) এর বিধি বিধান অ",
+        "text_offsets": [
+          0,
+          515
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_1290",
+          "clause_id": "metadata_1",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "বাংলাদেশ গেজেট, অতিরিক্ত সংখ্যা, জুলাই ২১, ২০২২",
+          "kind": "metadata",
+          "instrument_type": "sros",
+          "instrument": "sro:252/2022",
+          "document": "20221018_252-Act_2022_132_Customs",
+          "source_file": "customs_sros_OCR/20221018_252-Act_2022_132_Customs/20221018_252-Act_2022_132_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20221018_252-Act_2022_132_Customs/20221018_252-Act_2022_132_Customs_output.json",
+          "ocr_identifier_date": "2022-07-21",
+          "archive_date": "2022-10-18",
+          "publication_date": null,
+          "issuance_date": "2022-07-20",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.04673913043478261,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "রেজিস্টার্ড নং ডি এ-১\nবাংলাদেশ গেজেট\nঅতিরিক্ত সংখ্যা\nকর্তৃপক্ষ কর্তৃক প্রকাশিত\nবৃহস্পতিবার, জুলাই ২১, ২০২২\nগণপ্রজাতন্ত্রী বাংলাদেশ সরকার\nঅর্থ মন্ত্রণালয়\nঅভ্যন্তরীণ সম্পদ বিভাগ\n(কাস্টমস)\nপ্রজ্ঞাপন\nতারিখ: ০৫ শ্রাবণ, ১৪২৯ বঙ্গাব্দ/২০ জুলাই ২০২২ খ্রিষ্টাব্দ।",
+        "text_offsets": [
+          0,
+          254
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_204-AIN_2025_26_Customs_২৯ মে, ২০২৫ খ্রিষ্টাব্দ_clause_2",
+          "clause_id": "20250602_204-AIN_2025_26_Customs_২৯ মে, ২০২৫ খ্রিষ্টাব্দ_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_3051",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:204/2025",
+          "document": "20250602_204-AIN_2025_26_Customs",
+          "source_file": "customs_sros_OCR/20250602_204-AIN_2025_26_Customs/20250602_204-AIN_2025_26_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_204-AIN_2025_26_Customs/20250602_204-AIN_2025_26_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.04627872127872128,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "২। ১ জুন, ২০২২ খ্রিষ্টাব্দে জারিকৃত প্রজ্ঞাপন এস,আর,ও নং ১৪২-আইন/ ২০২২/৯০/কাস্টম",
+        "text_offsets": [
+          0,
+          80
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 31.15,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 0,
+      "sdk_expanded_candidates": 0,
+      "date_windows": [
+        [
+          "2022-01-01",
+          "2022-12-31"
+        ]
+      ],
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 31.15,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 18357.77,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2260,
+    "completion_tokens": 100,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 6,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "case_id": "perturbation_detection:285",
+  "task": "perturbation_detection",
+  "system": "temporal_vector_v2",
+  "thread_id": "cluster_00357_t0",
+  "question": {
+    "statement": "The 2024-06-05 SRO mandated that the person in charge of a vessel arriving at sea or river ports must electronically submit a cargo declaration to the customs computerized system.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The statement refers to the requirement for the person in charge of a vessel arriving at sea or river ports to electronically submit a cargo declaration to the customs computerized system. According to DOCUMENT 1, the regulation indeed mandates that the master of the vessel or the person-in-charge must electronically submit the cargo declaration to the customs computer system. The date mentioned in the statement (2024-06-05) corresponds to the archive date of the document, which is consistent with the regulation being issued around that time. Therefore, the statement is accurate based on the provided document.\", \"verdict\": \"CORRECT\"}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": "CORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_vector_v2",
+    "query": "The 2024-06-05 SRO mandated that the person in charge of a vessel arriving at sea or river ports must electronically submit a cargo declaration to the customs computerized system.",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "20240605_০৩ জুন ২০২৪_clause_2",
+          "clause_id": "20240605_০৩ জুন ২০২৪_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_766",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20240605",
+          "source_file": "customs_gos_OCR/20240605/20240605_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20240605/20240605_output.json",
+          "ocr_identifier_date": "2024-06-03",
+          "archive_date": "2024-06-05",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.06875,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "২। অনুচ্ছেদ-১ অনুযায়ী সমুদ্র/নৌ বন্দরে জাহাজের মাধ্যমে আগমনী কার্গোর ক্ষেত্রে উক্ত জাহাজের মাস্টার বা ভারপ্রাপ্ত ব্যক্তি (person-in-charge) অথবা তাহার পক্ষে উক্ত জাহাজের মালিক বা পরিচালনাকারী বা তাহার মনোনীত শিপিং এজেন্ট কর্তৃক ইলেকট্রনিকভাবে কাস্টমস কম্পিউটার সিস্টেমে কার্গো ঘোষণা দাখিল করিতে হইবে;",
+        "text_offsets": [
+          0,
+          300
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_164-AIN_2024_16_Customs_২৯ মে, ২০২৪_clause_3",
+          "clause_id": "20240606_164-AIN_2024_16_Customs_২৯ মে, ২০২৪_clause_3",
+          "section": "clause_3",
+          "merged_clause_id": "clause_2576",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:164/2024",
+          "document": "20240606_164-AIN_2024_16_Customs",
+          "source_file": "customs_sros_OCR/20240606_164-AIN_2024_16_Customs/20240606_164-AIN_2024_16_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_164-AIN_2024_16_Customs/20240606_164-AIN_2024_16_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.058731808731808735,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "৩। শুল্কায়ন তত্ত্বাবধানকারী সংশ্লিষ্ট ডেপুটি কমিশনার বা সহকারী কমিশনার শুল্কায়নে বিলম্ব পরিহারের লক্ষ্যে কাস্টমস কম্পিউটার সিস্টেম বা ভ্যাট অনলাইন সিস্টেম বা জাতীয় রাজস্ব বোর্ড এর ওয়েবসাইট বা ভ্যাট কমিশনারেট এর ওয়েবসাইট হইতে সঠিকতা যাচাই করিবে।",
+        "text_offsets": [
+          0,
+          244
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_230-AIN_2025_52_Customs_২৯ মে, ২০২৫ খ্রিস্টাব্দ_clause_7",
+          "clause_id": "20250602_230-AIN_2025_52_Customs_২৯ মে, ২০২৫ খ্রিস্টাব্দ_clause_7",
+          "section": "clause_7",
+          "merged_clause_id": "clause_3143",
+          "title": "কাস্টমস কম্পিউটার সিস্টেমের আইডি ও পাসওয়ার্ড সংগ্রহ",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:230/2025",
+          "document": "20250602_230-AIN_2025_52_Customs",
+          "source_file": "customs_sros_OCR/20250602_230-AIN_2025_52_Customs/20250602_230-AIN_2025_52_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_230-AIN_2025_52_Customs/20250602_230-AIN_2025_52_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.049552037309769266,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "৭। কাস্টমস কম্পিউটার সিস্টেমের আইডি ও পাসওয়ার্ড সংগ্রহ।─ আইনের ধারা ২৪৩ এর আওতায় লাইসেন্সপ্রাপ্ত কোন ব্যক্তি কাস্টমস কম্পিউটার সিস্টেমে যানবাহন বা কার্গো ঘোষণা দাখিল করিতে চাহিলে তাহাকে উক্ত সিস্টেমের নিবন্ধিত ব্যবহারকারী হইতে হইবে এবং যথাযথ প্রক্রিয়া অনুসরণ করিয়া আইডি ও পাসওয়ার্ড সংগ্রহ করিতে হইবে।",
+        "text_offsets": [
+          0,
+          300
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_113",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_113",
+          "section": "clause_113",
+          "merged_clause_id": "clause_903",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.04846659364731654,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "২৪. কাস্টমস, এক্সাইজ ও ভ্যাট বিভাগের দায়িত্বপ্রাপ্ত কর্মকর্তা আমদানিকারক বা রপ্তানিকারকের অজ্ঞানে কায়িক পরীক্ষার জন্য মনোনীত যথোপযুক্ত কাস্টমস কর্মকর্তার যাতায়াত ও আনুষঙ্গিক ব্যয় এবং মার্চেন্ডাইজ ওভারটাইম (MOT) ক্ষেত্রমতো, আমদানিকারক বা রপ্তানিকারক কর্তৃক বহনের জন্য নির্দেশনা প্রদান করতে পারবে।",
+        "text_offsets": [
+          0,
+          295
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_66",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_66",
+          "section": "clause_66",
+          "merged_clause_id": "clause_393",
+          "title": "Application for port-clearance of vessels",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.04350795208096664,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "53. Application for port-clearance of vessels.- (1) Every application for port-clearance Shall be made by the master of a vessel at least twenty-four hours before the intended departure of the vessel:\nProvided that the 1[Commissioner of Customs] or an officer authorised by him in this behalf may for special reasons to be recorded allow a shorter period for the delivery of the said application2[:]\n3[Provided further that when the master is a registered user, he may make the application under this sub-section by transmitting it to the Customs computer system, and an application so transmitted shall be deemed to have been duly signed by him.]\n(2) The master shall, at the time of applying for port-clearance,-\n(a) deliver to the appropriate officer an export manifest in duplicate in such form as may from time to time be prescribed by the Board signed by such master specifying all goods to be exported in the vessel and showing separately all goods and stores entered in the import manifest, and not landed or consumed on board or transhipped;\n(b) deliver to the appropriate officer such bills of export or other documents as such officer acting under the general instructions of the 1[Commissioner of Customs] requires; and\n(c) answer such questions respecting the departure and destination of the vessel as are put to him by the appropriate officer2[:\nProvided that if the master is",
+        "text_offsets": [
+          0,
+          1391
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 27.97,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 0,
+      "sdk_expanded_candidates": 0,
+      "date_windows": [
+        [
+          "2024-06-05",
+          "2024-06-05"
+        ]
+      ],
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 27.97,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 18724.55,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2230,
+    "completion_tokens": 132,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 1,
+  "gold_evidence_recall": 1.0,
+  "gold_evidence_hit": true,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

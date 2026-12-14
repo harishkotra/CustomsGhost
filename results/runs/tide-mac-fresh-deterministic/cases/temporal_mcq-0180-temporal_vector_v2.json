@@ -1,0 +1,199 @@
+{
+  "case_id": "temporal_mcq:180",
+  "task": "temporal_mcq",
+  "system": "temporal_vector_v2",
+  "thread_id": "cluster_00330_t1",
+  "question": {
+    "question": "Prior to the 2022 regulatory changes, how was a 'vendor' defined in the context of motorcycle production according to the 2017 SRO?",
+    "options": [
+      "A strictly defined Industrial IRC holder with VAT compliance",
+      "A participant in motorcycle production",
+      "A Category-1 refrigerator manufacturing entity",
+      "An entity approved by a committee of VAT and Industry officials"
+    ]
+  },
+  "answer": "{\"reasoning\": \"The 2017 SRO defines a vendor as a participant in motorcycle production, not specifically as an Industrial IRC holder with VAT compliance or a Category-1 refrigerator manufacturing entity. The 2022 changes introduced the stricter definition involving VAT compliance.\", \"choice_index\": 1}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": 1,
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_vector_v2",
+    "query": "Prior to the 2022 regulatory changes, how was a 'vendor' defined in the context of motorcycle production according to the 2017 SRO?",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "20170601_155-AIN__1 June, 2017_clause_2",
+          "clause_id": "20170601_155-AIN__1 June, 2017_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_1799",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:155/2017",
+          "document": "20170601_155-AIN_",
+          "source_file": "customs_sros_OCR/20170601_155-AIN_/20170601_155-AIN__output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20170601_155-AIN_/20170601_155-AIN__output.json",
+          "ocr_identifier_date": "2017-06-01",
+          "archive_date": "2017-06-01",
+          "publication_date": null,
+          "issuance_date": "2017-06-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.07500000000000001,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "১। আমদানিকারক প্রতিষ্ঠানকে অবশ্যই মোটরসাইকেল উৎপাদনকারী অথবা মোটরসাইকেলের পার্টস উৎপাদনকারী, অতঃপর ভেন্ডর নামে অভিহিত, হিসাবে মূল্য সংযোজন কর আইনের অধীনে উৎপাদক হিসাবে নিবন্ধিত হইতে হইবে।",
+        "text_offsets": [
+          0,
+          187
+        ]
+      },
+      {
+        "source": {
+          "id": "20220609_139-AIN_2022_87_Customs_১ জুন, ২০২২_clause_2",
+          "clause_id": "20220609_139-AIN_2022_87_Customs_১ জুন, ২০২২_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_2240",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:139/2022",
+          "document": "20220609_139-AIN_2022_87_Customs",
+          "source_file": "customs_sros_OCR/20220609_139-AIN_2022_87_Customs/20220609_139-AIN_2022_87_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20220609_139-AIN_2022_87_Customs/20220609_139-AIN_2022_87_Customs_output.json",
+          "ocr_identifier_date": "2022-06-01",
+          "archive_date": "2022-06-09",
+          "publication_date": null,
+          "issuance_date": "2022-06-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.06847826086956521,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "শর্তাবলি:\n\n১। (ক) আমদানিদারক প্রতিষ্ঠানকে অবশ্যই Industrial IRC holder VAT compliant মোটরসাইকেল উৎপাদনকারী প্রতিষ্ঠান অথবা ভেন্ডর হইতে হইবে।\n\nব্যাখ্যা।- এই প্রজ্ঞাপনের উদ্দেশ্য পূরণকল্পে-\n\n(অ) “Industrial IRC holder VAT compliant মোটরসাইকেল উৎপাদনকারী প্রতিষ্ঠান” অর্থ ‘‘মোটরসাইকেল উৎপাদনকারী ক্যাটাগরি-১’’ ও ‘‘মোটরসাইকেল উৎপাদনকারী ক্যাটাগরি-২’’;\n\n(i) ‘‘মোটরসাইকেল উৎপাদনকারী ক্যাটাগরি-১’’ অর্থ মূল্য সংযোজন কর নিবন্ধিত উৎপাদনকারী প্রতিষ্ঠান যাহারা স্থানীয়ভাবে সংগৃহীত বা আমদানিকৃত কাঁচামাল দ্বারা মোটরসাইকেলের সমস্ত পার্টস নিজে প্রস্তুত করিয়া অথবা চেসিস ও",
+        "text_offsets": [
+          0,
+          557
+        ]
+      },
+      {
+        "source": {
+          "id": "20220628_222-_2022_130_২৮ জুন, ২০২২_clause_1",
+          "clause_id": "20220628_222-_2022_130_২৮ জুন, ২০২২_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_2349",
+          "title": "এস,আর,ও নং ২২২-আইন/২০২২/১৩০/কাস্টমস",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:222/2022",
+          "document": "20220628_222-_2022_130",
+          "source_file": "customs_sros_OCR/20220628_222-_2022_130/20220628_222-_2022_130_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20220628_222-_2022_130/20220628_222-_2022_130_output.json",
+          "ocr_identifier_date": "2022-06-28",
+          "archive_date": "2022-06-28",
+          "publication_date": null,
+          "issuance_date": "2022-06-28",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.062037037037037036,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": " | All H.S Codes | Pre-shave, shaving or aftershave preparations, personal deodorants, bath preparations, depilatories and other perfumery, cosmetic or toilet preparations, nor elsewhere specified or included, prepared room deodorisers, whether or not perfumed or having disinfectant properties. | 20% |\n| 35.05 | 3505.10.00 | Dextrin and other modified starches | 15% |\n|  | 3505.20.00 | Glues | 15% |\n| 35.06 | 3506.10.00 | Products suitable for use as glues or adhesives, put up for retail sale as glues or adhesives, not exceeding a net weight of 1 kg | 15% |\n|  | 3506.99.00 | Other Adhesives based on polymers | 15% |\n| 37.07 | 3707.10.00 | Sensitising emulsions | 10% |\n| 38.24 | 3824.60.00 | Sorbitol | 15% |\n| 39.09 | 3909.10.00 | Urea resins; thiourea resins | 5% |\n| 39.17 | 3917.10.00 | Artificial guts (sausage casings) of hardened protein or of cellulosic materials | 10% |\n| 39.20 | 3920.20.20 | Non-printed cast polypropylene film | 5% |\n|  | 3920.20.90 | Other polymers of propylene | 5% |\n| 40.10 | 4010.34.00 | Conveyor of transmission belts or belting, of vulcanized rubber | 20% |\n| 40.11 | 4011.20.10 | Tyre of rim size of 16 inch | 5% |\n|  | 4011.40.00 | Tyre of a kind used on motorcycles | ",
+        "text_offsets": [
+          20452,
+          21667
+        ]
+      },
+      {
+        "source": {
+          "id": "20170601_155-AIN__1 June, 2017_clause_3",
+          "clause_id": "20170601_155-AIN__1 June, 2017_clause_3",
+          "section": "clause_3",
+          "merged_clause_id": "clause_1800",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:155/2017",
+          "document": "20170601_155-AIN_",
+          "source_file": "customs_sros_OCR/20170601_155-AIN_/20170601_155-AIN__output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20170601_155-AIN_/20170601_155-AIN__output.json",
+          "ocr_identifier_date": "2017-06-01",
+          "archive_date": "2017-06-01",
+          "publication_date": null,
+          "issuance_date": "2017-06-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.05625,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "২। এই প্রজ্ঞাপনের রেয়াতি সুবিধা শুধু স্থানীয়ভাবে মোটরসাইকেল উৎপাদনকারী প্রতিষ্ঠান এবং ভেন্ডর কর্তৃক মোটরসাইকেল বা মোটরসাইকেলের পার্টস উৎপাদনের জন্য প্রয়োজনীয় উপকরণ বা কাঁচামাল আমদানির ক্ষেত্রে প্রযোজ্য হইবে। উল্লেখ্য, এই প্রজ্ঞাপনের রেয়াতি সুবিধায় ভেন্ডরগণ TABLE-I এর অন্তর্ভুক্ত পণ্য এবং উৎপাদনকারী প্রতিষ্ঠানসমূহ TABLE-I ও TABLE-II এর অন্তর্ভুক্ত",
+        "text_offsets": [
+          0,
+          348
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 42.93,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 0,
+      "sdk_expanded_candidates": 0,
+      "date_windows": [
+        [
+          "2017-01-01",
+          "2017-12-31"
+        ],
+        [
+          "2022-01-01",
+          "2022-12-31"
+        ]
+      ],
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 42.93,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 15510.98,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2255,
+    "completion_tokens": 65,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 5,
+  "gold_evidence_recall": 0.4,
+  "gold_evidence_hit": true,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

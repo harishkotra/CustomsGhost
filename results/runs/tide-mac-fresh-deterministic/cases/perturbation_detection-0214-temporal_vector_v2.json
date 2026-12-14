@@ -1,0 +1,247 @@
+{
+  "case_id": "perturbation_detection:214",
+  "task": "perturbation_detection",
+  "system": "temporal_vector_v2",
+  "thread_id": "cluster_00234_t1",
+  "question": {
+    "statement": "The maximum drawback of customs duties repayable upon the exportation of imported goods is limited to nine-tenths of the duties originally paid.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"According to the provided document, the maximum drawback of customs duties repayable upon the exportation of imported goods is seven-eighths (not nine-tenths) of the duties originally paid.\", \"verdict\": \"INCORRECT\"}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_vector_v2",
+    "query": "The maximum drawback of customs duties repayable upon the exportation of imported goods is limited to nine-tenths of the duties originally paid.",
+    "as_of": null,
+    "date_resolution": "date unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_49",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_49",
+          "section": "clause_49",
+          "merged_clause_id": "clause_376",
+          "title": "Drawback on goods taken into use between importation and exportation",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.05,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "36. Drawback on goods taken into use between importation and exportation.- Notwithstanding anything contended in section 35, the repayment of duty as drawback in respect of goods which have been taken into use between their importation and subsequent exportation shall be made in accordance with the provisions of the rules made in that behalf.",
+        "text_offsets": [
+          0,
+          344
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_48",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_48",
+          "section": "clause_48",
+          "merged_clause_id": "clause_375",
+          "title": "Drawback of the export on imported goods",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.047619047619047616,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "35. Drawback of the export on imported goods.- Subject to the subsequent provisions of this Chapter and the rules, when any goods, capable of being easily identified, which have been imported into 1[Bangladesh] and upon which customs-duties have been paid on importation, are exported to any place outside 1[Bangladesh] or as provisions or stores for use on board a conveyance proceeding to any foreign territory, 2[such duties, not exceeding seven-eights thereof] shall be repaid as drawback, subject to the following conditions, namely:-\n(1) the goods are identified to the satisfaction of an officer of customs not below the rank of 3[Assistant Commissioner of Customs] at the customs-station, to be the same as had been imported, and\n(2) the goods are entered for export within two years of the date of their importation, as shown by the records of the custom-house or if such time is extended by the Board or the 4[Commissioner of Customs] for sufficient cause within such extended time:\nProvided that the 4[Commissioner of Customs] shall not extend the time beyond three years of the importation of such goods.\nExplanation.- For the purposes of this section, the goods shall be deemed to have been entered for export on the date on which the bill of export is delivered to the appropriate officer under section 131.",
+        "text_offsets": [
+          0,
+          1321
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_27",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_27",
+          "section": "clause_27",
+          "merged_clause_id": "clause_354",
+          "title": "Re-importation of goods produced or manufactured in [Bangladesh]",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.045454545454545456,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "22. Re-importation of goods produced or manufactured in 1[Bangladesh].- If goods produced or manufactured in and exported from 1[Bangladesh] are subsequently imported into 1[Bangladesh], such goods shall be liable to customs-duty and be subject to all the conditions and restrictions, if any, to which goods of the like kind and value not so produced or manufactured are liable on the importation thereof:\nProvided if such goods have been imported within two years of their exportation 12[***] and have not undergone any processing since their exportation, the appropriate officer not below the rank of an 2[Assistant Commissioner of Customs] may admit the goods -\n1[(a) where at the time of exportation of such goods, drawback was allowed, on payment of the amount of such drawback;\n(b) where such goods were exported from any bonded warehouse, without payment of -\n(i) the duties and taxes chargeable on the imported materials, if any, used in the manufacture of such goods ; or\n(ii) the duties and taxes chargeable on the indigenous raw materials, if any, used in the manufacture or such goods; or\n(iii) the duties and taxes, if any, chargeable on such indigenous goods;\non payment of customs-duty equal to the aggregate amount of all such duties and taxes calculated at the rates prevailing at the time and place of importation of goods; or]\n2[(c) in any other case, without payment of customs-duty.]",
+        "text_offsets": [
+          0,
+          1404
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_50",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_50",
+          "section": "clause_50",
+          "merged_clause_id": "clause_377",
+          "title": "Drawback on goods used in the manufacture of goods which are exported",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.043478260869565216,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "37. Drawback on goods used in the manufacture of goods which are exported.- Where it appears to the Board that in respect of goods of any class or description manufactured in 1[Bangladesh] and exported to any place outside 1[Bangladesh], a drawback of customs-duties should be allowed on any imported goods of a class or description used in the manufacture of such exported goods, the Board may, by notification in the official Gazette, direct that drawback shall be allowed in respect of such imported goods to such extent and subject to such condition as may be provided in the rules.",
+        "text_offsets": [
+          0,
+          586
+        ]
+      },
+      {
+        "source": {
+          "id": "20220609_149-AIN_2022_97_Customs_১ জুন, ২০২২_clause_1",
+          "clause_id": "20220609_149-AIN_2022_97_Customs_১ জুন, ২০২২_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_2283",
+          "title": "এস,আর,ও নং ১৪৯-আইন/২০২২/৯৭/কাস্টমস",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:149/2022",
+          "document": "20220609_149-AIN_2022_97_Customs",
+          "source_file": "customs_sros_OCR/20220609_149-AIN_2022_97_Customs/20220609_149-AIN_2022_97_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20220609_149-AIN_2022_97_Customs/20220609_149-AIN_2022_97_Customs_output.json",
+          "ocr_identifier_date": "2022-06-01",
+          "archive_date": "2022-06-09",
+          "publication_date": null,
+          "issuance_date": "2022-06-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.041666666666666664,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "এস,আর,ও নং ১৪৯-আইন/২০২২/৯৭/কাস্টমস।- Customs Act, 1969 (Act IV of 1969), অত:পর উক্ত Act বলিয়া উল্লিখিত, এর section 19 এর sub-section (1) এবং মূল্য সংযোজন কর ও সম্পূরক শুল্ক আইন, ২০১২ (২০১২ সনের ৪৭ নং আইন) এর ধারা ১২৬ এর উপ-ধারা (১) এ প্রদত্ত ক্ষমতাবলে সরকার, জাতীয় রাজস্ব বোর্ডের সহিত পরামর্শক্রমে, জনস্বার্থে, উক্ত Customs Act এর First Schedule ভুক্ত পণ্যসমূহের মধ্যে নিম্নবর্ণিত TABLE এর কলাম (1) ও (2) এ উল্লিখিত Heading এবং H.S.Code এর বিপরীতে কলাম (3) এ বর্ণিত equipment ও accessories কে, উহাদের উপর আরোপনীয় আমদানি শুল্ক, যেই পরিমাণে মূল্যভিত্তিক ৫% এর অতিরিক্ত হয়",
+        "text_offsets": [
+          0,
+          569
+        ]
+      },
+      {
+        "source": {
+          "id": "20160602_155-AIN_2016_17-Customs_২ জুন, ২০১৬_clause_14",
+          "clause_id": "20160602_155-AIN_2016_17-Customs_২ জুন, ২০১৬_clause_14",
+          "section": "clause_14",
+          "merged_clause_id": "clause_1625",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:155/2016",
+          "document": "20160602_155-AIN_2016_17-Customs",
+          "source_file": "customs_sros_OCR/20160602_155-AIN_2016_17-Customs/20160602_155-AIN_2016_17-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20160602_155-AIN_2016_17-Customs/20160602_155-AIN_2016_17-Customs_output.json",
+          "ocr_identifier_date": "2016-06-02",
+          "archive_date": "2016-06-02",
+          "publication_date": null,
+          "issuance_date": "2016-06-02",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.04,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 6,
+        "text": "১৩। কোন আমদানিকারক-উৎপাদক এই প্রজ্ঞাপনের শর্ত লঙ্ঘন করিলে এবং উক্ত লঙ্ঘনজনিত কারণে রাজস্ব ক্ষতি হইলে সেইক্ষেত্রে তাহার বিরুদ্ধে আইনানুগ ব্যবস্থার পাশাপাশি Customs Act, 1",
+        "text_offsets": [
+          0,
+          169
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 26.43,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 0,
+      "sdk_expanded_candidates": 0,
+      "date_windows": [],
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 26.43,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 2520.53,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2242,
+    "completion_tokens": 54,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 15,
+  "gold_evidence_recall": 0.06666666666666667,
+  "gold_evidence_hit": true,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

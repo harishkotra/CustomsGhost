@@ -1,0 +1,161 @@
+{
+  "case_id": "event_sorting:135",
+  "task": "event_sorting",
+  "system": "vector",
+  "thread_id": "cluster_00391_t0",
+  "question": {
+    "question": "Arrange these events in chronological order (earliest first).",
+    "events_shuffled": [
+      "The regulations are updated to revise terminology for passenger age and establish a formal requirement for the submission of import and export declaration forms.",
+      "The regulatory framework establishes the basic duty-free baggage allowance for passengers arriving by air or water.",
+      "A mandatory requirement is introduced for all arriving passengers to submit a Schedule-1 declaration form to customs authorities, including specific procedures for unaccompanied baggage."
+    ]
+  },
+  "answer": "{\"ordered_indices\": [2, 1, 0]}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": [
+      2,
+      1,
+      0
+    ],
+    "method": "json_indices",
+    "format_failure": false,
+    "kendall_tau": 0.33333333333333337,
+    "pairwise_accuracy": 0.6666666666666666
+  },
+  "trace": {
+    "system": "vector",
+    "query": "The regulations are updated to revise terminology for passenger age and establish a formal requirement for the submission of import and export declaration forms.\nThe regulatory framework establishes the basic duty-free baggage allowance for passengers arriving by air or water.\nA mandatory requirement is introduced for all arriving passengers to submit a Schedule-1 declaration form to customs authorities, including specific procedures for unaccompanied baggage.",
+    "as_of": null,
+    "date_resolution": "unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "20230601_132-AIN_2023_176_Customs_২১ মে, ২০২৩ খ্রিষ্টাব্দ_clause_8",
+          "clause_id": "20230601_132-AIN_2023_176_Customs_২১ মে, ২০২৩ খ্রিষ্টাব্দ_clause_8",
+          "section": "clause_8",
+          "merged_clause_id": "clause_2517",
+          "title": "সকল যাত্রীর জন্য কাস্টমস ঘোষণাপত্রের বিধান",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:132/2023",
+          "document": "20230601_132-AIN_2023_176_Customs",
+          "source_file": "customs_sros_OCR/20230601_132-AIN_2023_176_Customs/20230601_132-AIN_2023_176_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20230601_132-AIN_2023_176_Customs/20230601_132-AIN_2023_176_Customs_output.json",
+          "ocr_identifier_date": "2023-05-21",
+          "archive_date": "2023-06-01",
+          "publication_date": null,
+          "issuance_date": "2023-05-21",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8526756167411804,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": "৮। সকল যাত্রীর জন্য কাস্টমস ঘোষণাপত্রের বিধান।— (১) বিদেশ হইতে আগত সকল যাত্রীকে কাস্টমস কর্তৃপক্ষের নিকট তফসিল-১ এ বর্ণিত ফরম পূরণ করিয়া ব্যাগেজ ঘোষণা প্রদান করিতে হইবে।\n(২) যাত্রীর সঙ্গে আনীত হয় নাই এমন ব্যাগেজ (unaccompanied baggage) এর ক্ষেত্রে কাস্টমস হল (Customs hall) বা কাস্টমস এলাকা ত্যাগ করিবার পূর্বেই যাত্রী কর্তৃক কাস্টমস কর্তৃপক্ষের নিকট তফসিল-১ এ বর্ণিত ফরম পূরণ করিয়া ব্যাগেজ ঘোষণা প্রদান করিতে হইবে।\n(৩) ভুলবশত অথবা অন্য কোনো অনিবার্য কারণে উপ-বিধি (১) ও উপ-বিধি (২) এর বিধান মোতাবেক কোনো যাত্র",
+        "text_offsets": [
+          0,
+          510
+        ]
+      },
+      {
+        "source": {
+          "id": "20160602_164-AIN_2016_26-Customs_২ জুন, ২০১৬ খ্রিস্টাব্দ_clause_8",
+          "clause_id": "20160602_164-AIN_2016_26-Customs_২ জুন, ২০১৬ খ্রিস্টাব্দ_clause_8",
+          "section": "clause_8",
+          "merged_clause_id": "clause_1645",
+          "title": "সকল যাত্রীর জন্য কাস্টমস ঘোষণাপত্রের বিধান",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:164/2016",
+          "document": "20160602_164-AIN_2016_26-Customs",
+          "source_file": "customs_sros_OCR/20160602_164-AIN_2016_26-Customs/20160602_164-AIN_2016_26-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20160602_164-AIN_2016_26-Customs/20160602_164-AIN_2016_26-Customs_output.json",
+          "ocr_identifier_date": "2016-06-02",
+          "archive_date": "2016-06-02",
+          "publication_date": null,
+          "issuance_date": "2016-06-02",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8524585962295532,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "৮। সকল যাত্রীর জন্য কাস্টমস ঘোষণাপত্রের বিধান।— (১) বিদেশ হইতে আগত সকল যাত্রীকে কাস্টমস কর্তৃপক্ষের নিকট তফসিল-১ এ বর্ণিত ফরম পূরণ করিয়া ব্যাগেজ ঘোষণা প্রদান করিতে হইবে।\n(২) যাত্রীর সঙ্গে আনীত হয় নাই এমন ব্যাগেজ (unaccompanied baggage) এর ক্ষেত্রে কাস্টমস হল (Customs hall) বা কাস্টমস এলাকা ত্যাগ করিবার পূর্বেই যাত্রী কর্তৃক কাস্টমস কর্তৃপক্ষের নিকট তফসিল-১ এ বর্ণিত ফরম পূরণ করিয়া ব্যাগেজ ঘোষণা প্রদান করিতে হইবে।\n(৩) ভুলবশতঃ অথবা অন্য কোন অনিবার্য কারণে উপ-বিধি (১) ও উপ-বিধি (২) এর বিধান মোতাবেক কোন যাত্রী",
+        "text_offsets": [
+          0,
+          510
+        ]
+      },
+      {
+        "source": {
+          "id": "20160408_BAGGAGE_RULES2016_০৭ জুন, ২০১২_clause_8",
+          "clause_id": "20160408_BAGGAGE_RULES2016_০৭ জুন, ২০১২_clause_8",
+          "section": "clause_8",
+          "merged_clause_id": "clause_997",
+          "title": "সকল যাত্রীর জন্য শুল্ক ঘোষণাপত্রের বিধান",
+          "kind": "clause",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20160408_BAGGAGE_RULES2016",
+          "source_file": "customs_rules_OCR/20160408_BAGGAGE_RULES2016/20160408_BAGGAGE_RULES2016_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20160408_BAGGAGE_RULES2016/20160408_BAGGAGE_RULES2016_output.json",
+          "ocr_identifier_date": "2012-06-07",
+          "archive_date": "2016-04-08",
+          "publication_date": null,
+          "issuance_date": "2012-06-07",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8513393402099609,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "৮। সকল যাত্রীর জন্য শুল্ক ঘোষণাপত্রের বিধান।- (১) বিদেশ হইতে আগত সকল যাত্রীকে শুল্ক (Customs) কর্তৃপক্ষের নিকট তফসিল-১ এ বর্ণিত ফরম পূরণ করিয়া ব্যাগেজ ঘোষণা প্রদান করিতে হইবে।\n(২) যাত্রীর সঙ্গে আনীত হয় নাই এমন ব্যাগেজ (unaccompanied baggage) এর ক্ষেত্রে কাস্টমস হল (Customs hall) বা শুল্ক এলাকা ত্যাগ করিবার পূর্বেই যাত্রী কর্তৃক শুল্ক (Customs) কর্তৃপক্ষের নিকট তফসিল-১ এ বর্ণিত ফরম পূরণ করিয়া ব্যাগেজ ঘোষণা প্রদান করিতে হইবে।\n(৩) ভুলবশতঃ অথবা অন্য কোন অনিবার্য কারণে উপ-বিধি (১) ও উপ-বিধি (২) এর বিধান মোতাবেক কোন যাত",
+        "text_offsets": [
+          0,
+          522
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 21.38,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 21.38,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 14258.76,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2255,
+    "completion_tokens": 14,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 3,
+  "gold_evidence_recall": 0.3333333333333333,
+  "gold_evidence_hit": true,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

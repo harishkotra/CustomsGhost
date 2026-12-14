@@ -1,0 +1,232 @@
+{
+  "case_id": "temporal_mcq:182",
+  "task": "temporal_mcq",
+  "system": "temporal_graph_v2",
+  "thread_id": "cluster_00330_t1",
+  "question": {
+    "question": "What specific eligibility criteria for vendors were established in the 2022 customs notifications?",
+    "options": [
+      "Only a 13-digit TIN",
+      "Industrial IRC holder and VAT compliant status",
+      "Registration with the Bangladesh Export Processing Zones Authority only",
+      "Proof of factory ownership for at least five years"
+    ]
+  },
+  "answer": "{\"reasoning\": \"None of the provided documents mention specific eligibility criteria for vendors related to a 13-digit TIN, industrial IRC holder and VAT compliant status, registration with the Bangladesh Export Processing Zones Authority, or proof of factory ownership for at least five years. The documents primarily discuss customs regulations and notifications without detailing vendor eligibility criteria.\", \"choice_index\": -1}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": null,
+    "format_failure": true
+  },
+  "trace": {
+    "system": "temporal_graph_v2",
+    "query": "What specific eligibility criteria for vendors were established in the 2022 customs notifications?",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "20220523_২২ মে, ২০২২_clause_1",
+          "clause_id": "20220523_২২ মে, ২০২২_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_659",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20220523",
+          "source_file": "customs_gos_OCR/20220523/20220523_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20220523/20220523_output.json",
+          "ocr_identifier_date": "2022-05-22",
+          "archive_date": "2022-05-23",
+          "publication_date": null,
+          "issuance_date": "2022-05-22",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.07446153846153845,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "নং-০৯/২০২২/কাস্টমস/বন্ড। The Customs Act, 1969 (Act-IV of 1969) এর Section-13(2) এ প্রদত্ত ক্ষমতাবলে, জাতীয় রাজস্ব বোর্ড কর্তৃক হযরত শাহ্-আমানত আন্তর্জাতিক বিমানবন্দর, চট্টগ্রাম এ অবস্থিত মেসার্স বেলাজিও লিমিটেড (বন্ড লাইসেন্স নং- ৫(১৩)কাবক/চট্টগ্রাম/বন্ড(শুল্ক বিপনী)/লাইঃ/০২/২০১৯, তারিখ: ১৩.০২.২০১৯ খ্রি:) নামীয় শুল্কমুক্ত বিপনীর অনুকূলে ২০২১-২০২২ অর্থবছরের জন্য নিম্নবর্ণিত আমদানি প্রাপ্যতা নির্ধারণ করিল, যথা: \n| ক্র.নং | আমদানিকৃত পণ্য | ২০২১-২০২২ অর্থবছরের জন্য সুপারিশ (মার্কিন ড",
+        "text_offsets": [
+          0,
+          488
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_1185",
+          "clause_id": "metadata_3",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "",
+          "kind": "metadata",
+          "instrument_type": "sros",
+          "instrument": "sro:138/2022",
+          "document": "20220609_138-AIN_2022_86_Customs",
+          "source_file": "customs_sros_OCR/20220609_138-AIN_2022_86_Customs/20220609_138-AIN_2022_86_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20220609_138-AIN_2022_86_Customs/20220609_138-AIN_2022_86_Customs_output.json",
+          "ocr_identifier_date": "2022-06-01",
+          "archive_date": "2022-06-09",
+          "publication_date": null,
+          "issuance_date": "2022-06-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.07251322751322752,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "এস,আর,ও নং ১৩৮-আইন/২০২২/৮৬/কাস্টমস।- Customs Act, 1969 (Act No. IV of 1969) এর section 19 এর sub-section (1) এবং মূল্য সংযোজন কর ও সম্পূরক শুল্ক আইন, ২০১২ (২০১২ সনের ৪৭ নং আইন) এর ধারা ১২৬ এর উপ-ধারা (১) এ প্রদত্ত ক্ষমতাবলে সরকার, জনস্বার্থে, জাতীয় রাজস্ব বোর্ডের সহিত পরামর্শক্রমে, ২৪ মে, ২০২১ খ্রিষ্টাব্দ মোতাবেক ১০ জ্যৈষ্ঠ, ১৪২৮ বঙ্গাব্দ তারিখে জারীকৃত প্রজ্ঞাপন এস,আর,ও নং ১২৭-আইন/২০২১/১৬/কাস্টমস এর নিম্নরূপ অধিকতর সংশোধন করিল, যথা :-\n\nউপরি-উক্ত প্রজ্ঞাপনের-",
+        "text_offsets": [
+          0,
+          463
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_1265",
+          "clause_id": "metadata_3",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "এস,আর,ও নং ২১৭-আইন/২০২২/১২৫/কাস্টমস।",
+          "kind": "metadata",
+          "instrument_type": "sros",
+          "instrument": "sro:217/2022",
+          "document": "20220628_217-_2022_125",
+          "source_file": "customs_sros_OCR/20220628_217-_2022_125/20220628_217-_2022_125_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20220628_217-_2022_125/20220628_217-_2022_125_output.json",
+          "ocr_identifier_date": "2022-06-28",
+          "archive_date": "2022-06-28",
+          "publication_date": null,
+          "issuance_date": "2022-06-28",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.06625,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "এস,আর,ও নং ২১৭-আইন/২০২২/১২৫/কাস্টমস।- Customs Act, 1969 (Act No. IV of 1969) এর section 19 এর sub-section (1) এ প্রদত্ত ক্ষমতাবলে সরকার, জনস্বার্থে, জাতীয় রাজস্ব বোর্ডের সহিত পরামর্শক্রমে, ৩ জুন, ২০২০ খ্রিষ্টাব্দ মোতাবেক ২০ জ্যৈষ্ঠ, ১৪২৭ বঙ্গাব্দ তারিখে জারীকৃত প্রজ্ঞাপন এস,আর,ও নং ১২৭-আইন/২০২০/৭৮/কাস্টমস এর নিম্নরূপ অধিকতর সংশোধন করিল, যথা:-",
+        "text_offsets": [
+          0,
+          344
+        ]
+      },
+      {
+        "source": {
+          "id": "20230601_128-AIN_2023_172_Customs_২১ মে, ২০২৩_clause_1",
+          "clause_id": "20230601_128-AIN_2023_172_Customs_২১ মে, ২০২৩_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_2502",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:128/2023",
+          "document": "20230601_128-AIN_2023_172_Customs",
+          "source_file": "customs_sros_OCR/20230601_128-AIN_2023_172_Customs/20230601_128-AIN_2023_172_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20230601_128-AIN_2023_172_Customs/20230601_128-AIN_2023_172_Customs_output.json",
+          "ocr_identifier_date": "2023-05-21",
+          "archive_date": "2023-06-01",
+          "publication_date": null,
+          "issuance_date": "2023-05-21",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.06395118230358506,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "এস.আর.ও. নং- ১২৮-আইন/২০২৩/১৭২/কাস্টমস- Customs Act, 1969 (Act No. IV of 1969) এর section 19 এর sub-section (1) এবং মূল্য সংযোজন কর ও সম্পূরক শুল্ক আইন, ২০১২ (২০১২ সনের ৪৭ নং আইন) এর ধারা ১২৬ এর উপ-ধারা (১) এ প্রদত্ত ক্ষমতাবলে সরকার, জাতীয় রাজস্ব বোর্ডের সহিত পরামর্শক্রমে, জনস্বার্থে, ২৮ জু",
+        "text_offsets": [
+          0,
+          290
+        ]
+      }
+    ],
+    "context_tokens": 2046,
+    "relationships": [
+      {
+        "id": "relation:5bc0144b29fd9710cfee61d3",
+        "type": "AMENDS",
+        "from": "sourcepassage:4c531c115eb4023ac68c6147",
+        "to": "instrumentidentifier:0c8827591dc6082294a264e8",
+        "event_time": null,
+        "source_id": "metadata_1185",
+        "target": "sro:127/2021",
+        "scope": "partial or unresolved",
+        "quote": "- Customs Act, 1969 (Act No. IV of 1969) এর section 19 এর sub-section (1) এবং মূল্য সংযোজন কর ও সম্পূরক শুল্ক আইন, ২০১২ (২০১২ সনের ৪৭ নং আইন) এর ধারা ১২৬ এর উপ-ধারা (১) এ প্রদত্ত ক্ষমতাবলে সরকার, জনস্বার্থে, জাতীয় রাজস্ব বোর্ডের সহিত পরামর্শক্রমে, ২৪ মে, ২০২১ খ্রিষ্টাব্দ মোতাবেক ১০ জ্যৈষ্ঠ, ১৪২৮ বঙ্গাব্দ তারিখে জারীকৃত প্রজ্ঞাপন এস,আর,ও নং ১২৭-আইন/২০২১/১৬/কাস্টমস এর নিম্নরূপ অধিকতর সংশোধন করিল, যথা :-",
+        "target_in_corpus": true
+      },
+      {
+        "id": "relation:e193ead42d67fc5e26186bc9",
+        "type": "AMENDS",
+        "from": "sourcepassage:e3044e58a2e087f1b23feeef",
+        "to": "instrumentidentifier:6f0590280209b2a6ca018512",
+        "event_time": null,
+        "source_id": "metadata_1265",
+        "target": "sro:127/2020",
+        "scope": "partial or unresolved",
+        "quote": "- Customs Act, 1969 (Act No. IV of 1969) এর section 19 এর sub-section (1) এ প্রদত্ত ক্ষমতাবলে সরকার, জনস্বার্থে, জাতীয় রাজস্ব বোর্ডের সহিত পরামর্শক্রমে, ৩ জুন, ২০২০ খ্রিষ্টাব্দ মোতাবেক ২০ জ্যৈষ্ঠ, ১৪২৭ বঙ্গাব্দ তারিখে জারীকৃত প্রজ্ঞাপন এস,আর,ও নং ১২৭-আইন/২০২০/৭৮/কাস্টমস এর নিম্নরূপ অধিকতর সংশোধন করিল, যথা:-",
+        "target_in_corpus": true
+      },
+      {
+        "id": "relation:790f1b81447a902fd02f7bd2",
+        "type": "AMENDS",
+        "from": "sourcepassage:99efbb82bbedd01120b48632",
+        "to": "instrumentidentifier:14f9947167ceff19e9a4ee89",
+        "event_time": null,
+        "source_id": "20230601_128-AIN_2023_172_Customs_২১ মে, ২০২৩_clause_1",
+        "target": "sro:200/2022",
+        "scope": "partial or unresolved",
+        "quote": "এস.আর.ও. নং- ১২৮-আইন/২০২৩/১৭২/কাস্টমস- Customs Act, 1969 (Act No. IV of 1969) এর section 19 এর sub-section (1) এবং মূল্য সংযোজন কর ও সম্পূরক শুল্ক আইন, ২০১২ (২০১২ সনের ৪৭ নং আইন) এর ধারা ১২৬ এর উপ-ধারা (১) এ প্রদত্ত ক্ষমতাবলে সরকার, জাতীয় রাজস্ব বোর্ডের সহিত পরামর্শক্রমে, জনস্বার্থে, ২৮ জুন, ২০২২ খ্রিস্টাব্দ মোতাবেক ১৪ আষাঢ়, ১৪২৯ তারিখে জারিকৃত প্রজ্ঞাপন এস,আর,ও নং ২০০-আইন/২০২২/১০৮/কাস্টমস এর নিম্নরূপ সংশোধন করিল, যথা:-",
+        "target_in_corpus": true
+      }
+    ],
+    "excluded": [],
+    "latency_ms": 325.93,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 36,
+      "sdk_expanded_candidates": 42,
+      "date_windows": [
+        [
+          "2022-01-01",
+          "2022-12-31"
+        ]
+      ],
+      "ranked_candidates": 54,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 325.93,
+  "context_tokens": 2046,
+  "explanation": null,
+  "generation_ms": 3482.53,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2250,
+    "completion_tokens": 76,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 4,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

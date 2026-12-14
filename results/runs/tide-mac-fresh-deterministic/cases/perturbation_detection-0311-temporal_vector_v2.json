@@ -1,0 +1,221 @@
+{
+  "case_id": "perturbation_detection:311",
+  "task": "perturbation_detection",
+  "system": "temporal_vector_v2",
+  "thread_id": "cluster_00389_t1",
+  "question": {
+    "statement": "The 2025-03-10 Risk Management Directive applies exclusively to the Customs Intelligence and Investigation Directorate, excluding VAT commissionerates from documenting pre-clearance risk information.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not specify that the 2025-03-10 Risk Management Directive applies exclusively to the Customs Intelligence and Investigation Directorate and excludes VAT commissionerates from documenting pre-clearance risk information. The documents mention risk management and profiling but do not provide the exclusivity or specific authority mentioned in the statement.\", \"verdict\": \"INCORRECT\"}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_vector_v2",
+    "query": "The 2025-03-10 Risk Management Directive applies exclusively to the Customs Intelligence and Investigation Directorate, excluding VAT commissionerates from documenting pre-clearance risk information.",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "20250310_Customs_Risk_Management_Rules_2025_০৪ মার্চ, ২০২৫_clause_3",
+          "clause_id": "20250310_Customs_Risk_Management_Rules_2025_০৪ মার্চ, ২০২৫_clause_3",
+          "section": "clause_3",
+          "merged_clause_id": "clause_1225",
+          "title": "কাস্টমস রিস্ক ম্যানেজমেন্ট কমিশনারেট (সিআরএমসি) এর ক্ষমতা ও কার্যাবলি",
+          "kind": "clause",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20250310_Customs_Risk_Management_Rules_2025",
+          "source_file": "customs_rules_OCR/20250310_Customs_Risk_Management_Rules_2025/20250310_Customs_Risk_Management_Rules_2025_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20250310_Customs_Risk_Management_Rules_2025/20250310_Customs_Risk_Management_Rules_2025_output.json",
+          "ocr_identifier_date": "2025-03-04",
+          "archive_date": "2025-03-10",
+          "publication_date": null,
+          "issuance_date": "2025-03-04",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.07083333333333333,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "তকরণের লক্ষ্যে টার্গেটিং ইন্টেলিজেন্স (targeting intelligence), কৃত্রিম বুদ্ধিমত্তা (artificial intelligence) এবং উপাত্ত বিশ্লেষণ ও ঝুঁকি ব্যবস্থাপনার অন্যাবিধ কৌশল প্রয়োগ করে সকল প্রকার ঝুঁকি ব্যবস্থাপনা বাস্তবায়ন করা;\n(ঙ) কাস্টমস সংক্রান্ত ঝুঁকি ব্যবস্থাপনা এবং এতদসংক্রান্ত ঝুঁকি প্রোফাইল (risk profile) তৈরি করা;\n(চ) কাস্টমস কম্পিউটার সিস্টেম ও স্বয়ংক্রিয় ঝুঁকি ব্যবস্থাপনা সিস্টেমের সিলেক্টভিটি নির্ণায়কের সামগ্রিক ব্যবস্থাপনা অর্থাৎ ঝুঁকির ভিত্তিতে পণ্য চালান রেড বা ইয়েলো বা ব্লু বা গ্রিন লেন নির্বাচন করা;\n(ছ) অনলাইন ভিত্তিক",
+        "text_offsets": [
+          490,
+          1024
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_92",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_92",
+          "section": "clause_92",
+          "merged_clause_id": "clause_882",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.05388151174668029,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "৩. বিধিমালার বিধি ১১(১) অনুসারে কাস্টমস রিস্ক ম্যানেজমেন্ট কমিশনারেট ঝুঁকি ব্যবস্থাপনা পদ্ধতি প্রয়োগ করে স্বীকৃতিপ্রাপ্ত আমদানিকারক অথবা রপ্তানিকারক-এর শ্রেণি (Tier) ভিত্তিক অপেক্ষাকৃত কম সংখ্যক পণ্যচালান কায়িক পরীক্ষার জন্য (রেড লেন-এ) নির্বাচন করবে।",
+        "text_offsets": [
+          0,
+          251
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_52",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_52",
+          "section": "clause_52",
+          "merged_clause_id": "clause_842",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05190522716170005,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "৭. কমিটির অনুরোধের পরিপ্রেক্ষিতে কাস্টমস গোয়েন্দা ও তদন্ত অধিদপ্তর, কাস্টমস মূল্যায়ন ও অভ্যন্তরীণ নিরীক্ষা কমিশনারেট, কাস্টমস রিস্ক ম্যানেজমেন্ট কমিশনারেট, সেন্ট্রাল ইন্টেলিজেন্স সেল পরিশিষ্ট-৬.৩ মোতাবেক প্রতিবেদন প্রস্তুত করে কমিটির বরাবর প্রেরণ করবে।",
+        "text_offsets": [
+          0,
+          253
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_97",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_97",
+          "section": "clause_97",
+          "merged_clause_id": "clause_424",
+          "title": "Use of unique user identifier",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.0476483359134926,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "79E. Use of unique user identifier.- (1) Where information is transmitted to a 3[Customs computer] system using a unique user identifier issued to a registered user by the Commissioner of Customs for that purpose, the transmission of that information shall, in the absence of proof to the contrary, be sufficient evidence that the registered user to whom the unique user identifier has been issued has transmitted that information.\n(2) Where a unique user identifier is used by an individual who is not entitled to use it, sub-section (1) of this section does not apply if the registered user to whom the unique user identifier was issued has, prior to the unauthorized use of the unique user identifier, notified the Commissioner of Customs in writing that the unique user identifier is no longer secure.",
+        "text_offsets": [
+          0,
+          805
+        ]
+      },
+      {
+        "source": {
+          "id": "20220717_202-_2022_110_২৮ জুন, ২০২২_clause_6",
+          "clause_id": "20220717_202-_2022_110_২৮ জুন, ২০২২_clause_6",
+          "section": "clause_6",
+          "merged_clause_id": "clause_2366",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": null,
+          "document": "20220717_202-_2022_110",
+          "source_file": "customs_sros_OCR/20220717_202-_2022_110/20220717_202-_2022_110_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20220717_202-_2022_110/20220717_202-_2022_110_output.json",
+          "ocr_identifier_date": "2022-06-28",
+          "archive_date": "2022-07-17",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.04225721784776903,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "(৫) এই প্রজ্ঞাপনের আওতায় পণ্য আমদানি ও খালাসের লক্ষ্যে আমদানিকারকের হালনাগাদ নবায়নকৃত শিল্প ভোক্তা আইআরসি রহিয়াছে এবং ১৩ ডিজিট সম্বলিত মূল্য সংযোজন কর (মূসক) নিবন্ধিত প্রতিষ্ঠানটি বিবেচনাধীন বিল অব এন্ট্রি দাখিলের অব্যবহিত পূর্ববর্তী মাসের মূসক দাখিলপত্র (রিটার্ন) দ",
+        "text_offsets": [
+          0,
+          266
+        ]
+      }
+    ],
+    "context_tokens": 2046,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 70.48,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 0,
+      "sdk_expanded_candidates": 0,
+      "date_windows": [
+        [
+          "2025-03-10",
+          "2025-03-10"
+        ]
+      ],
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 70.48,
+  "context_tokens": 2046,
+  "explanation": null,
+  "generation_ms": 14087.89,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2236,
+    "completion_tokens": 81,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 1,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

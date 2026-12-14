@@ -1,0 +1,221 @@
+{
+  "case_id": "perturbation_detection:483",
+  "task": "perturbation_detection",
+  "system": "temporal_vector_v2",
+  "thread_id": "cluster_00806_t1",
+  "question": {
+    "statement": "Transit operators are financially liable to the government for any illegal activities or negligence occurring during transit or transshipment operations under the Customs Transit and Transshipment Rules 2022.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not contain specific information about transit operators' financial liability for illegal activities or negligence during transit or transshipment operations under the Customs Transit and Transshipment Rules 2022. The documents mention penalties for violating customs regulations and causing revenue loss but do not specify the liability of transit operators in the context of the statement provided.\", \"verdict\": \"INCORRECT\"}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_vector_v2",
+    "query": "Transit operators are financially liable to the government for any illegal activities or negligence occurring during transit or transshipment operations under the Customs Transit and Transshipment Rules 2022.",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "20220717_202-_2022_110_২৮ জুন, ২০২২_clause_9",
+          "clause_id": "20220717_202-_2022_110_২৮ জুন, ২০২২_clause_9",
+          "section": "clause_9",
+          "merged_clause_id": "clause_2369",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": null,
+          "document": "20220717_202-_2022_110",
+          "source_file": "customs_sros_OCR/20220717_202-_2022_110/20220717_202-_2022_110_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20220717_202-_2022_110/20220717_202-_2022_110_output.json",
+          "ocr_identifier_date": "2022-06-28",
+          "archive_date": "2022-07-17",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.05703703703703704,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "(৮) কোনো উৎপাদনকারী বা সংযোজনকারী এই প্রজ্ঞাপনের শর্তলঙ্ঘন করিলে এবং উক্ত লঙ্ঘনজনিত কারণে রাজস্ব ক্ষতি হইলে সেই ক্ষেত্রে তাহার বিরুদ্ধে Customs Act, 1969 এবং মূল্য সংযোজন কর ও সম্পূরক শুল্ক আইন, ২০১২ এর বিধান অনুযায়ী ও প্রযোজ্য ক্ষেত্রে সংশ্লিষ্ট অন্যান্য আইনের বিধান অনুযায়ী প্রয়োজনীয় ব্যবস্থা গ্রহণ করা হইবে।",
+        "text_offsets": [
+          0,
+          310
+        ]
+      },
+      {
+        "source": {
+          "id": "20220628_199-_2022_107_২৮ জুন, ২০২২ খ্রিষ্টাব্দ_clause_9",
+          "clause_id": "20220628_199-_2022_107_২৮ জুন, ২০২২ খ্রিষ্টাব্দ_clause_9",
+          "section": "clause_9",
+          "merged_clause_id": "clause_2303",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:199/2022",
+          "document": "20220628_199-_2022_107",
+          "source_file": "customs_sros_OCR/20220628_199-_2022_107/20220628_199-_2022_107_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20220628_199-_2022_107/20220628_199-_2022_107_output.json",
+          "ocr_identifier_date": "2022-06-28",
+          "archive_date": "2022-06-28",
+          "publication_date": null,
+          "issuance_date": "2022-06-28",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.054411764705882354,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "(৮) কোনো উৎপাদনকারী বা ভেন্ডর এই প্রজ্ঞাপনের শর্ত লঙ্ঘন করিলে এবং উক্ত লঙ্ঘনজনিত কারণে রাজস্ব ক্ষতি হইলে সেইক্ষেত্রে তাহার বিরুদ্ধে Customs Act, 1969 এবং মূল্য সংযোজন কর ও সম্পূরক শুল্ক আইন, ২০১২ এর সংশ্লিষ্ট বিধান অনুযায়ী ও প্রযোজ্য ক্ষেত্রে সংশ্লিষ্ট অন্যান্য আইনের বিধান অনুযায়ী প্রয়োজনীয় ব্যবস্থা গ্রহণ করা হইবে।",
+        "text_offsets": [
+          0,
+          316
+        ]
+      },
+      {
+        "source": {
+          "id": "20220609_124-AIN_2022_72_Customs_১ জুন, ২০২২_clause_1",
+          "clause_id": "20220609_124-AIN_2022_72_Customs_১ জুন, ২০২২_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_2200",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:124/2022",
+          "document": "20220609_124-AIN_2022_72_Customs",
+          "source_file": "customs_sros_OCR/20220609_124-AIN_2022_72_Customs/20220609_124-AIN_2022_72_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20220609_124-AIN_2022_72_Customs/20220609_124-AIN_2022_72_Customs_output.json",
+          "ocr_identifier_date": "2022-06-01",
+          "archive_date": "2022-06-09",
+          "publication_date": null,
+          "issuance_date": "2022-06-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.05202702702702703,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": ".19.90 | Flexible Flat Cable Motherboard to Audio Board; Flexible Flat Cable for power board to motherboard; Flexible Flat Cable Motherboard to audio Board; Ribbon Cables; Low Voltage Serial (LVS) Cable; Power Cord; Speaker Cable; USB Cable; Wire CableFor CCD D MIC; Wire Cable For Lid,Loaded Printed Circuit Board/PCB Assembled/ Mother Board for Adapter |\n| 90.05 | 9005.90.00 | Turret5- Base, Mounting Base |\n| 90.06 | 9006.69.00/ 8541.49.00 | LED/ Flash Light, Light Emiting Diodes (LED) |\n\n\nTABLE-2\n\n| Heading (1) | H. S. Code (2) | Description (3) |\n| --- | --- | --- |\n| 32.08 | 3208.90.10 | PAINT |\n| 39.23 | 3923.11.00 | PACKING MATERIALS |\n|  | 3923.21.00 | computer software (Driver CD), PACKING MATERIALS |\n| 70.20 | 7020.00.90 | ATM Display |\n| 83.03 | 8303.00.00 | ATM Safe (alone) |\n| 84.71 | 8471.60.10 | computer and computer accessories, Finger Print and Biometric Scanner |\n|  | 8471.70.00 | Internal Hard Disk Drive (HDD); Internal Solid State Drive (SSD); |\n|  | 8471.70.00 | Internal Hard Disk Drive (HDD); Internal Solid State Drive (SSD); |\n|  | 8471.60.10 | MiCR Cheque Scanner, Biometric Scanner , NFC Scanner, Biometric Scanner |\n| 84.72 | 8472.30.00 | Cash Deposit Machine, Cash Deposit Machine (CDM) |\n| 84.73 | 8473.30.00 | Fan Module |\n|  | 8473.40.90 |",
+        "text_offsets": [
+          3726,
+          5009
+        ]
+      },
+      {
+        "source": {
+          "id": "20240605_০৩ জুন ২০২৪_clause_17",
+          "clause_id": "20240605_০৩ জুন ২০২৪_clause_17",
+          "section": "clause_17",
+          "merged_clause_id": "clause_781",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20240605",
+          "source_file": "customs_gos_OCR/20240605/20240605_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20240605/20240605_output.json",
+          "ocr_identifier_date": "2024-06-03",
+          "archive_date": "2024-06-05",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.0510909090909091,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "১৭। এই ধরনের এজেন্টের মাধ্যমে সরকারের রাজস্ব ঝুঁকি বা রাজস্ব ফাঁকির জন্য বা সিস্টেমে অনধিকার প্রবেশের মাধ্যমে কৃতকর্মের জন্য সংগঠিত অপরাধের বিচার কাস্টমস আইন, ২০২৩ এবং স্ব স্ব লাইসেন্সিং বিধিমালা অনুযায়ী নিষ্পত্তি হইবে;",
+        "text_offsets": [
+          0,
+          219
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_194-AIN_2024_66_Customs_২৯ মে, ২০২৪_clause_9",
+          "clause_id": "20240606_194-AIN_2024_66_Customs_২৯ মে, ২০২৪_clause_9",
+          "section": "clause_9",
+          "merged_clause_id": "clause_2673",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:194/2024",
+          "document": "20240606_194-AIN_2024_66_Customs",
+          "source_file": "customs_sros_OCR/20240606_194-AIN_2024_66_Customs/20240606_194-AIN_2024_66_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_194-AIN_2024_66_Customs/20240606_194-AIN_2024_66_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.04899519440803844,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "৪। কোনো উৎপাদনকারী বা ভেন্ডর এই প্রজ্ঞাপনের শর্ত লঙ্ঘ",
+        "text_offsets": [
+          0,
+          53
+        ]
+      }
+    ],
+    "context_tokens": 2046,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 32.32,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 0,
+      "sdk_expanded_candidates": 0,
+      "date_windows": [
+        [
+          "2022-01-01",
+          "2022-12-31"
+        ]
+      ],
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 32.32,
+  "context_tokens": 2046,
+  "explanation": null,
+  "generation_ms": 18027.01,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2241,
+    "completion_tokens": 83,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 2,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

@@ -1,0 +1,293 @@
+{
+  "case_id": "perturbation_detection:36",
+  "task": "perturbation_detection",
+  "system": "temporal_vector_v2",
+  "thread_id": "cluster_00009_t1",
+  "question": {
+    "statement": "The Value Added Tax and Supplementary Duty Act 2012 replaced the VAT Act 1991 as the primary legal basis for VAT exemptions, with the transition formalized in SRO 256/2019 dated August 5, 2019.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not explicitly mention the replacement of the VAT Act 1991 with the Value Added Tax and Supplementary Duty Act 2012. The documents refer to SRO 256/2019 dated August 5, 2019, but do not provide information about the replacement of the VAT Act 1991. Therefore, the statement cannot be verified as accurate based on the given documents.\", \"verdict\": \"INCORRECT\"}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_vector_v2",
+    "query": "The Value Added Tax and Supplementary Duty Act 2012 replaced the VAT Act 1991 as the primary legal basis for VAT exemptions, with the transition formalized in SRO 256/2019 dated August 5, 2019.",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "20190805_256-AIN_2019_44_Customs_০৫ আগস্ট, ২০১৯ খ্রিস্টাব্দ_clause_2",
+          "clause_id": "20190805_256-AIN_2019_44_Customs_০৫ আগস্ট, ২০১৯ খ্রিস্টাব্দ_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_1975",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:256/2019",
+          "document": "20190805_256-AIN_2019_44_Customs",
+          "source_file": "customs_sros_OCR/20190805_256-AIN_2019_44_Customs/20190805_256-AIN_2019_44_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20190805_256-AIN_2019_44_Customs/20190805_256-AIN_2019_44_Customs_output.json",
+          "ocr_identifier_date": "2019-08-05",
+          "archive_date": "2019-08-05",
+          "publication_date": null,
+          "issuance_date": "2019-08-05",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.07130927835051545,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "২। এই প্রজ্ঞাপনের মাধ্যমে প্রদত্ত সুবিধা ৩১ অক্টোবর, ২০১৯ খ্রিস্টাব্দ তারিখ পর্যন্ত বহাল থাকিবে।",
+        "text_offsets": [
+          0,
+          96
+        ]
+      },
+      {
+        "source": {
+          "id": "20190805_256-AIN_2019_44_Customs_০৫ আগস্ট, ২০১৯ খ্রিস্টাব্দ_clause_1",
+          "clause_id": "20190805_256-AIN_2019_44_Customs_০৫ আগস্ট, ২০১৯ খ্রিস্টাব্দ_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_1974",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:256/2019",
+          "document": "20190805_256-AIN_2019_44_Customs",
+          "source_file": "customs_sros_OCR/20190805_256-AIN_2019_44_Customs/20190805_256-AIN_2019_44_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20190805_256-AIN_2019_44_Customs/20190805_256-AIN_2019_44_Customs_output.json",
+          "ocr_identifier_date": "2019-08-05",
+          "archive_date": "2019-08-05",
+          "publication_date": null,
+          "issuance_date": "2019-08-05",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.06257232704402516,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "এস.আর.ও নং ২৫৬-আইন/২০১৯/৪৪/শুল্ক- Customs Act, 1969 (Act No. IV of 1969) এর section 19, মূল্য সংযোজন কর ও সম্পূরক শুল্ক আইন, ২০১২ (২০১২ সনের ৪৭ নং আইন) এর ধারা ১২৬ এর উপ-ধারা (১) এবং Income-tax Ordinance, 1984 (Ordinance No. XXXVI of 1984) এর section 44 এর sub-section (4) এর clause (b) তে প্রদত্ত ক্ষমতাবলে সরকার, জনস্বার্থে, জাতীয় রাজস্ব বোর্ডের সহিত পরামর্শক্রমে, নিম্নবর্ণিত TABLE- এ উল্লিখিত পণ্যসমূহকে উহাদের উপর আরোপণীয় সমুদয় আমদানি শুল্ক, মূল্য সংযোজন কর, আগাম কর এবং অগ্রিম আয়কর হইতে, নিম্নবর্ণিত শর্তে, অব্যাহতি প্রদান করিল, যথা:-\n\nTABLE\n\n\n| Heading | H.S Code | Description |\n|",
+        "text_offsets": [
+          0,
+          588
+        ]
+      },
+      {
+        "source": {
+          "id": "20190805_256-AIN_2019_44_Customs_০৫ আগস্ট, ২০১৯ খ্রিস্টাব্দ_clause_3",
+          "clause_id": "20190805_256-AIN_2019_44_Customs_০৫ আগস্ট, ২০১৯ খ্রিস্টাব্দ_clause_3",
+          "section": "clause_3",
+          "merged_clause_id": "clause_1976",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:256/2019",
+          "document": "20190805_256-AIN_2019_44_Customs",
+          "source_file": "customs_sros_OCR/20190805_256-AIN_2019_44_Customs/20190805_256-AIN_2019_44_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20190805_256-AIN_2019_44_Customs/20190805_256-AIN_2019_44_Customs_output.json",
+          "ocr_identifier_date": "2019-08-05",
+          "archive_date": "2019-08-05",
+          "publication_date": null,
+          "issuance_date": "2019-08-05",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.061264550264550265,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "৩। ইহা অবিলম্বে কার্যকর হইবে।",
+        "text_offsets": [
+          0,
+          29
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_977",
+          "clause_id": "metadata_1",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "গণপ্রজাতন্ত্রী বাংলাদেশ সরকার প্রজ্ঞাপন",
+          "kind": "metadata",
+          "instrument_type": "sros",
+          "instrument": "sro:256/2019",
+          "document": "20190805_256-AIN_2019_44_Customs",
+          "source_file": "customs_sros_OCR/20190805_256-AIN_2019_44_Customs/20190805_256-AIN_2019_44_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20190805_256-AIN_2019_44_Customs/20190805_256-AIN_2019_44_Customs_output.json",
+          "ocr_identifier_date": "2019-08-05",
+          "archive_date": "2019-08-05",
+          "publication_date": null,
+          "issuance_date": "2019-08-05",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.055716981132075474,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "গণপ্রজাতন্ত্রী বাংলাদেশ সরকার\nঅর্থ মন্ত্রণালয়\nঅভ্যন্তরীণ সম্পদ বিভাগ\n\n(শুল্ক)\n\nপ্রজ্ঞাপন\n\nতারিখ, ২১ শ্রাবণ, ১৪২৬ বঙ্গাব্দ/০৫ আগস্ট, ২০১৯ খ্রিস্টাব্দ",
+        "text_offsets": [
+          0,
+          148
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_978",
+          "clause_id": "metadata_2",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "স্বাক্ষর ও সত্যায়ন",
+          "kind": "metadata",
+          "instrument_type": "sros",
+          "instrument": "sro:256/2019",
+          "document": "20190805_256-AIN_2019_44_Customs",
+          "source_file": "customs_sros_OCR/20190805_256-AIN_2019_44_Customs/20190805_256-AIN_2019_44_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20190805_256-AIN_2019_44_Customs/20190805_256-AIN_2019_44_Customs_output.json",
+          "ocr_identifier_date": "2019-08-05",
+          "archive_date": "2019-08-05",
+          "publication_date": null,
+          "issuance_date": "2019-08-05",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.051239923224568135,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "রাষ্ট্রপতির আদেশক্রমে,\n\nসুলতান মোঃ ইকবাল\nসদস্য (গ্রেড-১) ও চেয়ারম্যান (রুটিন দায়িত্ব)।",
+        "text_offsets": [
+          0,
+          86
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_191-AIN_2024_43_Customs_২৯ মে, ২০২৪_clause_2",
+          "clause_id": "20240606_191-AIN_2024_43_Customs_২৯ মে, ২০২৪_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_2660",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:191/2024",
+          "document": "20240606_191-AIN_2024_43_Customs",
+          "source_file": "customs_sros_OCR/20240606_191-AIN_2024_43_Customs/20240606_191-AIN_2024_43_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_191-AIN_2024_43_Customs/20240606_191-AIN_2024_43_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.050419228619340416,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 6,
+        "text": "২। ১ ডিসেম্বর, ২০১৯ খ্রিস্টাব্দ তারিখে জারীকৃত প্রজ্ঞাপন এস.আর.ও. নং ৩৬৯-আইন/২০১৯/৫৪/কাস্টমস এতদ্দ্বারা রহিত করা হইল।",
+        "text_offsets": [
+          0,
+          117
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_213-AIN_2024_65_Customs_২৯ মে, ২০২৪_clause_13",
+          "clause_id": "20240606_213-AIN_2024_65_Customs_২৯ মে, ২০২৪_clause_13",
+          "section": "clause_13",
+          "merged_clause_id": "clause_2839",
+          "title": "সাব-কন্ট্রাক্ট",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:213/2024",
+          "document": "20240606_213-AIN_2024_65_Customs",
+          "source_file": "customs_sros_OCR/20240606_213-AIN_2024_65_Customs/20240606_213-AIN_2024_65_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_213-AIN_2024_65_Customs/20240606_213-AIN_2024_65_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.04803827623838803,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 7,
+        "text": "স্বত্বাধিকারী এবং চুক্তিবদ্ধ উৎপাদনকারীর মধ্যে সম্পাদিত চুক্তি দেশে বলবৎ The Contract Act, 1872 (Act No. IX OF 1872) এর বিধি বিধান অনুসরণপূর্বক সম্পন্ন করিতে হইবে;\n(খ) চু",
+        "text_offsets": [
+          358,
+          528
+        ]
+      }
+    ],
+    "context_tokens": 2046,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 37.81,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 0,
+      "sdk_expanded_candidates": 0,
+      "date_windows": [
+        [
+          "1991-01-01",
+          "1991-12-31"
+        ],
+        [
+          "2012-01-01",
+          "2012-12-31"
+        ],
+        [
+          "2019-08-05",
+          "2019-08-05"
+        ]
+      ],
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [
+        "sro:256/2019"
+      ],
+      "excluded_count": 0,
+      "comparison_query": true
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 37.81,
+  "context_tokens": 2046,
+  "explanation": null,
+  "generation_ms": 19146.42,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2266,
+    "completion_tokens": 107,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 6,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

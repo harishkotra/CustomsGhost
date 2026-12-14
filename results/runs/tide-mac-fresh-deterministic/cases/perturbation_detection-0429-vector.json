@@ -1,0 +1,214 @@
+{
+  "case_id": "perturbation_detection:429",
+  "task": "perturbation_detection",
+  "system": "vector",
+  "thread_id": "cluster_00773_t0",
+  "question": {
+    "statement": "SRO 237-AIN/2024/79/CUSTOMS, issued on July 8, 2024, introduced specific H.S. Codes such as 94.01 and 94.03 to move furniture from generic descriptions to precise tariff-based classification.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The statement mentions SRO 237-AIN/2024/79/CUSTOMS issued on July 8, 2024, but the provided documents do not contain this specific SRO or any mention of H.S. Codes 94.01 and 94.03. The documents provided do not support the claim that this SRO introduced specific H.S. Codes for furniture classification. The closest document mentions SRO 237-AIN/2024/79/CUSTOMS but only in the context of it being annulled, not in the context of introducing H.S. Codes for furniture.\", \"verdict\": \"INCORRECT\"}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "vector",
+    "query": "SRO 237-AIN/2024/79/CUSTOMS, issued on July 8, 2024, introduced specific H.S. Codes such as 94.01 and 94.03 to move furniture from generic descriptions to precise tariff-based classification.",
+    "as_of": "2024-07-08",
+    "date_resolution": "single dated reference",
+    "evidence": [
+      {
+        "source": {
+          "id": "20110609_158-AIN_2011_2344-Customs_০৯ জুন, ২০১১_clause_1",
+          "clause_id": "20110609_158-AIN_2011_2344-Customs_০৯ জুন, ২০১১_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_1298",
+          "title": "এস,আর,ও নং ১৫৮-আইন/২০১১/২৩৪৪/কাস্টমস্",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:158/2011",
+          "document": "20110609_158-AIN_2011_2344-Customs",
+          "source_file": "customs_sros_OCR/20110609_158-AIN_2011_2344-Customs/20110609_158-AIN_2011_2344-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20110609_158-AIN_2011_2344-Customs/20110609_158-AIN_2011_2344-Customs_output.json",
+          "ocr_identifier_date": "2011-06-09",
+          "archive_date": "2011-06-09",
+          "publication_date": null,
+          "issuance_date": "2011-06-09",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8572667837142944,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": "-driven fan and elements for changing the temperature and humidity, including those machines in which the humidity cannot be separately regulated. |\n| 84.18 | All H.S. Codes | Refrigerators, freezers and other refrigerating or freezing equipment, electric or other, heat pumps other than air conditioning machines of heading 84.15 |\n| 84.19 | All H.S. Codes | Machinery, plant or laboratory equipment, whether or not electrically heated, (excluding furnaces, ovens and other equipment of heading 85.14) for the treatment of materials by a process involving a change of temperature such as heating, cooking, roasting, distilling, rectifying, sterilising, pasteurising, steaming, drying, evaporating, vaporising, condensing or cooling, other than machinery or plant of a kind used for domestic purposes; instantaneous or storage water heaters, non-electric. |\n| 84.23 | All H.S. Codes | Weighing machinery (excluding balances of a sensitivity of 5 cg or better), including weight operated counting or checking machines; weighing machine weights of all kinds. |\n| 84.24 | All H.S. Codes | Mechanical appliances (whether or not hand-operated) for projecting, dispersing or spraying liquids or powders; fire extinguishers, whether or not charged; spray guns and similar appliances; steam or sand blasting machines and similar jet projecting machines. |\n| 84.37 | All H.S. Codes | Machines for cleaning, sorting or grading seed, grain or dried leguminous vegetables; machinery used in the milling industry or for the working of cereals or dried leguminous vegetables, other than farm-type machinery. |\n| 84.43 | All H.S. Codes | Printing machinery used for printing by means of plates, cylinders and other printing components of heading 84.42; other printers, copying machines and facsimile machines, whether or not combined; parts and accessories thereof. |\n| 84.50 | All H.S. Codes | Household or laundry-type washing machines, including machines which both wash and dry. |\n| 84.52 | All H.S. Codes | Sewing machines, other than book-sewing machines of heading 84.40; furniture, bases and covers specially designed for sewing machines; sewing machine needles. |\n| 84.67 | All H.S",
+        "text_offsets": [
+          10184,
+          12359
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_210-AIN_2025_32_Customs_২৯ মে, ২০২৫_clause_1",
+          "clause_id": "20250602_210-AIN_2025_32_Customs_২৯ মে, ২০২৫_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_3071",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:210/2025",
+          "document": "20250602_210-AIN_2025_32_Customs",
+          "source_file": "customs_sros_OCR/20250602_210-AIN_2025_32_Customs/20250602_210-AIN_2025_32_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_210-AIN_2025_32_Customs/20250602_210-AIN_2025_32_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8487764596939087,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": ".18 | 9018.90.90 | HD Colonoscopy , Automatic tissue processor |\n| 90.18 | 9018.90.90 | HD Gastroscope |\n| 90.18 | 9018.90.90 | HD Video Endoscopy Processor with LED |\n| 90.18 | 9018.90.90 | High speed Drill machine |\n| 90.18 | 9018.90.90 | Hyper / Hypothermia unit |\n| 90.18 | 9018.90.90 | IHC Autostainer |\n| 90.18 | 9018.90.90 | Immunohistochemistry ( IHC ) Machine |\n| 90.18 | 9018.90.90 | Incubator |\n| 90.18 | 9018.90.90 | Infusion Pump |\n| 90.18 | 9018.90.90 | Injector |\n| 90.18 | 9018.90.90 | Intra aortic balloon pump (IABP) |\n| 90.18 | 9018.90.90 | Intubation Set |\n| 90.18 | 9018.90.90 | laryngoscope |\n| 90.18 | 9018.90.90 | Loupes surgical |\n| 90.18 | 9018.90.90 | LVAD, RVA 1D, BIVAD |\n| 90.18 | 9018.90.90 | Manual Plasma Extrator |\n| 90.18 | 9018.90.90 | Medical Gas Pipe Line System including medical Gas Generator and Vacuum System with accessories. |\n| 90.18 | 9018.90.90 | Medical Trunking System for ICU |\n| 90.18 | 9018.90.90 | Micro controller based Electro Surgical Generator for all General",
+        "text_offsets": [
+          17400,
+          18416
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_209-AIN_2025_31_Customs_২৯ মে, ২০২৫_clause_4",
+          "clause_id": "20250602_209-AIN_2025_31_Customs_২৯ মে, ২০২৫_clause_4",
+          "section": "clause_4",
+          "merged_clause_id": "clause_3069",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:209/2025",
+          "document": "20250602_209-AIN_2025_31_Customs",
+          "source_file": "customs_sros_OCR/20250602_209-AIN_2025_31_Customs/20250602_209-AIN_2025_31_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_209-AIN_2025_31_Customs/20250602_209-AIN_2025_31_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8465703725814819,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "৪। ২৯ মে, ২০২৪ তারিখে জারীকৃত এস.আর.ও. নং ১৭৯-আইন/২০২৪/৩১/কাস্টমস এতদ্দ্বারা রহিত করা হইল।",
+        "text_offsets": [
+          0,
+          90
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_225-AIN_2025_47_Customs_২৯ মে, ২০২৫_clause_2",
+          "clause_id": "20250602_225-AIN_2025_47_Customs_২৯ মে, ২০২৫_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_3108",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:225/2025",
+          "document": "20250602_225-AIN_2025_47_Customs",
+          "source_file": "customs_sros_OCR/20250602_225-AIN_2025_47_Customs/20250602_225-AIN_2025_47_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_225-AIN_2025_47_Customs/20250602_225-AIN_2025_47_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8442285060882568,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": "২। এই বিভাগের ২৬ জুন, ২০২৪ তারিখে জারীকৃত প্রজ্ঞাপন এস.আর.ও. নং ২৩৭-আইন/২০২৪/৭৯/কাস্টমস এতদ্দ্বারা রহিত করা হইল।",
+        "text_offsets": [
+          0,
+          112
+        ]
+      },
+      {
+        "source": {
+          "id": "20220609_145-AIN_2022_93_Customs_১ জুন, ২০২২_clause_1",
+          "clause_id": "20220609_145-AIN_2022_93_Customs_১ জুন, ২০২২_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_2263",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:145/2022",
+          "document": "20220609_145-AIN_2022_93_Customs",
+          "source_file": "customs_sros_OCR/20220609_145-AIN_2022_93_Customs/20220609_145-AIN_2022_93_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20220609_145-AIN_2022_93_Customs/20220609_145-AIN_2022_93_Customs_output.json",
+          "ocr_identifier_date": "2022-06-01",
+          "archive_date": "2022-06-09",
+          "publication_date": null,
+          "issuance_date": "2022-06-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8438917398452759,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 5,
+        "text": "এস,আর,ও নং ১৪৫-আইন/২০২২/৯৩/কাস্টমস।- Customs Act, 1969 (Act No. IV of 1969) এর section 19 এর sub-section (1) এবং মূল্য সংযোজন কর ও সম্পূরক শুল্ক আইন, ২",
+        "text_offsets": [
+          0,
+          151
+        ]
+      }
+    ],
+    "context_tokens": 2046,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 41.37,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [
+        "sro:237/2024"
+      ],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 41.37,
+  "context_tokens": 2046,
+  "explanation": null,
+  "generation_ms": 22351.25,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2288,
+    "completion_tokens": 151,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 2,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

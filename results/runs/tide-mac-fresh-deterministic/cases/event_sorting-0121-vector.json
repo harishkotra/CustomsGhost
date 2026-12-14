@@ -1,0 +1,194 @@
+{
+  "case_id": "event_sorting:121",
+  "task": "event_sorting",
+  "system": "vector",
+  "thread_id": "cluster_00330_t1",
+  "question": {
+    "question": "Arrange these events in chronological order (earliest first).",
+    "events_shuffled": [
+      "The National Board of Revenue mandates that motorcycle manufacturers and vendors undergo a committee-led physical site verification process to obtain duty concessions for importing raw materials.",
+      "Vendors are defined as participants in motorcycle production eligible for concessional duty benefits on imported raw materials or components.",
+      "Refrigerator and freezer vendors are formally categorized under specific eligibility definitions alongside Industrial IRC and VAT compliance requirements.",
+      "Motorcycle manufacturers and vendors are required to maintain valid Industrial IRC holder status and VAT compliance to qualify for import concessions."
+    ]
+  },
+  "answer": "{\"ordered_indices\": [1, 0, 3, 2]}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "method": "json_indices",
+    "format_failure": false,
+    "kendall_tau": 0.6666666666666669,
+    "pairwise_accuracy": 0.8333333333333334
+  },
+  "trace": {
+    "system": "vector",
+    "query": "The National Board of Revenue mandates that motorcycle manufacturers and vendors undergo a committee-led physical site verification process to obtain duty concessions for importing raw materials.\nVendors are defined as participants in motorcycle production eligible for concessional duty benefits on imported raw materials or components.\nRefrigerator and freezer vendors are formally categorized under specific eligibility definitions alongside Industrial IRC and VAT compliance requirements.\nMotorcycle manufacturers and vendors are required to maintain valid Industrial IRC holder status and VAT compliance to qualify for import concessions.",
+    "as_of": null,
+    "date_resolution": "unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "20200611_122-AIN_2020_73_Customs_৩ জুন, ২০২০_clause_1",
+          "clause_id": "20200611_122-AIN_2020_73_Customs_৩ জুন, ২০২০_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_1987",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:122/2020",
+          "document": "20200611_122-AIN_2020_73_Customs",
+          "source_file": "customs_sros_OCR/20200611_122-AIN_2020_73_Customs/20200611_122-AIN_2020_73_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20200611_122-AIN_2020_73_Customs/20200611_122-AIN_2020_73_Customs_output.json",
+          "ocr_identifier_date": "2020-06-03",
+          "archive_date": "2020-06-11",
+          "publication_date": null,
+          "issuance_date": "2020-06-03",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8769776821136475,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": " IRC holder VAT compliant refrigerator or air conditioner manufacturing industries | 5 | 0 |\n| 7212.40.10 | Flat rolled products of iron or non-alloy steel painted, varnished or coated with plastics imported by Industrial IRC holder VAT compliant refrigerator or air conditioner manufacturing industries | 5 | 0 |\n| 7212.50.10 | Steel plate of a thickness of 0.25 mm to 0.50 mm imported by Industrial IRC holder VAT compliant refrigerator manufacturing industry | 5 | 0 |\n| 7213.91.10 | Other bars and rods, hot-rolled, in irregularly wound coils, of iron or non-alloy steel of circular cross-section measuring less than 14 mm in diameter imported by Industrial IRC holder VAT compliant electrode manufacturing and wire drawing industries | 5 | 0 |\n| 7213.91.20 | Wire rod imported by Industrial IRC holder VAT compliant bicycle parts/components manufacturers | 5 | 0 |\n| 7213.91.30 | Wire rod imported by Industrial IRC holder VAT compliant electric cable clip manufacturing industry | 5 | 0 |\n| 7214.91.10 | Other bars and rods of iron or non-alloy steel, not further worked than forged, hot-rolled, hot-drawn or hot-extruded, but including those twisted after rolling of rectangular (other than square) cross-section imported by Industrial IRC holder VAT compliant leaf spring manufacturing industries | 5 | 0 |\n| 7225.30.10 | Flat-rolled products of other alloy steel, of a width of 600 mm or more other than silicon-electrical steel not further worked than hot-rolled, in coils imported by Industrial IRC holder VAT compliant alloy steel manufacturers | 5 | 0 |\n| 7226.99.10 | Silicon crystal steel sheet (Amorphos) imported by Industrial IRC holder VAT compliant transformer manufacturing industry | 5 | 0 |\n| 7227.90.10 | M.S. rod/shaft imported by Industrial IRC holder VAT compliant electric fan motor or water pump motor manufacturing industry | 5 | 0 |\n| 7407.21.10 | Brass Rods imported by Industrial IRC holder VAT compliant valve and bung manufacturing industry | 5 | ",
+        "text_offsets": [
+          14025,
+          16007
+        ]
+      },
+      {
+        "source": {
+          "id": "20210603_114-AIN_2021_03_Customs_২৪ মে, ২০২১_clause_1",
+          "clause_id": "20210603_114-AIN_2021_03_Customs_২৪ মে, ২০২১_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_2063",
+          "title": "এস.আর.ও. নং ১১৪-আইন/২০২১/০৩/কাস্টমস",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:114/2021",
+          "document": "20210603_114-AIN_2021_03_Customs",
+          "source_file": "customs_sros_OCR/20210603_114-AIN_2021_03_Customs/20210603_114-AIN_2021_03_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20210603_114-AIN_2021_03_Customs/20210603_114-AIN_2021_03_Customs_output.json",
+          "ocr_identifier_date": "2021-05-24",
+          "archive_date": "2021-06-03",
+          "publication_date": null,
+          "issuance_date": "2021-05-24",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8742678165435791,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": " of Heading No.94.05 Imported by Industrial IRC holder VAT compliant LED lamp manufacturing industry | 0 | 0 |\n \n| H.S. Code | Description of goods | CD (%) | SD (%) |\n| --- | --- | --- | --- |\n| 0506.90.10 | Bone ash imported by Industrial IRC holder VAT compliant ceramic products manufacturing industries | 5 | 0 |\n| 0801.31.90 | Cashew Nuts, In Shell, Fresh or Dried in bulk imported by Industrial IRC holder VAT compliant Cashew nuts processing industries | 5 | 0 |\n| 1901.90.30 | Malt extract; food preparations of flour, grouts, meal, starch or malt extract for infant or young children use in bulk imported by Industrial IRC holder VAT compliant food industry | 5 | 0 |\n| 2517.10.10 | Flint/grinding pebbles imported by Industrial IRC holder VAT compliant ceramic products manufacturing industries | 5 | 0 |\n| 2521.00.10 | Limestone Flux; Limestone and other calcareous stones imported as raw material by industrial IRC holder VAT compliant Lime or Cement manufecturers | 5 | 0 |\n| 2524.90.10 | Chrysolite fibre imported by Industrial IRC holder VAT compliant cement sheet manufacturing industry | 5 | 0 |\n| 2707.50.10 | Rubber process oil imported by Industrial IRC holder VAT compliant tyre & tube manufacturing industry | 5 | 0 |\n| 2707.99.10 | Rubber process oil imported by Industrial IRC holder VAT compliant tyre & tube manufacturing industry | 5 | 0 |\n| 2710.19.21 | Base oil imported in bulk by Industrial IRC holder VAT compliant petroleum products processing or blending industry | 5 | 0 |\n| 2811.29.10 | Silica gel imported by Industrial IRC holder VAT compliant refrigerator manufacturing industries | 5 | 0 |\n| 2901.23.10 | Refrigerant (isobutane/R600a) imported by Industrial IRC holder VAT compliant refrigerator manufacturing industries | 5 | 0 |\n| 2902.19.10 | Cyclopentane imported by Industrial",
+        "text_offsets": [
+          5635,
+          7457
+        ]
+      },
+      {
+        "source": {
+          "id": "20170601_155-AIN__1 June, 2017_clause_2",
+          "clause_id": "20170601_155-AIN__1 June, 2017_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_1799",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:155/2017",
+          "document": "20170601_155-AIN_",
+          "source_file": "customs_sros_OCR/20170601_155-AIN_/20170601_155-AIN__output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20170601_155-AIN_/20170601_155-AIN__output.json",
+          "ocr_identifier_date": "2017-06-01",
+          "archive_date": "2017-06-01",
+          "publication_date": null,
+          "issuance_date": "2017-06-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8717514872550964,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "১। আমদানিকারক প্রতিষ্ঠানকে অবশ্যই মোটরসাইকেল উৎপাদনকারী অথবা মোটরসাইকেলের পার্টস উৎপাদনকারী, অতঃপর ভেন্ডর নামে অভিহিত, হিসাবে মূল্য সংযোজন কর আইনের অধীনে উৎপাদক হিসাবে নিবন্ধিত হইতে হইবে।",
+        "text_offsets": [
+          0,
+          187
+        ]
+      },
+      {
+        "source": {
+          "id": "20220717_202-_2022_110_২৮ জুন, ২০২২_clause_6",
+          "clause_id": "20220717_202-_2022_110_২৮ জুন, ২০২২_clause_6",
+          "section": "clause_6",
+          "merged_clause_id": "clause_2366",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": null,
+          "document": "20220717_202-_2022_110",
+          "source_file": "customs_sros_OCR/20220717_202-_2022_110/20220717_202-_2022_110_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20220717_202-_2022_110/20220717_202-_2022_110_output.json",
+          "ocr_identifier_date": "2022-06-28",
+          "archive_date": "2022-07-17",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8711380958557129,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": "(৫) এই প্রজ্ঞাপনের আওতায় পণ্য আমদানি ও খালাসের লক্ষ্যে আমদানিকারকের হালনাগাদ নবায়নকৃত শিল্প ভোক্তা আইআরসি রহিয়াছে এবং ১৩ ডিজিট সম্বলিত মূল্য সংযোজন কর (মূসক) নিবন্ধিত প্রতিষ্ঠানটি বিবেচনাধীন বিল অব এন্ট্রি দাখিলের অব্যবহিত পূর্ববর্তী মাসের মূসক দাখিলপত্র (রিটার্ন) দাখিল করিয়াছেন মর্মে কাস্টমস কম্পিউটার সিস্টেমে বা",
+        "text_offsets": [
+          0,
+          315
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 85.9,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 85.9,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 14700.48,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2282,
+    "completion_tokens": 17,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 4,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

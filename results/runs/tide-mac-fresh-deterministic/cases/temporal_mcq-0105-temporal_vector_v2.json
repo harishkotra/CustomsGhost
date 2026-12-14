@@ -1,0 +1,288 @@
+{
+  "case_id": "temporal_mcq:105",
+  "task": "temporal_mcq",
+  "system": "temporal_vector_v2",
+  "thread_id": "cluster_00076_t1",
+  "question": {
+    "question": "Under the Customs Ruling (Advance) Rules, 2025, what is the deadline for the Advance Ruling Unit to finalize a review application after receipt?",
+    "options": [
+      "10 working days",
+      "30 working days",
+      "60 working days",
+      "90 working days"
+    ]
+  },
+  "answer": "{\"reasoning\": \"Based on the provided documents, the relevant information is found in Document 3, which states that customs rulings may be made within thirty working days of the receipt of the application. This aligns with the Advance Ruling Rules, 2025, indicating that the deadline for finalizing a review application is 30 working days.\", \"choice_index\": 1}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": 1,
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_vector_v2",
+    "query": "Under the Customs Ruling (Advance) Rules, 2025, what is the deadline for the Advance Ruling Unit to finalize a review application after receipt?",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_121",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_121",
+          "section": "clause_121",
+          "merged_clause_id": "clause_911",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05064102564102564,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "৬. নিরীক্ষাকালে যতদূর সম্ভব কাস্টমস পোস্ট ক্লিয়ারেন্স অডিট ম্যানুয়াল, ২০২৩ অনুসরণ করতে হবে।",
+        "text_offsets": [
+          0,
+          91
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_239",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_239",
+          "section": "clause_239",
+          "merged_clause_id": "clause_566",
+          "title": "Orders of Appellate Tribunal",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.050029385836027035,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "1196B. Orders of Appellate Tribunal.- (1) The Appellate Tribunal may, after giving the parties to the appeal, an opportunity of being heard, pass such orders thereon as it thinks fit, confirming, modifying or annulling the decision or order 41[or may refer the case back to the authority which passed such decision or order with such directions as the Appellate Tribunal may think fit, for a fresh adjudication or decision, as the case may be, after taking additional evidence, if necessary]\n(2) The Appellate Tribunal may, at any time within four years from the date of the order, with a view to rectifying any mistake apparent from the record, amend any order passed by it under sub-section (1) and shall make such amendments if the mistake is brought to its notice by the Commissioner of Customs or the other party to the appeal:\nProvided that an amendment which has the effect of enhancing the assessment or reducing a refund or otherwise increasing the liability of the other party shall not be made under this sub-section, unless the Appellate Tribunal has given notice to him of its intention to do so and has allowed him a reasonable opportunity of being heard.\n(3) The Appellate Tribunal shall send a copy of every orders passed under this section to the Commissioner of Customs and the other party to the appeal.\n(4) Save as otherwise provided in section 196D, order passed by the Appellate Tribunal on appeal shall be final.",
+        "text_offsets": [
+          0,
+          1435
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_280",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_280",
+          "section": "clause_280",
+          "merged_clause_id": "clause_607",
+          "title": "Power to make customs rulings",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.04764843345507465,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "4[219A. Power to make customs rulings.- (1) On an application by any person or on a reference by an officer of customs not below the rank of Commissioner or of its own motion, the Board may make customs rulings in respect of any matter specified in the application or reference, as the case may be, if the point raised in the application or reference relates to application of any provision of this Act or the rules to a specific situation or if such point relates to any tariff classification or duty rates or valuation of any goods for customs assessment purpose.\n(2) A customs ruling may be made within thirty working days of the receipt of the application or the reference, as the case may be.\n(3) The Board may decline to make a customs ruling on the ground of insufficient information furnished or in the absence of conclusive evidence provided in support of the contentions in the application or the reference.\n(4) The rulings made by the Board shall be binding upon the concerned persons and officers.\n(5) The Board may from time to time review and amend a customs ruling to correct any error contained in that ruling.]",
+        "text_offsets": [
+          0,
+          1127
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_226",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_226",
+          "section": "clause_226",
+          "merged_clause_id": "clause_553",
+          "title": "Duration of Negotiation and Resolution",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.04548393129057249,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "192 G. Duration of Negotiation and Resolution.- (1)Whether pending or new dispute if the application submitted for ADR relates to the same Customs House or Station, all formalities mentioned in this chapter including the negotiation and agreement or disagreement or resolution, as the case may be, of the dispute, are to be completed in a period of maximum thirty working days from the date of submission of the application.\n(2) For a pending dispute for which application is submitted to the Commissioner Appeal or Customs and VAT Appellate Tribunal or any Court, the duration for the above purposes will be sixty working days from the date of submission of the application.",
+        "text_offsets": [
+          0,
+          675
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_198-AIN_2025_20_Customs_২৯ মে, ২০২৫_clause_2",
+          "clause_id": "20250602_198-AIN_2025_20_Customs_২৯ মে, ২০২৫_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_3033",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:198/2025",
+          "document": "20250602_198-AIN_2025_20_Customs",
+          "source_file": "customs_sros_OCR/20250602_198-AIN_2025_20_Customs/20250602_198-AIN_2025_20_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_198-AIN_2025_20_Customs/20250602_198-AIN_2025_20_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.04386792452830189,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "২। ৩ জুন, ২০২০ তারিখে জারীকৃত প্রজ্ঞাপন এস.আর.ও. নং ১২৯-আইন/২০২০/৮০/কাস্টমস এতদ্দ্বারা রহিত করা হইল।",
+        "text_offsets": [
+          0,
+          100
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_224",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_224",
+          "section": "clause_224",
+          "merged_clause_id": "clause_551",
+          "title": "Application for ADR",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.04350764670559225,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 6,
+        "text": "192 E. Application for ADR.- For seeking Alternative Resolution of a dispute, referred to in section 192C, the concerned importer, or exporter [or Pre-shipment Inspection Agency], as the case may be, shall apply to the following authorities:\n(a) for a dispute which was created and not already been adjudicated or settled before the commencement of the ADR System, the application is to be submitted in such form and manner as may be prescribed in the rules, to the concerned Customs Commissioner or Adjudicating officer or Appellate authorities, as the case may be;\n(b) for a dispute which arises after the commencement of the ADR System, the application is to be made before seeking or trying for settlement of the said dispute under sections 179, 193 or 196 as the case may be, of this Act, to the concerned customs commissioner or Adjudicating officer, as the case may be, in the manner prescribed in the rules, within ten working days from the date of issue of the concerned show cause notice or assessment order, or demand notice, as the case may be.\n(c) for an application on a matter suitable for ADR which is pending before the Supreme Court of Bangladesh, the concerned petitioner, if he so desires, may apply to the concerned Customs Commissioner for Alternative Resolution, after obtaining permission from the said court, and upon granting of such permission by the court the matter shall remain in abeyance for the duration of the ADR process:\nProvided that, if the court disposes any such Writ Petition with directions to any of the above authorities to settle the matter through ADR, therefore the authority shall settle the case accordingly, if not otherwise barred by law.",
+        "text_offsets": [
+          0,
+          1689
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_229-AIN_2025_51_Customs_২৯ মে, ২০২৫_clause_7",
+          "clause_id": "20250602_229-AIN_2025_51_Customs_২৯ মে, ২০২৫_clause_7",
+          "section": "clause_7",
+          "merged_clause_id": "clause_3127",
+          "title": "আবেদন দাখিল ও আনুষাঙ্গিক বিষয়াদি",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:229/2025",
+          "document": "20250602_229-AIN_2025_51_Customs",
+          "source_file": "customs_sros_OCR/20250602_229-AIN_2025_51_Customs/20250602_229-AIN_2025_51_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_229-AIN_2025_51_Customs/20250602_229-AIN_2025_51_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.041949152542372886,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 7,
+        "text": "৭। আবেদন দাখিল ও আনুষাঙ্গিক বিষয়াদি।— (১) অগ্রিম রুলিং প্রাপ্তির লক্ষ্যে “ফরম ক” অথবা “ফরম খ” অনুযায়ী কোন আবেদন অগ্রিম রুলিং ইউনিটের নিকট স",
+        "text_offsets": [
+          0,
+          141
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 32.33,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 0,
+      "sdk_expanded_candidates": 0,
+      "date_windows": [
+        [
+          "2025-01-01",
+          "2025-12-31"
+        ]
+      ],
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 32.33,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 18536.17,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2252,
+    "completion_tokens": 81,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 1,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

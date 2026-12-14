@@ -1,0 +1,23 @@
+{
+  "split": "heldout",
+  "excluded_cases_file": "configs/previous-heldout-cases.json",
+  "sampling_seed": 42,
+  "max_context_tokens": 576,
+  "top_k": 10,
+  "compact_evidence": true,
+  "compact_deterministic_json": true,
+  "temperature": 0,
+  "max_output_tokens": 64,
+  "answer_run": {
+    "name": "temporal-heldout-answers",
+    "per_task": 12,
+    "tasks": ["temporal_mcq", "event_sorting", "perturbation_detection"],
+    "systems": ["vector", "temporal_vector_v2", "temporal_graph_v2"]
+  },
+  "retrieval_run": {
+    "name": "temporal-heldout-retrieval",
+    "per_task": 20,
+    "tasks": ["temporal_mcq", "event_sorting", "perturbation_detection", "scenario_short_answer", "temporal_scenario_short_answer", "relative_time_qa", "open_ended", "context_misalignment"],
+    "systems": ["vector", "temporal_graph", "temporal_vector_v2", "temporal_graph_v2"]
+  }
+}

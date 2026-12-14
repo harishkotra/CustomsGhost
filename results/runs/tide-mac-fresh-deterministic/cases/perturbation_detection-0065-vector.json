@@ -1,0 +1,150 @@
+{
+  "case_id": "perturbation_detection:65",
+  "task": "perturbation_detection",
+  "system": "vector",
+  "thread_id": "cluster_00023_t0",
+  "question": {
+    "statement": "Under the 2025-05-18 Transit/Transshipment Rules, customs authorities must ensure the release of bonds or guarantees within 10 working days after the completion of the transit process.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The provided document does not contain any information regarding the release of bonds or guarantees within 10 working days after the completion of the transit process. The document only mentions the requirement for a bank guarantee to be submitted for transit or transshipment consignment to mitigate customs duty risks and other irregularities. There is no mention of a timeline for the release of bonds or guarantees.\", \"verdict\": \"INCORRECT\"}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "vector",
+    "query": "Under the 2025-05-18 Transit/Transshipment Rules, customs authorities must ensure the release of bonds or guarantees within 10 working days after the completion of the transit process.",
+    "as_of": null,
+    "date_resolution": "unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "20240606_210-AIN_2024_62_Customs_২৯ মে, ২০২৪ খ্রিষ্টাব্দ_clause_5",
+          "clause_id": "20240606_210-AIN_2024_62_Customs_২৯ মে, ২০২৪ খ্রিষ্টাব্দ_clause_5",
+          "section": "clause_5",
+          "merged_clause_id": "clause_2804",
+          "title": "সাধারণ বন্ড সম্পাদনের পদ্ধতি",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:210/2024",
+          "document": "20240606_210-AIN_2024_62_Customs",
+          "source_file": "customs_sros_OCR/20240606_210-AIN_2024_62_Customs/20240606_210-AIN_2024_62_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_210-AIN_2024_62_Customs/20240606_210-AIN_2024_62_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8552178144454956,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": "৫। সাধারণ বন্ড সম্পাদনের পদ্ধতি।— (১) লাইসেন্সি তাহার বা লিমিটেড প্রতিষ্ঠানের ক্ষেত্রে তাহার পরিচালকগণের স্বাক্ষরসহ, লিয়েন ব্যাংক কর্তৃক সত্যায়িত করিয়া ২,০০০/- (দুই হাজার) টাকার নন-জুডিশিয়াল স্ট্যাম্পে লাইসেন্সিং বিধিমালায় উল্লিখিত পরিমাণ অর্থসহ বন্ডসহ আবেদন করিবে।\n(২) উপ-ধারা (১) এর অধীন প্রদত্ত আবেদন পর্যালোচনাপূর্বক সরাসরি রপ্তানিমুখী ও প্রচ্ছন্ন রপ্তানিমুখী (পোশাক শিল্প ব্যতীত) শিল্প প্রতিষ্ঠানের ওয়ারহাউস লাইসেন্স নবায়ন থাকিলে ১ (এক) বৎসরের জন্য সাধারণ বন্ড জারি করা যাইবে।\n(",
+        "text_offsets": [
+          0,
+          483
+        ]
+      },
+      {
+        "source": {
+          "id": "20250518_._২৭ মে, ২০২১_clause_10",
+          "clause_id": "20250518_._২৭ মে, ২০২১_clause_10",
+          "section": "clause_10",
+          "merged_clause_id": "clause_2983",
+          "title": "ট্রানজিট বা ট্রান্সশিপমেন্ট গ্যারান্টি",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": null,
+          "document": "20250518_.",
+          "source_file": "customs_sros_OCR/20250518_./20250518_._output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250518_./20250518_._output.json",
+          "ocr_identifier_date": "2021-05-27",
+          "archive_date": "2025-05-18",
+          "publication_date": null,
+          "issuance_date": "2021-05-25",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8524821996688843,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "১০। ট্রানজিট বা ট্রান্সশিপমেন্ট গ্যারান্টি।—(১) সংশ্লিষ্ট চুক্তি, প্রটোকল বা স্ট্যান্ডার্ড অপারেটিং প্রসিডিউর এ ভিন্নতর কোনো কিছু উল্লেখ না থাকিলে, ট্রানজিট বা ট্রান্সশিপমেন্ট পণ্য চালানের রাজস্ব ঝুঁকি হ্রাস এবং অন্যবিধ অনিয়মের আশঙ্কা রোধকল্পে প্রতিটি ট্রানজিট বা ট্রান্সশিপমেন্ট চালানের ক্ষেত্রে বাংলাদেশের কোনো তফসিলি ব্যাংক হইতে প্রযোজ্য শুল্ক-করের সমপরিমাণ অর্থের নিঃশর্ত ও অব্যাহত ব্যাংক গ্যারান্টি দাখিল করিতে হইবে।\n(২) সংশ্লিষ্ট চুক্তি বা প্রটোকল বা স্ট্যান্ডার্ড অপারেটিং প্রসিডিউর",
+        "text_offsets": [
+          0,
+          490
+        ]
+      },
+      {
+        "source": {
+          "id": "20230425_২৪ এপ্রিল, ২০২৩_clause_4",
+          "clause_id": "20230425_২৪ এপ্রিল, ২০২৩_clause_4",
+          "section": "clause_4",
+          "merged_clause_id": "clause_667",
+          "title": "ট্রানজিট অপারেটর হিসাবে তালিকাভুক্তকরণ",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20230425",
+          "source_file": "customs_gos_OCR/20230425/20230425_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20230425/20230425_output.json",
+          "ocr_identifier_date": "2023-04-24",
+          "archive_date": "2023-04-25",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8517434000968933,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "৫। ট্রানজিট অপারেটর হিসাবে তালিকাভুক্তকরণ: (১) ট্রানজিট বা ট্রানশিপমেন্ট পণ্যের অপারেটর হিসাবে তালিকাভুক্তির লক্ষ্যে অনুচ্ছেদ ৫(ক) এ বর্ণিত অনুমোদিত ব্যক্তি নিম্নবর্ণিত দলিলাদিসহ কাস্টম হাউসের লাইসেন্সিং কর্তৃপক্ষ বরাবরে আবেদন করিবেন:\nক) পরিশিষ্ট-৪ অনুযায়ী আবেদন;\nখ) ক্লিয়ারিং ও ফরওয়ার্ডিং এজেন্ট লাইসেন্সের হালনাগাদ নবায়িত সত্যায়িত অনুলিপি;\nগ) তথ্য প্রযুক্তি সক্ষমতার বিবরণী;\n(২) লাইসেন্সিং কর্তৃপক্ষ লাইসেন্স শাখায় সংরক্ষিত তথ্য এবং কাস্টমস কম্পিউটার সিস্টেম হইতে প্রাপ্ত তথ্যের ভিত্ত",
+        "text_offsets": [
+          0,
+          492
+        ]
+      }
+    ],
+    "context_tokens": 1952,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 19.68,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 19.68,
+  "context_tokens": 1952,
+  "explanation": null,
+  "generation_ms": 18252.0,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2158,
+    "completion_tokens": 89,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 16,
+  "gold_evidence_recall": 0.0625,
+  "gold_evidence_hit": true,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

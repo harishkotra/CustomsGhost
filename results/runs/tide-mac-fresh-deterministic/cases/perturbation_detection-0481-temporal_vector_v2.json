@@ -1,0 +1,190 @@
+{
+  "case_id": "perturbation_detection:481",
+  "task": "perturbation_detection",
+  "system": "temporal_vector_v2",
+  "thread_id": "cluster_00806_t1",
+  "question": {
+    "statement": "The licensing authority for transit operators is responsible for the enrollment of Clearing and Forwarding agents, as established by the Customs Act 1969, Section 505.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not contain information about Section 505 of the Customs Act 1969 or any specific regulation regarding the licensing authority for transit operators or the enrollment of Clearing and Forwarding agents. The documents provided are related to record-keeping requirements, definitions, and tariff details, not licensing procedures for agents. Therefore, the statement cannot be verified as accurate based on the given documents.\", \"verdict\": \"INCORRECT\"}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_vector_v2",
+    "query": "The licensing authority for transit operators is responsible for the enrollment of Clearing and Forwarding agents, as established by the Customs Act 1969, Section 505.",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_267",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_267",
+          "section": "clause_267",
+          "merged_clause_id": "clause_594",
+          "title": "Keeping of business record",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.051250000000000004,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "1[211. Keeping of business record.- 2[(1)] Every licensee, importer, exporter or their agents shall keep or cause to be kept such records as may be specified by the Board, for a period of three years.]\n(2) Every such person must, as and when required by an officer of Customs.-\n(a) make the records and accounts available to Customs;\n(b) provide copies of the records and accounts as required; and\n(c) answer any question relevant to the matters arising under this Act asked by any officer of Customs in respect of them.\n(3) Where for the purpose of complying with sub-section (2) of this section, information is recorded or stored by means of an electronic or other device, the licensee, importer, exporter, or its agent, shall, at the request of an officer of Customs, operate the device, or cause it to be operated, to fulfil the requirements of sub-sections (2).]\n3[(4) For the purposes of sub-section (2) and (3) the audit agencies appointed by the Government under section 25A and an employee of that agency shall be deemed to be the officers of Customs.]",
+        "text_offsets": [
+          0,
+          1061
+        ]
+      },
+      {
+        "source": {
+          "id": "20240314_._১৪ মার্চ, ২০২৪_clause_2",
+          "clause_id": "20240314_._১৪ মার্চ, ২০২৪_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_2545",
+          "title": "সংজ্ঞা",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:54/2024",
+          "document": "20240314_.",
+          "source_file": "customs_sros_OCR/20240314_./20240314_._output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240314_./20240314_._output.json",
+          "ocr_identifier_date": "2024-03-14",
+          "archive_date": "2024-03-14",
+          "publication_date": null,
+          "issuance_date": "2024-03-14",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.050037827205326076,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "২। সংজ্ঞা।—(১) বিষয় বা প্রসঙ্গের পরিপন্থী কোনো কিছু না থাকিলে, এই বিধিমালায়,—\n\n(ক) “আইন” অর্থ Customs Act, 1969 (Act No. IV of 1969);\n\n(খ) “আমদানি ম্যানিফেস্ট” অর্থ আইনের section 2 এর clause (11)- এ সংজ্ঞায়িত import manifest;\n\n(গ) “এজেন্ট” অর্থ আইনের section 2 এর clause (a)- এ সংজ্ঞায়িত agent;\n\n(ঘ) “কমিশনার” অর্থ আইনের section 3 এর অধীন নিযুক্ত কমিশনার অব কাস্টমস এবং, ক্ষেত্রমত, মূল্য সংযোজন কর ও সম্পূরক শুল্ক আইন, ২০১২ এর ধারা ৭৮ এর অধীন নিযুক্ত কমিশনার, মূল্য সংযোজন কর;\n\n(ঙ) “সিস্টেম” অর্থ আইনের section 2 এর clause (ii)- এ সংজ্ঞায়িত customs computer system।\n\n(২) এই বিধিমালায় ব্যবহৃত যে সক",
+        "text_offsets": [
+          0,
+          597
+        ]
+      },
+      {
+        "source": {
+          "id": "20200611_122-AIN_2020_73_Customs_৩ জুন, ২০২০_clause_1",
+          "clause_id": "20200611_122-AIN_2020_73_Customs_৩ জুন, ২০২০_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_1987",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:122/2020",
+          "document": "20200611_122-AIN_2020_73_Customs",
+          "source_file": "customs_sros_OCR/20200611_122-AIN_2020_73_Customs/20200611_122-AIN_2020_73_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20200611_122-AIN_2020_73_Customs/20200611_122-AIN_2020_73_Customs_output.json",
+          "ocr_identifier_date": "2020-06-03",
+          "archive_date": "2020-06-11",
+          "publication_date": null,
+          "issuance_date": "2020-06-03",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.04765970463644882,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "-rolled of a thickness of 3 mm or more but less than 4.75 mm imported by Industrial IRC holder VAT compliant transformer, pre-fabricated building and products of Chapter 72 and Chapter 73 manufacturing industry | 5 | 0 |\n| 7208.54.10 | Other, not in coils, not further worked than hot-rolled of a thickness of less than 3 mm imported by Industrial IRC holder VAT compliant transformer, pre-fabricated building and products of Chapter 72 and Chapter 73 manufacturing industry | 5 | 0 |\n| 7208.90.10 | Other, not in coils, not further worked than hot-rolled, other, imported by Industrial IRC holder VAT compliant transformer, pre-fabricated building and products of Chapter 72 and Chapter 73 manufacturing industry | 5 | 0 |\n| 7211.19.10 | Hot rolled steel sheet imported by Industrial IRC holder VAT compliant compressor manufacturers | 5 | 0 |\n| 7212.20.10 | Flat rolled products of iron or non-alloy steel electrolytically plated or coated with zinc imported by Industrial IRC holder VAT compliant refrigerator or air conditioner manufacturing industries | 5 | 0 |\n| 7212.40.10 | Flat rolled products of iron or non-alloy steel painted, varnished or coated with plastics imported by Industrial IRC holder VAT compliant refrigerator or air conditioner manufacturing industries | 5 | 0 |\n| 7212.50.10 | Steel plate of a thickness of 0.25 mm to 0.50 mm imported by Industrial IRC holder VAT compliant refrigerator manufacturing industry | 5 | 0 |\n| 7213.91.10 | Other bars and rods, hot-rolled, in irregularly wound coils, of iron or non-alloy steel of circular cross-section measuring less than 14 mm in diameter imported by Industrial IRC holder VAT compliant electrode manufacturing and wire drawing industries | 5 | 0 |\n| 7213.91.20 | Wire rod imported by Industrial IRC holder VAT compliant bicycle parts/components manufacturers | 5 | 0 |\n| 7213.91.30 | Wire rod imported by Industrial IRC holder VAT compliant electric cable clip manufacturing industry | 5 | 0 |\n| 7",
+        "text_offsets": [
+          13051,
+          15023
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-bangla_৮ই মার্চ, ১৯৬৯_clause_301",
+          "clause_id": "customs-act-1969-bangla_৮ই মার্চ, ১৯৬৯_clause_301",
+          "section": "clause_301",
+          "merged_clause_id": "clause_305",
+          "title": "কাস্টম-হাউস এজেন্টগণকে লাইসেন্সকৃত হইতে হইবে",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-bangla",
+          "source_file": "customs_acts_OCR/customs-act-1969-bangla/customs-act-1969-bangla_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-bangla/customs-act-1969-bangla_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.04631578947368421,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "২০৭। কাস্টম-হাউস এজেন্টগণকে লাইসেন্সকৃত হইতে হইবে।— কোন ব্যক্তি কোন কাস্টমস-স্টেশনে কোন যানবাহনের প্রবেশ অথবা সেখান হইতে উহার প্রস্থান অথবা কোন পণ্য আমদানি অথবা রপ্তানি অথবা ব্যাগেজ সম্পর্কিত কোন কার্যক্রম পরিচালনার জন্য এজেন্ট হিসাবে কার্য সম্পাদন করিতে পারিবেন না, যদি না উক্ত ব্যক্তি বিধিমালা অনুসারে এতদসম্পর্কে প্রদত্ত লাইসেন্সধারী হন।",
+        "text_offsets": [
+          0,
+          340
+        ]
+      }
+    ],
+    "context_tokens": 2029,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 42.54,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 0,
+      "sdk_expanded_candidates": 0,
+      "date_windows": [
+        [
+          "1969-01-01",
+          "1969-12-31"
+        ]
+      ],
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 42.54,
+  "context_tokens": 2029,
+  "explanation": null,
+  "generation_ms": 18668.3,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2231,
+    "completion_tokens": 97,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 2,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

@@ -1,0 +1,252 @@
+{
+  "case_id": "perturbation_detection:286",
+  "task": "perturbation_detection",
+  "system": "temporal_graph_v2",
+  "thread_id": "cluster_00357_t0",
+  "question": {
+    "statement": "To apply for a cargo declaration amendment under the 2025 rules, the applicant must pay a fee of 5,000 Taka via A-Challan.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not contain any information regarding a fee of 5,000 Taka for applying for a cargo declaration amendment under the 2025 rules. The documents mention various customs regulations and procedures but do not specify this particular fee.\", \"verdict\": \"INCORRECT\"}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_graph_v2",
+    "query": "To apply for a cargo declaration amendment under the 2025 rules, the applicant must pay a fee of 5,000 Taka via A-Challan.",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "metadata_122",
+          "clause_id": "metadata_10",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "অধ্যায়-০৫: আবেদন প্রক্রিয়াকরণ",
+          "kind": "metadata",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.0836190476190476,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "অধ্যায়-০৫\nআবেদন প্রক্রিয়াকরণ\nঅথরাইজড ইকোনমিক অপারেটর-এর স্বীকৃতি প্রাপ্তির আবেদন নিম্নোক্ত পদ্ধতিতে প্রক্রিয়াকরণ করতে হবে:",
+        "text_offsets": [
+          0,
+          122
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_230-AIN_2025_52_Customs_২৯ মে, ২০২৫ খ্রিস্টাব্দ_clause_5",
+          "clause_id": "20250602_230-AIN_2025_52_Customs_২৯ মে, ২০২৫ খ্রিস্টাব্দ_clause_5",
+          "section": "clause_5",
+          "merged_clause_id": "clause_3141",
+          "title": "ট্রানজিট বা ট্রানশিপমেন্টের ক্ষেত্রে যানবাহন বা কার্গো ঘোষণা",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:230/2025",
+          "document": "20250602_230-AIN_2025_52_Customs",
+          "source_file": "customs_sros_OCR/20250602_230-AIN_2025_52_Customs/20250602_230-AIN_2025_52_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_230-AIN_2025_52_Customs/20250602_230-AIN_2025_52_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.08093073593073594,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "৫। ট্রানজিট বা ট্রানশিপমেন্টের ক্ষেত্রে যানবাহন বা কার্গো ঘোষণা।─ ট্রানজিট বা ট্রানশিপমেন্টের ক্ষেত্রে যানবাহন বা কার্গো ঘোষণা যেই ট্রানজিট বা ট্রানশিপমেন্ট চুক্তির আওতায় হইবে সেই ট্রানজিট বা ট্রানশিপমেন্ট চুক্তি মোতাবেক বোর্ড কর্তৃক জারীকৃত আদেশের ভিত্তিতে নির্ধারিত হইবে।",
+        "text_offsets": [
+          0,
+          273
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_121",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_121",
+          "section": "clause_121",
+          "merged_clause_id": "clause_911",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.07346153846153845,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "৬. নিরীক্ষাকালে যতদূর সম্ভব কাস্টমস পোস্ট ক্লিয়ারেন্স অডিট ম্যানুয়াল, ২০২৩ অনুসরণ করতে হবে।",
+        "text_offsets": [
+          0,
+          91
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_88",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_88",
+          "section": "clause_88",
+          "merged_clause_id": "clause_878",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.07160225442834138,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "২৬. স্বয়ংক্রিয়ভাবে শুল্কায়নপূর্বক খালাস (Green Lane)-এর সুবিধা প্রাপ্ত পণ্যচালানের ক্ষেত্রে জাতীয় রাজস্ব বোর্ড কর্তৃক জারিকৃত পণ্য ঘোষণা, শুল্কায়ন ও পুনঃশুল্কায়ন বিধিমালা, ২০২৪ এর আওতায় পণ্য ঘোষণা প্রাপ্তির সাথে দাখিলকৃত দলিলাদি পণ্য শুল্কায়নের পূর্বেই সংশ্লিষ্ট কাস্টমস স্টেশনের দায়িত্বপ্রাপ্ত কর্মকর্তা নিকট সরাসরি বা ইলেকট্রনিক মাধ্যমে দাখিল করতে হবে।",
+        "text_offsets": [
+          0,
+          354
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_146",
+          "clause_id": "metadata_3",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "বিষয়",
+          "kind": "metadata",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250416",
+          "source_file": "customs_gos_OCR/20250416/20250416_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250416/20250416_output.json",
+          "ocr_identifier_date": "2024-04-15",
+          "archive_date": "2025-04-16",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.06458333333333334,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "বিষয়ঃ বাণিজ্যিক আমদানিকারক কর্তৃক অপরিশোধিত ভোজ্য তেল (এইচ এস কোড হেডিং ১৫.০৭, ১৫.১১ ও ১৫.১৮) আমদানির ক্ষেত্রে আমদানি পর্যায়ে ৫ শতাংশ আগাম কর (AT) অব্যাহতি প্রদান।",
+        "text_offsets": [
+          0,
+          165
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_194-AIN_2025_16_Customs_২৯ মে, ২০২৫_clause_2",
+          "clause_id": "20250602_194-AIN_2025_16_Customs_২৯ মে, ২০২৫_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_3019",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:194/2025",
+          "document": "20250602_194-AIN_2025_16_Customs",
+          "source_file": "customs_sros_OCR/20250602_194-AIN_2025_16_Customs/20250602_194-AIN_2025_16_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_194-AIN_2025_16_Customs/20250602_194-AIN_2025_16_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.06105806451612904,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 6,
+        "text": "২। এই প্রজ্ঞাপনে উল্লেখিত অব্যাহতির সুযোগ গ্রহণের জন্য সংশ্লিষ্ট পণ্য উৎপাদনকারী প্রতিষ্ঠানকে অনুচ্ছেদ ১ এ উল্লেখিত শর্তাবলী পরিপালন করিতে হইবে এবং তদানুযায়ী প্রজ্ঞাপনে বর্ণিত উৎপাদন কার্যক্রম সম্পন্ন হইবে মর্মে ৩০০ (তিনশত) টাকার নন-জুডিসিয়াল স্ট্যাম্পে অঙ্গীকারনামা প",
+        "text_offsets": [
+          0,
+          268
+        ]
+      }
+    ],
+    "context_tokens": 2046,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 281.98,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 36,
+      "sdk_expanded_candidates": 66,
+      "date_windows": [
+        [
+          "2025-01-01",
+          "2025-12-31"
+        ]
+      ],
+      "ranked_candidates": 78,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": true
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 281.98,
+  "context_tokens": 2046,
+  "explanation": null,
+  "generation_ms": 3112.44,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2218,
+    "completion_tokens": 67,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 3,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

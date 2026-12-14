@@ -1,0 +1,159 @@
+{
+  "case_id": "temporal_mcq:22",
+  "task": "temporal_mcq",
+  "system": "temporal_vector_v2",
+  "thread_id": "cluster_00018_t0",
+  "question": {
+    "question": "Which instrument introduced the formalization of administrative forms for application, rejection, and certification of AEO status?",
+    "options": [
+      "AEO Rules 2018",
+      "AEO Rules 2024",
+      "Standing Order (2025-01-21)",
+      "AEO (Recognition and Operation) Rules 2024 (2025-02-16)"
+    ]
+  },
+  "answer": "{\"reasoning\": \"The documents provided mention the AEO (Recognition and Operation) Rules 2024, which is the most recent and relevant regulation for the formalization of administrative forms for AEO status. The forms mentioned in the documents are related to application, rejection, and certification of AEO status under this regulation.\", \"choice_index\": 3}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": 3,
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_vector_v2",
+    "query": "Which instrument introduced the formalization of administrative forms for application, rejection, and certification of AEO status?",
+    "as_of": null,
+    "date_resolution": "date unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "20250217_2024_2024-06-06_clause_61",
+          "clause_id": "20250217_2024_2024-06-06_clause_61",
+          "section": "clause_61",
+          "merged_clause_id": "clause_1174",
+          "title": "অথরাইজড ইকোনমিক অপারেটর (AEO) এর আবেদন প্রাথমিক যাচাইয়ে বাতিলের বিষয় অবহিতকরণ",
+          "kind": "clause",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20250217_2024",
+          "source_file": "customs_rules_OCR/20250217_2024/20250217_2024_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20250217_2024/20250217_2024_output.json",
+          "ocr_identifier_date": "2024-06-06",
+          "archive_date": "2025-02-17",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.05,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "ফরম-ঘ\n[বিধি ৬(৭) দ্রষ্টব্য]\n\nগণপ্রজাতন্ত্রী বাংলাদেশ সরকার\nঅথরাইজড ইকোনমিক অপারেটর সেন্টার\n\nনথি নং- --------------------\nতারিখ: --------------------\n\nবিষয়: অথরাইজড ইকোনমিক অপারেটর (AEO) এর আবেদন প্রাথমিক যাচাইয়ে বাতিলের বিষয় অবহিতকরণ।\n\nসূত্র: (আবেদন নম্বর /সাল; যেমন, ০১/২০২৪)\nতারিখ: --------------------\n\nসূত্রোক্ত আবেদনের আলোকে জানানো যাইতেছে যে, আপনার/আপনাদের দাখিলকৃত আবেদনটি প্রাথমিক যাচাইয়ে নিম্নবর্ণিত কারণে বাতিল বলিয়া গণ্য হইয়াছে, যথা:—\n১। ........................\n২। ........................\n৩। ........................\n\nবিষয়টি আপনি/আপনাদের অবগতির জন্য প্রেরণ করা হইল।\n\nমহাপরিচালক/দায়িত্বপ্রাপ্ত কর্মকর্তা\n",
+        "text_offsets": [
+          0,
+          616
+        ]
+      },
+      {
+        "source": {
+          "id": "20250217_2024_2024-06-06_clause_59",
+          "clause_id": "20250217_2024_2024-06-06_clause_59",
+          "section": "clause_59",
+          "merged_clause_id": "clause_1172",
+          "title": "অথরাইজড ইকোনমিক অপারেটর (AEO) এর আবেদন প্রাপ্তি স্বীকারপত্র",
+          "kind": "clause",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20250217_2024",
+          "source_file": "customs_rules_OCR/20250217_2024/20250217_2024_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20250217_2024/20250217_2024_output.json",
+          "ocr_identifier_date": "2024-06-06",
+          "archive_date": "2025-02-17",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.047619047619047616,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "ফরম-খ\n[বিধি ৬(৩) দ্রষ্টব্য]\n\nগণপ্রজাতন্ত্রী বাংলাদেশ সরকার\nঅথরাইজড ইকোনমিক অপারেটর সেন্টার\n\nঅথরাইজড ইকোনমিক অপারেটর (AEO) এর আবেদন প্রাপ্তি স্বীকারপত্র\n\nআবেদন নম্বর: (নম্বর/সাল; যেমন, ০১/২০২৪)\nতারিখ: --------------------\n\nএই মর্মে প্রাপ্তি স্বীকার করা যাইতেছে যে, জাতীয় রাজস্ব বোর্ড কর্তৃক জারীকৃত অথরাইজড ইকোনমিক অপারেটর (স্বীকৃতি প্রদান ও পরিচালনা) বিধিমালা, ২০২৪ এর বিধি ৬(১) এর অধীন আপনার আবেদনপত্র এ দপ্তর কর্তৃক গ্রহণ করা হইয়াছে।\n\nমহাপরিচালক/দায়িত্বপ্রাপ্ত কর্মকর্তা\nঅথরাইজড ইকোনমিক অপারেটর (AEO) সেন্টার",
+        "text_offsets": [
+          0,
+          510
+        ]
+      },
+      {
+        "source": {
+          "id": "20240613_217-_2024_67_০৪ জুন, ২০২৪_clause_27",
+          "clause_id": "20240613_217-_2024_67_০৪ জুন, ২০২৪_clause_27",
+          "section": "clause_27",
+          "merged_clause_id": "clause_2893",
+          "title": "অথরাইজড ইকোনমিক অপারেটর (AEO) এর আবেদন প্রাথমিক যাচাইয়ে বাতিলের বিষয় অবহিতকরণ",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": null,
+          "document": "20240613_217-_2024_67",
+          "source_file": "customs_sros_OCR/20240613_217-_2024_67/20240613_217-_2024_67_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240613_217-_2024_67/20240613_217-_2024_67_output.json",
+          "ocr_identifier_date": "2024-06-04",
+          "archive_date": "2024-06-13",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.045454545454545456,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "ফরম-ঘ\n[বিধি ৬(৭) দ্রষ্টব্য]\n\nগণপ্রজাতন্ত্রী বাংলাদেশ সরকার\nঅথরাইজড ইকোনমিক অপারেটর সেন্টার\n\nনথি নং-\tতারিখ: ------------\n\nবিষয়: অথরাইজড ইকোনমিক অপারেটর (AEO) এর আবেদন প্রাথমিক যাচাইয়ে বাতিলের বিষয় অবহিতকরণ।\n\nসূত্র: (আবেদন নম্বর /সাল; যেমন, ০১/২০২৪)\tতারিখ:------------\n\nসূত্রোক্ত আবেদনের আলোকে জানানো যাইতেছে যে, আপনার/আপনাদের দাখিলকৃত আবেদনটি প্রাথমিক যাচাইয়ে নিম্নবর্ণিত কারণে বাতিল বলিয়া গণ্য হইয়াছে, যথা:—\n১। .....................\n২। .....................\n৩। .....................\n\nবিষয়টি আপনি/আপনাদের অবগতির জন্য প্রেরণ করা হইল।\n\nমহাপরিচালক/দায়িত্বপ্রাপ্ত কর্মক",
+        "text_offsets": [
+          0,
+          566
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 21.11,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 0,
+      "sdk_expanded_candidates": 0,
+      "date_windows": [],
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 21.11,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 4583.67,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2238,
+    "completion_tokens": 75,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 68,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

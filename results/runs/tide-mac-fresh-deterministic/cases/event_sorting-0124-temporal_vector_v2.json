@@ -1,0 +1,258 @@
+{
+  "case_id": "event_sorting:124",
+  "task": "event_sorting",
+  "system": "temporal_vector_v2",
+  "thread_id": "cluster_00341_t1",
+  "question": {
+    "question": "Arrange these events in chronological order (earliest first).",
+    "events_shuffled": [
+      "The government imposes a regulatory duty of 5% on imported goods with a 25% statutory import duty rate, while explicitly exempting goods imported under the Privileged Persons (Customs Procedures) Rules based on the Customs Act.",
+      "The government updates the regulatory duty framework to apply a 3% rate on goods with a 25% statutory customs duty, transitioning the legal authority to the Customs Act.",
+      "The government continues the 5% regulatory duty imposition on imported goods with a 25% statutory import duty, maintaining the standing order exemption for goods imported under the Privileged Persons (Customs Procedures) Rules."
+    ]
+  },
+  "answer": "{\"ordered_indices\": [1, 2, 0]}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": [
+      1,
+      2,
+      0
+    ],
+    "method": "json_indices",
+    "format_failure": false,
+    "kendall_tau": -1.0,
+    "pairwise_accuracy": 0.0
+  },
+  "trace": {
+    "system": "temporal_vector_v2",
+    "query": "The government imposes a regulatory duty of 5% on imported goods with a 25% statutory import duty rate, while explicitly exempting goods imported under the Privileged Persons (Customs Procedures) Rules based on the Customs Act.\nThe government updates the regulatory duty framework to apply a 3% rate on goods with a 25% statutory customs duty, transitioning the legal authority to the Customs Act.\nThe government continues the 5% regulatory duty imposition on imported goods with a 25% statutory import duty, maintaining the standing order exemption for goods imported under the Privileged Persons (Customs Procedures) Rules.",
+    "as_of": null,
+    "date_resolution": "date unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_121",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_121",
+          "section": "clause_121",
+          "merged_clause_id": "clause_448",
+          "title": "Manufacture and other operations in relation to goods in a warehouse",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.05,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "95. Manufacture and other operations in relation to goods in a warehouse.- (1) Subject to rules, the owner of any warehoused goods may, 1[by giving fifteen days prior notice in writing to the 2[Commissioner of Customs (Bond) or any other Commissioner of Customs authorised by the Board]], carry on any manufacturing process or other operations in the warehouse in relation to such goods.\n(2) Where in the course of any such operation or process there is any waste or refuse the following provisions shall apply, namely:-\n(a) If the whole or any part of the goods produced by such operation or process are exported, no duty shall be charged on the quantity of the warehoused goods wasted or turned into refuse in the course of the operation or processing carried on in relation to the goods exported:\nProvided that such waste or refuse is either destroyed or duty is paid on such waste or refuse as if it had been imported into 1[Bangladesh] in that form.\n2[(b) If the whole or any part of the goods produced by such operation or process are cleared from the warehouse for home- consumption, duty and other taxes shall be charged on the quantity of such goods cleared for home-consumption and also on the warehoused goods wasted or turned into refuse in the course of the operation or processing carried on the relation to such goods cleared for home-consumption in a manner to be prescribed by rules:\nProvided that the value for assessment purposes under this clause shall, notwithstanding any other provisions of this Act, be determined by the 3[Commissioner of Customs (Bond) or any other Commissioner of Customs authorised by the Board].]",
+        "text_offsets": [
+          0,
+          1641
+        ]
+      },
+      {
+        "source": {
+          "id": "20240924_২৩-০৯-২০২৪_clause_2",
+          "clause_id": "20240924_২৩-০৯-২০২৪_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_790",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20240924",
+          "source_file": "customs_gos_OCR/20240924/20240924_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20240924/20240924_output.json",
+          "ocr_identifier_date": null,
+          "archive_date": "2024-09-24",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "২। সাব-কন্ট্রাক্ট বা চুক্তিভিত্তিক পণ্য উৎপাদনপূর্বক রপ্তানি সংক্রান্ত এ আদেশ জনস্বার্থে কাস্টমস আইন ২০২৩ এর ধারা ২৬৬ এ প্রদত্ত ক্ষমতাবলে জারি করা হইলো এবং অবিলম্বে তা কার্যকর হইবে।",
+        "text_offsets": [
+          0,
+          181
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_104",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_104",
+          "section": "clause_104",
+          "merged_clause_id": "clause_431",
+          "title": "Clearance for home-consumption",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.047619047619047616,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "83. Clearance for home-consumption.- 3[1] When the owner of any goods entered for home-consumption and assessed under section 80 has paid the import duty and other charges, if any in respect of the same, the appropriate officer, if he is satisfied that the import of the goods is not prohibited or in breach of any restrictions or conditions applying to the importer of such goods, may make an order for the clearance of the same.\n3[(2) Notwithstanding anything contained in sub-section (1) the importer or a class of importers for any goods, notified under section 80(3), shall be allowed clearance without any formal order under sub-section(1) of this section and such goods shall be deemed to have been duly allowed to pass.]\n25[(3) The Board may, by special order, in the public interest, allow any government or semi-government organization or statutory public authority to take clearance of goods without paying the import duty and other charges on submission of a guarantee that such duty and charges shall be paid within specific period to be determined by the Board.]",
+        "text_offsets": [
+          0,
+          1076
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_171-AIN_2024_23_Customs_২৯ মে, ২০২৪_clause_8",
+          "clause_id": "20240606_171-AIN_2024_23_Customs_২৯ মে, ২০২৪_clause_8",
+          "section": "clause_8",
+          "merged_clause_id": "clause_2616",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:171/2024",
+          "document": "20240606_171-AIN_2024_23_Customs",
+          "source_file": "customs_sros_OCR/20240606_171-AIN_2024_23_Customs/20240606_171-AIN_2024_23_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_171-AIN_2024_23_Customs/20240606_171-AIN_2024_23_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.047619047619047616,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "(৭) শর্ত (৫) অনুযায়ী প্রদত্ত অঙ্গীকার লঙ্ঘিত হইয়াছে মর্মে প্রমাণিত হইলে, আমদানিকৃত যন্ত্রপাতি ও যন্ত্রাংশের উপর প্রযোজ্য সমুদয় শুল্ক ও কর মাসিক ৫% (পাঁচ শতাংশ) সুদসহ আদায়যোগ্য হইবে।",
+        "text_offsets": [
+          0,
+          181
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_280",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_280",
+          "section": "clause_280",
+          "merged_clause_id": "clause_607",
+          "title": "Power to make customs rulings",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.045454545454545456,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "4[219A. Power to make customs rulings.- (1) On an application by any person or on a reference by an officer of customs not below the rank of Commissioner or of its own motion, the Board may make customs rulings in respect of any matter specified in the application or reference, as the case may be, if the point raised in the application or reference relates to application of any provision of this Act or the rules to a specific situation or if such point relates to any tariff classification or duty rates or valuation of any goods for customs assessment purpose.\n(2) A customs ruling may be made within thirty working days of the receipt of the application or the reference, as the case may be.\n(3) The Board may decline to make a customs ruling on the ground of insufficient information furnished or in the absence of conclusive evidence provided in support of the contentions in the application or the reference.\n(4) The rulings made by the Board shall be binding upon the concerned persons and officers.\n(5) The Board may from time to time review and amend a customs ruling to correct any error contained in that ruling.]",
+        "text_offsets": [
+          0,
+          1127
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_18",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_18",
+          "section": "clause_18",
+          "merged_clause_id": "clause_345",
+          "title": "Goods dutiable",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.045454545454545456,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 6,
+        "text": "6[18. Goods dutiable.- (1) Except as hereinafter provided, customs- duties shall be levied at such rates as are prescribed in the First Schedule 7[* *] or under any other law for the time being in force on-\n(a) goods imported into, or exported from, Bangladesh;\n(b) goods brought from any foreign country to any customs-station, and without payment of duty there, transhipped or transported for, or thence carried to, and imported at, any other customs- station; and\n(c) goods brought in bond from one customs-station to another 1[:\nProvided that no customs duty under this Act or other tax leviable by a customs officer under any other law for the time being in force shall be levied or collected in respect thereof, if-\n(a) in value of the goods in any one consignment do not exceed one thousand taka; and\n(b) the total amount of such duty and tax does not exceed taka one thousand.]\n2[(2) The Government may, by notification in the official Gazette, levy, subject to such conditions, limitations or restrictions as it may deem fit to impose, a regulatory duty on all or any of the goods specified in the First Schedule at the rate not exceeding the highest rate of customs duty 3[* *] specified in the said Schedule.]\n3[\"Explanation :- The rate of regulatory duty on any such goods may be higher than that of the customs duty leviable on that goods as prescribed in the said Schedule, provided such regulatory duty does not exceed the highest rate of customs duty of that Schedule.\"]\n(3) The regulatory duty levied under sub-section (2) shall be in addition to any duty imposed under sub-section (1) or under any other law for the time being in force.\n(4) Any notification issued under sub-section",
+        "text_offsets": [
+          0,
+          1700
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 84.44,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 3,
+      "sdk_seed_count": 0,
+      "sdk_expanded_candidates": 0,
+      "date_windows": [],
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 84.44,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 15348.46,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2311,
+    "completion_tokens": 14,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 3,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

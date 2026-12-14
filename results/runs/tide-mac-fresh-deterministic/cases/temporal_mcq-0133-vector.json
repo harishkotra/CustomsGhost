@@ -1,0 +1,186 @@
+{
+  "case_id": "temporal_mcq:133",
+  "task": "temporal_mcq",
+  "system": "vector",
+  "thread_id": "cluster_00115_t2",
+  "question": {
+    "question": "What requirement was introduced on 2013-06-06 regarding the construction of vessels or dredgers using imported machinery?",
+    "options": [
+      "Importers must pay a flat fee to the Customs Authority",
+      "Importers must obtain expert certification from BUET's Naval Architecture and Marine Engineering Department",
+      "Importers must use a government-approved bonded warehouse for all construction materials",
+      "Importers are exempt from all charges if they use local engineering expertise"
+    ]
+  },
+  "answer": "{\"reasoning\": \"The document specifies that imported machinery and equipment must be used exclusively for the construction of designated vessels or dredgers, and that a non-judicial stamp of 150.00 taka must be affixed to a declaration form submitted to the Commissioner of Customs. This aligns with Option 1, as it involves a formal declaration and certification process, though the exact certification from BUET is not explicitly stated in the text provided.\", \"choice_index\": 1}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": 1,
+    "format_failure": false
+  },
+  "trace": {
+    "system": "vector",
+    "query": "What requirement was introduced on 2013-06-06 regarding the construction of vessels or dredgers using imported machinery?",
+    "as_of": "2013-06-06",
+    "date_resolution": "single dated reference",
+    "evidence": [
+      {
+        "source": {
+          "id": "20240606_208-AIN_2024_60_Customs_২৯ মে, ২০২৪_clause_1",
+          "clause_id": "20240606_208-AIN_2024_60_Customs_২৯ মে, ২০২৪_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_2767",
+          "title": "এস. আর. ও. নং- ২০৮-আইন/২০২৪/৬০/কাস্টমস",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:208/2024",
+          "document": "20240606_208-AIN_2024_60_Customs",
+          "source_file": "customs_sros_OCR/20240606_208-AIN_2024_60_Customs/20240606_208-AIN_2024_60_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_208-AIN_2024_60_Customs/20240606_208-AIN_2024_60_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8318358063697815,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": "রিচালিত সংস্থা এবং বাংলাদেশ প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (বুয়েট) এর নিকট আবেদন করিবে;\n(চ) জাহাজ বা ড্রেজার নির্মাণকারী প্রতিষ্ঠানের ঘোষণা ও আবেদন পাওয়ার পর তাহা পরীক্ষা নিরীক্ষাপূর্বক সঠিক প্রাপ্তি সাপেক্ষে International classification society অথবা এর আওতায় পরিচালিত সংস্থা জাহাজ বা ড্রেজার নির্মাণ সমাপ্ত হইয়াছে (Completion of construction certificate) মর্মে প্রত্যয়নপত্র প্রদান করিবেন;\n(ছ) অনুরূপভাবে জাহাজ বা ড্রেজার নির্মাণকারী প্রতিষ্ঠান হতে আবেদন পাওয়ার পর বুয়েট কর্তৃপক্ষ সহগ মোতাবেক কাঁচামালের ব্যবহার যথাযথ হইয়াছে কিনা তাহা নিশ্চিত হই",
+        "text_offsets": [
+          5478,
+          6026
+        ]
+      },
+      {
+        "source": {
+          "id": "20130606_150-AIN_2013_2437-Customs_2013-06-06_clause_3",
+          "clause_id": "20130606_150-AIN_2013_2437-Customs_2013-06-06_clause_3",
+          "section": "clause_3",
+          "merged_clause_id": "clause_1420",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:150/2013",
+          "document": "20130606_150-AIN_2013_2437-Customs",
+          "source_file": "customs_sros_OCR/20130606_150-AIN_2013_2437-Customs/20130606_150-AIN_2013_2437-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20130606_150-AIN_2013_2437-Customs/20130606_150-AIN_2013_2437-Customs_output.json",
+          "ocr_identifier_date": "2013-06-06",
+          "archive_date": "2013-06-06",
+          "publication_date": null,
+          "issuance_date": "2013-06-06",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8300834894180298,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "(৩) আমদানিকৃত যন্ত্রপাতি ও উপকরণ শুধু নিবন্ধিত সমুদ্রগামী অথবা অভ্যন্তরীণ পণ্যবাহী অথবা যাত্রীবাহী জাহাজ অথবা ড্রেজার প্রস্তুতকারী প্রতিষ্ঠানে ব্যবহার করিতে হইবে এবং এই মর্মে আমদানিকারক কর্তৃক ১৫০.০০ (একশত পঞ্চাশ) টাকার নন-জুডিশিয়াল স্ট্যাম্পে পরিশিষ্ট-১ অনুযায়ী একটি অঙ্গীকারনামা সংশ্লিষ্ট কমিশনার অব কাস্টমস্ এর নিকট দাখিল করিতে হইবে।",
+        "text_offsets": [
+          0,
+          336
+        ]
+      },
+      {
+        "source": {
+          "id": "20200611_130-AIN_2020_81_Customs_৩ জুন, ২০২০_clause_1",
+          "clause_id": "20200611_130-AIN_2020_81_Customs_৩ জুন, ২০২০_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_2022",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:130/2020",
+          "document": "20200611_130-AIN_2020_81_Customs",
+          "source_file": "customs_sros_OCR/20200611_130-AIN_2020_81_Customs/20200611_130-AIN_2020_81_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20200611_130-AIN_2020_81_Customs/20200611_130-AIN_2020_81_Customs_output.json",
+          "ocr_identifier_date": "2020-06-03",
+          "archive_date": "2020-06-11",
+          "publication_date": null,
+          "issuance_date": "2020-06-03",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8296228647232056,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "য় আমদানি শুল্ক, যেই পরিমাণে মূল্যভিত্তিক ৫ (পাঁচ) শতাংশের অতিরিক্ত হয় সেই পরিমাণ এবং সমুদয় মূল্য সংযোজন কর, এবং\n\n(খ) TABLE-2 এর কলাম (১) এ উল্লিখিত Heading এর আওতাভুক্ত কলাম (২) এ বর্ণিত H.S. Code এর বিপরীতে কলাম (৩) এ উল্লিখিত পণ্যের উপর আরোপণীয় আমদানি শুল্ক, যেই পরিমাণে মূল্যভিত্তিক ৫ (পাঁচ) শতাংশের অতিরিক্ত হয় সেই পরিমাণ-\n\nক্ষেত্রমত, রেগুলেটরি ডিউটি ও সম্পূরক শুল্ক, যদি থাকে, হইতে নিম্নবর্ণিত শর্তাধীনে অব্যাহতি প্রদান করিল, যথা:-\n\nTABLE-1\n\n| Heading (1) | H.S. Code (2) | Description (3) |\n| --- | --- | --- |\n| 40.16 | 4016.95.00 | Other inflatable articles of vulcanised rubber Ship launching air bag. |\n| 72.08",
+        "text_offsets": [
+          522,
+          1142
+        ]
+      },
+      {
+        "source": {
+          "id": "20240912_১২-০৯-২০২৪_clause_1",
+          "clause_id": "20240912_১২-০৯-২০২৪_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_783",
+          "title": "শর্তাবলি",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20240912",
+          "source_file": "customs_gos_OCR/20240912/20240912_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20240912/20240912_output.json",
+          "ocr_identifier_date": null,
+          "archive_date": "2024-09-12",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8277509808540344,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": "ষ্ঠানের ঘোষণা ও আবেদন পাওয়ার পর তাহা পরীক্ষা নিরীক্ষাপূর্বক সঠিক প্রাপ্তি সাপেক্ষে International classification society অথবা এর আওতায় পরিচালিত সংস্থা জাহাজ বা ড্রেজার নির্মাণ সমাপ্ত হয়েছে (Completion of construction certificate",
+        "text_offsets": [
+          3000,
+          3230
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 25.31,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 25.31,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 19820.66,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2253,
+    "completion_tokens": 102,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 1,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

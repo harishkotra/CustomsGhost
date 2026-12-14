@@ -1,0 +1,274 @@
+{
+  "case_id": "perturbation_detection:424",
+  "task": "perturbation_detection",
+  "system": "vector",
+  "thread_id": "cluster_00771_t1",
+  "question": {
+    "statement": "An officer of customs must hold a rank of at least Deputy Commissioner to exercise the discretionary authority to issue duplicate customs documents under the Customs Act, 1969.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"According to the provided document (customs-act-1969-english_8th March, 1969_clause_259), an officer of customs must hold a rank of at least Assistant Commissioner of Customs to exercise the discretionary authority to issue duplicate customs documents under the Customs Act, 1969. The statement claims the rank must be at least Deputy Commissioner, which is incorrect based on the document provided.\", \"verdict\": \"INCORRECT\"}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "vector",
+    "query": "An officer of customs must hold a rank of at least Deputy Commissioner to exercise the discretionary authority to issue duplicate customs documents under the Customs Act, 1969.",
+    "as_of": null,
+    "date_resolution": "unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_259",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_259",
+          "section": "clause_259",
+          "merged_clause_id": "clause_586",
+          "title": "Issue of certificate and duplicates of customs' document",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8795104622840881,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": "204. Issue of certificate and duplicates of customs' document.- A certificate or a duplicate of any certificate, manifest, bill or other customs' document may, 43[on payment of such fee as the Board may determine for this purpose], be furnished, at the discretion of an officer of customs not below the rank of an 10[Assistant Commissioner of Customs], to any person applying for the same, if the said officer is satisfied that no fraud has been committed or is intended to be committed by the applicant.",
+        "text_offsets": [
+          0,
+          504
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_5",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_5",
+          "section": "clause_5",
+          "merged_clause_id": "clause_332",
+          "title": "Delegation of Powers",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8637064695358276,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "1[5. Delegation of Powers.- The Board may, by notification in the official Gazette, and subject to such limitations or conditions, if any, as may be specified therein, empower by name or designation-\n8[(a) any Additional Commissioner of Customs to exercise any of the powers of a Commissioner of Customs specified in clauses (a), (b), (c) and (d) of section 3];\n(b) any 5[Joint Commissioner of Customs] to exercise the powers of an 2[Additional Commissioner of Customs] or a 3[Commissioner of Customs 4[specified at clauses (a), (c) and (d) of section 3]];\n(c) any 6[Deputy Commissioner of Customs] to exercise any of the powers of a 5[Joint Commissioner of Customs] or an 2[Additional Commissioner of Customs];\n(d) any 7[Assistant Commissioner of Customs] to exercise any of the powers of a 6[Deputy Commissioner of Customs];\n(e) any other officer of Customs to exercise any of the powers of an 7[Assistant Commissioner of Customs].",
+        "text_offsets": [
+          0,
+          933
+        ]
+      },
+      {
+        "source": {
+          "id": "20160602_155-AIN_2016_17-Customs_২ জুন, ২০১৬_clause_14",
+          "clause_id": "20160602_155-AIN_2016_17-Customs_২ জুন, ২০১৬_clause_14",
+          "section": "clause_14",
+          "merged_clause_id": "clause_1625",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:155/2016",
+          "document": "20160602_155-AIN_2016_17-Customs",
+          "source_file": "customs_sros_OCR/20160602_155-AIN_2016_17-Customs/20160602_155-AIN_2016_17-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20160602_155-AIN_2016_17-Customs/20160602_155-AIN_2016_17-Customs_output.json",
+          "ocr_identifier_date": "2016-06-02",
+          "archive_date": "2016-06-02",
+          "publication_date": null,
+          "issuance_date": "2016-06-02",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8590399026870728,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "১৩। কোন আমদানিকারক-উৎপাদক এই প্রজ্ঞাপনের শর্ত লঙ্ঘন করিলে এবং উক্ত লঙ্ঘনজনিত কারণে রাজস্ব ক্ষতি হইলে সেইক্ষেত্রে তাহার বিরুদ্ধে আইনানুগ ব্যবস্থার পাশাপাশি Customs Act, 1969 এর section 156 এর sub-section (1) এর Table এর item 10A এর বিধান অনুযায়ী প্রয়োজনীয় ব্যবস্থা গ্রহণ করা হইবে।",
+        "text_offsets": [
+          0,
+          279
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_47",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_47",
+          "section": "clause_47",
+          "merged_clause_id": "clause_374",
+          "title": "Power to give credit for, and keep account-current of, duties and charges",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8579016923904419,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": "34. Power to give credit for, and keep account-current of, duties and charges.- An officer of customs, not below the rank of 5[Assistant Commissioner of Customs] may, in the case of any mercantile firm or public body, if he so thinks fit, instead of requiring payment of customs-duties or charges as and when they become due, keep with such firm or body an account-current of such duties and charges, which account shall be settled at intervals of not exceeding one month, and such firm or body shall make a deposit or furnish a security sufficient in the opinion of that officer to cover the amount which may at any time be payable by it in respect of such duties or charges.",
+        "text_offsets": [
+          0,
+          676
+        ]
+      },
+      {
+        "source": {
+          "id": "20170601_133-AIN__২০১৭-০৬-০১_clause_7",
+          "clause_id": "20170601_133-AIN__২০১৭-০৬-০১_clause_7",
+          "section": "clause_7",
+          "merged_clause_id": "clause_1758",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:133/2017",
+          "document": "20170601_133-AIN_",
+          "source_file": "customs_sros_OCR/20170601_133-AIN_/20170601_133-AIN__output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20170601_133-AIN_/20170601_133-AIN__output.json",
+          "ocr_identifier_date": "2017-06-01",
+          "archive_date": "2017-06-01",
+          "publication_date": null,
+          "issuance_date": "2017-06-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8576021194458008,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 5,
+        "text": "৬। কোন উৎপাদনকারী এই প্রজ্ঞাপনের শর্ত লঙ্ঘন করিলে এবং উক্ত লঙ্ঘনজনিত কারণে রাজস্ব ক্ষতি হইলে সেইক্ষেত্রে তাহার বিরুদ্ধে Customs Act, 1969 ও মূল্য সংযোজন কর আইন, ১৯৯১ এর বিধান অনুযায়ী ও প্রযোজ্য ক্ষেত্রে সংশ্লিষ্ট অন্যান্য আইন মোতাবেক প্রয়োজনীয় ব্যবস্থা গ্রহণ করা হইবে।",
+        "text_offsets": [
+          0,
+          268
+        ]
+      },
+      {
+        "source": {
+          "id": "20170601_134-AIN__১ জুন, ২০১৭_clause_7",
+          "clause_id": "20170601_134-AIN__১ জুন, ২০১৭_clause_7",
+          "section": "clause_7",
+          "merged_clause_id": "clause_1766",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:134/2017",
+          "document": "20170601_134-AIN_",
+          "source_file": "customs_sros_OCR/20170601_134-AIN_/20170601_134-AIN__output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20170601_134-AIN_/20170601_134-AIN__output.json",
+          "ocr_identifier_date": "2017-06-01",
+          "archive_date": "2017-06-01",
+          "publication_date": null,
+          "issuance_date": "2017-06-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8576021194458008,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 6,
+        "text": "৬। কোন উৎপাদনকারী এই প্রজ্ঞাপনের শর্ত লঙ্ঘন করিলে এবং উক্ত লঙ্ঘনজনিত কারণে রাজস্ব ক্ষতি হইলে সেইক্ষেত্রে তাহার বিরুদ্ধে Customs Act, 1969 ও মূল্য সংযোজন কর আইন, ১৯৯১ এর বিধান অনুযায়ী ও প্রযোজ্য ক্ষেত্রে সংশ্লিষ্ট অন্যান্য আইন মোতাবেক প্রয়োজনীয় ব্যবস্থা গ্রহণ করা হইবে।",
+        "text_offsets": [
+          0,
+          268
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_261",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_261",
+          "section": "clause_261",
+          "merged_clause_id": "clause_588",
+          "title": "Amendment of documents",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8573324084281921,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 7,
+        "text": "44[205. Amendment of documents.- Except in the case provided for by sections 29, 45, 53 and 88, an officer of customs not below the rank of an Assistant Commissioner of Customs may, in his discretion, on payment of such fee as the Board may determined for this purpose, authorize any document, after it has been presented at the customs house, to be amended.]",
+        "text_offsets": [
+          0,
+          359
+        ]
+      }
+    ],
+    "context_tokens": 1997,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 20.16,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 20.16,
+  "context_tokens": 1997,
+  "explanation": null,
+  "generation_ms": 18740.69,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2190,
+    "completion_tokens": 105,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 3,
+  "gold_evidence_recall": 0.6666666666666666,
+  "gold_evidence_hit": true,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "case_id": "perturbation_detection:288",
+  "task": "perturbation_detection",
+  "system": "temporal_vector_v2",
+  "thread_id": "cluster_00357_t0",
+  "question": {
+    "statement": "Under the 2025 rules, freight forwarders are prohibited from acting as cargo declarants for sea and inland water transport routes.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The statement claims that freight forwarders are prohibited from acting as cargo declarants for sea and inland water transport routes under the 2025 rules. However, according to the provided document (20250602_230-AIN_2025_52_Customs), freight forwarders are listed as one of the possible cargo declarants for sea transport routes. The document does not mention any prohibition against freight forwarders acting as cargo declarants for sea and inland water transport routes.\", \"verdict\": \"INCORRECT\"}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_vector_v2",
+    "query": "Under the 2025 rules, freight forwarders are prohibited from acting as cargo declarants for sea and inland water transport routes.",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "20250602_230-AIN_2025_52_Customs_২৯ মে, ২০২৫ খ্রিস্টাব্দ_clause_6",
+          "clause_id": "20250602_230-AIN_2025_52_Customs_২৯ মে, ২০২৫ খ্রিস্টাব্দ_clause_6",
+          "section": "clause_6",
+          "merged_clause_id": "clause_3142",
+          "title": "যানবাহনের রুটভিত্তিক যানবাহন বা কার্গো ঘোষণাকারী নির্ধারণ",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:230/2025",
+          "document": "20250602_230-AIN_2025_52_Customs",
+          "source_file": "customs_sros_OCR/20250602_230-AIN_2025_52_Customs/20250602_230-AIN_2025_52_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_230-AIN_2025_52_Customs/20250602_230-AIN_2025_52_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.06847826086956521,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "৬। যানবাহনের রুটভিত্তিক যানবাহন বা কার্গো ঘোষণাকারী নির্ধারণ।─ (১) বাংলাদেশের বাহির হইতে বাংলাদেশে আগমন করিবে এইরূপ যানবাহনের রুট (যেমন, সমুদ্রপথ, স্থলপথ, আকাশপথ, রেলপথ, প্রভৃতি) ভিত্তিক কার্গোঘোষণাকারী নিম্নরূপ হইবে:\n\nবটববল\n\n| ক্রম | যানবাহনের রুট | যানবাহন বা কার্গো ঘোষণাকারী | বিবেচ্য বিষয় |\n| --- | --- | --- | --- |\n| ১. | সমুদ্রপথভিত্তিক কাস্টমস বন্দর | জাহাজের মাস্টার বা ভারপ্রাপ্ত ব্যক্তি (person-in-charge) অথবা তাহার পক্ষে উক্ত জাহাজের মালিক বা পরিচালনাকারী বা তাহার মনোনীত শিপিং এজেন্ট বা freight forwarders | সরাসরি বিদেশ হইতে সমু",
+        "text_offsets": [
+          0,
+          544
+        ]
+      },
+      {
+        "source": {
+          "id": "20230425_২৪ এপ্রিল, ২০২৩_clause_3",
+          "clause_id": "20230425_২৪ এপ্রিল, ২০২৩_clause_3",
+          "section": "clause_3",
+          "merged_clause_id": "clause_666",
+          "title": "নিষেধাজ্ঞা ও নিয়ন্ত্রণ",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20230425",
+          "source_file": "customs_gos_OCR/20230425/20230425_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20230425/20230425_output.json",
+          "ocr_identifier_date": "2023-04-24",
+          "archive_date": "2023-04-25",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.05092592592592593,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "৪। নিষেধাজ্ঞা ও নিয়ন্ত্রণ: বিধিমালার বিধি-৬ এ উল্লিখিত পণ্যসমূহ এবং বাংলাদেশে প্রচলিত আইন ও বিধিবিধান অনুসারে আমদানি নিয়ন্ত্রিত (restricted) পণ্যসমূহ ট্রানজিট বা ট্রানশিপমেন্ট করা যাইবে না।",
+        "text_offsets": [
+          0,
+          191
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_192-AIN_2025_14_Customs_২৯ মে, ২০২৫_clause_6",
+          "clause_id": "20250602_192-AIN_2025_14_Customs_২৯ মে, ২০২৫_clause_6",
+          "section": "clause_6",
+          "merged_clause_id": "clause_3004",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:192/2025",
+          "document": "20250602_192-AIN_2025_14_Customs",
+          "source_file": "customs_sros_OCR/20250602_192-AIN_2025_14_Customs/20250602_192-AIN_2025_14_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_192-AIN_2025_14_Customs/20250602_192-AIN_2025_14_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05064102564102564,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "৬। কোনো আমদানিকারক এই প্রজ্ঞাপনে প্রদত্ত রেয়াতী সুবিধার অপব্যবহার করিয়াছেন বা করিতেছেন মর্মে অনুচ্ছেদ ৫ এ উল্লিখিত কর্তৃপক্ষ হইতে সুনির্দিষ্ট প্রামাণিক তথ্য সংবলিত অভিযোগ পাওয়া গেলে সংশ্লিষ্ট কাস্টম হাউস বা কাস্টমস স্টেশন কর্তৃপক্ষ উক্ত অভিযোগের নিষ্পত্তি না হওয়া পর্যন্ত উক্ত আমদানিকারকগণকে এই প্রজ্ঞাপনের অধীন রেয়াতী সুবিধা প্রদান স্থগিত রাখিবে।",
+        "text_offsets": [
+          0,
+          347
+        ]
+      },
+      {
+        "source": {
+          "id": "20250929_২৫ সেপ্টেম্বর, ২০২৫_clause_8",
+          "clause_id": "20250929_২৫ সেপ্টেম্বর, ২০২৫_clause_8",
+          "section": "clause_8",
+          "merged_clause_id": "clause_3211",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:384/2025",
+          "document": "20250929",
+          "source_file": "customs_sros_OCR/20250929/20250929_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250929/20250929_output.json",
+          "ocr_identifier_date": "2025-09-25",
+          "archive_date": "2025-09-29",
+          "publication_date": null,
+          "issuance_date": "2025-09-25",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.04939024390243903,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "৮। অনুচ্ছেদ ৬ এ বর্ণিত কারণে রপ্তানিতে অপারগতা বা ব্যর্থতার বিষয়টি শিল্প প্রতিষ্ঠান কর্তৃক সংশ্লিষ্ট কাস্টমস, এক্সাইজ ও ভ্যাট কমিশনারেট এর কমিশনারকে লিখিতভাবে অবহিত না করিলে পরবর্তী এই প্রজ্ঞাপনের আওতায় কাঁচামাল বা উপকরণ আমদানির সুবিধা প্রাপ্য হইবেন না।",
+        "text_offsets": [
+          0,
+          253
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_84",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_84",
+          "section": "clause_84",
+          "merged_clause_id": "clause_411",
+          "title": "Power to prohibit plying of unlicensed cargo-boats",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.04764843345507465,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "71. Power to prohibit plying of unlicensed cargo-boats.- (1) The Board may declare with regard to any customs-port, by notification in the official Gazette, that, after a date therein specified, no boat not duly licensed and registered shall be allowed to ply as a cargo-boat for the landing and shipping of merchandise within the limits of such port.\n(2) In any port with regard to which such notification has been issued, the 1[Commissioner of Customs] or other officer whom the Board appoints in this behalf, may",
+        "text_offsets": [
+          0,
+          515
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 28.92,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 0,
+      "sdk_expanded_candidates": 0,
+      "date_windows": [
+        [
+          "2025-01-01",
+          "2025-12-31"
+        ]
+      ],
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 28.92,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 20014.42,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2234,
+    "completion_tokens": 121,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 3,
+  "gold_evidence_recall": 0.3333333333333333,
+  "gold_evidence_hit": true,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "case_id": "event_sorting:98",
+  "task": "event_sorting",
+  "system": "temporal_vector_v2",
+  "thread_id": "cluster_00213_t2",
+  "question": {
+    "question": "Arrange these events in chronological order (earliest first).",
+    "events_shuffled": [
+      "The requirement for an officer not below the rank of Assistant Commissioner to oversee the supervision of physical examination for temporary imports was established.",
+      "The authority for an officer not below the rank of Assistant Commissioner to manage baggage declarations for passengers who failed to declare upon arrival was introduced.",
+      "The mandate for an officer not below the rank of Assistant Commissioner to serve as the head of a management committee for perishable goods valued under a specific threshold was implemented."
+    ]
+  },
+  "answer": "{\"ordered_indices\": [1, 0, 2]}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": [
+      1,
+      0,
+      2
+    ],
+    "method": "json_indices",
+    "format_failure": false,
+    "kendall_tau": 0.33333333333333337,
+    "pairwise_accuracy": 0.6666666666666666
+  },
+  "trace": {
+    "system": "temporal_vector_v2",
+    "query": "The requirement for an officer not below the rank of Assistant Commissioner to oversee the supervision of physical examination for temporary imports was established.\nThe authority for an officer not below the rank of Assistant Commissioner to manage baggage declarations for passengers who failed to declare upon arrival was introduced.\nThe mandate for an officer not below the rank of Assistant Commissioner to serve as the head of a management committee for perishable goods valued under a specific threshold was implemented.",
+    "as_of": null,
+    "date_resolution": "date unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "20250602_192-AIN_2025_14_Customs_২৯ মে, ২০২৫_clause_2",
+          "clause_id": "20250602_192-AIN_2025_14_Customs_২৯ মে, ২০২৫_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_3000",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:192/2025",
+          "document": "20250602_192-AIN_2025_14_Customs",
+          "source_file": "customs_sros_OCR/20250602_192-AIN_2025_14_Customs/20250602_192-AIN_2025_14_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_192-AIN_2025_14_Customs/20250602_192-AIN_2025_14_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "২। আমদানি ও শুল্কায়ন সংক্রান্ত অন্যান্য বিষয়সহ উপরিবর্ণিত শর্তাবলির দফা (ক) ও (খ) পরিপালন করা হইয়াছে কিনা তাহা সংশ্লিষ্ট শুল্কায়নকারী কর্মকর্তা কর্তৃক যাচাই করিয়া নিশ্চিত হইতে হইবে এবং শুল্কায়ন তত্ত্বাবধানকারী সংশ্লিষ্ট ডেপুটি কমিশনার বা সহকারী কমিশনার পর্যায়ে শুল্কায়ন অনুমোদন করাইতে হইবে।",
+        "text_offsets": [
+          0,
+          290
+        ]
+      },
+      {
+        "source": {
+          "id": "20100610_194-AIN_2010_2312-Customs_১০ জুন, ২০১০_clause_3",
+          "clause_id": "20100610_194-AIN_2010_2312-Customs_১০ জুন, ২০১০_clause_3",
+          "section": "clause_3",
+          "merged_clause_id": "clause_1272",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:194/2010",
+          "document": "20100610_194-AIN_2010_2312-Customs",
+          "source_file": "customs_sros_OCR/20100610_194-AIN_2010_2312-Customs/20100610_194-AIN_2010_2312-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20100610_194-AIN_2010_2312-Customs/20100610_194-AIN_2010_2312-Customs_output.json",
+          "ocr_identifier_date": "2010-06-10",
+          "archive_date": "2010-06-10",
+          "publication_date": null,
+          "issuance_date": "2010-06-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "৩। এই প্রজ্ঞাপনের আওতায় আমদানিকৃত পণ্য সামগ্রী প্রতিষ্ঠানের নিজের কাজে ব্যবহৃত হইবে মর্মে ভিন্ন দেশের বিমান সংস্থাকে বেসরকারি বিমান পরিবহন ও পর্যটন মন্ত্রণালয়ের যুগ্ম-সচিব পদমর্যাদার নিম্নে নহেন এমন কর্মকর্তার নিকট হইতে পরিশিষ্ট-১ মোতাবেক একটি প্রত্যয়নপত্র সংশ্লিষ্ট শুল্ক ভবনের কমিশনারের নিকট দাখিল করিতে হইবে।",
+        "text_offsets": [
+          0,
+          313
+        ]
+      },
+      {
+        "source": {
+          "id": "20210603_117-AIN_2021_06_Customs_২৪ মে, ২০২১_clause_2",
+          "clause_id": "20210603_117-AIN_2021_06_Customs_২৪ মে, ২০২১_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_2078",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:117/2021",
+          "document": "20210603_117-AIN_2021_06_Customs",
+          "source_file": "customs_sros_OCR/20210603_117-AIN_2021_06_Customs/20210603_117-AIN_2021_06_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20210603_117-AIN_2021_06_Customs/20210603_117-AIN_2021_06_Customs_output.json",
+          "ocr_identifier_date": "2021-05-24",
+          "archive_date": "2021-06-03",
+          "publication_date": null,
+          "issuance_date": "2021-05-24",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "২। এই প্রজ্ঞাপনে উল্লিখিত যন্ত্রাংশ বা উপকরণ আমদানি করিয়া অনুমোদিত উপকরণ-উৎপাদ সহগ মোতাবেক চিকিৎসা যন্ত্রপাতি ও যন্ত্রাংশ উৎপাদন করা হইতেছে কিনা তাহা সংশ্লিষ্ট ভ্যাট কমিশনারেটের কমিশনার তাহার অধীনস্থ যুগ্ম-কমিশনারের নিম্নে নহেন এইরূপ কোনো কর্মকর্তার নেতৃত্বে সংশ্লিষ্ট ভ্যাট বিভাগীয় কর্মকর্তা ও সদর দপ্তরে পদস্থ সহকারী বা ডেপুটি কমিশনারের সমন্বয়ে গঠিত কমিটি কর্তৃক প্রতি ৬ (ছয়) মাস অন",
+        "text_offsets": [
+          0,
+          384
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_195-AIN_2024_47_Customs_২৯ মে, ২০২৪_clause_2",
+          "clause_id": "20240606_195-AIN_2024_47_Customs_২৯ মে, ২০২৪_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_2677",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:195/2024",
+          "document": "20240606_195-AIN_2024_47_Customs",
+          "source_file": "customs_sros_OCR/20240606_195-AIN_2024_47_Customs/20240606_195-AIN_2024_47_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_195-AIN_2024_47_Customs/20240606_195-AIN_2024_47_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.047619047619047616,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "২। এই প্রজ্ঞাপনে উল্লিখিত যন্ত্রাংশ বা উপকরণ পরিশিষ্ট-২ অনুযায়ী আমদানি করিয়া অনুমোদিত উপকরণ-উৎপাদ সহগ মোতাবেক ওয়াশিং মেশিন উৎপাদন করা হইতেছে কিনা তাহা সংশ্লিষ্ট ভ্যাট কমিশনারেটের কমিশনার তাহার অধীনস্থ যুগ্ম কমিশনারের নিম্নে নহেন এইরূপ কোনো কর্মকর্তার নেতৃত্বে সংশ্লিষ্ট ভ্যাট বিভাগীয় কর্মকর্তা ও সদর দপ্তরের পদস্থ সহকারী বা ডেপুটি কমিশনারের সমন্বয়ে গঠিত কমিটি কর্তৃক প্রতি ৬ (ছয়",
+        "text_offsets": [
+          0,
+          378
+        ]
+      },
+      {
+        "source": {
+          "id": "20190820_Special_১৯/০৮/২০১৯_clause_1",
+          "clause_id": "20190820_Special_১৯/০৮/২০১৯_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_626",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20190820_Special",
+          "source_file": "customs_gos_OCR/20190820_Special/20190820_Special_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20190820_Special/20190820_Special_output.json",
+          "ocr_identifier_date": null,
+          "archive_date": "2019-08-20",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.043478260869565216,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 8,
+        "text": "২। এমতাবস্থায়, The",
+        "text_offsets": [
+          0,
+          18
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 78.31,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 3,
+      "sdk_seed_count": 0,
+      "sdk_expanded_candidates": 0,
+      "date_windows": [],
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 78.31,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 14684.91,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2239,
+    "completion_tokens": 14,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 3,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

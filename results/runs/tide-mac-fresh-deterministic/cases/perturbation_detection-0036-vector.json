@@ -1,0 +1,245 @@
+{
+  "case_id": "perturbation_detection:36",
+  "task": "perturbation_detection",
+  "system": "vector",
+  "thread_id": "cluster_00009_t1",
+  "question": {
+    "statement": "The Value Added Tax and Supplementary Duty Act 2012 replaced the VAT Act 1991 as the primary legal basis for VAT exemptions, with the transition formalized in SRO 256/2019 dated August 5, 2019.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not contain any information about the Value Added Tax and Supplementary Duty Act 2012 or SRO 256/2019. The documents mention SROs but do not provide details about the transition from the VAT Act 1991 to the Value Added Tax and Supplementary Duty Act 2012 or the specific SRO 256/2019 dated August 5, 2019. Therefore, the statement cannot be verified as accurate based on the given documents.\", \"verdict\": \"INCORRECT\"}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "vector",
+    "query": "The Value Added Tax and Supplementary Duty Act 2012 replaced the VAT Act 1991 as the primary legal basis for VAT exemptions, with the transition formalized in SRO 256/2019 dated August 5, 2019.",
+    "as_of": null,
+    "date_resolution": "unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "20240606_191-AIN_2024_43_Customs_২৯ মে, ২০২৪_clause_2",
+          "clause_id": "20240606_191-AIN_2024_43_Customs_২৯ মে, ২০২৪_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_2660",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:191/2024",
+          "document": "20240606_191-AIN_2024_43_Customs",
+          "source_file": "customs_sros_OCR/20240606_191-AIN_2024_43_Customs/20240606_191-AIN_2024_43_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_191-AIN_2024_43_Customs/20240606_191-AIN_2024_43_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8465884923934937,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": "২। ১ ডিসেম্বর, ২০১৯ খ্রিস্টাব্দ তারিখে জারীকৃত প্রজ্ঞাপন এস.আর.ও. নং ৩৬৯-আইন/২০১৯/৫৪/কাস্টমস এতদ্দ্বারা রহিত করা হইল।",
+        "text_offsets": [
+          0,
+          117
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_213-AIN_2024_65_Customs_২৯ মে, ২০২৪_clause_13",
+          "clause_id": "20240606_213-AIN_2024_65_Customs_২৯ মে, ২০২৪_clause_13",
+          "section": "clause_13",
+          "merged_clause_id": "clause_2839",
+          "title": "সাব-কন্ট্রাক্ট",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:213/2024",
+          "document": "20240606_213-AIN_2024_65_Customs",
+          "source_file": "customs_sros_OCR/20240606_213-AIN_2024_65_Customs/20240606_213-AIN_2024_65_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_213-AIN_2024_65_Customs/20240606_213-AIN_2024_65_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8458375930786133,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "১৩। সাব-কন্ট্রাক্ট।– (১) কাঁচামালের বন্ডিং মেয়াদ থাকা সাপেক্ষে রপ্তানি প্রক্রিয়াকরণ অঞ্চল, অর্থনৈতিক অঞ্চল এবং স্থানীয় ট্যারিফ এলাকার যে কোনো স্থানে অবস্থিত দুইটি বন্ড লাইসেন্সধারী প্রতিষ্ঠানের মধ্যে পারস্পরিক চুক্তির ভিত্তিতে (সাব-কন্ট্রাক্ট) নিম্নবর্ণিত শর্ত পূরণ সাপেক্ষে কাঁচামালের আন্তঃবন্ড স্থানান্তর অনুমোদন করা যাইবে, যথা:-\n(ক) আমদানিকৃত উপকরণের মূল স্বত্বাধিকারী এবং চুক্তিবদ্ধ উৎপাদনকারীর মধ্যে সম্পাদিত চুক্তি দেশে বলবৎ The Contract Act, 1872 (Act No. IX OF 1872) এর বিধি বিধান অনুসরণপূর্বক সম্প",
+        "text_offsets": [
+          0,
+          506
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_176-AIN_2024_28_Customs_২৯ মে, ২০২৪_clause_2",
+          "clause_id": "20240606_176-AIN_2024_28_Customs_২৯ মে, ২০২৪_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_2639",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:176/2024",
+          "document": "20240606_176-AIN_2024_28_Customs",
+          "source_file": "customs_sros_OCR/20240606_176-AIN_2024_28_Customs/20240606_176-AIN_2024_28_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_176-AIN_2024_28_Customs/20240606_176-AIN_2024_28_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8422884941101074,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "২। ৩ জুন, ২০২১ খ্রিস্টাব্দ তারিখে জারীকৃত প্রজ্ঞাপন এস.আর.ও. নং ১২১-আইন/২০২১/১০/কাস্টমস এতদ্দ্বারা রহিত করা হইল।",
+        "text_offsets": [
+          0,
+          112
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_203-AIN_2025_25_Customs_২৯ মে, ২০২৫_clause_2",
+          "clause_id": "20250602_203-AIN_2025_25_Customs_২৯ মে, ২০২৫_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_3048",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:203/2025",
+          "document": "20250602_203-AIN_2025_25_Customs",
+          "source_file": "customs_sros_OCR/20250602_203-AIN_2025_25_Customs/20250602_203-AIN_2025_25_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_203-AIN_2025_25_Customs/20250602_203-AIN_2025_25_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8420709371566772,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": "২। ৩ জুন, ২০২০ খ্রিস্টাব্দে জারীকৃত প্রজ্ঞাপন এস.আর.ও. নং- ১২৮-আইন/২০২০/৭৯/কাস্টমস এতদ্দ্বারা রহিত করা হইল।",
+        "text_offsets": [
+          0,
+          107
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_198-AIN_2025_20_Customs_২৯ মে, ২০২৫_clause_2",
+          "clause_id": "20250602_198-AIN_2025_20_Customs_২৯ মে, ২০২৫_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_3033",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:198/2025",
+          "document": "20250602_198-AIN_2025_20_Customs",
+          "source_file": "customs_sros_OCR/20250602_198-AIN_2025_20_Customs/20250602_198-AIN_2025_20_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_198-AIN_2025_20_Customs/20250602_198-AIN_2025_20_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8418276906013489,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 5,
+        "text": "২। ৩ জুন, ২০২০ তারিখে জারীকৃত প্রজ্ঞাপন এস.আর.ও. নং ১২৯-আইন/২০২০/৮০/কাস্টমস এতদ্দ্বারা রহিত করা হইল।",
+        "text_offsets": [
+          0,
+          100
+        ]
+      },
+      {
+        "source": {
+          "id": "20220609_124-AIN_2022_72_Customs_১ জুন, ২০২২_clause_1",
+          "clause_id": "20220609_124-AIN_2022_72_Customs_১ জুন, ২০২২_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_2200",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:124/2022",
+          "document": "20220609_124-AIN_2022_72_Customs",
+          "source_file": "customs_sros_OCR/20220609_124-AIN_2022_72_Customs/20220609_124-AIN_2022_72_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20220609_124-AIN_2022_72_Customs/20220609_124-AIN_2022_72_Customs_output.json",
+          "ocr_identifier_date": "2022-06-01",
+          "archive_date": "2022-06-09",
+          "publication_date": null,
+          "issuance_date": "2022-06-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8413635492324829,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 6,
+        "text": "3889 111x111x84 dome camera gift, Turret5-Fixing Shell, Enclosure |\n| 84.70 | 8470.10.00 | Calculating machines and pocket-size data recording, reproducing and displaying machines with calculating functions; accounting machines, postage-franking machines, ticket issuing machines and similar machines, incorporating a calculating device, cash registers |\n| 84.73 | 8473.30.00 | CCD LENS Module; |\n|  | 8473.40.00 | ATM parts (Includes EPP/Midbox etc) |\n| 85.05 | 8505.19.00 | MAGNET FOR SPEAKER, MAGNET |\n| 85.17 | 8517.79.00 | Loaded Printed Circuit Board/ PCB Assembled/ Mother Board for Camera,PCB Assembled/ Mother Board for DVR/NBR |\n| 85.18 | 8518.90.00 | PARTS & COMPONENTS FOR SPEAKER, WOOFER, TWEETER, DIAFARM, HORN, NTC, CROSSOVER, FM MOUDLE, BT MOUDLE, SUBWOOFER |\n| 85.23 | 852",
+        "text_offsets": [
+          2184,
+          2973
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 58.75,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [
+        "sro:256/2019"
+      ],
+      "excluded_count": 0,
+      "comparison_query": true
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 58.75,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 19959.09,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2275,
+    "completion_tokens": 127,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 6,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

@@ -1,0 +1,226 @@
+{
+  "case_id": "temporal_mcq:133",
+  "task": "temporal_mcq",
+  "system": "temporal_vector_v2",
+  "thread_id": "cluster_00115_t2",
+  "question": {
+    "question": "What requirement was introduced on 2013-06-06 regarding the construction of vessels or dredgers using imported machinery?",
+    "options": [
+      "Importers must pay a flat fee to the Customs Authority",
+      "Importers must obtain expert certification from BUET's Naval Architecture and Marine Engineering Department",
+      "Importers must use a government-approved bonded warehouse for all construction materials",
+      "Importers are exempt from all charges if they use local engineering expertise"
+    ]
+  },
+  "answer": "{\"reasoning\": \"The documents indicate that importers must obtain expert certification from BUET's Naval Architecture and Marine Engineering Department regarding the quantity and use of imported machinery in the construction of vessels or dredgers. This is clearly stated in clause 4 of the provided documents.\", \"choice_index\": 1}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": 1,
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_vector_v2",
+    "query": "What requirement was introduced on 2013-06-06 regarding the construction of vessels or dredgers using imported machinery?",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "20130606_150-AIN_2013_2437-Customs_2013-06-06_clause_3",
+          "clause_id": "20130606_150-AIN_2013_2437-Customs_2013-06-06_clause_3",
+          "section": "clause_3",
+          "merged_clause_id": "clause_1420",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:150/2013",
+          "document": "20130606_150-AIN_2013_2437-Customs",
+          "source_file": "customs_sros_OCR/20130606_150-AIN_2013_2437-Customs/20130606_150-AIN_2013_2437-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20130606_150-AIN_2013_2437-Customs/20130606_150-AIN_2013_2437-Customs_output.json",
+          "ocr_identifier_date": "2013-06-06",
+          "archive_date": "2013-06-06",
+          "publication_date": null,
+          "issuance_date": "2013-06-06",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.07261904761904761,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "(৩) আমদানিকৃত যন্ত্রপাতি ও উপকরণ শুধু নিবন্ধিত সমুদ্রগামী অথবা অভ্যন্তরীণ পণ্যবাহী অথবা যাত্রীবাহী জাহাজ অথবা ড্রেজার প্রস্তুতকারী প্রতিষ্ঠানে ব্যবহার করিতে হইবে এবং এই মর্মে আমদানিকারক কর্তৃক ১৫০.০০ (একশত পঞ্চাশ) টাকার নন-জুডিশিয়াল স্ট্যাম্পে পরিশিষ্ট-১ অনুযায়ী একটি অঙ্গীকারনামা সংশ্লিষ্ট কমিশনার অব কাস্টমস্ এর নিকট দাখিল করিতে হইবে।",
+        "text_offsets": [
+          0,
+          336
+        ]
+      },
+      {
+        "source": {
+          "id": "20130606_150-AIN_2013_2437-Customs_2013-06-06_clause_1",
+          "clause_id": "20130606_150-AIN_2013_2437-Customs_2013-06-06_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_1418",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:150/2013",
+          "document": "20130606_150-AIN_2013_2437-Customs",
+          "source_file": "customs_sros_OCR/20130606_150-AIN_2013_2437-Customs/20130606_150-AIN_2013_2437-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20130606_150-AIN_2013_2437-Customs/20130606_150-AIN_2013_2437-Customs_output.json",
+          "ocr_identifier_date": "2013-06-06",
+          "archive_date": "2013-06-06",
+          "publication_date": null,
+          "issuance_date": "2013-06-06",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.062037037037037036,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "(১) আমদানিকারক প্রতিষ্ঠানকে মূল্য সংযোজন কর (মূসক) নিবন্ধিত সমুদ্রগামী অথবা অভ্যন্তরীণ পণ্যবাহী অথবা যাত্রীবাহী জাহাজ অথবা ড্রেজার প্রস্তুতকারী প্রতিষ্ঠান হইতে হইবে।",
+        "text_offsets": [
+          0,
+          165
+        ]
+      },
+      {
+        "source": {
+          "id": "20130606_150-AIN_2013_2437-Customs_2013-06-06_clause_4",
+          "clause_id": "20130606_150-AIN_2013_2437-Customs_2013-06-06_clause_4",
+          "section": "clause_4",
+          "merged_clause_id": "clause_1421",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:150/2013",
+          "document": "20130606_150-AIN_2013_2437-Customs",
+          "source_file": "customs_sros_OCR/20130606_150-AIN_2013_2437-Customs/20130606_150-AIN_2013_2437-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20130606_150-AIN_2013_2437-Customs/20130606_150-AIN_2013_2437-Customs_output.json",
+          "ocr_identifier_date": "2013-06-06",
+          "archive_date": "2013-06-06",
+          "publication_date": null,
+          "issuance_date": "2013-06-06",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.059482758620689656,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "(৪) প্রতিটি জাহাজ/ড্রেজার নির্মাণে আমদানিকৃত যন্ত্রপাতি ও উপকরণ কি পরিমাণে ব্যবহৃত হইয়াছে সেই বিষয়ে বাংলাদেশ প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় (BUET) এর Naval Architect & Marine Department এর বিশেষজ্ঞ দলের (expert team) লিখিত মতামত গ্রহণপূর্বক উহা সংশ্লিষ্ট কাস্টম হাউস/স্টেশন এবং কাস্টমস্, এক্সাইজ ও ভ্যাট বিভাগীয় কর্মকর্তাকে আমদানিকারক কর্তৃক লিখিতভাবে অবহিত করিতে হইবে এবং এই ক্ষেত্রে প্রযোজ্য চার্জ/ফি সহ সকল ব্যয় আমদানিকারককে বহন করিতে হইবে।",
+        "text_offsets": [
+          0,
+          446
+        ]
+      },
+      {
+        "source": {
+          "id": "20130606_150-AIN_2013_2437-Customs_2013-06-06_clause_5",
+          "clause_id": "20130606_150-AIN_2013_2437-Customs_2013-06-06_clause_5",
+          "section": "clause_5",
+          "merged_clause_id": "clause_1422",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:150/2013",
+          "document": "20130606_150-AIN_2013_2437-Customs",
+          "source_file": "customs_sros_OCR/20130606_150-AIN_2013_2437-Customs/20130606_150-AIN_2013_2437-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20130606_150-AIN_2013_2437-Customs/20130606_150-AIN_2013_2437-Customs_output.json",
+          "ocr_identifier_date": "2013-06-06",
+          "archive_date": "2013-06-06",
+          "publication_date": null,
+          "issuance_date": "2013-06-06",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05131578947368421,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "(৫) পণ্যচালান খালাসের ১ (এক) বৎসরের মধ্যে আমদানিকৃত পণ্যসমূহ নিবন্ধিত সমুদ্রগামী অথবা অভ্যন্তরীণ পণ্যবাহী অথবা যাত্রীবাহী জাহাজ অথবা ড্রেজার প্রস্তুতকারী প্রতিষ্ঠানে ব্যবহার করা হইয়াছে কি না উহা সংশ্লিষ্ট কাস্টমস্, এক্সাইজ ও ভ্যাট বিভাগীয় কর্মকর্তা কর্তৃক শর্ত (৪) অনুযায়ী প্রাপ্ত মতামত বিবেচনা ও সরেজমিনে প্রতিষ্ঠান তদন্তপূর্বক স্বীয় স্বাক্ষরে পরিশিষ্ট-২ অনুযায়ী সরেজমিনে তদন্তের পরবর্তী ৩০ (ত্রিশ) দিনের মধ্যে একটি প্রত্যায়নপত্র সংশ্লিষ্ট কমিশনার অব কাস্টমস্ বরাবর প্রেরণ কর",
+        "text_offsets": [
+          0,
+          476
+        ]
+      },
+      {
+        "source": {
+          "id": "20240912_১২-০৯-২০২৪_clause_1",
+          "clause_id": "20240912_১২-০৯-২০২৪_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_783",
+          "title": "শর্তাবলি",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20240912",
+          "source_file": "customs_gos_OCR/20240912/20240912_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20240912/20240912_output.json",
+          "ocr_identifier_date": null,
+          "archive_date": "2024-09-12",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.0435777543572642,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 7,
+        "text": "হয়েছে (Completion of construction certificate) মর",
+        "text_offsets": [
+          3184,
+          3234
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 29.6,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 0,
+      "sdk_expanded_candidates": 0,
+      "date_windows": [
+        [
+          "2013-06-06",
+          "2013-06-06"
+        ]
+      ],
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 29.6,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 17638.76,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2259,
+    "completion_tokens": 63,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 1,
+  "gold_evidence_recall": 1.0,
+  "gold_evidence_hit": true,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

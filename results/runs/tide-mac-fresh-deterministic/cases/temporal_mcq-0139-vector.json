@@ -1,0 +1,186 @@
+{
+  "case_id": "temporal_mcq:139",
+  "task": "temporal_mcq",
+  "system": "vector",
+  "thread_id": "cluster_00145_t1",
+  "question": {
+    "question": "When was the Authorized Economic Operator (AEO) committee formally established under the Customs Act 2023?",
+    "options": [
+      "29 May 2024",
+      "13 June 2024",
+      "5 June 2014",
+      "15 Jaistha 1431"
+    ]
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not specify the exact date of establishment for the Authorized Economic Operator (AEO) committee under the Customs Act 2023. However, the closest relevant date mentioned is 28 June 2018, which is related to the definition of AEO under a previous act. Given the options, the most plausible date would be 15 Jaistha 1431, which corresponds to a date in the Bengali calendar that might be used for official purposes in Bangladesh.\", \"choice_index\": 3}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": 3,
+    "format_failure": false
+  },
+  "trace": {
+    "system": "vector",
+    "query": "When was the Authorized Economic Operator (AEO) committee formally established under the Customs Act 2023?",
+    "as_of": null,
+    "date_resolution": "unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "metadata_96",
+          "clause_id": "metadata_11",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "অধ্যায়-৭ অথরাইজড ইকোনমিক অপারেটর (AEO)",
+          "kind": "metadata",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20230927",
+          "source_file": "customs_gos_OCR/20230927/20230927_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20230927/20230927_output.json",
+          "ocr_identifier_date": "2023-10-10",
+          "archive_date": "2023-09-27",
+          "publication_date": null,
+          "issuance_date": "2023-09-27",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8709835410118103,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": "কাস্টমস পোস্ট ক্লিয়ারেন্স অডিট ম্যানুয়াল, ২০২৩\nঅধ্যায়-৭\nঅথরাইজড ইকোনমিক অপারেটর (AEO)",
+        "text_offsets": [
+          0,
+          88
+        ]
+      },
+      {
+        "source": {
+          "id": "20180628_214-AIN_2018_37_Customs_28 June, 2018_clause_2",
+          "clause_id": "20180628_214-AIN_2018_37_Customs_28 June, 2018_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_1878",
+          "title": "সংজ্ঞা",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:214/2018",
+          "document": "20180628_214-AIN_2018_37_Customs",
+          "source_file": "customs_sros_OCR/20180628_214-AIN_2018_37_Customs/20180628_214-AIN_2018_37_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20180628_214-AIN_2018_37_Customs/20180628_214-AIN_2018_37_Customs_output.json",
+          "ocr_identifier_date": "2018-06-28",
+          "archive_date": "2018-06-28",
+          "publication_date": null,
+          "issuance_date": "2018-06-28",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.843470573425293,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "২। সংজ্ঞা।— (১) বিষয় বা প্রসঙ্গের পরিপন্থী কিছু না থাকিলে, এই বিধিমালাতে,—\n(ক) “অথরাইজড ইকোনমিক অপারেটর (AEO)” অর্থ বিধি ৮ এর অধীন কমিশনারের নিকট হইতে স্বীকৃতি সনদপ্রাপ্ত কোন অথরাইজড ইকোনমিক অপারেটর (AEO);\n(খ) “আইন” অর্থ Customs Act, 1969 (Act No. IV of 1969);\n(গ) “আবেদন” অর্থ বিধি ৬ এর অধীন ফরম-ক মোতাবেক দাখিলকৃত কোন আবেদন;\n(ঘ) “আবেদনকারী” অর্থ আইনের আওতায় কাস্টমস সংশ্লিষ্ট কার্যক্রম পরিচালনাকারী এমন কোন ইকোনমিক অপারেটর যিনি অথরাইজড ইকোনমিক অপারেটর (AEO) হিসাবে স্বীকৃতি সনদ প্রাপ্তির লক্ষ্যে বিধি ৬ এর অধীন আবেদ",
+        "text_offsets": [
+          0,
+          519
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_116",
+          "clause_id": "metadata_4",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "ভূমিকা",
+          "kind": "metadata",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8390007019042969,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "ভূমিকা\nঅথরাইজড ইকোনমিক অপারেটর (AEO) ব্যবস্থা হলো কাস্টমস এবং ব্যবসায়ের মধ্যে একটি সহযোগিতামূলক অংশীদারিত্ব যেখানে দীর্ঘদিন ধরে উত্তমচর্চাকারী ও বিশ্বস্ত প্রতিষ্ঠানের আমদানি ও রপ্তানি পণ্যচালান খালাস ও ছাড়ের ক্ষেত্রে বিশেষ সুবিধা প্রদান করা হয়ে থাকে। World Customs Organization প্রণীত SAFE Framework of Standard এর Pillar II: Customs to Business হলো অথরাইজড ইকোনমিক অপারেটর ব্যবস্থার মূল ভিত্তি। এছাড়া, World Trade Organization-Trade Facilitation Agreement (TFA) এর Article 7.7: Authorized Operator-এ উক্ত ব্যবস্থার আওতায় প্রযোজ্য পরিচালন শর্তাবলি, সুবিধাদি ও অন্যান্য বিষয়াদি বর্ণনা করা হয়েছে। বাংলাদেশ উক্ত আন্তর্জাতিক দলিল (instrument",
+        "text_offsets": [
+          0,
+          637
+        ]
+      },
+      {
+        "source": {
+          "id": "20180628_214-AIN_2018_37_Customs_28 June, 2018_clause_3",
+          "clause_id": "20180628_214-AIN_2018_37_Customs_28 June, 2018_clause_3",
+          "section": "clause_3",
+          "merged_clause_id": "clause_1879",
+          "title": "অথরাইজড ইকোনমিক অপারেটর (AEO) কমিটি",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:214/2018",
+          "document": "20180628_214-AIN_2018_37_Customs",
+          "source_file": "customs_sros_OCR/20180628_214-AIN_2018_37_Customs/20180628_214-AIN_2018_37_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20180628_214-AIN_2018_37_Customs/20180628_214-AIN_2018_37_Customs_output.json",
+          "ocr_identifier_date": "2018-06-28",
+          "archive_date": "2018-06-28",
+          "publication_date": null,
+          "issuance_date": "2018-06-28",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8356448411941528,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": "৩। অথরাইজড ইকোনমিক অপারেটর (AEO) কমিটি।— (১) নিম্নবর্ণিত সদস্য সমন্বয়ে অথরাইজড ইকোনমিক অপারেটর (AEO) কমিটি নামে একটি কমিটি থাকিবে, যথা:—\n(ক) কমিশনার, যিনি ইহার সভাপতি হইবেন;\n(খ) অথরাইজড ইকোনমিক অপারেটর (AEO) সংশ্লিষ্ট বোর্ডের প্রথম সচিব;\n(গ) কমিশনার কর্তৃক মনোনীত কাস্টমস মূল্যায়ন ও অভ্যন্তরীণ নিরীক্ষা কমিশনারেটের একজন অতিরিক্ত বা যুগ্ম-কমিশনার;\n(ঘ) মহাপরিচালক, কাস্টমস গোয়েন্দা ও তদন্ত অধিদপ্তর কর্তৃক মনোনীত উহার একজন অতিরিক্ত মহাপরিচালক বা যুগ্ম-পরিচালক; এবং\n(ঙ) কমিশনার কর্তৃ",
+        "text_offsets": [
+          0,
+          483
+        ]
+      }
+    ],
+    "context_tokens": 2046,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 17.49,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 17.49,
+  "context_tokens": 2046,
+  "explanation": null,
+  "generation_ms": 21576.44,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2253,
+    "completion_tokens": 118,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 1,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

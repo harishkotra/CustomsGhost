@@ -1,0 +1,274 @@
+{
+  "case_id": "perturbation_detection:310",
+  "task": "perturbation_detection",
+  "system": "vector",
+  "thread_id": "cluster_00389_t1",
+  "question": {
+    "statement": "The 2023-09-27 PCA Audit Guidelines state that the final audit report must include specific elements detailed in the fourth appendix.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not contain any information about the 2023-09-27 PCA Audit Guidelines or a requirement for a final audit report to include specific elements detailed in the fourth appendix. The closest document to PCA Audit Guidelines is Document 6, but it does not mention any specific elements or appendices for a final audit report.\", \"verdict\": \"INCORRECT\"}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "vector",
+    "query": "The 2023-09-27 PCA Audit Guidelines state that the final audit report must include specific elements detailed in the fourth appendix.",
+    "as_of": null,
+    "date_resolution": "unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_121",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_121",
+          "section": "clause_121",
+          "merged_clause_id": "clause_911",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8645031452178955,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": "৬. নিরীক্ষাকালে যতদূর সম্ভব কাস্টমস পোস্ট ক্লিয়ারেন্স অডিট ম্যানুয়াল, ২০২৩ অনুসরণ করতে হবে।",
+        "text_offsets": [
+          0,
+          91
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_149",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_149",
+          "section": "clause_149",
+          "merged_clause_id": "clause_939",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8634569644927979,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "৪. আপিলের বিষয়ে বোর্ড কর্তৃক প্রদত্ত সিদ্ধান্ত চূড়ান্ত বলে গণ্য হবে।\n\n",
+        "text_offsets": [
+          0,
+          70
+        ]
+      },
+      {
+        "source": {
+          "id": "20160602_148-AIN_2016_10-Customs_২ জুন, ২০১৬_clause_3",
+          "clause_id": "20160602_148-AIN_2016_10-Customs_২ জুন, ২০১৬_clause_3",
+          "section": "clause_3",
+          "merged_clause_id": "clause_1592",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:148/2016",
+          "document": "20160602_148-AIN_2016_10-Customs",
+          "source_file": "customs_sros_OCR/20160602_148-AIN_2016_10-Customs/20160602_148-AIN_2016_10-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20160602_148-AIN_2016_10-Customs/20160602_148-AIN_2016_10-Customs_output.json",
+          "ocr_identifier_date": "2016-06-02",
+          "archive_date": "2016-06-02",
+          "publication_date": null,
+          "issuance_date": "2016-06-02",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8612819314002991,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "(২) বিল অব এন্ট্রি দাখিলকালে যথাযথ মূল্যসংযোজন কর (মূসক) কর্তৃপক্ষ কর্তৃক মূসক বিধিমালার অনুমোদিত মূসক-৭ ফরম অথবা কাঁচামালের আবশ্যকতা সংক্রান্ত দলিলাদির সত্যায়িত কপি সংযুক্ত করিতে হইবে।",
+        "text_offsets": [
+          0,
+          186
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_36",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_36",
+          "section": "clause_36",
+          "merged_clause_id": "clause_826",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8605830669403076,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": "৮. মূল্যায়নকারী টিম সংগৃহীত যাবতীয় তথ্য পরিশিষ্ট ৪.৪ এর চেকলিস্ট মোতাবেক যাচাই ও মূল্যায়ন করবে।",
+        "text_offsets": [
+          0,
+          95
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_192-AIN_2025_14_Customs_২৯ মে, ২০২৫_clause_8",
+          "clause_id": "20250602_192-AIN_2025_14_Customs_২৯ মে, ২০২৫_clause_8",
+          "section": "clause_8",
+          "merged_clause_id": "clause_3006",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:192/2025",
+          "document": "20250602_192-AIN_2025_14_Customs",
+          "source_file": "customs_sros_OCR/20250602_192-AIN_2025_14_Customs/20250602_192-AIN_2025_14_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_192-AIN_2025_14_Customs/20250602_192-AIN_2025_14_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8594232797622681,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 5,
+        "text": "৮। অনুচ্ছেদ ৬ এ উল্লিখিত অভিযোগ চূড়ান্তভাবে প্রমাণিত হইলে অপব্যবহারজনিত রেয়াতের সহিত সংশ্লিষ্ট শুল্ক ও কর আদায় ছাড়াও কাস্টমস আইন, ২০২৩ এর ধারা ১৭১ এর উপ-ধারা (১) এর টেবিল এর ক্রমিক ৮ এর বিধান অনুযায়ী ব্যবস্থা গ্রহণ করা যাইবে।",
+        "text_offsets": [
+          0,
+          225
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_93",
+          "clause_id": "metadata_8",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "অধ্যায়-৪ রিস্ক ম্যানেজমেন্ট এর ভিত্তিতে অডিটের জন্য ব্যক্তি/প্রতিষ্ঠান নির্বাচন কৌশল",
+          "kind": "metadata",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20230927",
+          "source_file": "customs_gos_OCR/20230927/20230927_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20230927/20230927_output.json",
+          "ocr_identifier_date": "2023-10-10",
+          "archive_date": "2023-09-27",
+          "publication_date": null,
+          "issuance_date": "2023-09-27",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8583081960678101,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 6,
+        "text": "কাস্টমস পোস্ট ক্লিয়ারেন্স অডিট ম্যানুয়াল, ২০২৩\nঅধ্যায়-৪\nরিস্ক ম্যানেজমেন্ট এর ভিত্তিতে অডিটের জন্য ব্যক্তি/প্রতিষ্ঠান নির্বাচন কৌশল",
+        "text_offsets": [
+          0,
+          134
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_111",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_111",
+          "section": "clause_111",
+          "merged_clause_id": "clause_901",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8581919074058533,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 7,
+        "text": "২২. মনোনীত কর্মকর্তা মনোনয়ন প্রাপ্তির ৩ (তিন) কার্যদিবসের মধ্যে প্রতিষ্ঠানের অজ্ঞানে আমদানি পণ্য বা রপ্তানিব্য পণ্য কায়িক পরীক্ষা করে পরিশিষ্ট ৭.৫ অনুসারে কায়িক পরীক্ষণ প্রতিবেদন সংশ্লিষ্ট বিভাগীয় কর্মকর্তা বরাবর প্রেরণ করবে।",
+        "text_offsets": [
+          0,
+          225
+        ]
+      }
+    ],
+    "context_tokens": 1915,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 55.12,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 55.12,
+  "context_tokens": 1915,
+  "explanation": null,
+  "generation_ms": 17189.65,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2086,
+    "completion_tokens": 86,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 1,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

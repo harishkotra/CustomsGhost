@@ -1,0 +1,274 @@
+{
+  "case_id": "perturbation_detection:244",
+  "task": "perturbation_detection",
+  "system": "vector",
+  "thread_id": "cluster_00300_t1",
+  "question": {
+    "statement": "Under Section 16 of the Customs Act, 1969, the Government is empowered to prohibit or regulate the import and export of specific goods via air, sea, or land routes.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The statement accurately reflects Section 16 of the Customs Act, 1969, as provided in Document 2. The Government indeed has the power to prohibit or restrict the importation and exportation of specified goods via air, sea, or land routes. The wording and scope of the statement match the regulation provided in the document.\", \"verdict\": \"CORRECT\"}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": "CORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "vector",
+    "query": "Under Section 16 of the Customs Act, 1969, the Government is empowered to prohibit or regulate the import and export of specific goods via air, sea, or land routes.",
+    "as_of": null,
+    "date_resolution": "unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "metadata_63",
+          "clause_id": "metadata_3",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "",
+          "kind": "metadata",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20190121",
+          "source_file": "customs_gos_OCR/20190121/20190121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20190121/20190121_output.json",
+          "ocr_identifier_date": null,
+          "archive_date": "2019-01-21",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8734006881713867,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": "আমদানিকৃত বা রপ্তানিকৃত অখালাসকৃত বা চোরাচালানের অভিযোগে আটককৃত এবং রাষ্ট্রের অনুকূলে বাজেয়াপ্তকৃত পণ্যের নিষ্পত্তি সংক্রান্ত ইতোপূর্বের সকল আদেশ বাতিলপূর্বক Customs Act, 1969 এর Section 219 (B) এ প্রদত্ত ক্ষমতাবলে এ আদেশ জারি করা হলো।",
+        "text_offsets": [
+          0,
+          236
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_16",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_16",
+          "section": "clause_16",
+          "merged_clause_id": "clause_343",
+          "title": "Power to prohibit or restrict importation and exportation of goods",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8713306188583374,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "16. Power to prohibit or restrict importation and exportation of goods.- The 2[Government] may, from time to time, by notification in the official Gazette, prohibit or restrict the bringing into or taking out of 3[Bangladesh] of any goods of specified description by air, sea or land.",
+        "text_offsets": [
+          0,
+          284
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_180",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_180",
+          "section": "clause_180",
+          "merged_clause_id": "clause_507",
+          "title": "Application of certain provisions of this Act to coastal goods",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8667530417442322,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "154. Application of certain provisions of this Act to coastal goods.- (1) Sections 64, 65 and 66 shall, so far as may be, apply to coastal goods as they apply to imported goods or goods for export.\n(2) Section 48 and 60 shall, so far as may be, apply to vessels carrying coastal goods as they apply to vessels carrying imported goods or goods for export.\n(3) The 1[Government] may, by notification in the official Gazette, direct that all or any of the other provisions of Chapter VII and the provisions of section 78 shall apply to coastal goods or vessels carrying coastal goods with such exceptions and modifications, if any, as may be specified in the notification.",
+        "text_offsets": [
+          0,
+          669
+        ]
+      },
+      {
+        "source": {
+          "id": "20170601_133-AIN__২০১৭-০৬-০১_clause_7",
+          "clause_id": "20170601_133-AIN__২০১৭-০৬-০১_clause_7",
+          "section": "clause_7",
+          "merged_clause_id": "clause_1758",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:133/2017",
+          "document": "20170601_133-AIN_",
+          "source_file": "customs_sros_OCR/20170601_133-AIN_/20170601_133-AIN__output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20170601_133-AIN_/20170601_133-AIN__output.json",
+          "ocr_identifier_date": "2017-06-01",
+          "archive_date": "2017-06-01",
+          "publication_date": null,
+          "issuance_date": "2017-06-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8652137517929077,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": "৬। কোন উৎপাদনকারী এই প্রজ্ঞাপনের শর্ত লঙ্ঘন করিলে এবং উক্ত লঙ্ঘনজনিত কারণে রাজস্ব ক্ষতি হইলে সেইক্ষেত্রে তাহার বিরুদ্ধে Customs Act, 1969 ও মূল্য সংযোজন কর আইন, ১৯৯১ এর বিধান অনুযায়ী ও প্রযোজ্য ক্ষেত্রে সংশ্লিষ্ট অন্যান্য আইন মোতাবেক প্রয়োজনীয় ব্যবস্থা গ্রহণ করা হইবে।",
+        "text_offsets": [
+          0,
+          268
+        ]
+      },
+      {
+        "source": {
+          "id": "20170601_134-AIN__১ জুন, ২০১৭_clause_7",
+          "clause_id": "20170601_134-AIN__১ জুন, ২০১৭_clause_7",
+          "section": "clause_7",
+          "merged_clause_id": "clause_1766",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:134/2017",
+          "document": "20170601_134-AIN_",
+          "source_file": "customs_sros_OCR/20170601_134-AIN_/20170601_134-AIN__output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20170601_134-AIN_/20170601_134-AIN__output.json",
+          "ocr_identifier_date": "2017-06-01",
+          "archive_date": "2017-06-01",
+          "publication_date": null,
+          "issuance_date": "2017-06-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8652137517929077,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 5,
+        "text": "৬। কোন উৎপাদনকারী এই প্রজ্ঞাপনের শর্ত লঙ্ঘন করিলে এবং উক্ত লঙ্ঘনজনিত কারণে রাজস্ব ক্ষতি হইলে সেইক্ষেত্রে তাহার বিরুদ্ধে Customs Act, 1969 ও মূল্য সংযোজন কর আইন, ১৯৯১ এর বিধান অনুযায়ী ও প্রযোজ্য ক্ষেত্রে সংশ্লিষ্ট অন্যান্য আইন মোতাবেক প্রয়োজনীয় ব্যবস্থা গ্রহণ করা হইবে।",
+        "text_offsets": [
+          0,
+          268
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-bangla_৮ই মার্চ, ১৯৬৯_clause_16",
+          "clause_id": "customs-act-1969-bangla_৮ই মার্চ, ১৯৬৯_clause_16",
+          "section": "clause_16",
+          "merged_clause_id": "clause_20",
+          "title": "পণ্য আমদানি এবং রপ্তানি নিষিদ্ধ অথবা নিয়ন্ত্রণ করার ক্ষমতা",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-bangla",
+          "source_file": "customs_acts_OCR/customs-act-1969-bangla/customs-act-1969-bangla_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-bangla/customs-act-1969-bangla_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8620727062225342,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 6,
+        "text": "১৬। পণ্য আমদানি এবং রপ্তানি নিষিদ্ধ অথবা নিয়ন্ত্রণ করার ক্ষমতা।— সরকার, সময়ে সময়ে, সরকারী গেজেটে প্রজ্ঞাপন দ্বারা, কোন নির্দিষ্ট বর্ণনার পণ্য বিমান, সমুদ্র অথবা স্থলপথে বাংলাদেশের অভ্যন্তরে আনা অথবা বাংলাদেশের বাহিরে নেওয়া নিষিদ্ধ অথবা নিয়ন্ত্রণ করিতে পারিবে।",
+        "text_offsets": [
+          0,
+          259
+        ]
+      },
+      {
+        "source": {
+          "id": "20160602_155-AIN_2016_17-Customs_২ জুন, ২০১৬_clause_14",
+          "clause_id": "20160602_155-AIN_2016_17-Customs_২ জুন, ২০১৬_clause_14",
+          "section": "clause_14",
+          "merged_clause_id": "clause_1625",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:155/2016",
+          "document": "20160602_155-AIN_2016_17-Customs",
+          "source_file": "customs_sros_OCR/20160602_155-AIN_2016_17-Customs/20160602_155-AIN_2016_17-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20160602_155-AIN_2016_17-Customs/20160602_155-AIN_2016_17-Customs_output.json",
+          "ocr_identifier_date": "2016-06-02",
+          "archive_date": "2016-06-02",
+          "publication_date": null,
+          "issuance_date": "2016-06-02",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8608253002166748,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 7,
+        "text": "ষতি হইলে সেইক্ষেত্রে তাহার বিরুদ্ধে আইনানুগ ব্যবস্থার পাশাপাশি Customs Act, 1969 এর section 156 এর sub-section (1) এর Table এর item ",
+        "text_offsets": [
+          92,
+          224
+        ]
+      }
+    ],
+    "context_tokens": 2044,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 18.29,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 18.29,
+  "context_tokens": 2044,
+  "explanation": null,
+  "generation_ms": 18753.55,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2237,
+    "completion_tokens": 83,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 4,
+  "gold_evidence_recall": 0.5,
+  "gold_evidence_hit": true,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

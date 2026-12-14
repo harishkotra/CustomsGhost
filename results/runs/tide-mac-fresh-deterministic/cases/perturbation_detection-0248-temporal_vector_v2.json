@@ -1,0 +1,247 @@
+{
+  "case_id": "perturbation_detection:248",
+  "task": "perturbation_detection",
+  "system": "temporal_vector_v2",
+  "thread_id": "cluster_00300_t1",
+  "question": {
+    "statement": "An appropriate officer of customs can require the unloading of goods exported in violation of the law or demand security for bringing the goods back to Bangladesh.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The statement mentions two aspects: the requirement for unloading goods exported in violation of the law and demanding security for bringing the goods back to Bangladesh. According to the provided documents, clause 17 of the Customs Act 1969 states that goods imported or attempted to be exported in violation of certain sections can be detained and confiscated. However, the statement does not align with the provided documents regarding the requirement for unloading goods or demanding security for bringing the goods back to Bangladesh. Clause 17 does not mention unloading or security requirements for bringing goods back to Bangladesh. Therefore, the statement contains an error in its specific details.\", \"verdict\": \"INCORRECT\"}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_vector_v2",
+    "query": "An appropriate officer of customs can require the unloading of goods exported in violation of the law or demand security for bringing the goods back to Bangladesh.",
+    "as_of": null,
+    "date_resolution": "date unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_157",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_157",
+          "section": "clause_157",
+          "merged_clause_id": "clause_484",
+          "title": "Clearance for exportation",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.05,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "131. Clearance for exportation.- 2[1] No goods shall be loaded for exportation until-\n(a) in the case of goods other than passengers' baggage and mail bag-\n3[(i) the owner has delivered to the appropriate officer or, if the owner is a registered user, he has transmitted to the Customs computer system, a bill of export in such for in and manner and containing such particulars as the Board may, by order, direct from time to time 4[:\nProvided that the Commissioner of Customs may within a period of six months require the owner who has electronically transmitted a bill of export to the Customs computer system to submit to the appropriate officer a paper bill of export duly signed by him or his authorized agent containing such information as the said Commissioner may specify;]\n(ii) such owner has paid the duties payable on such goods;\n(iii) such bill has been passed by the appropriate officer; and\n(b) in the case of passengers' baggage or mail bags, the appropriate officer has permitted them to be exported :\nProvided that the Board may in the case of any customs-station or wharf, by notification in the official Gazette, and subject to such restrictions and conditions, if any, as it thinks fit, exempt any specified goods or class of goods or any specified person or class of persons, from all or any of the provisions of this section5[:\nProvided further that where the appropriate officer, in a particular case, has reason to believe that exportation of any goods in respect of which exemption has been notified under the first proviso should be intervened before its loading for exportation, he may, upon recording reasons, examine the goods or the bill of export or both, and may take other necessary action under this Act.]\n1[(2) In a case where exemption has been allowed under the proviso to sub-section (1) and any goods have been exported subject of any conditions or under any guarantee or undertaking, the exporter shall forthwith fulfil such conditions or, as the case may be, the terms of the guarantee or undertaking and submit to the appropriate officer documents relating thereto, including proceeds realisation certificate or such other documentary evidence showing the remittance to Bangladesh of the sale proceeds of the goods exported as may be acceptable to the Board.]",
+        "text_offsets": [
+          0,
+          2301
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_17",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_17",
+          "section": "clause_17",
+          "merged_clause_id": "clause_344",
+          "title": "Detention and confiscation of goods imported in breach of section 15 or section 16",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.047619047619047616,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "10[\"17. Detention and confiscation of goods imported in breach of section 15 or section 16. - Where any goods are imported into or attempted to be exported out of Bangladesh in violation of the provisions of the section 15 or of a notification under section 16, such goods shall, without prejudice to any other penalty to which the offender may be liable under this Act, or any other law, be liable to be detained and confiscated and shall be disposed of in such a manner as may be prescribed.\"]",
+        "text_offsets": [
+          0,
+          495
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_252",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_252",
+          "section": "clause_252",
+          "merged_clause_id": "clause_579",
+          "title": "Power to open packages and examine, weight or measure goods",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.045454545454545456,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "198. Power to open packages and examine, weight or measure goods.- 1[(1)] The appropriate officer may open any package or container and examine, weight or measure any goods brought to the customs-station for importation or exportation and may for that purpose unload any such goods from the conveyance on which they have been imported or are to be exported.\n\n1[(2)] The owner of such goods or his authorized representative may be allowed to inspect such goods before the presentation or transmission of the bill of entry or the bill of export thereof, as the case may be, subject to the conditions laid down by an officer of customs not below the rank of Assistant Commissioner.]",
+        "text_offsets": [
+          0,
+          679
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_158",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_158",
+          "section": "clause_158",
+          "merged_clause_id": "clause_485",
+          "title": "Bond required in certain cases before exportation",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.043478260869565216,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "132. Bond required in certain cases before exportation.- Before any warehoused goods subject to excise duties, or goods entitled to drawback or repayment of customs-duties on exportation, or goods exportable only under particular rules or restrictions, are permitted to be exported, the owner shall, if required so to do, give security by bond in such sum not exceeding twice the duty leviable on such goods as the appropriate officer directs, with one sufficient surety, that such goods shall be exported and landed at the place for which they are entered outwards or shall be otherwise accounted for to the satisfaction of such officer.",
+        "text_offsets": [
+          0,
+          638
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_92",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_92",
+          "section": "clause_92",
+          "merged_clause_id": "clause_419",
+          "title": "Entry for home-consumption or warehousing",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.041666666666666664,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "79. Entry for home-consumption or warehousing.- (1) The owner of any imported goods shall make entry of such goods for home-consumption or warehousing or for any other approved purpose by delivering to the appropriate officer a bill of entry thereof in such form and manner and containing such particulars as the Board may direct:\nProvided that, if the owner makes and subscribes a declaration before the appropriate officer to the effect that he is unable, for want of 3[such information as is essential for submitting a bill of entry], then the said officer shall permit him, previous to the entry thereof, to examine the goods in the presence of an officer of customs or to deposit such goods in a public warehouse appointed under section 12 without warehousing the same, pending the production of such information.\n4[(1A) The Commissioner of Customs may within the period specified in sub-section (2) require the owner who has delivered or transmitted a bill of entry in electronic form to submit to the appropriate officer a paper bill of entry duly signed by the owner or his authorized agent, containing such information and documents as the said Commissioner may specify;]\n5[(2) A bill of entry under sub-section (1) may be presented and the goods be cleared at any time within 20[thirty] days of the date of unloading thereof at a customs-port or a land customs-station or customs-inland container depot or 21[within twenty one days of] the date of unloading thereof at a customs- airport or within such extended period as the 6[Commissioner of Customs] may deem fit:\n7[Provided that the Commissioner of Customs may permit a bill of entry to be presented even before the delivery of the manifest if the vessel or the aircraft by which the goods have been shipped for importation into Bangladesh is expected to arrive within thirty days from the date of such presentation.]\n(3) If the 6[Commissioner of Customs] is satisfied that the rate of customs-duty is not adversely affected and that there was no intention to defraud, he may in exceptional circumstances and for reasons to be recorded in writing permit substitution of a bill of entry for home-consumption for a bill of entry for warehousing or vice versa.",
+        "text_offsets": [
+          0,
+          2221
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_48",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_48",
+          "section": "clause_48",
+          "merged_clause_id": "clause_375",
+          "title": "Drawback of the export on imported goods",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.04,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 6,
+        "text": "35. Drawback of the export on imported goods.- Subject to the subsequent provisions of this Chapter and the rules, when any goods, capable of being easily identified, which have been imported into 1[Bangladesh] and upon which customs-duties have been paid on importation, are exported to any place outside 1[Bangladesh] or as provisions or stores for use on board a conveyance proceeding to any foreign territory, 2[such duties, not exceeding seven-eights thereof] shall be repaid as drawback, subject to the following conditions, namely:-\n(1) the goods are identified to the satisfaction of an officer of customs not below the rank of 3[Assistant Commissioner of Customs] at the customs-station, to be the same as had been imported, and\n(2) the goods are entered for export within two years of the date of their importation, as shown by the records of the custom-house or if such time is extended by the Board or the 4[Commissioner of Customs] for sufficient cause within such extended time:\nProvided that the 4[Commissioner of Customs] shall not extend the time beyond three years of the importation of such goods.\nExplanation.- For the purposes of this section, the goods shall be deemed to have been entered for export on the date on which the bill of export is delivered to the appropriate officer under section 131.",
+        "text_offsets": [
+          0,
+          1321
+        ]
+      }
+    ],
+    "context_tokens": 2036,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 27.87,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 0,
+      "sdk_expanded_candidates": 0,
+      "date_windows": [],
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 27.87,
+  "context_tokens": 2036,
+  "explanation": null,
+  "generation_ms": 6829.7,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2242,
+    "completion_tokens": 143,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 4,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

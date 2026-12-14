@@ -1,0 +1,186 @@
+{
+  "case_id": "temporal_mcq:23",
+  "task": "temporal_mcq",
+  "system": "vector",
+  "thread_id": "cluster_00018_t0",
+  "question": {
+    "question": "What was the frequency of audits for an Authorized Economic Operator's activities as mandated by the AEO Rules 2018?",
+    "options": [
+      "Annually",
+      "Every two years",
+      "Every three years",
+      "Every five years"
+    ]
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not specify the exact frequency of audits for an Authorized Economic Operator's activities as mandated by the AEO Rules 2018. However, based on common practices in similar regulations, annual audits are typical for maintaining compliance and security standards.\", \"choice_index\": 0}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": 0,
+    "format_failure": false
+  },
+  "trace": {
+    "system": "vector",
+    "query": "What was the frequency of audits for an Authorized Economic Operator's activities as mandated by the AEO Rules 2018?",
+    "as_of": null,
+    "date_resolution": "unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "20240613_217-_2024_67_০৪ জুন, ২০২৪_clause_23",
+          "clause_id": "20240613_217-_2024_67_০৪ জুন, ২০২৪_clause_23",
+          "section": "clause_23",
+          "merged_clause_id": "clause_2889",
+          "title": "Self-Assessment Questionnaire (SAQ)",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": null,
+          "document": "20240613_217-_2024_67",
+          "source_file": "customs_sros_OCR/20240613_217-_2024_67/20240613_217-_2024_67_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240613_217-_2024_67/20240613_217-_2024_67_output.json",
+          "ocr_identifier_date": "2024-06-04",
+          "archive_date": "2024-06-13",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8478466272354126,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": " security purposes, for example, Regulated Agent, Known Consignor, etc.?\nIf Yes, details should be provided by the EO. Yes No\n5.1.7 Are there particular security and safety requirements for goods imported / exported by the EO?\nIf Yes, a brief description of the requirements or a reference to the name(s) / number(s) of the related instructions should be provided by the EO.\nIf such instructions are detailed elsewhere, a reference to the specific sub-section is sufficient.\nIf No, how are particular security and safety requirements for goods imported / exported catered for by the EO? Yes No\n5.1.8 (a) Is a security service provider used by the EO?\nIf so, the usual details should be provided by the EO. Yes No\n(b) Has this (security) service provider made a threat assessment of the business activities of the EO?\nIf Yes, the identified security risks, should be briefly described by the EO.\nThe related report should be made available for the information of customs or a reference to its name / number should be provided by the EO. Yes No\nIf the answer is No to (b), the application for AEO recognition might be rejected by customs.\n5.1.9 Do customers or the insurance provider impose any security and safety requirements in relation to the business activities of the EO?\nIf Yes, a brief description of the requirements should be provided by the EO. Yes No\nSub-section 5.2: Building Security\n5.2.1 (a) The arrangement relating to how the external boundary of the premises of the EO is secured and how compliance with this procedure is checked should be briefly described by the EO?\n(b) How, by whom and at what intervals are checks carried out on the fences and buildings? How are these checks and their results recorded?\n(c) How are security incidents reported and dealt with?\n(d) Have the arrangements in (a), (b) and (c) been documented as a procedure?\nIf Yes, a brief description of the procedure or a reference to its name/number should be provided by the EO. Yes No\n5.2.2 (a) What number and types of access are there to the premises of the EO?\n(b) How are these managed by the EO?\n(c) Are access points restricted to particular times / days? Yes No\n(d) Is there a written procedure, prepared by the EO, dealing with access to the premises?\nIf Yes, a brief description of the procedure or",
+        "text_offsets": [
+          7985,
+          10283
+        ]
+      },
+      {
+        "source": {
+          "id": "20250216_SRO-217-Ain-2024-67-Customs_৬ জুন, ২০২৪_clause_23",
+          "clause_id": "20250216_SRO-217-Ain-2024-67-Customs_৬ জুন, ২০২৪_clause_23",
+          "section": "clause_23",
+          "merged_clause_id": "clause_1088",
+          "title": "Self-Assessment Questionnaire (SAQ)",
+          "kind": "clause",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20250216_SRO-217-Ain-2024-67-Customs",
+          "source_file": "customs_rules_OCR/20250216_SRO-217-Ain-2024-67-Customs/20250216_SRO-217-Ain-2024-67-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20250216_SRO-217-Ain-2024-67-Customs/20250216_SRO-217-Ain-2024-67-Customs_output.json",
+          "ocr_identifier_date": "2024-06-06",
+          "archive_date": "2025-02-16",
+          "publication_date": null,
+          "issuance_date": "2024-06-04",
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8465455174446106,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": " reference to its name / number provided by the EO.\nIf No, how does the EO identify and verify its partners so as to secure the ISC?\nYes / No\n5.10.2 (a) Has the EO a procedure to confirm that its business partners ensure security of their part of the ISC, for example, security declarations, contractual requirements, trade partners with other AEO recognition EOs?\nYes / No\n(b) Is compliance with this procedure checked by the EO?\nYes / No\n(c) If Yes to either (a) and / or (b), the procedure should be briefly described or a reference made to its name / number provided by the EO.\nIf No, how does the EO confirm that its business partners ensure security of their part of the ISC?\n5.10.3 Over the last year, have any breaches of security agreements with partners, been detected by the EO?\nIf Yes, what measures have you taken?\nYes / No\n\nSub-section 5.11: Personnel Security\n5.11.1 (a) The EO should set out how the employment policy deal with security and safety requirements. Who is responsible for this area (name / rank / department)?\n(b) Are the security procedures of the EO’s business activities recorded in writing?\nYes / No\n(c) Describe briefly how compliance with these procedures is checked?\n(d) If Yes to (b) and / or (c), a brief description or a reference to the name(s) / number(s) of the procedures should be given by the EO.\nIf No, how the security and safety requirements in the employment policy should be explained by the EO?\n5.11.2 (a) To what extent are the following types of employees of the EO subjected to security checks, for example, police check to confirm whether any of them has a criminal record—\n(i) new employees who will be working in security-sensitive fields,\n(ii) existing employees who are to be transferred into security-sensitive fields.\n(b) How is it ensured that when staff leave, they no Longer have any physical or electronic access to the EO’s premises or data?\n5.11.3 Is security and safety training provided by the EO for its employees?\nYes / No\nIf Yes,—\n(a) What is the frequency of security and safety training?\n(b) Is there a periodic (every six months / yearly / longer than a year) refresher training? Yes / No? If No, how is the issue of refresher training dealt",
+        "text_offsets": [
+          27106,
+          29322
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_96",
+          "clause_id": "metadata_11",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "অধ্যায়-৭ অথরাইজড ইকোনমিক অপারেটর (AEO)",
+          "kind": "metadata",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20230927",
+          "source_file": "customs_gos_OCR/20230927/20230927_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20230927/20230927_output.json",
+          "ocr_identifier_date": "2023-10-10",
+          "archive_date": "2023-09-27",
+          "publication_date": null,
+          "issuance_date": "2023-09-27",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8420301079750061,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "কাস্টমস পোস্ট ক্লিয়ারেন্স অডিট ম্যানুয়াল, ২০২৩\nঅধ্যায়-৭\nঅথরাইজড ইকোনমিক অপারেটর (AEO)",
+        "text_offsets": [
+          0,
+          88
+        ]
+      },
+      {
+        "source": {
+          "id": "20250216_SRO-217-Ain-2024-67-Customs_৬ জুন, ২০২৪_clause_5",
+          "clause_id": "20250216_SRO-217-Ain-2024-67-Customs_৬ জুন, ২০২৪_clause_5",
+          "section": "clause_5",
+          "merged_clause_id": "clause_1070",
+          "title": "অথরাইজড ইকোনোমিক অপারেটর (AEO) হিসাবে আবেদনের যোগ্যতা",
+          "kind": "clause",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20250216_SRO-217-Ain-2024-67-Customs",
+          "source_file": "customs_rules_OCR/20250216_SRO-217-Ain-2024-67-Customs/20250216_SRO-217-Ain-2024-67-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20250216_SRO-217-Ain-2024-67-Customs/20250216_SRO-217-Ain-2024-67-Customs_output.json",
+          "ocr_identifier_date": "2024-06-06",
+          "archive_date": "2025-02-16",
+          "publication_date": null,
+          "issuance_date": "2024-06-04",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8376597762107849,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": " its own account? | Yes / No |\n| 1.3.1 (b) | Is the EO being represented by someone regarding customs formalities? If Yes, the name, address and approved identification number of the representative, for example, customs broker, should be included by the EO. | Yes / No |\n| 1.3.1 (c) | Does the EO represent other persons in customs formalities? If Yes, who and how (directly or indirectly)? (The most significant clients should be named.) | Yes / No |\n| 2.1.1 | Have infringements of customs and taxation rules been detected in respect of the EO, in the last three years? If so, they should be briefly described by the EO with reference to the following factors:— Minor infringements / repeated infringements / serious infringements. (a) How were the infringements notified by the EO, to customs / tax authority / relevant governmental agencies? (b) What quality assurance measures were introduced by the EO to avoid a recurrence of such infringements? (c) Are notes kept by the EO of these quality assurance measures? (d) Are there written procedures in place to cater for (a), (b) and (c)? If Yes, a brief description of the procedures should be provided by the EO or a reference to the name(s) / number(s) of the related documents should be provided by the EO. If No, what arrangements has the EO put in place to deal with the matter of infringements? | Yes / No |\n| 2.1.2 | Has the EO been convicted of any serious infringement(s) of criminal laws related to its business activities? If Yes, describe the infringement(s) and when committed. Reference should also be made to any court sentence. | Yes / No |\n| 2.2.1 | Does the applicant has previous record of refusal / revocation / suspension",
+        "text_offsets": [
+          24648,
+          26344
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 51.86,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 51.86,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 21160.21,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2241,
+    "completion_tokens": 65,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 5,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

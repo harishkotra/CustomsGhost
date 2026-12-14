@@ -1,0 +1,331 @@
+{
+  "case_id": "temporal_mcq:132",
+  "task": "temporal_mcq",
+  "system": "temporal_graph_v2",
+  "thread_id": "cluster_00115_t2",
+  "question": {
+    "question": "Which instrument established that administrative and other fees for transit and transshipment movements must be determined by an official gazette notification?",
+    "options": [
+      "The Customs Act 1969",
+      "SRO/Directive 2013-06-06",
+      "The 2025-05-18 regulatory framework",
+      "The 2024-06-06 Comprehensive Guarantee regime"
+    ]
+  },
+  "answer": "{\"reasoning\": \"The provided documents mention that the Board may, by notification in the official Gazette, prescribe transhipment fees. This aligns with the requirement that administrative and other fees for transit and transshipment movements must be determined by an official gazette notification. None of the other options are mentioned in the provided documents.\", \"choice_index\": 0}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": 0,
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_graph_v2",
+    "query": "Which instrument established that administrative and other fees for transit and transshipment movements must be determined by an official gazette notification?",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_31",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_31",
+          "section": "clause_31",
+          "merged_clause_id": "clause_358",
+          "title": "Pre-shipment inspection agencies and assessment on the basis of their certificates",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.081,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "4[25A. Pre-shipment inspection agencies and assessment on the basis of their certificates.-\n5[(1) For the purposes of this Act, the Government may, by notification in the official gazette -\n(a) appoint pre-shipment inspection agencies and audit agencies, and\n(b) determine the scope and manner of certification, and also the scope and manner of audit, and any matter related to such certification and audit.]\n13[\"(2) The Government may, by notification in the official gazette, declare that the quality, quantity, price, description and customs classification of any goods verified and certified in the prescribed manner by a pre-shipment inspection agency shall be accepted as the basis for assessment, unless otherwise prescribed.\"]\n(3) For the purposes of this section, \"price\" means value of the goods determined in accordance with sub-sections (1) and (2) of section 25.\";]",
+        "text_offsets": [
+          0,
+          878
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_56",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_56",
+          "section": "clause_56",
+          "merged_clause_id": "clause_383",
+          "title": "Delivery of import manifest in respect of a vessel",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.07809523809523809,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "43. Delivery of import manifest in respect of a vessel.- (1) The Board may, by notification in the official Gazette, fix a place in any river or port beyond which no vessel arriving shall pass until an import manifest has been delivered to the pilot, 1[officer of customs, or other person duly authorised to receive the same, or as the case may be, until the manifest has been transmitted to the Customs computer system by a registered user].\n(2) If in any river or port wherein a place has been fixed by the Board under this section, the master of any vessel arriving remains outside or below the place so fixed, such master shall, nevertheless, within twenty-four hours after the vessel anchors, deliver an import manifest to the pilot, officer of customs or other person duly authorised to receive the same.\n(3) If any vessel arrives at any customs-port in which a place has not been so fixed, the master of such vessel shall, within twenty-four hours after such vessel has anchored within the limits of the port, deliver an import manifest to the pilot, officer of customs or other person authorised to receive the same 2[:\nProvided that if any officer not below the rank of 19[Revenue Officer] is satisfied that the master of the vessel was prevented by circumstances beyond his control from delivering the import manifest within twenty-four hours after the vessel anchored outside or below the place fixed by the Board under sub-section (1), allow it to be delivered within a further period of twenty-four hours or immediately after the first lighter vessel takes berth, whichever is earlier.]\n(4) Notwithstanding anything hereinbefore contained, the appropriate officer may allow an import manifest to be delivered in anticipation of the arrival of a vessel.",
+        "text_offsets": [
+          0,
+          1765
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_89",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_89",
+          "section": "clause_89",
+          "merged_clause_id": "clause_416",
+          "title": "Procedure in respect of goods not unloaded by vessels within time allowed",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.07545454545454545,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "76. Procedure in respect of goods not unloaded by vessels within time allowed.- (1) (a) If any goods imported by a vessel (except such as have been shown in the import manifest as not to be unloaded) are not unloaded within such period as is specified in the bill of lading or if no period is so specified, within such number of the working days, not exceeding fifteen, after entry of the vessel as the Board may from time to time by notification in the official Gazette appoint, or\n(b) if the cargo of any vessel, excepting a small quantity of goods, has been discharged before the expiration of the period so specified or appointed, the master of such vessel or, on this application, the appropriate officer may then carry such goods to the custom-house, there to remain for entry.\n1[(2) The appropriate officer shall thereupon take charge of, and grant receipt for, such goods; and if notice in writing has been given by the master or the agent of the vessel to the appropriate officer that goods are to remain subject to a lien for freight, primage, general average demurrage, container detention charges, dead-freight, terminal handling charges, container service charge or other charges of a stated amount, the appropriate officer shall hold such goods until he receives notice in writing that the said charges have been paid.]",
+        "text_offsets": [
+          0,
+          1333
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_93",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_93",
+          "section": "clause_93",
+          "merged_clause_id": "clause_420",
+          "title": "Acceptance of electronically transmitted bills of entry and documents",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.07304347826086957,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "79A. Acceptance of electronically transmitted bills of entry and documents.- The Board may, by notification in the official Gazette, declare that electronically transmitted bills of entry and related documents may be acceptable subject to such conditions as are specified in that notification.",
+        "text_offsets": [
+          0,
+          293
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_33",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_33",
+          "section": "clause_33",
+          "merged_clause_id": "clause_360",
+          "title": "Pre-shipment inspection service charge",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.07083333333333333,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "25C. Pre-shipment inspection service charge.- The Government may, by notification in the official Gazette, impose pre-shipment inspection service charge on imported goods required to be inspected by pre-shipment inspection agencies at a rate not exceeding one percent of the value of such goods and this charge shall be collected as if it were a customs duty leviable under section 18(1).];",
+        "text_offsets": [
+          0,
+          390
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_234",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_234",
+          "section": "clause_234",
+          "merged_clause_id": "clause_561",
+          "title": "Review Committee",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.0688,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 6,
+        "text": "2[3[193C, Review Committee.- 4[(1) There shall be a Review Committee consisting of such number of members as the Board may determine for the purposes of reviewing any matter related to the Clean Report of Findings (CRF) issued by the pre-shipment inspection agencies appointed by the Government under section 25A.]\n(2) Any person aggrieved by any decision of the Review Committee may prefer an appeal to the Appellate Tribunal constituted under section 196.\n(3) The Appellate Tribunal may, after making such enquiry as it considers necessary and after giving the Commissioner or his authorised representative, the local representative of the concerned pre-shipment inspection agency, and the importer an opportunity of being heard, if they so desire, pass such order as it thinks fit, including fixing the price of the subject goods for the purpose of final assessment.\n(4) No fee shall be payable for an appeal under this section.]",
+        "text_offsets": [
+          0,
+          932
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_9",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_9",
+          "section": "clause_9",
+          "merged_clause_id": "clause_336",
+          "title": "Declaration of customs-ports, customs-airports, etc",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.0654985754985755,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 7,
+        "text": "9. Declaration of customs-ports, customs-airports, etc.- The Board may, by the notification in the official Gazette, declare-\n(a) the ports and airports which alone shall be customs-ports or customs-airports for the unloading of imported goods and loading of goods for export or any class of such goods;\n(b) the places which alone shall be land customs-stations 5[or customs-inland container depot] for the clearance of goods or any class of goods imported or to be exported by land or inland waterways;\n(c) the routes by which alone goods or any class of goods specified in the notification may pass by land or inland waterways into or out of 6[Bangladesh], or to or from any land customs-station or to or from any land frontier;\n(d) the places which alone shall be ports for the carrying on of coastal trade with any specified customs-ports in 6[Bangladesh]; and\n(e) what shall for the purposes of this Act be deemed to be a custom-house and the limits thereof.",
+        "text_offsets": [
+          0,
+          963
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_151",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_151",
+          "section": "clause_151",
+          "merged_clause_id": "clause_478",
+          "title": "Levy of transhipment fees",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.06386243386243387,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 8,
+        "text": "125. Levy of transhipment fees.- Subject to the rules, a transhipment fee on any goods or class of goods transhipped under this Act may be levied at such rates, according to weight, measurement, quantity, number, bale, package or container, as the Board may, by notification in the official Gazette, prescribe for any customs-station or class of customs-stations.",
+        "text_offsets": [
+          0,
+          363
+        ]
+      }
+    ],
+    "context_tokens": 2012,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 220.21,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 31,
+      "sdk_expanded_candidates": 66,
+      "date_windows": [
+        [
+          "1969-01-01",
+          "1969-12-31"
+        ],
+        [
+          "2013-06-06",
+          "2013-06-06"
+        ],
+        [
+          "2024-06-06",
+          "2024-06-06"
+        ],
+        [
+          "2025-05-18",
+          "2025-05-18"
+        ]
+      ],
+      "ranked_candidates": 78,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 220.21,
+  "context_tokens": 2012,
+  "explanation": null,
+  "generation_ms": 3814.25,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2248,
+    "completion_tokens": 74,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 6,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

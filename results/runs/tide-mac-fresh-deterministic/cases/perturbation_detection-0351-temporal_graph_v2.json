@@ -1,0 +1,283 @@
+{
+  "case_id": "perturbation_detection:351",
+  "task": "perturbation_detection",
+  "system": "temporal_graph_v2",
+  "thread_id": "cluster_00491_t1",
+  "question": {
+    "statement": "The 2011-06-09 amendment modified the Customs Licensing Rules to allow for the waiver of educational requirements for experienced licensees.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The provided document (SRO 161-AIN/2011/2348-Customs) does not mention any waiver of educational requirements for experienced licensees. It only indicates amendments to the Customs Licensing Rules, 2009, but does not specify the details of these amendments regarding educational requirements.\", \"verdict\": \"INCORRECT\"}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_graph_v2",
+    "query": "The 2011-06-09 amendment modified the Customs Licensing Rules to allow for the waiver of educational requirements for experienced licensees.",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "20170601_133-AIN__২০১৭-০৬-০১_clause_7",
+          "clause_id": "20170601_133-AIN__২০১৭-০৬-০১_clause_7",
+          "section": "clause_7",
+          "merged_clause_id": "clause_1758",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:133/2017",
+          "document": "20170601_133-AIN_",
+          "source_file": "customs_sros_OCR/20170601_133-AIN_/20170601_133-AIN__output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20170601_133-AIN_/20170601_133-AIN__output.json",
+          "ocr_identifier_date": "2017-06-01",
+          "archive_date": "2017-06-01",
+          "publication_date": null,
+          "issuance_date": "2017-06-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.06133875338753388,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "৬। কোন উৎপাদনকারী এই প্রজ্ঞাপনের শর্ত লঙ্ঘন করিলে এবং উক্ত লঙ্ঘনজনিত কারণে রাজস্ব ক্ষতি হইলে সেইক্ষেত্রে তাহার বিরুদ্ধে Customs Act, 1969 ও মূল্য সংযোজন কর আইন, ১৯৯১ এর বিধান অনুযায়ী ও প্রযোজ্য ক্ষেত্রে সংশ্লিষ্ট অন্যান্য আইন মোতাবেক প্রয়োজনীয় ব্যবস্থা গ্রহণ করা হইবে।",
+        "text_offsets": [
+          0,
+          268
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_306",
+          "clause_id": "metadata_2",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "",
+          "kind": "metadata",
+          "instrument_type": "sros",
+          "instrument": "sro:161/2011",
+          "document": "20110609_161-AIN_2011_2348-Customs",
+          "source_file": "customs_sros_OCR/20110609_161-AIN_2011_2348-Customs/20110609_161-AIN_2011_2348-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20110609_161-AIN_2011_2348-Customs/20110609_161-AIN_2011_2348-Customs_output.json",
+          "ocr_identifier_date": "2011-06-09",
+          "archive_date": "2011-06-09",
+          "publication_date": null,
+          "issuance_date": "2011-06-09",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.060476190476190475,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "এস,আর,ও, নং ১৬১-আইন/২০১১/২৩৪৮/শুল্ক।— Customs Act, 1969 (Act IV of 1969) এর section 219(1), THIRD SCHEDULE এর Item 21 এর সহিত পঠিতব্য, এ প্রদত্ত ক্ষমতাবলে জাতীয় রাজস্ব বোর্ড, কাস্টমস্ এজেন্টস্ (লাইসেন্সিং) বিধিমালা, ২০০৯ এর নিম্নরূপ অধিকতর সংশোধন করিল, যথা:-\n\nউপরি-উক্ত বিধিমালার-",
+        "text_offsets": [
+          0,
+          281
+        ]
+      },
+      {
+        "source": {
+          "id": "20170601_134-AIN__১ জুন, ২০১৭_clause_7",
+          "clause_id": "20170601_134-AIN__১ জুন, ২০১৭_clause_7",
+          "section": "clause_7",
+          "merged_clause_id": "clause_1766",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:134/2017",
+          "document": "20170601_134-AIN_",
+          "source_file": "customs_sros_OCR/20170601_134-AIN_/20170601_134-AIN__output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20170601_134-AIN_/20170601_134-AIN__output.json",
+          "ocr_identifier_date": "2017-06-01",
+          "archive_date": "2017-06-01",
+          "publication_date": null,
+          "issuance_date": "2017-06-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.057957801006581496,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "৬। কোন উৎপাদনকারী এই প্রজ্ঞাপনের শর্ত লঙ্ঘন করিলে এবং উক্ত লঙ্ঘনজনিত কারণে রাজস্ব ক্ষতি হইলে সেইক্ষেত্রে তাহার বিরুদ্ধে Customs Act, 1969 ও মূল্য সংযোজন কর আইন, ১৯৯১ এর বিধান অনুযায়ী ও প্রযোজ্য ক্ষেত্রে সংশ্লিষ্ট অন্যান্য আইন মোতাবেক প্রয়োজনীয় ব্যবস্থা গ্রহণ করা হইবে।",
+        "text_offsets": [
+          0,
+          268
+        ]
+      },
+      {
+        "source": {
+          "id": "20160602_148-AIN_2016_10-Customs_২ জুন, ২০১৬_clause_2",
+          "clause_id": "20160602_148-AIN_2016_10-Customs_২ জুন, ২০১৬_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_1591",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:148/2016",
+          "document": "20160602_148-AIN_2016_10-Customs",
+          "source_file": "customs_sros_OCR/20160602_148-AIN_2016_10-Customs/20160602_148-AIN_2016_10-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20160602_148-AIN_2016_10-Customs/20160602_148-AIN_2016_10-Customs_output.json",
+          "ocr_identifier_date": "2016-06-02",
+          "archive_date": "2016-06-02",
+          "publication_date": null,
+          "issuance_date": "2016-06-02",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.05542516825125521,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "(১) সংশ্লিষ্ট আমদানিকারককে মূল্যসংযোজন কর আইন, ১৯৯১ (মূসক আইন) ও মূল্যসংযোজন কর বিধিমালা, ১৯৯১ (মূসক বিধিমালা) এর অধীনে আমদানিকারক-উৎপাদক (Importer-Manufacturer) হিসাবে নিবন্ধিত হইতে হইবে।",
+        "text_offsets": [
+          0,
+          188
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_54",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_54",
+          "section": "clause_54",
+          "merged_clause_id": "clause_844",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.052795107752491396,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "৯. কমিটির সিদ্ধান্তের আলোকে বিধিমালার বিধি ৯(৫) ও ৯(৯) অনুসারে অনুসারে সেন্টার শ্রেণি উন্নীতকরণের বিষয়ে গৃহীত সিদ্ধান্ত নির্ধারিত ফরমে অবহিত করবে।",
+        "text_offsets": [
+          0,
+          146
+        ]
+      },
+      {
+        "source": {
+          "id": "20190530_157-AIN_2019_26_Customs_২০১৯-০৫-৩০_clause_2",
+          "clause_id": "20190530_157-AIN_2019_26_Customs_২০১৯-০৫-৩০_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_1924",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:157/2019",
+          "document": "20190530_157-AIN_2019_26_Customs",
+          "source_file": "customs_sros_OCR/20190530_157-AIN_2019_26_Customs/20190530_157-AIN_2019_26_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20190530_157-AIN_2019_26_Customs/20190530_157-AIN_2019_26_Customs_output.json",
+          "ocr_identifier_date": "2019-05-30",
+          "archive_date": "2019-05-30",
+          "publication_date": null,
+          "issuance_date": "2019-05-30",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05072159528665307,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 6,
+        "text": "১। আমদানিকারক প্রতিষ্ঠানকে অবশ্যই লিফট উৎপাদনকারী হিসাবে মূল্য সংযোজন কর আইন, ১৯৯১ এর অধীনে উৎপাদক হিসাবে নিবন্ধিত হইতে হইবে।",
+        "text_offsets": [
+          0,
+          125
+        ]
+      },
+      {
+        "source": {
+          "id": "20170601_132-AIN__2017-06-01_clause_10",
+          "clause_id": "20170601_132-AIN__2017-06-01_clause_10",
+          "section": "clause_10",
+          "merged_clause_id": "clause_1749",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:132/2017",
+          "document": "20170601_132-AIN_",
+          "source_file": "customs_sros_OCR/20170601_132-AIN_/20170601_132-AIN__output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20170601_132-AIN_/20170601_132-AIN__output.json",
+          "ocr_identifier_date": "2017-06-01",
+          "archive_date": "2017-06-01",
+          "publication_date": null,
+          "issuance_date": "2017-06-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.04694843999722049,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 8,
+        "text": "েত্রে তাহার বিরুদ্ধে Customs Act, 1969 ও",
+        "text_offsets": [
+          113,
+          153
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 306.37,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 36,
+      "sdk_expanded_candidates": 58,
+      "date_windows": [
+        [
+          "2011-06-09",
+          "2011-06-09"
+        ]
+      ],
+      "ranked_candidates": 70,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": true
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 306.37,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 3708.97,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2237,
+    "completion_tokens": 83,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 1,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

@@ -1,0 +1,225 @@
+{
+  "case_id": "event_sorting:57",
+  "task": "event_sorting",
+  "system": "vector",
+  "thread_id": "cluster_00064_t1",
+  "question": {
+    "question": "Arrange these developments in the governance of the Authorized Economic Operator program in chronological order.",
+    "events_shuffled": [
+      "The National Board of Revenue establishes a centralized Integrated Risk Management Committee comprising various senior customs officials and commissioners.",
+      "The Authorized Economic Operator Committee is formed, chaired by the Commissioner of Customs Valuation and Internal Audit.",
+      "The Authorized Economic Operator Center is created, requiring the appointment of a Commissioner-rank officer as Director General.",
+      "Customs station commissioners are mandated to form dedicated special teams to facilitate services for accredited operators."
+    ]
+  },
+  "answer": "{\"ordered_indices\": [1, 2, 3, 0]}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": [
+      1,
+      2,
+      3,
+      0
+    ],
+    "method": "json_indices",
+    "format_failure": false,
+    "kendall_tau": 1.0,
+    "pairwise_accuracy": 1.0
+  },
+  "trace": {
+    "system": "vector",
+    "query": "The National Board of Revenue establishes a centralized Integrated Risk Management Committee comprising various senior customs officials and commissioners.\nThe Authorized Economic Operator Committee is formed, chaired by the Commissioner of Customs Valuation and Internal Audit.\nThe Authorized Economic Operator Center is created, requiring the appointment of a Commissioner-rank officer as Director General.\nCustoms station commissioners are mandated to form dedicated special teams to facilitate services for accredited operators.",
+    "as_of": null,
+    "date_resolution": "unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "20250310_Customs_Risk_Management_Rules_2025_০৪ মার্চ, ২০২৫_clause_3",
+          "clause_id": "20250310_Customs_Risk_Management_Rules_2025_০৪ মার্চ, ২০২৫_clause_3",
+          "section": "clause_3",
+          "merged_clause_id": "clause_1225",
+          "title": "কাস্টমস রিস্ক ম্যানেজমেন্ট কমিশনারেট (সিআরএমসি) এর ক্ষমতা ও কার্যাবলি",
+          "kind": "clause",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20250310_Customs_Risk_Management_Rules_2025",
+          "source_file": "customs_rules_OCR/20250310_Customs_Risk_Management_Rules_2025/20250310_Customs_Risk_Management_Rules_2025_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20250310_Customs_Risk_Management_Rules_2025/20250310_Customs_Risk_Management_Rules_2025_output.json",
+          "ocr_identifier_date": "2025-03-04",
+          "archive_date": "2025-03-10",
+          "publication_date": null,
+          "issuance_date": "2025-03-04",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8660135269165039,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": "জন্য দৈবচয়নের ভিত্তিতে পণ্যচালান সিলেকশনের মানদণ্ড নির্ধারণ এবং সময়ে সময়ে উক্ত মানদণ্ড হালনাগাদ করা;\n(ঠ) ঝুঁকি ব্যবস্থাপনা কার্যক্রমের কার্যকারিতা পরিবীক্ষণ ও তত্ত্বাবধান, বোর্ডকে অবহিতকরণ ও প্রয়োজনীয় সমন্বয় সাধন এবং মুখ্য কর্মতৎপরতা নির্দেশকের (Key Performance Indicator) সাপেক্ষে গৃহীত কার্যক্রমের ফলাফল পর্যালোচনা করা;\n(ড) আইনের ধারা ৭ অনুযায়ী যেকোনো সরকারি, আধা-সরকারি ও স্বায়ত্তশাসিত সংস্থা, আমদানি ও রপ্তানির সাথে সংশ্লিষ্ট যেকোনো ব্যক্তি বা প্রতিষ্ঠান, ব্যাংক, আর্থিক প্রতিষ্ঠান এবং অন্যান্য",
+        "text_offsets": [
+          1749,
+          2247
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_116",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_116",
+          "section": "clause_116",
+          "merged_clause_id": "clause_906",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8629822731018066,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "১. স্বীকৃতিপ্রাপ্ত প্রতিষ্ঠানের সনদ নবায়ন ও পরিবর্তন এবং কার্যক্রম মূল্যায়নের জন্য মহাপরিচালক, সেন্টার অন্যূন অ্যাসিস্ট্যান্ট কমিশনার অব কাস্টমস পদমর্যাদার কর্মকর্তার নেতৃত্বে প্রয়োজনীয় সংখ্যক অডিট টিম গঠন করবে এবং জয়েন্ট কমিশনার অব কাস্টমস বা অ্যাডিশনাল কমিশনার অব কাস্টমসকে উক্ত নিরীক্ষা কার্যক্রম তত্ত্বাবধানকারী হিসেবে মনোনীত করবে।",
+        "text_offsets": [
+          0,
+          335
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_3",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_3",
+          "section": "clause_3",
+          "merged_clause_id": "clause_330",
+          "title": "Appointment of officers of Customs",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8613691329956055,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "5[3. Appointment of officers of Customs.- For the purposes of this Act, the Board may, by notification in the official Gazette, appoint, in relation to any area or function specified in the notification, any person to be-\n[(a) a Chief Commissioner of Customs;\n(aa) a Commissioner of Customs; ]\n(b) a Commissioner of Customs (Appeal);\n(c) a Commissioner of Customs (Bond);\n(d) a Commissioner of Customs (Valuation and Internal Audit);\n(e) a Director General (Customs Intelligence and Investigation);\n[(f) a Director General (Audit, Intelligence and Investigation, Value Added Tax)]\n(g) a Director General (Duty Exemption and Drawback);\n(h) a Director General (Training);\n5(hh) a Director General, Central Intelligence Cell;\n[6[(i) an Additional Commissioner of Customs or an Additional Director General or a Director (Central Intelligence Cell)\n(j) a Joint Commissioner of Customs or a Director or a Joint Director (Central Intelligence Cell)]]\n(k) a Deputy Commissioner of Customs or a Deputy Director;\n(l) an Assistant Commissioner of Customs or an Assistant Director;\n7[(ll) a Revenue Officer; ]\n(m) an Officer of Customs with any other designation.].",
+        "text_offsets": [
+          0,
+          1153
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_118",
+          "clause_id": "metadata_6",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "অধ্যায়-০১: অথরাইজড ইকোনমিক অপারেটর সেন্টার গঠন এবং কাস্টমস স্টেশনে বিশেষ টিম গঠন",
+          "kind": "metadata",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8595447540283203,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": "অধ্যায়-০১\nঅথরাইজড ইকোনমিক অপারেটর সেন্টার গঠন এবং কাস্টমস স্টেশনে বিশেষ টিম গঠন\nঅথরাইজড ইকোনমিক অপারেটর সেন্টার গঠন, উক্ত সেন্টারের কার্যপরিধি এবং কাস্টমস স্টেশনসমূহে AEO সুবিধা প্রদান, সার্বিক যোগাযোগ ও সমন্বয় সাধনের লক্ষ্যে বিশেষ টিম গঠন সংক্রান্ত কার্যাবলি নিম্নরূপ:",
+        "text_offsets": [
+          0,
+          270
+        ]
+      },
+      {
+        "source": {
+          "id": "20250217_2024_2024-06-06_clause_4",
+          "clause_id": "20250217_2024_2024-06-06_clause_4",
+          "section": "clause_4",
+          "merged_clause_id": "clause_1117",
+          "title": "অথরাইজড ইকোনমিক অপারেটর (AEO) কমিটি",
+          "kind": "clause",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20250217_2024",
+          "source_file": "customs_rules_OCR/20250217_2024/20250217_2024_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20250217_2024/20250217_2024_output.json",
+          "ocr_identifier_date": "2024-06-06",
+          "archive_date": "2025-02-17",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8572896718978882,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 7,
+        "text": " ও অভিজ্ঞ, যেমন—World Customs",
+        "text_offsets": [
+          1189,
+          1218
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 26.56,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 26.56,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 14062.26,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2251,
+    "completion_tokens": 17,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 4,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

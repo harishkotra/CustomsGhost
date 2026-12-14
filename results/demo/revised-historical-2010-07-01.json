@@ -1,0 +1,133 @@
+{
+  "system": "temporal_graph_v2",
+  "query": "When does SRO 182-AIN/2010 take effect under the baggage rules?",
+  "as_of": "2010-07-01",
+  "date_resolution": "requested",
+  "evidence": [
+    {
+      "source": {
+        "id": "20100610_182-AIN_2010_2300-Customs_১০ জুন, ২০১০_clause_1",
+        "clause_id": "20100610_182-AIN_2010_2300-Customs_১০ জুন, ২০১০_clause_1",
+        "section": "clause_1",
+        "merged_clause_id": "clause_1248",
+        "title": "সংক্ষিপ্ত শিরোনাম ও প্রবর্তন",
+        "kind": "clause",
+        "instrument_type": "sros",
+        "instrument": "sro:182/2010",
+        "document": "20100610_182-AIN_2010_2300-Customs",
+        "source_file": "customs_sros_OCR/20100610_182-AIN_2010_2300-Customs/20100610_182-AIN_2010_2300-Customs_output.json",
+        "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20100610_182-AIN_2010_2300-Customs/20100610_182-AIN_2010_2300-Customs_output.json",
+        "ocr_identifier_date": "2010-06-10",
+        "archive_date": "2010-06-10",
+        "publication_date": null,
+        "issuance_date": "2010-06-10",
+        "effective_date": "2010-07-01",
+        "end_date": null,
+        "language": "bn"
+      },
+      "score": 0.07827160493827161,
+      "retrieval_path": "SelfGraph semantic seed",
+      "applicability": "explicit commencement reached; continued validity unresolved",
+      "rank": 1,
+      "text": "১। সংক্ষিপ্ত শিরোনাম ও প্রবর্তন।— (১) এই বিধিমালা ট্রানশিপমেন্ট ও ট্রানজিট পণ্যের কাস্টমস্ ব্যবস্থাপনা বিধিমালা, ২০১০ নামে অভিহিত হইবে।\n(২) এই বিধিমালা ",
+      "text_offsets": [
+        0,
+        152
+      ]
+    },
+    {
+      "source": {
+        "id": "metadata_274",
+        "clause_id": "metadata_1",
+        "section": "document",
+        "merged_clause_id": null,
+        "title": "",
+        "kind": "metadata",
+        "instrument_type": "sros",
+        "instrument": "sro:195/2010",
+        "document": "20100610_195-AIN_2010_2313-Customs",
+        "source_file": "customs_sros_OCR/20100610_195-AIN_2010_2313-Customs/20100610_195-AIN_2010_2313-Customs_output.json",
+        "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20100610_195-AIN_2010_2313-Customs/20100610_195-AIN_2010_2313-Customs_output.json",
+        "ocr_identifier_date": "2010-06-10",
+        "archive_date": "2010-06-10",
+        "publication_date": null,
+        "issuance_date": "2010-06-10",
+        "effective_date": null,
+        "end_date": null,
+        "language": "bn/en"
+      },
+      "score": 0.06866033369869687,
+      "retrieval_path": "SelfGraph semantic seed",
+      "applicability": "effective date unknown",
+      "rank": 2,
+      "text": "গণপ্রজাতন্ত্রী বাংলাদেশ সরকার\nঅর্থ মন্ত্রণালয়\nঅভ্যন্তরীণ সম্পদ বিভাগ\nজাতীয় রাজস্ব বোর্ড\n(শুল্ক)\nপ্রজ্ঞাপন\nতারিখ : ২৭ জ্যৈষ্ঠ, ১৪১৭ বঙ্গাব্দ/১০ জ",
+      "text_offsets": [
+        0,
+        144
+      ]
+    },
+    {
+      "source": {
+        "id": "20100610_182-AIN_2010_2300-Customs_১০ জুন, ২০১০_clause_9",
+        "clause_id": "20100610_182-AIN_2010_2300-Customs_১০ জুন, ২০১০_clause_9",
+        "section": "clause_9",
+        "merged_clause_id": "clause_1256",
+        "title": "ক্রু/নাবিকদের ব্যক্তিগত ব্যবহার্য সামগ্রী ও পরিবহন সংশ্লিষ্ট সামগ্রী",
+        "kind": "clause",
+        "instrument_type": "sros",
+        "instrument": "sro:182/2010",
+        "document": "20100610_182-AIN_2010_2300-Customs",
+        "source_file": "customs_sros_OCR/20100610_182-AIN_2010_2300-Customs/20100610_182-AIN_2010_2300-Customs_output.json",
+        "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20100610_182-AIN_2010_2300-Customs/20100610_182-AIN_2010_2300-Customs_output.json",
+        "ocr_identifier_date": "2010-06-10",
+        "archive_date": "2010-06-10",
+        "publication_date": null,
+        "issuance_date": "2010-06-10",
+        "effective_date": null,
+        "end_date": null,
+        "language": "bn"
+      },
+      "score": 0.06849421187239198,
+      "retrieval_path": "SelfGraph semantic seed",
+      "applicability": "effective date unknown",
+      "rank": 3,
+      "text": "৯। ক্রু/নাবিকদের ব্যক্তিগত ব্যবহার্য সামগ্রী ও পরিবহন সংশ্লিষ",
+      "text_offsets": [
+        0,
+        61
+      ]
+    }
+  ],
+  "context_tokens": 637,
+  "relationships": [],
+  "excluded": [
+    {
+      "source_id": "20120607_172-AIN_2012_2400-Customs_০৭ জুন, ২০১২_clause_1",
+      "reason": "not yet effective"
+    },
+    {
+      "source_id": "20160408_BAGGAGE_RULES2016_০৭ জুন, ২০১২_clause_1",
+      "reason": "not yet effective"
+    }
+  ],
+  "latency_ms": 1007.98,
+  "answerability": "source evidence available; legal applicability may be unresolved",
+  "diagnostics": {
+    "event_queries": 1,
+    "sdk_seed_count": 29,
+    "sdk_expanded_candidates": 70,
+    "date_windows": [
+      [
+        "2010-07-01",
+        "2010-07-01"
+      ]
+    ],
+    "ranked_candidates": 80,
+    "evidence_top_k": 10,
+    "identified_instruments": [
+      "sro:182/2010"
+    ],
+    "excluded_count": 2,
+    "comparison_query": false
+  }
+}

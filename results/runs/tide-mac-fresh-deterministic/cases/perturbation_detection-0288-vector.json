@@ -1,0 +1,274 @@
+{
+  "case_id": "perturbation_detection:288",
+  "task": "perturbation_detection",
+  "system": "vector",
+  "thread_id": "cluster_00357_t0",
+  "question": {
+    "statement": "Under the 2025 rules, freight forwarders are prohibited from acting as cargo declarants for sea and inland water transport routes.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The provided document (DOCUMENT 4) states that for sea transport routes, the cargo declarant can be the ship's master, the person-in-charge, the ship's owner, operator, or a shipping agent appointed by them. Freight forwarders are not explicitly excluded from acting as cargo declarants. Therefore, the statement that freight forwarders are prohibited from acting as cargo declarants for sea and inland water transport routes is not supported by the given information.\", \"verdict\": \"INCORRECT\"}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "vector",
+    "query": "Under the 2025 rules, freight forwarders are prohibited from acting as cargo declarants for sea and inland water transport routes.",
+    "as_of": null,
+    "date_resolution": "unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "20230425_২৪ এপ্রিল, ২০২৩_clause_3",
+          "clause_id": "20230425_২৪ এপ্রিল, ২০২৩_clause_3",
+          "section": "clause_3",
+          "merged_clause_id": "clause_666",
+          "title": "নিষেধাজ্ঞা ও নিয়ন্ত্রণ",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20230425",
+          "source_file": "customs_gos_OCR/20230425/20230425_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20230425/20230425_output.json",
+          "ocr_identifier_date": "2023-04-24",
+          "archive_date": "2023-04-25",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.850339412689209,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": "৪। নিষেধাজ্ঞা ও নিয়ন্ত্রণ: বিধিমালার বিধি-৬ এ উল্লিখিত পণ্যসমূহ এবং বাংলাদেশে প্রচলিত আইন ও বিধিবিধান অনুসারে আমদানি নিয়ন্ত্রিত (restricted) পণ্যসমূহ ট্রানজিট বা ট্রানশিপমেন্ট করা যাইবে না।",
+        "text_offsets": [
+          0,
+          191
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_84",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_84",
+          "section": "clause_84",
+          "merged_clause_id": "clause_411",
+          "title": "Power to prohibit plying of unlicensed cargo-boats",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8420432806015015,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "71. Power to prohibit plying of unlicensed cargo-boats.- (1) The Board may declare with regard to any customs-port, by notification in the official Gazette, that, after a date therein specified, no boat not duly licensed and registered shall be allowed to ply as a cargo-boat for the landing and shipping of merchandise within the limits of such port.\n(2) In any port with regard to which such notification has been issued, the 1[Commissioner of Customs] or other officer whom the Board appoints in this behalf, may, subject to rules and on payment of such fees as the Board may, by notification in the official Gazette, prescribe, issue licences for and register cargo-boats, or cancel the same.",
+        "text_offsets": [
+          0,
+          696
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_181",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_181",
+          "section": "clause_181",
+          "merged_clause_id": "clause_508",
+          "title": "Prohibition of the coastal trade of certain goods",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8398250341415405,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "155. Prohibition of the coastal trade of certain goods.- No goods shall be carried coastwise or shipped as stores in a coasting vessel contrary to any prohibition or restriction imposed by or under any law, nor shall such goods or stores be brought to any place in 1[Bangladesh] for the purpose of being so carried or shipped.",
+        "text_offsets": [
+          0,
+          326
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_230-AIN_2025_52_Customs_২৯ মে, ২০২৫ খ্রিস্টাব্দ_clause_6",
+          "clause_id": "20250602_230-AIN_2025_52_Customs_২৯ মে, ২০২৫ খ্রিস্টাব্দ_clause_6",
+          "section": "clause_6",
+          "merged_clause_id": "clause_3142",
+          "title": "যানবাহনের রুটভিত্তিক যানবাহন বা কার্গো ঘোষণাকারী নির্ধারণ",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:230/2025",
+          "document": "20250602_230-AIN_2025_52_Customs",
+          "source_file": "customs_sros_OCR/20250602_230-AIN_2025_52_Customs/20250602_230-AIN_2025_52_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_230-AIN_2025_52_Customs/20250602_230-AIN_2025_52_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8392680883407593,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": "৬। যানবাহনের রুটভিত্তিক যানবাহন বা কার্গো ঘোষণাকারী নির্ধারণ।─ (১) বাংলাদেশের বাহির হইতে বাংলাদেশে আগমন করিবে এইরূপ যানবাহনের রুট (যেমন, সমুদ্রপথ, স্থলপথ, আকাশপথ, রেলপথ, প্রভৃতি) ভিত্তিক কার্গোঘোষণাকারী নিম্নরূপ হইবে:\n\nবটববল\n\n| ক্রম | যানবাহনের রুট | যানবাহন বা কার্গো ঘোষণাকারী | বিবেচ্য বিষয় |\n| --- | --- | --- | --- |\n| ১. | সমুদ্রপথভিত্তিক কাস্টমস বন্দর | জাহাজের মাস্টার বা ভারপ্রাপ্ত ব্যক্তি (person-in-charge) অথবা তাহার পক্ষে উক্ত জাহাজের মালিক বা পরিচালনাকারী বা তাহার মনোনীত শিপিং এজেন্ট বা freight forwarders | সরাসরি বিদেশ হইতে সমু",
+        "text_offsets": [
+          0,
+          544
+        ]
+      },
+      {
+        "source": {
+          "id": "20180607_Nothi_০৫/০৬/২০১৮ খ্রিঃ_clause_1",
+          "clause_id": "20180607_Nothi_০৫/০৬/২০১৮ খ্রিঃ_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_1860",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": null,
+          "document": "20180607_Nothi",
+          "source_file": "customs_sros_OCR/20180607_Nothi/20180607_Nothi_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20180607_Nothi/20180607_Nothi_output.json",
+          "ocr_identifier_date": null,
+          "archive_date": "2018-06-07",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8379772305488586,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 5,
+        "text": "উপর্যুক্ত বিষয়ে সূত্রের পত্রের কার্যকারিতা আগামী ৩০ জুন ২০১৯ খ্রিঃ পর্যন্ত স্থগিত করা হলো।",
+        "text_offsets": [
+          0,
+          91
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-bangla_৮ই মার্চ, ১৯৬৯_clause_83",
+          "clause_id": "customs-act-1969-bangla_৮ই মার্চ, ১৯৬৯_clause_83",
+          "section": "clause_83",
+          "merged_clause_id": "clause_87",
+          "title": "অনুমতি ব্যতিরেকে পণ্য স্থানান্তর করা যাইবে না",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-bangla",
+          "source_file": "customs_acts_OCR/customs-act-1969-bangla/customs-act-1969-bangla_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-bangla/customs-act-1969-bangla_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8372687101364136,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 6,
+        "text": "৭০। অনুমতি ব্যতিরেকে পণ্য স্থানান্তর করা যাইবে না।— আসন্ন বিপদের ক্ষেত্রে ব্যতীত কাস্টমস কর্মকর্তার অনুমতি ছাড়া অবতরণের অথবা জাহাজীকরণের উদ্দেশ্যে কোন নৌকায় খালাসকৃত অথবা বোঝাইকৃত কোন পণ্য অন্য কোন নৌকায় স্থানান্তর করা যাইবে না।",
+        "text_offsets": [
+          0,
+          228
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_106",
+          "clause_id": "metadata_2",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "ভূমিকা",
+          "kind": "metadata",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20240912",
+          "source_file": "customs_gos_OCR/20240912/20240912_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20240912/20240912_output.json",
+          "ocr_identifier_date": null,
+          "archive_date": "2024-09-12",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.837234616279602,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 7,
+        "text": "কাস্টমস আইন, ২০২৩ (২০২৩ সনের ৫৭ নং আইন) এর ধারা ১২",
+        "text_offsets": [
+          0,
+          50
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 20.1,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 20.1,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 19897.1,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2243,
+    "completion_tokens": 107,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 3,
+  "gold_evidence_recall": 0.3333333333333333,
+  "gold_evidence_hit": true,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

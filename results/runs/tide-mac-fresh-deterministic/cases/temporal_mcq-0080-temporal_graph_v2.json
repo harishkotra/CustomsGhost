@@ -1,0 +1,239 @@
+{
+  "case_id": "temporal_mcq:80",
+  "task": "temporal_mcq",
+  "system": "temporal_graph_v2",
+  "thread_id": "cluster_00059_t0",
+  "question": {
+    "question": "What was the scope of the definition of 'documents' established in the 2025-03-10 Customs Rules?",
+    "options": [
+      "Only physical paper-based records",
+      "Only electronic signatures and digital records",
+      "Any information stored in physical, electronic, or other media",
+      "Only records related to financial transactions"
+    ]
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not specify the definition of 'documents' established in the 2025-03-10 Customs Rules. However, based on the context of modern customs regulations, it is most likely that the definition would encompass all types of records, including physical, electronic, and other media. The Customs Act of 1969, as amended, generally aims to cover all forms of documentation relevant to customs and trade.\", \"choice_index\": 2}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": 2,
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_graph_v2",
+    "query": "What was the scope of the definition of 'documents' established in the 2025-03-10 Customs Rules?",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_38",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_38",
+          "section": "clause_38",
+          "merged_clause_id": "clause_365",
+          "title": "Retention of documents and goods obtained during search",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.06102928829444499,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "26D. Retention of documents and goods obtained during search.- Where an officer of Customs or an authorized person carries out any lawful search, inspection, audit, or examination under this Act, and has reasonable cause to believe that any document or goods coming into his possession during such search, inspection, audit, or examination are evidence of the commission of an offence under this Act, or are intended to be used for the purpose of committing any offence under this Act, the officer or his authorized person may take possession of and retain the documents or goods, as the case may be.\n(2) Where an officer of Customs or his authorized person takes possession of a document under sub-section (1) of this section, he shall, at the request of the person otherwise entitled to the document, provide that person with a copy of the document certified by or on behalf of the Custom officer under the seal of the Customs as a true copy.\n(3) Every copy so certified shall be admissible in evidence in Courts as if it were the original.]",
+        "text_offsets": [
+          0,
+          1043
+        ]
+      },
+      {
+        "source": {
+          "id": "20100610_189-AIN_2010_2307-Custom_১০ জুন, ২০১০_clause_1",
+          "clause_id": "20100610_189-AIN_2010_2307-Custom_১০ জুন, ২০১০_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_1265",
+          "title": "এস,আর,ও নং ১৮৯-আইন/২০১০/২৩০৭/শুল্ক",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:189/2010",
+          "document": "20100610_189-AIN_2010_2307-Custom",
+          "source_file": "customs_sros_OCR/20100610_189-AIN_2010_2307-Custom/20100610_189-AIN_2010_2307-Custom_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20100610_189-AIN_2010_2307-Custom/20100610_189-AIN_2010_2307-Custom_output.json",
+          "ocr_identifier_date": "2010-06-10",
+          "archive_date": "2010-06-10",
+          "publication_date": null,
+          "issuance_date": "2010-06-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.0582336911135139,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "এস,আর,ও নং ১৮৯-আইন/২০১০/২৩০৭/শুল্ক।- Customs Act, 1969 (Act IV of 1969) এর section 19(1) এ প্রদত্ত ক্ষমতাবলে সরকার, জনস্বার্থে, জাতীয় রাজস্ব বোর্ডের সহিত পরামর্শক্রমে, অত্র বিভাগের ১১ই কার্তিক, ১৪০৭ বাংলা মোতাবেক ২৬শে অক্টোবর, ২০০০ খ্রিঃ তারিখের প্রজ্ঞাপন এস,আর,ও নং ৩২৫-আইন/২০০০/১৮৭২/শুল্ক এর নিম্নরূপ অধিকতর সংশোধন করিল, যথা :-\n\nউপরি-উক্ত প্রজ্ঞাপনের শর্ত নং (খ) এ উল্লেখিত “৩০ জুন, ২০১০ তারিখের” সংখ্যাগুলি, শব্দগুলি ও কম্মার পরিবর্তে “৩০ জুন, ২০১১ তারিখের” সংখ্যাগুলি, শব",
+        "text_offsets": [
+          0,
+          476
+        ]
+      },
+      {
+        "source": {
+          "id": "20230601_133-AIN_2023_177_Customs_২১ মে, ২০২৩_clause_1",
+          "clause_id": "20230601_133-AIN_2023_177_Customs_২১ মে, ২০২৩_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_2520",
+          "title": "এস.আর.ও. নং ১৩৩-আইন/২০২৩/১৭৭/কাস্টমস",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:133/2023",
+          "document": "20230601_133-AIN_2023_177_Customs",
+          "source_file": "customs_sros_OCR/20230601_133-AIN_2023_177_Customs/20230601_133-AIN_2023_177_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20230601_133-AIN_2023_177_Customs/20230601_133-AIN_2023_177_Customs_output.json",
+          "ocr_identifier_date": "2023-05-21",
+          "archive_date": "2023-06-01",
+          "publication_date": null,
+          "issuance_date": "2023-05-21",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.05654307956194749,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "এস.আর.ও. নং ১৩৩-আইন/২০২৩/১৭৭/কাস্টমস।- Customs Act, 1969 (Act No. IV of 1969) এর section 219, উক্ত Act এর THIRD SCHEDULE এর Item 17 এর সহিত পঠিতব্য, এ প্রদত্ত ক্ষমতাবলে জাতীয় রাজস্ব বোর্ড, Pilgrims Baggage (Import) Rules, 1977 এতদ্দ্বারা রহিত করিল।",
+        "text_offsets": [
+          0,
+          248
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_445",
+          "clause_id": "metadata_2",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "এস.আর.ও. নং- ১৬৩-আইন/২০১৩/২৪৫০/কাস্টমস",
+          "kind": "metadata",
+          "instrument_type": "sros",
+          "instrument": "sro:163/2013",
+          "document": "20130606_163-AIN_2013_2450-Customs",
+          "source_file": "customs_sros_OCR/20130606_163-AIN_2013_2450-Customs/20130606_163-AIN_2013_2450-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20130606_163-AIN_2013_2450-Customs/20130606_163-AIN_2013_2450-Customs_output.json",
+          "ocr_identifier_date": "2013-06-06",
+          "archive_date": "2013-06-06",
+          "publication_date": null,
+          "issuance_date": "2013-06-06",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.053216888665493844,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "এস.আর.ও. নং- ১৬৩-আইন/২০১৩/২৪৫০/কাস্টমস।- Customs Act, 1969 (Act IV of 1969) এর section 219, উক্ত Act এর THIRD SCHEDULE এর item 17 এর সহিত পঠিতব্য, এ প্রদত্ত ক্ষমতাবলে জাতীয় রাজস্ব বোর্ড, ট্রান্সফার অফ রেসিডেন্স (Transfer of Residence) ব্যাগেজ (আমদানি) বিধিমালা, ২০০০ এর নিম্নরূপ সংশোধন করিল, যথা:-",
+        "text_offsets": [
+          0,
+          297
+        ]
+      },
+      {
+        "source": {
+          "id": "20240613_217-_2024_67_০৪ জুন, ২০২৪_clause_23",
+          "clause_id": "20240613_217-_2024_67_০৪ জুন, ২০২৪_clause_23",
+          "section": "clause_23",
+          "merged_clause_id": "clause_2889",
+          "title": "Self-Assessment Questionnaire (SAQ)",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": null,
+          "document": "20240613_217-_2024_67",
+          "source_file": "customs_sros_OCR/20240613_217-_2024_67/20240613_217-_2024_67_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240613_217-_2024_67/20240613_217-_2024_67_output.json",
+          "ocr_identifier_date": "2024-06-04",
+          "archive_date": "2024-06-13",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.0511084142394822,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "3.2.3 (a) At what location are the computer activities of the EO undertaken?\n(b) Have the computer applications been outsourced by the EO?\nIf yes, details (name, address, VAT and other identification number) of supplier(s) to where the applications are outsourced and how are access controls for the outsourced applications managed should be provided by the EO? Yes No\n(c) Are there written procedures to show how the outsourcing of computer applications is managed by the EO?\nIf Yes, brief details should be provided by the EO of the procedures or a reference to their names / numbers should be provided by the EO.\nIf No, how is the arrangement managed by the EO? Yes No\nSub-section 3.3: Internal Control System\n3.3.1 (a) Are there in-house guidelines for the internal control system of the EO, in accounts / buying / sales / customs departments, in addition to production, material and merchandise management and logistics?\n(b) If Yes, they should be described briefly by the EO and",
+        "text_offsets": [
+          0,
+          984
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [
+      {
+        "id": "relation:325becf827e12efccb045876",
+        "type": "AMENDS",
+        "from": "sourcepassage:3312a061bc911776ffa99a79",
+        "to": "instrumentidentifier:f704e629b0cb97cae60c960a",
+        "event_time": null,
+        "source_id": "20100610_189-AIN_2010_2307-Custom_১০ জুন, ২০১০_clause_1",
+        "target": "sro:325/2000",
+        "scope": "partial or unresolved",
+        "quote": "- Customs Act, 1969 (Act IV of 1969) এর section 19(1) এ প্রদত্ত ক্ষমতাবলে সরকার, জনস্বার্থে, জাতীয় রাজস্ব বোর্ডের সহিত পরামর্শক্রমে, অত্র বিভাগের ১১ই কার্তিক, ১৪০৭ বাংলা মোতাবেক ২৬শে অক্টোবর, ২০০০ খ্রিঃ তারিখের প্রজ্ঞাপন এস,আর,ও নং ৩২৫-আইন/২০০০/১৮৭২/শুল্ক এর নিম্নরূপ অধিকতর সংশোধন করিল, যথা :-",
+        "target_in_corpus": false
+      }
+    ],
+    "excluded": [],
+    "latency_ms": 534.96,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 35,
+      "sdk_expanded_candidates": 23,
+      "date_windows": [
+        [
+          "2025-03-10",
+          "2025-03-10"
+        ]
+      ],
+      "ranked_candidates": 35,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 534.96,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 5267.78,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2256,
+    "completion_tokens": 103,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 2,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

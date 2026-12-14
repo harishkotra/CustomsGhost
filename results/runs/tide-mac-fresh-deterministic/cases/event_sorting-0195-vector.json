@@ -1,0 +1,194 @@
+{
+  "case_id": "event_sorting:195",
+  "task": "event_sorting",
+  "system": "vector",
+  "thread_id": "cluster_00781_t0",
+  "question": {
+    "question": "Arrange these events in chronological order (earliest first).",
+    "events_shuffled": [
+      "The Ministry of Industries representative is explicitly listed as a mandatory member of the application review committee alongside a representative from a public university.",
+      "The Ministry of Industries Secretary acts as the primary authority responsible for receiving applications and granting approvals for import and local production.",
+      "A committee model is introduced where the National Board of Revenue leads the review process, with the Ministry of Industries providing a representative to participate in site verification.",
+      "The committee composition is refined to specify the Ministry of Industries representative as a standard member alongside National Board of Revenue officials for refrigerator and freezer industry applications."
+    ]
+  },
+  "answer": "{\"ordered_indices\": [2, 3, 1, 0]}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": [
+      2,
+      3,
+      1,
+      0
+    ],
+    "method": "json_indices",
+    "format_failure": false,
+    "kendall_tau": 0.3333333333333334,
+    "pairwise_accuracy": 0.6666666666666666
+  },
+  "trace": {
+    "system": "vector",
+    "query": "The Ministry of Industries representative is explicitly listed as a mandatory member of the application review committee alongside a representative from a public university.\nThe Ministry of Industries Secretary acts as the primary authority responsible for receiving applications and granting approvals for import and local production.\nA committee model is introduced where the National Board of Revenue leads the review process, with the Ministry of Industries providing a representative to participate in site verification.\nThe committee composition is refined to specify the Ministry of Industries representative as a standard member alongside National Board of Revenue officials for refrigerator and freezer industry applications.",
+    "as_of": null,
+    "date_resolution": "unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "20240606_209-AIN_2024_61_Customs_২৯ মে, ২০২৪_clause_19",
+          "clause_id": "20240606_209-AIN_2024_61_Customs_২৯ মে, ২০২৪_clause_19",
+          "section": "clause_19",
+          "merged_clause_id": "clause_2791",
+          "title": "কারখানা স্থানান্তর",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:209/2024",
+          "document": "20240606_209-AIN_2024_61_Customs",
+          "source_file": "customs_sros_OCR/20240606_209-AIN_2024_61_Customs/20240606_209-AIN_2024_61_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_209-AIN_2024_61_Customs/20240606_209-AIN_2024_61_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8481723070144653,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": "১৯। কারখানা স্থানান্তর।— (১) কারখানা ভাড়ার চুক্তিপত্র বা মালিকানা দলিলের সত্যায়িত কপি, লে-আউট-প্ল্যান ও কারখানার অনুমোদিত নকশা, ট্রেড লাইসেন্স, Bangladesh Economic Zones Authority (BEZA) বা Bangladesh Export Processing Zones Authority (BEPZA) এর অনুমতি পত্র (প্রযোজ্য ক্ষেত্রে), লিয়েন ব্যাংকের অনাপত্তিপত্র এবং কারখানা স্থানান্তরকালে মেশিনারিজ, কাঁচামাল ও উৎপাদিত পণ্যের কোনোরূপ ক্ষয়ক্ষতি হইলে উহার দায়-দায়িত্ব লাইসেন্সি বহন করিবেন এই মর্মে যথাযথ মূল্যমানের নন-জুডিসিয়াল স্ট্যাম্পে অঙ্গীকারনামা সংবলিত দলিলাদিসহ প্রতিষ্ঠানের নিজস্ব প্যাডে আবেদনের ভিত্তিতে যৌক্তিক",
+        "text_offsets": [
+          0,
+          563
+        ]
+      },
+      {
+        "source": {
+          "id": "20160602_155-AIN_2016_17-Customs_২ জুন, ২০১৬_clause_12",
+          "clause_id": "20160602_155-AIN_2016_17-Customs_২ জুন, ২০১৬_clause_12",
+          "section": "clause_12",
+          "merged_clause_id": "clause_1623",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:155/2016",
+          "document": "20160602_155-AIN_2016_17-Customs",
+          "source_file": "customs_sros_OCR/20160602_155-AIN_2016_17-Customs/20160602_155-AIN_2016_17-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20160602_155-AIN_2016_17-Customs/20160602_155-AIN_2016_17-Customs_output.json",
+          "ocr_identifier_date": "2016-06-02",
+          "archive_date": "2016-06-02",
+          "publication_date": null,
+          "issuance_date": "2016-06-02",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8465672731399536,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "১১। এই প্রজ্ঞাপনের আওতায় রেয়াতি সুবিধায় যন্ত্রাংশ ও উপকরণ আমদানি করিয়া উহার দ্বারা প্রজ্ঞাপনের আওতায় মোটর সাইকেল উৎপাদন করা হইতেছে কিনা তাহা স্থানীয় মূল্য সংযোজন কর কমিশনারেটের কমিশনার তাহার অধীনস্থ যুগ্ম-কমিশনারের নিম্নে নহেন এইরূপ কোন কর্মকর্তা কর্তৃক প্রতি ৩ (তিন) মাস অন্তর সরেজমিনে পরিদর্শন করিয়া নিশ্চিত করিবেন এবং অতঃপর প্রকৃত পরিস্থিতি সদস্য (কাস্টমস: নীতি), জাতীয় রাজস্ব বোর্ডকে অবহিত করিবেন।",
+        "text_offsets": [
+          0,
+          401
+        ]
+      },
+      {
+        "source": {
+          "id": "20220609_120-AIN_2022_68_Customs_১ জুন, ২০২২_clause_3",
+          "clause_id": "20220609_120-AIN_2022_68_Customs_১ জুন, ২০২২_clause_3",
+          "section": "clause_3",
+          "merged_clause_id": "clause_2179",
+          "title": "(২)",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:120/2022",
+          "document": "20220609_120-AIN_2022_68_Customs",
+          "source_file": "customs_sros_OCR/20220609_120-AIN_2022_68_Customs/20220609_120-AIN_2022_68_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20220609_120-AIN_2022_68_Customs/20220609_120-AIN_2022_68_Customs_output.json",
+          "ocr_identifier_date": "2022-06-01",
+          "archive_date": "2022-06-09",
+          "publication_date": null,
+          "issuance_date": "2022-06-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8446769118309021,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "(২) রেফ্রিজারেটর ও ফ্রিজার উৎপাদনকারী বা ভেন্ডর শিল্প প্রতিষ্ঠান কর্তৃক কারখানা স্থাপনের পর এই প্রজ্ঞাপনের অধীন রেয়াত সুবিধায় কাঁচামাল বা যন্ত্রাংশ আমদানির অনুমোদনের জন্য জাতীয় রাজস্ব বোর্ডের সদস্য (কাস্টমস নীতি) বরাবর আবেদন করিতে হইবে, উক্ত আবেদন বিবেচনার ক্ষেত্রে জাতীয় রাজস্ব বোর্ড এর দ্বিতীয় সচিব (কাস্টমস নীতি), সংশ্লিষ্ট ভ্যাট বিভাগীয় কর্মকর্তা এবং শিল্প মন্ত্রণালয়ের প্রতিনিধির সমন্বয়ে গঠিত কমিটি আবেদনিত প্রতিষ্ঠান সরেজমিন যাচাইপূর্বক জাতীয় রাজস্ব বোর্ডের সদস্য (কাস্টম",
+        "text_offsets": [
+          0,
+          477
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_234",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_234",
+          "section": "clause_234",
+          "merged_clause_id": "clause_561",
+          "title": "Review Committee",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8446505665779114,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": "2[3[193C, Review Committee.- 4[(1) There shall be a Review Committee consisting of such number of members as the Board may determine for the purposes of reviewing any matter related to the Clean Report of Findings (CRF) issued by the pre-shipment inspection agencies appointed by the Government under section 25A.]\n(2) Any person aggrieved by any decision of the Review Committee may prefer an appeal to the Appellate Tribunal constituted under section 196.\n(3) The Appellate Tribunal may, after making such enquiry as it considers necessary and after giving the Commissioner or his authorised representative, the local representative",
+        "text_offsets": [
+          0,
+          634
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 24.67,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 24.67,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 14507.24,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2258,
+    "completion_tokens": 17,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 4,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

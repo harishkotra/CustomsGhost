@@ -1,0 +1,225 @@
+{
+  "case_id": "event_sorting:68",
+  "task": "event_sorting",
+  "system": "vector",
+  "thread_id": "cluster_00088_t0",
+  "question": {
+    "question": "Arrange these events in chronological order (earliest first).",
+    "events_shuffled": [
+      "The government introduces a temporary determination mechanism for minimum values.",
+      "The government formally establishes minimum value lists for customs duty assessment.",
+      "The government replaces the entire minimum value schedule under the authority of the Customs Act.",
+      "The government removes specific entries related to Heading 17.01 from the minimum value table."
+    ]
+  },
+  "answer": "{\"ordered_indices\": [0, 1, 3, 2]}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "method": "json_indices",
+    "format_failure": false,
+    "kendall_tau": 0.3333333333333334,
+    "pairwise_accuracy": 0.6666666666666666
+  },
+  "trace": {
+    "system": "vector",
+    "query": "The government introduces a temporary determination mechanism for minimum values.\nThe government formally establishes minimum value lists for customs duty assessment.\nThe government replaces the entire minimum value schedule under the authority of the Customs Act.\nThe government removes specific entries related to Heading 17.01 from the minimum value table.",
+    "as_of": null,
+    "date_resolution": "unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_30",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_30",
+          "section": "clause_30",
+          "merged_clause_id": "clause_357",
+          "title": "Value of goods for assessment purposes",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8477679491043091,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": "3[25. 3[Value of goods for assessment purposes.-] (1) 4[Whenever customs duty is leviable on any goods by reference to their value, the actual price, that is, the price actually paid or payable, or the nearest ascertainable equivalent of such price, at which such or like goods are ordinarily sold, or offered for sale, for delivery at the time and place of importation or exportation, as the case may be, in course of international trade under fully competitive conditions, where the seller and the buyer have no interest in the business of each other and the price is the sole consideration for sale or offer for sale, shall be the value.]\n5[Explanation.- For the purposes of this sub-section, the expression -\n6[(a) \"the time of importation\" means the date on which a bill of entry is delivered under section 79;]\n(b) \"the time of exportation\" means the time when the bill of export is delivered under section 131, or when export of the goods is allowed 7[under that section] without a bill of export or in anticipation of the presentation of a bill of export, the time when the goods is taken to the customs port or customs airport or customs station for the purpose of export;\n(c)(i) \"the place of importation\" means the customs port or customs airport or the customs station at which the bill of entry is first submitted; and\n(ii) \"place of exportation\" means the customs port or the station at which the bill of export is submitted.]\n(2) Subject to the provision of sub-section (1), the price referred to in that sub-section in respect of imported goods shall be determined in accordance with the rules made in this behalf.\n(3) Notwithstanding anything contained in this section, the Government may, by notification in the official Gazette, fix, for the purpose of levying customs duties, tariff values 8[or minimum values] for any goods imported or exported as chargeable with customs duty ad valorem:\nProvided that any imported or exported goods, the declared value of which is higher than its tariff value fixed under this sub-section, shall be chargeable with customs duties on the basis of its declared value.\n1[(4) The average rate of exchange prevailing during the thirty days preceding the last working day of the third week of the month preceding the month during which the bill of entry or the bill of export is delivered under sections 79 or ",
+        "text_offsets": [
+          0,
+          2360
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_34",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_34",
+          "section": "clause_34",
+          "merged_clause_id": "clause_361",
+          "title": "Requisition to produce documents",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8476530909538269,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "2[26. Requisition to produce documents.- (1) Where-\n(a) an officer of Customs has reasons to believe that goods have been unlawfully imported, exported, under valued or overvalued, entered, removed, or otherwise unlawfully dealt with by any person contrary to this Act or that any person attempts to import, export, under or overvalue, enter, remove or otherwise deal with any goods; or\n(b) goods have been seized under this Act, an officer of Customs not below the rank of an Assistant Commissioner may, by notice in writing, require that person or any person whom the officer suspects to be or to have been the owner, importer or exporter of those goods, or agent thereof, as the case may be, as and when required, to produce and deliver to the officer or to any other specified Customs officer all books of account, invoice books, or other books, records or documents in which any entry or memorandum appears or may be supposed to appear in respect of the purchase, importation, exportation, cost, or value of, or payment for, the goods and any other goods so imported or exported or otherwise dealt with within a period of three years preceding the date of the notice.\n(2) In addition to the requirements of sub-section (1) of this section, an officer of Customs not below the rank of an Assistant Commissioner may require the owner or importer or exporter of those goods, or agent thereof, as the case may be, as and 3[when necessary], to-\n(a) produce for the inspection of the officer or any specified Customs officer, and allow the officer to make copies of or extracts from, any of the documents, books, or records referred to in sub-section (1), 4[* *]\n4[(aa) transmit or send, by electronic or other means, the information contained in those documents, books or records, and]\n(b) answer any question concerning those documents, books, or records.",
+        "text_offsets": [
+          0,
+          1856
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_106",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_106",
+          "section": "clause_106",
+          "merged_clause_id": "clause_433",
+          "title": "Limitation of time for amendment assessments",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8462018966674805,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "83B. Limitation of time for amendment assessments.- (1) Where an assessment of duty has been made under this Act, the officer of Customs is not entitled to increase the amount of the assessment after the expiration of three years from the date on which the original assessment was made.\n(2) Notwithstanding sub-section (1) of this section, in any case where the entry or any declaration made in relation to the goods was fraudulent or willfully misleading, the officer of Customs may amend the assessment at any time 26[***] so as to increase the amount of the assessment.",
+        "text_offsets": [
+          0,
+          572
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_280",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_280",
+          "section": "clause_280",
+          "merged_clause_id": "clause_607",
+          "title": "Power to make customs rulings",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8449900150299072,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": "4[219A. Power to make customs rulings.- (1) On an application by any person or on a reference by an officer of customs not below the rank of Commissioner or of its own motion, the Board may make customs rulings in respect of any matter specified in the application or reference, as the case may be, if the point raised in the application or reference relates to application of any provision of this Act or the rules to a specific situation or if such point relates to any tariff classification or duty rates or valuation of any goods for customs assessment purpose.\n(2) A customs ruling may be made within thirty working days of the receipt of the application or the reference, as the case may be.\n(3) The Board may decline to make a customs ruling on the ground of insufficient information furnished or in the absence of conclusive evidence provided in support of the contentions in the application or the reference.\n(4) The rulings made by the Board shall be binding upon the concerned persons and officers.\n(5) The Board may from time to time review and amend a customs ruling to correct any error contained in that ruling.]",
+        "text_offsets": [
+          0,
+          1127
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_246",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_246",
+          "section": "clause_246",
+          "merged_clause_id": "clause_573",
+          "title": "Transfer of certain pending proceedings and transitional provisions",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.843633770942688,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 5,
+        "text": "5[196J. Transfer of certain pending proceedings and transitional provisions.- (1) Every appeal which is pending immediately before the appointed day before the Board under section 193 as it stood immediately before that day, and any matter arising out of or connected with such appeal and which is so pending shall stand transferred on that day to the Appellate Tribunal and the Appellate Tribunal may proceed with such appeal or matter from the stage at which it was on that day:\nProvided that the appellant may demand that before proceeding further with that appeal or matter, he may be re-heard.\n(2) Every proceeding which is pending immediately before the appointed day before the Government under section 196 as it stood immediately before that day, and any matter arising out of or connected with such proceeding and which is so pending shall stand transferred on that day to the Appellate Tribunal and the Appellate Tribunal may proceed with such proceeding or matter from the stage at which it was on that day as if such proceeding or matter were an appeal filed before it:\nProvided that if any such proceeding or matter relates to an order where-\n(a) the value of the goods confiscated without option having been given to the owner of the goods to pay a fine in lieu of confiscation under section 181(1); or\n(b) in any disputed case, other than a case where the determination of any question having a relation to the rate of duty of customs or to the value of goods for purposes of assessment is in issue or is one of the points in issue, the difference in duty involved or the duty involved; or\n(c) the amount of fine or penalty determined by such order;\ndoes not exceed ten thousand taka such proceeding or matter shall continue to be dealt with by the Government as if the said section 196 had not been substituted:\nProvided further that the applicant or the other party may make a demand to the Appellate Tribunal that before proceeding further with that proceeding or matter, he may be re-heard.\n(3) Every proceeding which is pending immediately before the appointed day before the",
+        "text_offsets": [
+          0,
+          2095
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 27.03,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": true
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 27.03,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 14567.9,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2257,
+    "completion_tokens": 17,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 4,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

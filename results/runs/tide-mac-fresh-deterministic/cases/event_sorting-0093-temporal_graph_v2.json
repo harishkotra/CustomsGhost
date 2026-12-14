@@ -1,0 +1,258 @@
+{
+  "case_id": "event_sorting:93",
+  "task": "event_sorting",
+  "system": "temporal_graph_v2",
+  "thread_id": "cluster_00191_t1",
+  "question": {
+    "question": "Arrange these audit and compliance reporting requirements in the order they were introduced.",
+    "events_shuffled": [
+      "Audit reports are required to explicitly identify specific legal or regulatory violations linked to audit findings.",
+      "Commissioners are provided with a standardized template to record audit observations, recommendations, and actions taken.",
+      "Audit files must incorporate working papers that detail transaction-specific results, decisions, and mandatory recommendations."
+    ]
+  },
+  "answer": "{\"ordered_indices\": [2, 1, 0]}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": [
+      2,
+      1,
+      0
+    ],
+    "method": "json_indices",
+    "format_failure": false,
+    "kendall_tau": 0.33333333333333337,
+    "pairwise_accuracy": 0.6666666666666666
+  },
+  "trace": {
+    "system": "temporal_graph_v2",
+    "query": "Audit reports are required to explicitly identify specific legal or regulatory violations linked to audit findings.\nCommissioners are provided with a standardized template to record audit observations, recommendations, and actions taken.\nAudit files must incorporate working papers that detail transaction-specific results, decisions, and mandatory recommendations.",
+    "as_of": null,
+    "date_resolution": "date unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_127",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_127",
+          "section": "clause_127",
+          "merged_clause_id": "clause_917",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.061000000000000006,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "১২. সেন্টার হতে প্রাপ্ত পত্রের পরিপ্রেক্ষিতে সংশ্লিষ্ট দপ্তর প্রতিষ্ঠানের অনিয়ম বা শুল্ক ও কর ফাঁকির বিষয়ে প্রয়োজনীয় আইনানুগ ব্যবস্থা গ্রহণ করবে।",
+        "text_offsets": [
+          0,
+          145
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_10",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_10",
+          "section": "clause_10",
+          "merged_clause_id": "clause_800",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.061000000000000006,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "২. কমিটিতে প্রতিনিধি মনোনয়নের জন্য বোর্ডের AEO সংশ্লিষ্ট শাখা সংশ্লিষ্ট দপ্তরসমূহ বরাবর পত্র প্রেরণ করবে।",
+        "text_offsets": [
+          0,
+          105
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_126",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_126",
+          "section": "clause_126",
+          "merged_clause_id": "clause_916",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05809523809523809,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "১১. অডিট টিম কর্তৃক দাখিলকৃত নিরীক্ষা প্রতিবেদন অনুসারে সার্বিক মূল্যায়নে প্রতিষ্ঠানের অনিয়ম বা শুল্ক ও কর ফাঁকি উদঘাটিত হলে সেন্টারের প্রযোজ্য শুল্ক ও কর আদায় ও অতিত অপরাধের ন্যায় নির্ণয়ের জন্য যথাকর্তৃপক্ষের নিকট প্রেরণ এবং বিধি ১৭ এ বর্ণিত কোনো অপরাধ পাওয়া গেলে স্বীকৃতি সনদ নবায়ন না করে উক্ত সনদ স্থগিত বা বাতিলের কার্যক্রম গ্রহণ করবে।",
+        "text_offsets": [
+          0,
+          339
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_52",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_52",
+          "section": "clause_52",
+          "merged_clause_id": "clause_842",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05809523809523809,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "৭. কমিটির অনুরোধের পরিপ্রেক্ষিতে কাস্টমস গোয়েন্দা ও তদন্ত অধিদপ্তর, কাস্টমস মূল্যায়ন ও অভ্যন্তরীণ নিরীক্ষা কমিশনারেট, কাস্টমস রিস্ক ম্যানেজমেন্ট কমিশনারেট, সেন্ট্রাল ইন্টেলিজেন্স সেল পরিশিষ্ট-৬.৩ মোতাবেক প্রতিবেদন প্রস্তুত করে কমিটির বরাবর প্রেরণ করবে।",
+        "text_offsets": [
+          0,
+          253
+        ]
+      },
+      {
+        "source": {
+          "id": "20250310_Customs_Risk_Management_Rules_2025_০৪ মার্চ, ২০২৫_clause_9",
+          "clause_id": "20250310_Customs_Risk_Management_Rules_2025_০৪ মার্চ, ২০২৫_clause_9",
+          "section": "clause_9",
+          "merged_clause_id": "clause_1231",
+          "title": "সিলেক্টভিটি নির্ণায়ক",
+          "kind": "clause",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20250310_Customs_Risk_Management_Rules_2025",
+          "source_file": "customs_rules_OCR/20250310_Customs_Risk_Management_Rules_2025/20250310_Customs_Risk_Management_Rules_2025_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20250310_Customs_Risk_Management_Rules_2025/20250310_Customs_Risk_Management_Rules_2025_output.json",
+          "ocr_identifier_date": "2025-03-04",
+          "archive_date": "2025-03-10",
+          "publication_date": null,
+          "issuance_date": "2025-03-04",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.05809523809523809,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "৯। সিলেক্টভিটি নির্ণায়ক।—কাস্টমস কম্পিউটার সিস্টেম নিম্নরূপ সিলেক্টভিটি নির্ণায়ক ব্যবহার করিবে, যথা:—\n(ক) এক বা একাধিক নির্ধারিত ঝুঁকি নির্দেশকের বিপরীতে ঘোষণার উপাত্তসমূহ এবং তৎসংশ্লিষ্ট অন্যান্য উপাত্তসমূহ তুলনা করিয়া সম্ভাব্য ঝুঁকি নিরূপণের লক্ষ্যে একটি স্বয়ংক্রিয় ঝুঁকি ব্যবস্থাপনা পদ্ধতি প্রতিষ্ঠা করা হইবে;\n(খ) ঝুঁকি ব্যবস্থাপনার মাধ্যমে ঝুঁকি নিরসনের লক্ষ্যে পণ্যচালান কাস",
+        "text_offsets": [
+          0,
+          381
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_103",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_103",
+          "section": "clause_103",
+          "merged_clause_id": "clause_893",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05545454545454546,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 6,
+        "text": "১৪. স্বীকৃতিপ্রাপ্ত কোনো প্রতিষ্ঠানের ক্ষেত্রে প্রতিষ্ঠানের ইচ্ছাকৃত কোনো অনিয়ম বা শু",
+        "text_offsets": [
+          0,
+          85
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 953.62,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 3,
+      "sdk_seed_count": 108,
+      "sdk_expanded_candidates": 214,
+      "date_windows": [],
+      "ranked_candidates": 204,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 953.62,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 650.68,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2204,
+    "completion_tokens": 14,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 3,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

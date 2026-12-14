@@ -1,0 +1,190 @@
+{
+  "case_id": "temporal_mcq:95",
+  "task": "temporal_mcq",
+  "system": "temporal_vector_v2",
+  "thread_id": "cluster_00066_t0",
+  "question": {
+    "question": "Which instrument formally introduced the requirement for electronic verification of VAT compliance via the Customs Computerised Entry Processing System?",
+    "options": [
+      "2010-06-10 | Clause 8",
+      "2022-06-09 | SRO 118-Law/2022/66/Customs",
+      "2024-06-06 | Customs Rules 2024",
+      "2025-06-02 | Customs Rules 2025"
+    ]
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not contain specific information about the formal introduction of electronic verification of VAT compliance via the Customs Computerised Entry Processing System. However, the most recent document (20210603_114-AIN_2021_03_Customs) mentions customs regulations related to goods importation, and the most recent date among the options is 2025, which is likely to be the most updated regulation.\", \"choice_index\": 3}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": 3,
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_vector_v2",
+    "query": "Which instrument formally introduced the requirement for electronic verification of VAT compliance via the Customs Computerised Entry Processing System?",
+    "as_of": null,
+    "date_resolution": "date unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "20180628_214-AIN_2018_37_Customs_28 June, 2018_clause_6",
+          "clause_id": "20180628_214-AIN_2018_37_Customs_28 June, 2018_clause_6",
+          "section": "clause_6",
+          "merged_clause_id": "clause_1882",
+          "title": "আবেদন দাখিল ও আনুষঙ্গিক বিষয়াদি",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:214/2018",
+          "document": "20180628_214-AIN_2018_37_Customs",
+          "source_file": "customs_sros_OCR/20180628_214-AIN_2018_37_Customs/20180628_214-AIN_2018_37_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20180628_214-AIN_2018_37_Customs/20180628_214-AIN_2018_37_Customs_output.json",
+          "ocr_identifier_date": "2018-06-28",
+          "archive_date": "2018-06-28",
+          "publication_date": null,
+          "issuance_date": "2018-06-28",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.05,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": " the EO. [Yes / No] If the answer is No to b), the application for AEO recognition might be rejected by customs |\n| 5.1.9 | Do customers or the insurance provider impose any security and safety requirements in relation to the business activities of the EO? If Yes, a brief description of the requirements) should be provided by the EO [Yes / No] |\n| 5.2.1 | a) The arrangement relating to how the external boundary of the premises of the EO is secured and how compliance with this procedure is checked should be briefly described by the EO? b) How, by whom and at what intervals are checks carried out on the fences and buildings? How are these checks and their results recorded? c) How are security incidents reported and dealt with? d) Have the arrangements in a), b) and c) been documented as a procedure? If Yes, a brief description of the procedure or a reference to its name / number should be provided by the EO. [Yes / No] |\n| 5.2.2 | a) What number and types of access are there to the premises of the EO? b) How are these managed by the EO? c) Are access points restricted to particular times / days? [Yes / No] d) Is there a written procedure, prepared by the EO, dealing with access to the premises? [Yes / No] If Yes, a brief description of the procedure or a reference to its name / number should be provided by the EO. If No, how the arrangement related to premises access is managed should be explained by the EO. |\n| 5.2.3 | Is there adequate illumination of the premises of the EO, such as, continuous light, movement sensors, twilight switch? If Yes, a brief description of the situation should be provided by the EO. [Yes / No] |\n| 5.2.4 | a) How is the administration of keys handled in the EO’s business, for example, location, access, logging of use? b) Is there a written procedure in place for this arrangement? If Yes, a brief description of the procedure or a reference to its name / number should be provided by the EO If No, how is the administration of keys controlled by the EO? [Yes / No] |\n| 5.2.5 | a) Is the parking of private vehicles permitted on the premises of the EO [Yes / No] b) If Yes, for which persons or",
+        "text_offsets": [
+          15851,
+          18000
+        ]
+      },
+      {
+        "source": {
+          "id": "20210603_114-AIN_2021_03_Customs_২৪ মে, ২০২১_clause_1",
+          "clause_id": "20210603_114-AIN_2021_03_Customs_২৪ মে, ২০২১_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_2063",
+          "title": "এস.আর.ও. নং ১১৪-আইন/২০২১/০৩/কাস্টমস",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:114/2021",
+          "document": "20210603_114-AIN_2021_03_Customs",
+          "source_file": "customs_sros_OCR/20210603_114-AIN_2021_03_Customs/20210603_114-AIN_2021_03_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20210603_114-AIN_2021_03_Customs/20210603_114-AIN_2021_03_Customs_output.json",
+          "ocr_identifier_date": "2021-05-24",
+          "archive_date": "2021-06-03",
+          "publication_date": null,
+          "issuance_date": "2021-05-24",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.047619047619047616,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "9.90.22 | Open Cell for use in manufacturing of LCD,LED panel imported by industrial IRC holder VAT compilant television manufacturing Industry | 0 | 0 |\n| 8539.90.21 | Parts of compact energy saving fluorescent lamp imported by Industrial IRC holder VAT compliant lamp manufacturing industry | 0 | 0 |\n| 8539.90.31 | Parts of Light-emitting diode (LED) lamps imported by Industrial IRC holder VAT compliant LED lamp manufacturing industry | 0 | 0 |\n| 9001.10.10 | Optical fibres and color optical fibres imported by Industrial IRC holder VAT compliant optical fibre cable manufacturing industry | 0 | 0 |\n| 9405.91.10 | Parts of Heading No-94.05 Of Glass Imported by Industrial IRC holder VAT compliant lamp manufacturing industry | 0 | 0 |\n| 9405.92.10 | Parts of Heading No.94.05 Of Plastic Imported by Industrial IRC holder VAT compliant LED lamp manufacturing industry | 0 | 0 |\n| 9405.99.10 | Other Parts of Heading No.94.05 Imported by Industrial IRC holder VAT compliant LED lamp manufacturing industry | 0 | 0 |\n \n| H.S. Code | Description of goods | CD (%) | SD (%) |\n| --- | --- | --- | --- |\n| 0506.90.10 | Bone ash imported by Industrial IRC holder VAT compliant ceramic products manufacturing industries | 5 | 0 |\n| 0801.31.90 | Cashew Nuts, In Shell, Fresh or Dried in bulk imported by Industrial IRC holder VAT compliant Cashew nuts processing industries | 5 | 0 |\n| 1901.90.30 | Malt extract; food preparations of flour, grouts, meal, starch or malt extract for infant or young children use in bulk imported by Industrial IRC holder VAT compliant food industry | 5 | 0 |\n| 2517.10.10 | Flint/grinding pebbles imported by Industrial IRC holder VAT compliant ceramic products manufacturing industries | 5 | 0 |\n| 2521.00.10 | Limestone Flux; Limestone and other calcareous stones imported as raw material by industrial IRC",
+        "text_offsets": [
+          4725,
+          6562
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_133",
+          "clause_id": "metadata_21",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "শব্দ সংক্ষেপ (List of Abbreviations)",
+          "kind": "metadata",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.045454545454545456,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "শব্দ সংক্ষেপ (List of Abbreviations)\n\nAEO= Authorized Economic Operator\nAEO-LO= Authorized Economic Operator-Logistics Operator\nAIN= Agent Identification Number\nBCT= Bangladesh Customs Tariff\nBIN= Business Identification Number\nCEN= Customs Enforcement Network\nCIC= Central Intelligence Cell\nCIID= Customs Intelligence and Investigation Directorate\nCPC= Customs Procedure Code\nCRMC= Customs Risk Management Commissionerate\nCVIAC= Customs Valuation and Internal Audit Commissionerate\nERP= Enterprise Resources Planning\nESPIN= Express Service Provider Identification Number\nFCL= Full Container Load\nFOB= Free on Board\nGAAP= Generally Accepted Accounting Principle\nICIS= Independent Commodity Intelligence Services\nIFRS= International Financial Reporting Standard\nIVAS= Integrated VAT Administration System\nLCL= Less-than-Container Load\nMIS= Management Information Systems\nMOT= Merchandise Overtime\nMRA= Mutual Recognition Agreement\nSOP= Standard Operating Procedure\nPCA= Post Clerance Audit\nRILO= Regional Intelligence Liaison Office\nRJSC= Registrar of Joint Stock Companies and Firms\nSAP= System Analysis Program (Development)\nSAQ= Self-Assessment Questionnaire\nTIN= Tax Identification Number\nUD= Utilization Declaration\nUP= Utilization Permission",
+        "text_offsets": [
+          0,
+          1246
+        ]
+      },
+      {
+        "source": {
+          "id": "Customs-act-1969-amend-2022-2023_২০২২_clause_2",
+          "clause_id": "Customs-act-1969-amend-2022-2023_২০২২_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_2",
+          "title": "Act No. IV of 1969 এর section 156 এর সংশোধন",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "Customs-act-1969-amend-2022-2023",
+          "source_file": "customs_acts_OCR/Customs-act-1969-amend-2022-2023/Customs-act-1969-amend-2022-2023_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/Customs-act-1969-amend-2022-2023/Customs-act-1969-amend-2022-2023_output.json",
+          "ocr_identifier_date": null,
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.043478260869565216,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "পরিবর্তে “two lakh Taka” শব্দগুলি প্রতিস্থাপিত হইবে;\n(খ) ক্রমিক 47A এর পরিবর্তে নিম্নবর্ণিত ক্রমিক 47A প্রতিস্থাপিত হইবে, যথা:-\n\n| “47A. If any person- (i) without lawful authority gains access to, or attempts to gain access to, any Customs computerised entry processing system; or | such person shall be liable to a penalty not exceeding twice the amount of duty taxes involved or five lakh Taka whichever is higher; and on conviction before a Magistrate, shall be further liable to imprisonment for a term not exceeding two years, or to a fine not exceeding five lakh Taka, or to both. | 79B |\n| (ii) without lawful authority gains access to, or attempts to gain access to, any Customs computerised entry processing system or any trade or passenger information received for the purpose of Customs clearance",
+        "text_offsets": [
+          342,
+          1150
+        ]
+      }
+    ],
+    "context_tokens": 2044,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 86.23,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 0,
+      "sdk_expanded_candidates": 0,
+      "date_windows": [],
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 86.23,
+  "context_tokens": 2044,
+  "explanation": null,
+  "generation_ms": 4979.43,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2308,
+    "completion_tokens": 106,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 77,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

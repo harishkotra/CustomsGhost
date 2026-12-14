@@ -1,0 +1,288 @@
+{
+  "case_id": "temporal_mcq:131",
+  "task": "temporal_mcq",
+  "system": "temporal_vector_v2",
+  "thread_id": "cluster_00115_t2",
+  "question": {
+    "question": "According to the Customs Act 1969, what is the statutory time limit for claiming a refund of customs duties or charges that were paid erroneously or mistakenly?",
+    "options": [
+      "Three months from the date of payment",
+      "Six months from the date of payment",
+      "One year from the date of payment",
+      "Two years from the date of payment"
+    ]
+  },
+  "answer": "{\"reasoning\": \"The document clearly states that no refund of customs duties or charges shall be allowed unless the claim is made within six months of the date of payment.\", \"choice_index\": 1}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": 1,
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_vector_v2",
+    "query": "According to the Customs Act 1969, what is the statutory time limit for claiming a refund of customs duties or charges that were paid erroneously or mistakenly?",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_46",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_46",
+          "section": "clause_46",
+          "merged_clause_id": "clause_373",
+          "title": "Refund to be claimed within [six months]",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.07,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "33. Refund to be claimed within 4[six months].- (1) No refund of any customs-duties or charges claimed to have been paid or over-paid through inadvertence, 17[error or misconstruction or in any other way] shall be allowed, unless such claim is made within 4[six months] of the date of payment:\n18[“Provided that where the amount so claimed is less than one thousand taka, refund shall not be allowed.”]\n(2) In the case of provisional payment made under section 81, the said period of 4[six months] shall be reckoned from the date of the adjustment of duty after its final assessment.",
+        "text_offsets": [
+          0,
+          583
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_45",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_45",
+          "section": "clause_45",
+          "merged_clause_id": "clause_372",
+          "title": "Untrue statement, error, etc",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.06761904761904762,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "32. Untrue statement, error, etc.- (1) If any person, in connection with any matter of customs,-\n(a) make or signs or causes to be made or signed, or delivers or causes to be delivered to an officer of customs any declaration, notice, certificate or other document whatsoever, or\n(b) makes any statement in answer to any question put to him by an officer of customs which he is required by or under this Act to answer, 4[or]\n5[(c)transmits any statement, document, information or record through electronic device or produces soft copy thereof,]\nand such document or statement is untrue in any material particular, he shall be guilty of an offence under this section.\n(2) Where, by reason of any such document or statement as aforesaid or by reason of some collusion, any duty or charge has not been levied or has been short-levied or has been erroneously refunded, the person liable to pay any amount on that account shall be served with a notice 16[**] requiring him to show cause why he should not pay the amount specified in the notice.\n(3) Where, by reason of any inadvertence, error or misconstruction, any duty or charge 1[amounting to not less than one thousand taka] has not been levied or has been short-levied or has been erroneously refunded, the person liable to pay any amount on that account shall be served with a notice within 2[three years] of the relevant date requiring him to show cause why he should not pay the amount specified in the notice.\n(4) The appropriate officer, after considering the representation, if any, of such person as is refereed to in sub-section (2) or sub-section (3) shall determine the amount of duty payable by him which shall in no case exceed the amount specified in the notice, and such person shall pay the amount so determined3[:\nProvided that where the amount so determined is less than one thousand taka, the person concerned shall not be required to make the payment.]\n(5) For the purposes of this section, the expression \"relevant date\" means-\n(a) in any case where duty is not levied, the duty on which an order for the clearance of goods is made;\n(b) in a case where duty is provisionally assessed under section 81, the date of adjustment of duty after its final assessment;\n(c) in a case where duty has been errone",
+        "text_offsets": [
+          0,
+          2272
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_106",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_106",
+          "section": "clause_106",
+          "merged_clause_id": "clause_433",
+          "title": "Limitation of time for amendment assessments",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.06545454545454546,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "83B. Limitation of time for amendment assessments.- (1) Where an assessment of duty has been made under this Act, the officer of Customs is not entitled to increase the amount of the assessment after the expiration of three years from the date on which the original assessment was made.\n(2) Notwithstanding sub-section (1) of this section, in any case where the entry or any declaration made in relation to the goods was fraudulent or willfully misleading, the officer of Customs may amend the assessment at any time 26[***] so as to increase the amount of the assessment.",
+        "text_offsets": [
+          0,
+          572
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_262",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_262",
+          "section": "clause_262",
+          "merged_clause_id": "clause_589",
+          "title": "Correction of clerical errors, etc",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.06347826086956522,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "206. Correction of clerical errors, etc.- Clerical or arithmetical errors in any decision or order passed by the 5[Government], the Board or any officer of customs under this Act, or errors arising therein from accidental slip or omission may, at any time, be corrected by the 8[Government], the Board or such officer of customs or his successor in office, as the case may be.",
+        "text_offsets": [
+          0,
+          376
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_227",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_227",
+          "section": "clause_227",
+          "merged_clause_id": "clause_554",
+          "title": "Decision of the ADR",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.060000000000000005,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "192H. Decision of the ADR.- (1) A dispute may be resolved by an [agreement, including commitment to pay the duty and taxes or refund the same, as the case may be, in the agreed time limit], and may be concluded either wholly or in part where both the parties to the dispute accept the points for determination of the facts or laws applicable to the facts in the dispute, and agree on a settlement.\n(2) Where an agreement is concluded, either wholly or in part, between the applicant importer or exporter [or Pre-shipment Inspection Agency] and the customs commissioner's representative, the facilitator shall record, in writing, the details of the agreement in the manner as prescribed by rules and shall communicate the same to the applicant, the concerned commissioner and the Board, within seven working days of the conclusion of the thirty or sixty days period, as the case may be.\n(3) The recording of every such agreement shall provide for the terms of the agreement including any duty and tax payable or subject to refund, and such other matters as the facilitator may think fit to make the agreement effective.\n(4) The agreement shall be signed by the applicant importer or exporter, commissioners representative and the facilitator.\n(5) The agreement shall be void if it is subsequently found that it has been concluded by fraud or misrepresentation of facts.\n(6) Where no agreement, whether wholly or in part, is reached, the facilitator shall communicate about such unsuccessful dispute resolution in writing to the applicant, the concerned commissioner and the Board within such period and in such manner as may be prescribed by rules.\n(7) Upon an agreement being reached and communicated as provided herein, the usual process of recovery of dues, if any, payable to the Government or refund of money to the importer or exporter [or Pre-shipment Inspection Agency] or any other necessary action shall proceed in accordance with the normally applicable provisions of the applicable laws.",
+        "text_offsets": [
+          0,
+          1998
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_280",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_280",
+          "section": "clause_280",
+          "merged_clause_id": "clause_607",
+          "title": "Power to make customs rulings",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.05703703703703704,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 6,
+        "text": "4[219A. Power to make customs rulings.- (1) On an application by any person or on a reference by an officer of customs not below the rank of Commissioner or of its own motion, the Board may make customs rulings in respect of any matter specified in the application or reference, as the case may be, if the point raised in the application or reference relates to application of any provision of this Act or the rules to a specific situation or if such point relates to any tariff classification or duty rates or valuation of any goods for customs assessment purpose.\n(2) A customs ruling may be made within thirty working days of the receipt of the application or the reference, as the case may be.\n(3) The Board may decline to make a customs ruling on the ground of insufficient information furnished or in the absence of conclusive evidence provided in support of the contentions in the application or the reference.\n(4) The rulings made by the Board shall be binding upon the concerned persons and officers.\n(5) The Board may from time to time review and amend a customs ruling to correct any error contained in that ruling.]",
+        "text_offsets": [
+          0,
+          1127
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_182",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_182",
+          "section": "clause_182",
+          "merged_clause_id": "clause_509",
+          "title": "Punishment for offences",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.05448275862068966,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 7,
+        "text": " | General |\n| 10A If any person contravenes the conditions, limitations or restrictions, if any, imposed under section 19 or section 20 in respect of any goods which have been exempted from the payment of the customs-duties, under that section, | such person shall",
+        "text_offsets": [
+          7378,
+          7643
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 39.0,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 0,
+      "sdk_expanded_candidates": 0,
+      "date_windows": [
+        [
+          "1969-01-01",
+          "1969-12-31"
+        ]
+      ],
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 39.0,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 9570.03,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2266,
+    "completion_tokens": 42,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 4,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

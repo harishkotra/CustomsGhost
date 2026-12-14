@@ -1,0 +1,155 @@
+{
+  "case_id": "temporal_mcq:40",
+  "task": "temporal_mcq",
+  "system": "vector",
+  "thread_id": "cluster_00035_t0",
+  "question": {
+    "question": "When was the Business Identification Number (BIN) first explicitly required in the context of advance ruling applications?",
+    "options": [
+      "2022-06-09",
+      "2016-06-05",
+      "2024-06-06",
+      "2025-06-02"
+    ]
+  },
+  "answer": "{\"reasoning\": \"The provided documents show that the Business Identification Number (BIN) is mentioned in both 2016 and 2025 documents, but the question asks for the first explicit requirement. Since the 2016 document is older and includes the BIN field, it is the earliest explicit requirement mentioned.\", \"choice_index\": 1}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": 1,
+    "format_failure": false
+  },
+  "trace": {
+    "system": "vector",
+    "query": "When was the Business Identification Number (BIN) first explicitly required in the context of advance ruling applications?",
+    "as_of": null,
+    "date_resolution": "unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "metadata_1665",
+          "clause_id": "metadata_9",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "ফরম ক - পণ্যের শ্রেণিবিন্যাস বিষয়ে অগ্রিম রুলিং এর জন্য আবেদন",
+          "kind": "metadata",
+          "instrument_type": "sros",
+          "instrument": "sro:229/2025",
+          "document": "20250602_229-AIN_2025_51_Customs",
+          "source_file": "customs_sros_OCR/20250602_229-AIN_2025_51_Customs/20250602_229-AIN_2025_51_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_229-AIN_2025_51_Customs/20250602_229-AIN_2025_51_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8088250160217285,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": "ল করিতে হইবে (সরাসরি/ডাক/কুরিয়ার/ই-মেইল/ফ্যাক্সযোগে)।\n\nদাপ্তরিক ব্যবহারের জন্য\nঅগ্রিম রুলিং আবেদন নং: \tআবেদন গ্রহণের তারিখ:\nরিসিট নং: \tফি পরিশোধের তারিখ:\n\nসেকশন ১ : আবেদনকারীর বিবরণ\nআবেদনকারীর ধরণ: \n[ ] আমদানিকারক \t[ ] রপ্তানিকারক \t[ ] অন্যান্য\n\nফার্ম/কোম্পানি/ব্যক্তির নাম: \tBusiness Identification Number (BIN) (প্রযোজ্য ক্ষেত্রে):\nফার্ম/কোম্পানি/ব্যক্তির ঠিকানা:\nকনটাক্ট পারসন: \tপদবি:\nজাতীয় পরিচয়পত্র/পাসপোর্ট/জন্মসনদ নম্বর (ব্যক্তির ক্ষেত্রে): \tই-মেইল:\nটেলিফোন নং (মোবাইলসহ): \tফ্যাক্স নং:\n\nসেকশন ২ : পণ্যের পূর্ণ বর্ণনা\nপণ্যের জেনেরিক, ব",
+        "text_offsets": [
+          757,
+          1301
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_746",
+          "clause_id": "metadata_2",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "ফরম: পণ্যের শ্রেণিবিন্যাস বিষয়ে অগ্রিম রুলিং এর জন্য আবেদন",
+          "kind": "metadata",
+          "instrument_type": "sros",
+          "instrument": "sro:188/2016",
+          "document": "20160602_188-AIN_2016_37-Customs",
+          "source_file": "customs_sros_OCR/20160602_188-AIN_2016_37-Customs/20160602_188-AIN_2016_37-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20160602_188-AIN_2016_37-Customs/20160602_188-AIN_2016_37-Customs_output.json",
+          "ocr_identifier_date": "2016-06-02",
+          "archive_date": "2016-06-02",
+          "publication_date": null,
+          "issuance_date": "2016-06-02",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8078025579452515,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "খিল করিতে হইবে (সরাসরি/ডাকযোগে/কুরিয়ারযোগে/ই-মেইল যোগে/ফ্যাক্সযোগে)।\n\nদাপ্তরিক ব্যবহারের জন্য\nঅগ্রিম রুলিং আবেদন নং: \tআবেদন গ্রহণের তারিখ:\nরিসিট নং: \tফি পরিশোধের তারিখ:\n\nসেকশন ১ : আবেদনকারীর বিবরণ\nআবেদনকারীর ধরণ:\n[ ] আমদানিকারক \t[ ] রপ্তানিকারক \t[ ] অন্যান্য\nফার্ম/কোম্পানি/ব্যক্তির নাম: \tBusiness Identification Number (BIN) (প্রযোজ্য ক্ষেত্রে):\nফার্ম/কোম্পানি/ব্যক্তির ঠিকানা:\nকনটাক্ট পারসন: \tপদবি:\nজাতীয় পরিচয় পত্র/পাসপোর্ট/জন্মসনদ নম্বর (ব্যক্তির ক্ষেত্রে):\nই-মেইল: \tটেলিফোন নং (মোবাইলসহ): \tফ্যাক্স নং:\n\nসেকশন ২ : পণ্যের পূর্ণ বর্ণন",
+        "text_offsets": [
+          747,
+          1286
+        ]
+      },
+      {
+        "source": {
+          "id": "20230927_১০ অক্টোবর, ২০২৩_clause_73",
+          "clause_id": "20230927_১০ অক্টোবর, ২০২৩_clause_73",
+          "section": "clause_73",
+          "merged_clause_id": "clause_744",
+          "title": "অডিট পত্রের বিজ্ঞপ্তি (SYSTEM BASED AUDIT)",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20230927",
+          "source_file": "customs_gos_OCR/20230927/20230927_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20230927/20230927_output.json",
+          "ocr_identifier_date": "2023-10-10",
+          "archive_date": "2023-09-27",
+          "publication_date": null,
+          "issuance_date": "2023-09-27",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8075952529907227,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": " ঠিকানা (হেড অফিসের ঠিকানা ও টেলিফোন নম্বরসহ)\n(খ) ভাট নিবন্ধন নম্বর ও তারিখ\n(গ) স্থানীয় মুসক কার্যালয়/বিভাগ\n(ঘ) ব্যবসায়ের ধরন (প্রাইভেট লিঃ/পাবলিক লিঃ/প্রোপরাইটরশিপ/অন্যান্য)\n(ঙ) হালনাগাদ IRC\n(চ) IRC এর ধরন (শিল্প প্রতিষ্ঠান/বাণিজ্যিক আমদানিকারক/অন্যান্য)\n(ছ) VAT Compliant সম্পর্কিত তথ্য\n(জ) অডিটাধীন প্রতিষ্ঠানের বার্ষিক অডিট প্রতিবেদন\n(ঝ) প্রতিষ্ঠানে ব্যবহৃত নিজস্ব Software (যেমন: ERP/SAP ইত্যাদি) আছে কি না ইত্যাদি সংক্রান্ত তথ্যাদি;\n(ঞ) অন্যান্য\n\n২. Surveillance/ Lock সংক্রান্ত তথ্য\n(ক) BIN Surveillance এ আছে কি না, থাকলে কোন দপ্তর কর্তৃক এবং কি কারণে Surveillance এ",
+        "text_offsets": [
+          358,
+          935
+        ]
+      }
+    ],
+    "context_tokens": 1942,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 61.54,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 61.54,
+  "context_tokens": 1942,
+  "explanation": null,
+  "generation_ms": 17526.25,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2163,
+    "completion_tokens": 76,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 12,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

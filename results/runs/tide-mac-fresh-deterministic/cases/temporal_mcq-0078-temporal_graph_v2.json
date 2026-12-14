@@ -1,0 +1,176 @@
+{
+  "case_id": "temporal_mcq:78",
+  "task": "temporal_mcq",
+  "system": "temporal_graph_v2",
+  "thread_id": "cluster_00059_t0",
+  "question": {
+    "question": "When were electronic records, signatures, and payment systems formally defined for customs documentation purposes?",
+    "options": [
+      "2016-06-02",
+      "2024-06-06",
+      "2025-01-21",
+      "2025-03-10"
+    ]
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not contain specific information about the formal definition dates for electronic records, signatures, and payment systems for customs documentation purposes. However, the most recent dates mentioned in the documents are 2024-06-06 and 2025-02-16, which suggests that any relevant updates or definitions would likely be more recent than 2016-06-02. Given the options, 2024-06-06 is the most recent and plausible date.\", \"choice_index\": 1}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": 1,
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_graph_v2",
+    "query": "When were electronic records, signatures, and payment systems formally defined for customs documentation purposes?",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "20250216_SRO-217-Ain-2024-67-Customs_৬ জুন, ২০২৪_clause_5",
+          "clause_id": "20250216_SRO-217-Ain-2024-67-Customs_৬ জুন, ২০২৪_clause_5",
+          "section": "clause_5",
+          "merged_clause_id": "clause_1070",
+          "title": "অথরাইজড ইকোনোমিক অপারেটর (AEO) হিসাবে আবেদনের যোগ্যতা",
+          "kind": "clause",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20250216_SRO-217-Ain-2024-67-Customs",
+          "source_file": "customs_rules_OCR/20250216_SRO-217-Ain-2024-67-Customs/20250216_SRO-217-Ain-2024-67-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20250216_SRO-217-Ain-2024-67-Customs/20250216_SRO-217-Ain-2024-67-Customs_output.json",
+          "ocr_identifier_date": "2024-06-06",
+          "archive_date": "2025-02-16",
+          "publication_date": null,
+          "issuance_date": "2024-06-04",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.08205654761904761,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": " EO.] |  |\n| 1.2.4 | An estimate of the amount paid should be provided, for each of the last three years for the following:— - Customs duty; - Excise duty; - Import; - VAT; and - Other relevant import charges. If the EO is operating for less than three years, details for the period of operation should be provided. [If a new business, “Not Applicable” (“N/A”) should be stated by the EO.] |  |\n| 1.3.1 (a) | Does the EO perform customs formalities in its own name and for its own account? | Yes / No |\n| 1.3.1 (b) | Is the EO being represented by someone regarding customs formalities? If Yes, the name, address and approved identification number of the representative, for example, customs broker, should be included by the EO. | Yes / No |\n| 1.3.1 (c) | Does the EO represent other persons in customs formalities? If Yes, who and how (directly or indirectly)? (The most significant clients should be named.) | Yes / No |\n| 2.1.1 | Have infringements of customs and taxation rules been detected in respect of the EO, in the last three years? If so, they should be briefly described by the EO with reference to the following factors:— Minor infringements / repeated infringements / serious infringements. (a) How were the infringements notified by the EO, to customs / tax authority / relevant governmental agencies? (b) What quality assurance measures were introduced by the EO to avoid a recurrence of such infringements? (c) Are notes kept by the EO of these quality assurance measures? (d) Are there written procedures in place to cater for (a), (b) and (c)? If Yes, a brief description of the procedures should be provided by the EO or a reference to the name(s) / number(s) of the related documents should be provided by the EO. If No, what arrangements has the EO put in place to deal with the matter of infringements? | Yes / No |\n| 2.1.2 | Has the EO been convicted of any serious infringement(s) of criminal laws related to its business activities? If Yes, describe the infringement(s) and when committed. Reference should also be made to any court sentence. | Yes / No |\n| 2.2.1 | Does the applicant has",
+        "text_offsets": [
+          24176,
+          26291
+        ]
+      },
+      {
+        "source": {
+          "id": "20250216_SRO-217-Ain-2024-67-Customs_৬ জুন, ২০২৪_clause_23",
+          "clause_id": "20250216_SRO-217-Ain-2024-67-Customs_৬ জুন, ২০২৪_clause_23",
+          "section": "clause_23",
+          "merged_clause_id": "clause_1088",
+          "title": "Self-Assessment Questionnaire (SAQ)",
+          "kind": "clause",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20250216_SRO-217-Ain-2024-67-Customs",
+          "source_file": "customs_rules_OCR/20250216_SRO-217-Ain-2024-67-Customs/20250216_SRO-217-Ain-2024-67-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20250216_SRO-217-Ain-2024-67-Customs/20250216_SRO-217-Ain-2024-67-Customs_output.json",
+          "ocr_identifier_date": "2024-06-06",
+          "archive_date": "2025-02-16",
+          "publication_date": null,
+          "issuance_date": "2024-06-04",
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.07391369047619048,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": " EO).\n(c) If No, how is the internal control system managed by the EO?\nYes / No\n3.3.2 (a) Have the internal control processes of the EO been subject to any internal / external audit?\nIf Yes, a copy of the most recent audit report should be provided by the EO.\nYes / No\n(b) Does this include audit of the customs routines?\nIf Yes, a copy of the most recent audit report should be provided by the EO.\nYes / No\n(c) If the answer to (a) and/or (b) is No, how is the operation of the internal control systems / audit routines validated by the EO?\n3.3.3 (a) Does the EO have a procedure to check its computer files (standing data or master files)?\nIf Yes, the procedure should be described briefly by the EO or a reference made to its name / number should be provided by the EO.\nIf No, the EO should describe how the computer files are checked?\nYes / No\n(b) How does it cover the following risks?\n(i) Incorrect and / or incomplete recording of transactions in the accounting system.\n(ii) Use of incorrect, permanent or out-of-date data, such as, number of articles and tariff codes.\n(iii) Inadequate control of the processes within the business.\n\nSub-section 3.4: Flow of Goods\n3.4.1 (a) Is there a procedure, put in place by the EO for the registration procedure (physically and in the records) of the flow of goods starting from their arrival, storage, manufacture and shipment, who keeps the records, and where the records are kept?\n(b) If Yes, the procedure should be described briefly or a reference made to its name / number provided by the EO.\n(c) If No, how is the registration carried out by the EO?\nYes / No\n3.4.2 (a) Is there a procedure put in place by the EO for checking stock levels, including the frequency of those checks and how discrepancies are handled, for example, stocktaking and inventory?\n(b) If Yes, the procedure should be described briefly by the EO or a reference made to its name / number should be provided by the EO.\n(c) If No, how are stock levels, stocktaking, discrepancies, etc. carried out by the EO?\nYes / No\n\nSub-section 3.5: Customs Routines\n3.5.1 (a) Are there documented procedures, in place by the",
+        "text_offsets": [
+          1217,
+          3351
+        ]
+      },
+      {
+        "source": {
+          "id": "20240613_217-_2024_67_০৪ জুন, ২০২৪_clause_23",
+          "clause_id": "20240613_217-_2024_67_০৪ জুন, ২০২৪_clause_23",
+          "section": "clause_23",
+          "merged_clause_id": "clause_2889",
+          "title": "Self-Assessment Questionnaire (SAQ)",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": null,
+          "document": "20240613_217-_2024_67",
+          "source_file": "customs_sros_OCR/20240613_217-_2024_67/20240613_217-_2024_67_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240613_217-_2024_67/20240613_217-_2024_67_output.json",
+          "ocr_identifier_date": "2024-06-04",
+          "archive_date": "2024-06-13",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.07041666666666667,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": ").\n(c) If No, how is the internal control system managed by the EO? Yes No\n3.3.2 (a) Have the internal control processes of the EO been subject to any internal / external audit?\nIf Yes, a copy of the most recent audit report should be provided by the EO. Yes No\n(b) Does this include audit of the customs routines?\nIf Yes, a copy of the most recent audit report should be provided by the EO. Yes No\n(c) If the answer to (a) and/or (b) is No, how is the operation of the internal control systems / audit routines validated by the EO?\n3.3.3 (a) Does the EO have a procedure to check its computer files (standing data or master files)?\nIf Yes, the procedure should be described briefly by the EO or a reference made to its name / number should be provided by the EO.\nIf No, the EO should describe how the computer files are checked? Yes No\n(b) How does it cover the following risks?\n(i) Incorrect and / or incomplete recording of transactions in the accounting system.\n(ii) Use of incorrect, permanent or out-of-date data, such as, number of articles and tariff codes.\n(iii) Inadequate control of the processes within the business.\nSub-section 3.4: Flow of Goods\n3.4.1 (a) Is there a procedure, put in place by the EO for the registration procedure (physically and in the records) of the flow of goods starting from their arrival, storage, manufacture and shipment, who keeps the records, and where the records are kept?\n(b) If Yes, the procedure should be described briefly or a reference made to its name / number provided by the EO.\n(c) If No, how is the registration carried out by the EO? Yes No\n3.4.2 (a) Is there a procedure put in place by the EO for checking stock levels, including the frequency of those checks and how discrepancies are handled, for example, stocktaking and inventory?\n(b) If Yes, the procedure should be described briefly by the EO or a reference made to its name / number should be provided by the EO.\n(c) If No, how are stock levels, stocktaking, discrepancies, etc. carried out by the EO? Yes No\nSub-section 3.5: Customs Routines\n3.5.1 (a) Are there documented procedures, in place by the EO, for verifying the accuracy of",
+        "text_offsets": [
+          1216,
+          3367
+        ]
+      }
+    ],
+    "context_tokens": 1971,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 353.46,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 32,
+      "sdk_expanded_candidates": 75,
+      "date_windows": [
+        [
+          "2016-06-02",
+          "2016-06-02"
+        ],
+        [
+          "2024-06-06",
+          "2024-06-06"
+        ],
+        [
+          "2025-01-21",
+          "2025-01-21"
+        ],
+        [
+          "2025-03-10",
+          "2025-03-10"
+        ]
+      ],
+      "ranked_candidates": 87,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 353.46,
+  "context_tokens": 1971,
+  "explanation": null,
+  "generation_ms": 6002.44,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2191,
+    "completion_tokens": 124,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 6,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

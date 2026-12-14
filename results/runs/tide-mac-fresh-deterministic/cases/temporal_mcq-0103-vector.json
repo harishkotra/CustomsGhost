@@ -1,0 +1,217 @@
+{
+  "case_id": "temporal_mcq:103",
+  "task": "temporal_mcq",
+  "system": "vector",
+  "thread_id": "cluster_00076_t1",
+  "question": {
+    "question": "According to the 2013 Amendment to Rules, what was the required timeframe for an inspection agency to amend a certificate of inspection?",
+    "options": [
+      "10 working days",
+      "30 working days",
+      "60 working days",
+      "90 working days"
+    ]
+  },
+  "answer": "{\"reasoning\": \"None of the provided documents mention a specific timeframe for an inspection agency to amend a certificate of inspection under the 2013 Amendment to Rules. The documents provided do not contain the required information to determine the correct timeframe.\", \"choice_index\": -1}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": null,
+    "format_failure": true
+  },
+  "trace": {
+    "system": "vector",
+    "query": "According to the 2013 Amendment to Rules, what was the required timeframe for an inspection agency to amend a certificate of inspection?",
+    "as_of": null,
+    "date_resolution": "unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_106",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_106",
+          "section": "clause_106",
+          "merged_clause_id": "clause_433",
+          "title": "Limitation of time for amendment assessments",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8339396119117737,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": "83B. Limitation of time for amendment assessments.- (1) Where an assessment of duty has been made under this Act, the officer of Customs is not entitled to increase the amount of the assessment after the expiration of three years from the date on which the original assessment was made.\n(2) Notwithstanding sub-section (1) of this section, in any case where the entry or any declaration made in relation to the goods was fraudulent or willfully misleading, the officer of Customs may amend the assessment at any time 26[***] so as to increase the amount of the assessment.",
+        "text_offsets": [
+          0,
+          572
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_31",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_31",
+          "section": "clause_31",
+          "merged_clause_id": "clause_358",
+          "title": "Pre-shipment inspection agencies and assessment on the basis of their certificates",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8302785158157349,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "4[25A. Pre-shipment inspection agencies and assessment on the basis of their certificates.-\n5[(1) For the purposes of this Act, the Government may, by notification in the official gazette -\n(a) appoint pre-shipment inspection agencies and audit agencies, and\n(b) determine the scope and manner of certification, and also the scope and manner of audit, and any matter related to such certification and audit.]\n13[\"(2) The Government may, by notification in the official gazette, declare that the quality, quantity, price, description and customs classification of any goods verified and certified in the prescribed manner by a pre-shipment inspection agency shall be accepted as the basis for assessment, unless otherwise prescribed.\"]\n(3) For the purposes of this section, \"price\" means value of the goods determined in accordance with sub-sections (1) and (2) of section 25.\";]",
+        "text_offsets": [
+          0,
+          878
+        ]
+      },
+      {
+        "source": {
+          "id": "20221018_259-Act_2022_134_Customs_August 4, 2022_clause_15",
+          "clause_id": "20221018_259-Act_2022_134_Customs_August 4, 2022_clause_15",
+          "section": "clause_15",
+          "merged_clause_id": "clause_2443",
+          "title": "Exhibitions",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:259/2022",
+          "document": "20221018_259-Act_2022_134_Customs",
+          "source_file": "customs_sros_OCR/20221018_259-Act_2022_134_Customs/20221018_259-Act_2022_134_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20221018_259-Act_2022_134_Customs/20221018_259-Act_2022_134_Customs_output.json",
+          "ocr_identifier_date": "2022-08-04",
+          "archive_date": "2022-10-18",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8287972211837769,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "Rule 12: Exhibitions\n\n1. Originating products, sent for exhibition to a Party and sold during or after the exhibition for importation in a Party shall benefit from the provisions of the Agreement provided it is shown to the satisfaction of the customs authorities that:\n\n(a) an exporter has consigned these products from a party to the country in which the exhibition is held and has exhibited them there;\n\n(b) the products have been sold or otherwise disposed off by that exporter to a person in the party where the exhibition was held;\n\n(c) the products have been consigned during the exhibition or immediately thereafter in the Party in which they were sent for exhibition; and\n\n(d) the products have not, since they were consigned for exhibition, been used for any purpose other than demonstration at the exhibition.\n\n2. A Certificate of Origin must be issued or made out in accordance with the provisions of Rule 13 and submitted to the customs authorities of the importing country. The name and address of the exhibition must be indicated thereon. Where necessary, additional documentary evidence of the conditions under which they have been exhibited may be required.\n\n3. Paragraph I shall apply to any trade, industrial, agricultural or crafts exhibition, fair or similar public show or display which is not organized for private purposes in shops or business premises with a view to the sale of foreign products, and during which the products remain under customs control.",
+        "text_offsets": [
+          0,
+          1481
+        ]
+      },
+      {
+        "source": {
+          "id": "20221018_252-Act_2022_132_Customs_2022-07-21_clause_36",
+          "clause_id": "20221018_252-Act_2022_132_Customs_2022-07-21_clause_36",
+          "section": "clause_36",
+          "merged_clause_id": "clause_2425",
+          "title": "Article 13 - Verification of D-8 Certificate of Origin",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:252/2022",
+          "document": "20221018_252-Act_2022_132_Customs",
+          "source_file": "customs_sros_OCR/20221018_252-Act_2022_132_Customs/20221018_252-Act_2022_132_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20221018_252-Act_2022_132_Customs/20221018_252-Act_2022_132_Customs_output.json",
+          "ocr_identifier_date": "2022-07-21",
+          "archive_date": "2022-10-18",
+          "publication_date": null,
+          "issuance_date": "2022-07-20",
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8281325697898865,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": "Article 13\nVerification of D-8 Certificate of Origin\n1. Subsequent verifications of the issued D-8 Certificate of Origin shall be carried out at random or whenever the customs authorities of the importing country have reasonable doubts as to the authenticity of such documents, the originating status of the products concerned or the fulfilment of the other requirements of this Attachment and D-8 Rules of Origin.\n\n2. For the purposes of implementing the provisions of paragraph 1, the Customs or the competent authorities of the importing country shall return the D-8 Certificate of Origin and the invoice or a copy of these documents, to the Customs or the competent authorities of the exporting country giving, where appropriate, the reasons for the enquiry. Any documents and information obtained suggesting that the information given on the D-8 Certificate of Origin is incorrect shall be forwarded in support of the request for verification.\n\n3. The verification shall be carried out by the Customs or the competent authorities of the exporting country. For this purpose, the Customs or the competent authorities shall have the right to call for any evidence and to carry out any inspection of the exporter's accounts or any other check considered appropriate.\n\n4. If the Customs authorities of the importing country decided to suspend the granting of preferential treatment to the products concerned while awaiting the results of the verification, release of the products shall be offered to the importer subject to any precautionary measures judged necessary.\n\n5. The Customs or the competent authorities requesting the verification shall be informed of the results of this verification as soon as possible. These results must indicate clearly whether the documents are authentic and whether the products concerned can be considered as products originating in one of the Contracting Members’ territory and fulfil the other requirements of this Attachment and D-8 Rules of Origin.\n\n6. Where the cumulation provisions in accordance with Rule 5 of the D-8 Rules of Origin were applied and in connection with Article 2(4) of this Attachment, the reply shall include a copy (copies) of the certificate(s) relied upon.\n\n7. If, in cases of reasonable doubt, there is no reply within ten months of the date of the verification request or if the reply does not contain sufficient information to determine the authenticity of the document in question or the real origin of the products, the requesting Customs or the competent authorities shall, except in exceptional circumstances, refuse entitlement to the preferences.",
+        "text_offsets": [
+          0,
+          2620
+        ]
+      },
+      {
+        "source": {
+          "id": "20221018_259-Act_2022_134_Customs_August 4, 2022_clause_16",
+          "clause_id": "20221018_259-Act_2022_134_Customs_August 4, 2022_clause_16",
+          "section": "clause_16",
+          "merged_clause_id": "clause_2444",
+          "title": "Certificate of Origin",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:259/2022",
+          "document": "20221018_259-Act_2022_134_Customs",
+          "source_file": "customs_sros_OCR/20221018_259-Act_2022_134_Customs/20221018_259-Act_2022_134_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20221018_259-Act_2022_134_Customs/20221018_259-Act_2022_134_Customs_output.json",
+          "ocr_identifier_date": "2022-08-04",
+          "archive_date": "2022-10-18",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8262978196144104,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 5,
+        "text": "Rule 13: Certificate of Origin\n\nProducts eligible for preferential concessions shall be supported by a Certificate of Origin in the form prescribed in Form 1 issued by an authority designated by the government of the exporting Party (hereinafter referred to as 'Issuing Authority') in accordance with the following procedures:\n\n(a) Certificate of Origin shall be in English and be issued by the Issuing Authority of the exporting Party.\n\n(b) The Certificate of Origin shall comprise one original and three (3) copies, clearly marked as original, duplicate, triplicate and quadruplicate. The Issuing Authority, while retaining the Duplicate Copy shall provide the original and remaining two copies to the exporter. The original shall be forwarded, together with the triplicate, by the exporter to the importer for submission of the original to the Customs Authority at the port or place of importation. The triplicate shall be retained by the importer. The quadruplicate shall be retained by the exporter.\n\n(c) Each Party shall inform other Party of the names and addresses of the authorized officials of its respective Issuing Authorities and shall provide the original sets of their specimen signatures and specimen of official seals.\n\n(d) Each Party shall intimate the name, designation and contact details (address, phone number, fax number, e-mail) of its authorities—\n\ni. to whom the specimen seals and signatures of the Issuing Authorities of the other Party should be communicated;\n\nii. to whom the references of verification of Certificate of Origin issued by the Party, should be addressed;\n\niii. from whom the specimen seals and signatures of the Issuing Authorities of the other Party would be received;\n\niv. from whom references would emanate for verification of Certificate of Origin issued by the other Party.\n\n(e) Any change in the competent authorities shall be promptly informed to the other Party.\n\n(f) For the purpose of verifying the conditions for preferential treatment, the Issuing Authorities shall have the right to call for any supporting documentary evidence or to carry out any verification considered appropriate.\n\n(g) The Certificate of Origin shall have a validity of twelve months from the date of its issuance.\n\n(h) The Certificate of Origin shall be issued by the relevant Issuing Authority of the exporting Party at the time of exportation, or within 3 working days from the date of shipment whenever the products to be exported.\n\n(i) In exceptional cases where a Certificate of Origin",
+        "text_offsets": [
+          0,
+          2520
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 23.51,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": true
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 23.51,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 17434.73,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2252,
+    "completion_tokens": 58,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 1,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

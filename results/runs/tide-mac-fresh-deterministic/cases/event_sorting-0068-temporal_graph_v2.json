@@ -1,0 +1,353 @@
+{
+  "case_id": "event_sorting:68",
+  "task": "event_sorting",
+  "system": "temporal_graph_v2",
+  "thread_id": "cluster_00088_t0",
+  "question": {
+    "question": "Arrange these events in chronological order (earliest first).",
+    "events_shuffled": [
+      "The government introduces a temporary determination mechanism for minimum values.",
+      "The government formally establishes minimum value lists for customs duty assessment.",
+      "The government replaces the entire minimum value schedule under the authority of the Customs Act.",
+      "The government removes specific entries related to Heading 17.01 from the minimum value table."
+    ]
+  },
+  "answer": "{\"ordered_indices\": [1, 3, 0, 2]}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "method": "json_indices",
+    "format_failure": false,
+    "kendall_tau": 0.3333333333333334,
+    "pairwise_accuracy": 0.6666666666666666
+  },
+  "trace": {
+    "system": "temporal_graph_v2",
+    "query": "The government introduces a temporary determination mechanism for minimum values.\nThe government formally establishes minimum value lists for customs duty assessment.\nThe government replaces the entire minimum value schedule under the authority of the Customs Act.\nThe government removes specific entries related to Heading 17.01 from the minimum value table.",
+    "as_of": null,
+    "date_resolution": "date unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "metadata_828",
+          "clause_id": "metadata_2",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "",
+          "kind": "metadata",
+          "instrument_type": "sros",
+          "instrument": "sro:152/2017",
+          "document": "20170601_152-AIN_",
+          "source_file": "customs_sros_OCR/20170601_152-AIN_/20170601_152-AIN__output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20170601_152-AIN_/20170601_152-AIN__output.json",
+          "ocr_identifier_date": "2017-06-01",
+          "archive_date": "2017-06-01",
+          "publication_date": null,
+          "issuance_date": "2017-06-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.061000000000000006,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "গণপ্রজাতন্ত্রী বাংলাদেশ সরকার\nঅর্থ মন্ত্রণালয়\nঅভ্যন্তরীণ সম্পদ বিভাগ\n\n(কাস্টমস ও মূল্য সংযোজন কর)\n\nআদেশ",
+        "text_offsets": [
+          0,
+          103
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_140",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_140",
+          "section": "clause_140",
+          "merged_clause_id": "clause_930",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.061000000000000006,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "১. অথরাইজড ইকোনমিক অপারেটর-এর স্বীকৃতি সনদ স্থগিত বা বাতিল সংক্রান্ত কর্মপন্থা বিধিমালার বিধি ১৭(১) হতে বিধি ১৭(১০) অনুসারে ব্যবস্থিত হবে।",
+        "text_offsets": [
+          0,
+          138
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_980",
+          "clause_id": "metadata_2",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "গণপ্রজাতন্ত্রী বাংলাদেশ সরকার",
+          "kind": "metadata",
+          "instrument_type": "sros",
+          "instrument": "sro:62/2020",
+          "document": "20200301_62-AIN_2020_61_Customs",
+          "source_file": "customs_sros_OCR/20200301_62-AIN_2020_61_Customs/20200301_62-AIN_2020_61_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20200301_62-AIN_2020_61_Customs/20200301_62-AIN_2020_61_Customs_output.json",
+          "ocr_identifier_date": "2020-03-01",
+          "archive_date": "2020-03-01",
+          "publication_date": null,
+          "issuance_date": "2020-03-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05809523809523809,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "গণপ্রজাতন্ত্রী বাংলাদেশ সরকার\nঅর্থ বিভাগ\nঅভ্যন্তরীণ সম্পদ বিভাগ\n[ কাস্টমস ও মূল্য সংযোজন কর ]",
+        "text_offsets": [
+          0,
+          93
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_124",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_124",
+          "section": "clause_124",
+          "merged_clause_id": "clause_451",
+          "title": "Period for which goods may remain warehoused",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.05809523809523809,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "98. Period for which goods may remain warehoused. - (1) Goods imported for and warehoused in any special bonded warehouse or in any hundred percent export oriented industry, may remain in such warehouse or industry for a period not exceeding twenty four months from the date of warehousing :\n(2) The Commissioner of Customs (Bond) or any other Commissioner of Customs authorized by the Board in this behalf may extend the period of warehousing metioned in sub-section (1) for further period of six months if the goods specified in sub-section (1) are not likely to deteriorate.\n[(2A) Notwithstanding anything contained in sub-section (1) and (2), goods imported and warehoused by a hundred percent export oriented ship building industry, may remain in such warehouse for a period not exceeding forty eight months from the date of warehousing.]\n(3) Goods imported for and warehoused in any diplomatic bonded warehouse, may remain in the warehouse for a period not exceeding twelve months from the date of warehousing.\n(4) Warehoused goods other than the goods mentioned in sub-sections (1) and (3) may remain in the warehouse for a period not exceeding six months following the date of execution of the bond under section 86 in respect of such goods.\n(5) In the case of any goods specified in sub-sections (3) and (4) which are not likely to deteriorate, the period for warehousing of such goods may, with reasons in writing, be extended by the Commissioner of Customs (Bond) or any other Commissioner of Customs authorized by the Board in this behalf for a period not exceeding three months and subsequently",
+        "text_offsets": [
+          0,
+          1607
+        ]
+      },
+      {
+        "source": {
+          "id": "20130606_156-AIN_2013_2443-Customs_০৬ জুন, ২০১৩_clause_10",
+          "clause_id": "20130606_156-AIN_2013_2443-Customs_০৬ জুন, ২০১৩_clause_10",
+          "section": "clause_10",
+          "merged_clause_id": "clause_1438",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:156/2013",
+          "document": "20130606_156-AIN_2013_2443-Customs",
+          "source_file": "customs_sros_OCR/20130606_156-AIN_2013_2443-Customs/20130606_156-AIN_2013_2443-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20130606_156-AIN_2013_2443-Customs/20130606_156-AIN_2013_2443-Customs_output.json",
+          "ocr_identifier_date": "2013-06-06",
+          "archive_date": "2013-06-06",
+          "publication_date": null,
+          "issuance_date": "2013-06-06",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05809523809523809,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "(১০) বিধি ২১ এর দফা (ঘ) বিলুপ্ত হইবে;",
+        "text_offsets": [
+          0,
+          37
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_202-AIN_2024_54_Customs_২৯ মে, ২০২৪_clause_2",
+          "clause_id": "20240606_202-AIN_2024_54_Customs_২৯ মে, ২০২৪_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_2701",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:202/2024",
+          "document": "20240606_202-AIN_2024_54_Customs",
+          "source_file": "customs_sros_OCR/20240606_202-AIN_2024_54_Customs/20240606_202-AIN_2024_54_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_202-AIN_2024_54_Customs/20240606_202-AIN_2024_54_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05545454545454546,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 6,
+        "text": "২। কোনো পণ্যের কাস্টমস ডিউটি আরোপের ক্ষেত্রে ন্যূনতম মূল্যকে শুল্কায়নযোগ্য মূল্য বিবেচনা করিতে হইবে।",
+        "text_offsets": [
+          0,
+          100
+        ]
+      },
+      {
+        "source": {
+          "id": "20160602_158-AIN_2016_20-Customs_২ জুন, ২০১৬_clause_3",
+          "clause_id": "20160602_158-AIN_2016_20-Customs_২ জুন, ২০১৬_clause_3",
+          "section": "clause_3",
+          "merged_clause_id": "clause_1630",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:158/2016",
+          "document": "20160602_158-AIN_2016_20-Customs",
+          "source_file": "customs_sros_OCR/20160602_158-AIN_2016_20-Customs/20160602_158-AIN_2016_20-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20160602_158-AIN_2016_20-Customs/20160602_158-AIN_2016_20-Customs_output.json",
+          "ocr_identifier_date": "2016-06-02",
+          "archive_date": "2016-06-02",
+          "publication_date": null,
+          "issuance_date": "2016-06-02",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05545454545454546,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 7,
+        "text": "(৩) অনুচ্ছেদ ২ এ উল্লিখিত শর্ত (৫ক) বিলুপ্ত হইবে।",
+        "text_offsets": [
+          0,
+          49
+        ]
+      },
+      {
+        "source": {
+          "id": "20210603_133-AIN_2021_22_Customs_২৪ মে, ২০২১ খ্রিস্টাব্দ_clause_2",
+          "clause_id": "20210603_133-AIN_2021_22_Customs_২৪ মে, ২০২১ খ্রিস্টাব্দ_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_2134",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:133/2021",
+          "document": "20210603_133-AIN_2021_22_Customs",
+          "source_file": "customs_sros_OCR/20210603_133-AIN_2021_22_Customs/20210603_133-AIN_2021_22_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20210603_133-AIN_2021_22_Customs/20210603_133-AIN_2021_22_Customs_output.json",
+          "ocr_identifier_date": "2021-05-24",
+          "archive_date": "2021-06-03",
+          "publication_date": null,
+          "issuance_date": "2021-05-24",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05304347826086957,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 8,
+        "text": "২। কোনো পণ্যের কাস্টমস ডিউটি আরোপ করিবার ক্ষেত্রে ন্যূনতম মূল্যকে শুল্কায়নযোগ্য মূল্য বিবেচনা করিতে হইবে।",
+        "text_offsets": [
+          0,
+          105
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_2",
+          "clause_id": "metadata_7",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "তফসিল-....",
+          "kind": "metadata",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "Customs-act-1969-amend-2022-2023",
+          "source_file": "customs_acts_OCR/Customs-act-1969-amend-2022-2023/Customs-act-1969-amend-2022-2023_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/Customs-act-1969-amend-2022-2023/Customs-act-1969-amend-2022-2023_output.json",
+          "ocr_identifier_date": null,
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.05304347826086957,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 9,
+        "text": "তফসিল-.... \n[ অর্থ আইন, ২০২২ এর ধারা ..... দ্রষ্টব্য ]\n[Customs Act, 1969 (Act No. IV of 1969) Gi FIRST SCHEDULE এর প্রতিস্থাপন]\nFIRST SCHEDULE\n[ Bangladesh Customs Tariff ]\n(See Section 18)",
+        "text_offsets": [
+          0,
+          190
+        ]
+      }
+    ],
+    "context_tokens": 2000,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 936.42,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 4,
+      "sdk_seed_count": 144,
+      "sdk_expanded_candidates": 194,
+      "date_windows": [],
+      "ranked_candidates": 156,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": true
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 936.42,
+  "context_tokens": 2000,
+  "explanation": null,
+  "generation_ms": 776.87,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2204,
+    "completion_tokens": 17,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 4,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

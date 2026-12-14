@@ -1,0 +1,216 @@
+{
+  "case_id": "perturbation_detection:485",
+  "task": "perturbation_detection",
+  "system": "temporal_graph_v2",
+  "thread_id": "cluster_00806_t1",
+  "question": {
+    "statement": "To function as a transit operator, an entity must be a licensed Clearing and Forwarding agent and obtain a listing certificate authorized by the licensing authority.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not contain specific information about the requirements for functioning as a transit operator, including being a licensed Clearing and Forwarding agent and obtaining a listing certificate authorized by the licensing authority. The documents focus more on customs procedures, authorized economic operator (AEO) status, and licensing authorities but do not explicitly mention the requirements for transit operators as stated in the question.\", \"verdict\": \"INCORRECT\"}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_graph_v2",
+    "query": "To function as a transit operator, an entity must be a licensed Clearing and Forwarding agent and obtain a listing certificate authorized by the licensing authority.",
+    "as_of": null,
+    "date_resolution": "date unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_113",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_113",
+          "section": "clause_113",
+          "merged_clause_id": "clause_903",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.061000000000000006,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "২৪. কাস্টমস, এক্সাইজ ও ভ্যাট বিভাগের দায়িত্বপ্রাপ্ত কর্মকর্তা আমদানিকারক বা রপ্তানিকারকের অজ্ঞানে কায়িক পরীক্ষার জন্য মনোনীত যথোপযুক্ত কাস্টমস কর্মকর্তার যাতায়াত ও আনুষঙ্গিক ব্যয় এবং মার্চেন্ডাইজ ওভারটাইম (MOT) ক্ষেত্রমতো, আমদানিকারক বা রপ্তানিকারক কর্তৃক বহনের জন্য নির্দেশনা প্রদান করতে পারবে।",
+        "text_offsets": [
+          0,
+          295
+        ]
+      },
+      {
+        "source": {
+          "id": "20250217_2024_2024-06-06_clause_5",
+          "clause_id": "20250217_2024_2024-06-06_clause_5",
+          "section": "clause_5",
+          "merged_clause_id": "clause_1118",
+          "title": "অথরাইজড ইকোনমিক অপারেটর (AEO) হিসাবে আবেদনের যোগ্যতা",
+          "kind": "clause",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20250217_2024",
+          "source_file": "customs_rules_OCR/20250217_2024/20250217_2024_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20250217_2024/20250217_2024_output.json",
+          "ocr_identifier_date": "2024-06-06",
+          "archive_date": "2025-02-17",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.05809523809523809,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "ে।\n(৩) অথরাইজড ইকোনমিক অপারেটরের স্বীকৃতি প্রাপ্তির জন্য আবেদনের ক্ষেত্রে হিসাব-সংক্রান্ত, প্রশাসনিক, বাণিজ্যিক ও পরিবহন সংশ্লিষ্ট দলিলাদির ব্যবস্থাপনা সংক্রান্ত পরিপালনযোগ্যতার শর্তাবলি হইবে নিম্নরূপ, যথা:—\n(ক) নিরীক্ষাভিত্তিক কাস্টমস নিয়ন্ত্রণ প্রতিষ্ঠার জন্য প্রতিষ্ঠান কর্তৃক Generally Accepted Accounting Principle (GAAP) এবং International Financial Reporting Standard (IFRS) এর মানদন্ডের সহিত সামঞ্জস্যপূর্ণ হিসাব-পদ্ধতি রাখিতে হইবে;\n(খ) ব্যবসায়ের ব্যাপ্তি ও প্রকৃতি এবং পণ্য ব্যবস্থাপনা যথাযথ রাখিবার স্বার্থে প্রয়োজনীয় প্রশাসনিক কাঠামো এবং অনিয়ম উদ্ঘাটনে স",
+        "text_offsets": [
+          5636,
+          6200
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_95",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_95",
+          "section": "clause_95",
+          "merged_clause_id": "clause_885",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.05545454545454546,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "৬. স্বয়ংক্রিয়ভাবে শুল্কায়নপূর্বক খালাসের (Green Lane) সুবিধাপ্রাপ্ত পণ্যচালানের ক্ষেত্রে উক্ত পণ্যচালান খালাসের পূর্বে আমদানিকারক বা প্রতিনিধির মাধ্যমে পণ্য ঘোষণা এবং এর সাথে দাখিলযোগ্য দলিলাদির একটি সেট সংশ্লিষ্ট কাস্টমস স্টেশনের AEO টিম এর নিকট দাখিল করতে হবে এবং উক্ত দলিলাদি সংশ্লিষ্ট টিম যথাযথভাবে সংরক্ষণ করবে।",
+        "text_offsets": [
+          0,
+          316
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_207-AIN_2024_59_Customs_২৯ মে, ২০২৪_clause_4",
+          "clause_id": "20240606_207-AIN_2024_59_Customs_২৯ মে, ২০২৪_clause_4",
+          "section": "clause_4",
+          "merged_clause_id": "clause_2743",
+          "title": "লাইসেন্সিং কর্তৃপক্ষ",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:207/2024",
+          "document": "20240606_207-AIN_2024_59_Customs",
+          "source_file": "customs_sros_OCR/20240606_207-AIN_2024_59_Customs/20240606_207-AIN_2024_59_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_207-AIN_2024_59_Customs/20240606_207-AIN_2024_59_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05304347826086957,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "৪। লাইসেন্সিং কর্তৃপক্ষ।— এই বিধিমালার উদ্দেশ্যপূরণকল্পে, লাইসেন্সিং কর্তৃপক্ষ হইবে কোনো কমিশনার অব কাস্টমস বা, প্রযোজ্য ক্ষেত্রে, কোনো কমিশনার অব কাস্টমস (বন্ড)।",
+        "text_offsets": [
+          0,
+          162
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_104",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_104",
+          "section": "clause_104",
+          "merged_clause_id": "clause_894",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05083333333333333,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "১৫. স্বীকৃতি সনদপ্রাপ্ত কোনো প্রতিষ্ঠানের যে কোনো পণ্যচালানই বিশ্বাসযোগ্য গোয়েন্দা তথ্যের ভিত্তিতে যথোপযুক্ত কাস্টমস কর্মকর্তা কায়িক পর",
+        "text_offsets": [
+          0,
+          135
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 310.26,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 36,
+      "sdk_expanded_candidates": 72,
+      "date_windows": [],
+      "ranked_candidates": 84,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 310.26,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 4299.29,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2218,
+    "completion_tokens": 90,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 2,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

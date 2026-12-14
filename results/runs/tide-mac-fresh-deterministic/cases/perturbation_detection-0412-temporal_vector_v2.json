@@ -1,0 +1,252 @@
+{
+  "case_id": "perturbation_detection:412",
+  "task": "perturbation_detection",
+  "system": "temporal_vector_v2",
+  "thread_id": "cluster_00749_t1",
+  "question": {
+    "statement": "The Authorized Economic Operator (Recognition) Rules 2018 establish the legal framework for the application and committee evaluation process, with the National Board of Revenue serving as the authority responsible for issuing these rules.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The statement mentions the Authorized Economic Operator (Recognition) Rules 2018 establishing the legal framework for the application and committee evaluation process, with the National Board of Revenue as the authority responsible for issuing these rules. However, the provided documents do not explicitly confirm the exact wording or the specific legal framework established by the Rules 2018. The documents mention the revocation of certain rules and the establishment of new committees and regulations under the AEO (Authorization and Operation) Rules 2024, which suggests that the Rules 2018 might have been superseded or updated. Therefore, the statement needs verification against the exact rules and regulations.\", \"verdict\": \"INCORRECT\"}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_vector_v2",
+    "query": "The Authorized Economic Operator (Recognition) Rules 2018 establish the legal framework for the application and committee evaluation process, with the National Board of Revenue serving as the authority responsible for issuing these rules.",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "20200611_127-AIN_2020_78_Customs_৩ জুন, ২০২০_clause_2",
+          "clause_id": "20200611_127-AIN_2020_78_Customs_৩ জুন, ২০২০_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_2006",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:127/2020",
+          "document": "20200611_127-AIN_2020_78_Customs",
+          "source_file": "customs_sros_OCR/20200611_127-AIN_2020_78_Customs/20200611_127-AIN_2020_78_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20200611_127-AIN_2020_78_Customs/20200611_127-AIN_2020_78_Customs_output.json",
+          "ocr_identifier_date": "2020-06-03",
+          "archive_date": "2020-06-11",
+          "publication_date": null,
+          "issuance_date": "2020-06-03",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05136363636363637,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "২। ৩০ মে, ২০১৮ খ্রিস্টাব্দ তারিখে জারীকৃত জাতীয় রাজস্ব বোর্ডের বিশেষ আদেশ প্রজ্ঞাপন নং ২১৮/২০১৮/কাস্টমস এতদ্দ্বারা রহিত করা হইল।",
+        "text_offsets": [
+          0,
+          128
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_9",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_9",
+          "section": "clause_9",
+          "merged_clause_id": "clause_799",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.04795506912442396,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "১. AEO সংক্রান্ত কার্যাবলি সুষ্ঠু নির্বাহের জন্য জাতীয় রাজস্ব বোর্ডের AEO সংশ্লিষ্ট শাখা বিধিমালার বিধি ৪ এর আলোকে অথরাইজড ইকোনমিক অপারেটর কমিটি গঠন করতে হবে।",
+        "text_offsets": [
+          0,
+          158
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_150",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_150",
+          "section": "clause_150",
+          "merged_clause_id": "clause_940",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.0457905669599218,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "১. অথরাইজড ইকোনমিক অপারেটর (স্বীকৃতি প্রদান) বিধিমালা, ২০১৮ এর আওতায় স্বীকৃতি সনদপ্রাপ্ত অথরাইজড ইকোনমিক অপারেটরগণের প্রতিষ্ঠান ও সুবিধা নতুন অথরাইজড ইকোনমিক অপারেটর (স্বীকৃতি প্রদান ও পরিচালনা) বিধিমালা, ২০২৪ এর বিধি ২০ অনুসারে ব্যবস্থিত হবে।",
+        "text_offsets": [
+          0,
+          243
+        ]
+      },
+      {
+        "source": {
+          "id": "20220216_37-AIN__১৬ ফেব্রুয়ারি ২০২২_clause_2",
+          "clause_id": "20220216_37-AIN__১৬ ফেব্রুয়ারি ২০২২_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_2163",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:37/2022",
+          "document": "20220216_37-AIN_",
+          "source_file": "customs_sros_OCR/20220216_37-AIN_/20220216_37-AIN__output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20220216_37-AIN_/20220216_37-AIN__output.json",
+          "ocr_identifier_date": "2022-02-16",
+          "archive_date": "2022-02-16",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.043989769820971865,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "২। জাতীয় রাজস্ব বোর্ড কর্তৃক ২৩ জুলাই, ২০১৮ খ্রিস্টাব্দ তারিখে জারীকৃত প্রজ্ঞাপন এস. আর. ও. নং-২৩৭-আইন/২০১৮/৩৯/শুল্ক এতদ্দ্বারা রহিত করা হইল।",
+        "text_offsets": [
+          0,
+          141
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_19",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_19",
+          "section": "clause_19",
+          "merged_clause_id": "clause_809",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.04200268817204301,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "১. অথরাইজড ইকোনমিক অপারেটর-এর স্বীকৃতির লক্ষ্যে আবেদন দাখিলের পূর্বে আবেদন দাখিলে ইচ্ছুক কোন ব্যক্তি বা প্রতিষ্ঠানের বা AEO সেন্টার ও কাস্টমস স্টেশনে কর্মরতদের অথরাইজড ইকোনমিক অপারেটর (স্বীকৃতি প্রদান ও পরিচালনা) বিধিমালা, ২০২৪ এর বিধি ৫-এ বর্ণিত বিষয়সমূহ সম্পর্কে সুস্পষ্ট ধারণা থাকতে হবে এবং আবেদন দাখিল ও প্রক্রিয়াকরণের ক্ষেত্রে উক্ত বিষয়সমূহ যথাযথভাবে অনুসরণ করতে হবে।",
+        "text_offsets": [
+          0,
+          372
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_123",
+          "clause_id": "metadata_11",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "অধ্যায়-০৬: স্বীকৃতি প্রদান, প্রত্যাখ্যান, প্রভৃতি",
+          "kind": "metadata",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.040336021505376345,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 6,
+        "text": "অধ্যায়-০৬\nস্বীকৃতি প্রদান, প্রত্যাখ্যান, প্রভৃতি\nঅথরাইজড ইকোনমিক অপারেটর-এর স্বীকৃতি প্রাপ্তির আবেদন প্রক্রিয়াকরণ সম্পন্ন করে নিম্নোক্ত পদ্ধতি অনুসারে স্বীকৃতি প্রদান, প্রত্যাখ্যান, প্রভৃতি সিদ্ধান্ত অবহিত করতে হবে:",
+        "text_offsets": [
+          0,
+          215
+        ]
+      }
+    ],
+    "context_tokens": 2009,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 26.86,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 0,
+      "sdk_expanded_candidates": 0,
+      "date_windows": [
+        [
+          "2018-01-01",
+          "2018-12-31"
+        ]
+      ],
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 26.86,
+  "context_tokens": 2009,
+  "explanation": null,
+  "generation_ms": 7190.73,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2199,
+    "completion_tokens": 149,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 3,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

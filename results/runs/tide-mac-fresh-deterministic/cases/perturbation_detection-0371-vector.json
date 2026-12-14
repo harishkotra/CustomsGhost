@@ -1,0 +1,212 @@
+{
+  "case_id": "perturbation_detection:371",
+  "task": "perturbation_detection",
+  "system": "vector",
+  "thread_id": "cluster_00513_t0",
+  "question": {
+    "statement": "The NBR Directive issued on 2025-01-21 mandated the operationalization of AEO Centers and specialized customs teams to support status holders.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not explicitly mention a directive issued on 2025-01-21 by the NBR (National Board of Revenue). The documents discuss the formation of AEO Centers and specialized customs teams but do not specify a directive or mandate issued on that particular date. The documents refer to regulations and rules but do not provide a specific directive or mandate.\", \"verdict\": \"INCORRECT\"}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "vector",
+    "query": "The NBR Directive issued on 2025-01-21 mandated the operationalization of AEO Centers and specialized customs teams to support status holders.",
+    "as_of": "2025-01-21",
+    "date_resolution": "single dated reference",
+    "evidence": [
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_19",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_19",
+          "section": "clause_19",
+          "merged_clause_id": "clause_809",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.858281672000885,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": "১. অথরাইজড ইকোনমিক অপারেটর-এর স্বীকৃতির লক্ষ্যে আবেদন দাখিলের পূর্বে আবেদন দাখিলে ইচ্ছুক কোন ব্যক্তি বা প্রতিষ্ঠানের বা AEO সেন্টার ও কাস্টমস স্টেশনে কর্মরতদের অথরাইজড ইকোনমিক অপারেটর (স্বীকৃতি প্রদান ও পরিচালনা) বিধিমালা, ২০২৪ এর বিধি ৫-এ বর্ণিত বিষয়সমূহ সম্পর্কে সুস্পষ্ট ধারণা থাকতে হবে এবং আবেদন দাখিল ও প্রক্রিয়াকরণের ক্ষেত্রে উক্ত বিষয়সমূহ যথাযথভাবে অনুসরণ করতে হবে।",
+        "text_offsets": [
+          0,
+          372
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_6",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_6",
+          "section": "clause_6",
+          "merged_clause_id": "clause_796",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8548329472541809,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "৬. অথরাইজড ইকোনমিক অপারেটর টিম নিজ অধিক্ষেত্রে AEO সংক্রান্ত বিষয়ে কাস্টমস স্টেশনের বিশেষায়িত AEO পরীক্ষণ টিম, বিশেষায়িত AEO শুল্কায়ন শাখা, অন্যান্য শাখা, AEO সেন্টার, স্বীকৃতি সনদপ্রাপ্ত প্রতিষ্ঠান, আবেদন করতে ইচ্ছুক প্রতিষ্ঠান এবং সংশ্লিষ্ট অন্যান্যদের সাথে যোগাযোগ, সমন্বয় এবং তথ্য-উপাত্ত আদান-প্রদান করবে।",
+        "text_offsets": [
+          0,
+          309
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_118",
+          "clause_id": "metadata_6",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "অধ্যায়-০১: অথরাইজড ইকোনমিক অপারেটর সেন্টার গঠন এবং কাস্টমস স্টেশনে বিশেষ টিম গঠন",
+          "kind": "metadata",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.852885365486145,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "অধ্যায়-০১\nঅথরাইজড ইকোনমিক অপারেটর সেন্টার গঠন এবং কাস্টমস স্টেশনে বিশেষ টিম গঠন\nঅথরাইজড ইকোনমিক অপারেটর সেন্টার গঠন, উক্ত সেন্টারের কার্যপরিধি এবং কাস্টমস স্টেশনসমূহে AEO সুবিধা প্রদান, সার্বিক যোগাযোগ ও সমন্বয় সাধনের লক্ষ্যে বিশেষ টিম গঠন সংক্রান্ত কার্যাবলি নিম্নরূপ:",
+        "text_offsets": [
+          0,
+          270
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_150",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_150",
+          "section": "clause_150",
+          "merged_clause_id": "clause_940",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8520669937133789,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": "১. অথরাইজড ইকোনমিক অপারেটর (স্বীকৃতি প্রদান) বিধিমালা, ২০১৮ এর আওতায় স্বীকৃতি সনদপ্রাপ্ত অথরাইজড ইকোনমিক অপারেটরগণের প্রতিষ্ঠান ও সুবিধা নতুন অথরাইজড ইকোনমিক অপারেটর (স্বীকৃতি প্রদান ও পরিচালনা) বিধিমালা, ২০২৪ এর বিধি ২০ অনুসারে ব্যবস্থিত হবে।",
+        "text_offsets": [
+          0,
+          243
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_1",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_791",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.850353479385376,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 5,
+        "text": "১. বোর্ড অথরাইজড ইকোনমিক অপারেটর (স্বীকৃতি প্রদান ও পরিচালনা) বিধিমালা, ২০২৪ এর বিধি ৩(১) অনুসারে অথরাইজড ইকোনমিক অপারেটর সেন্টার গঠন করবে এবং প্রয়োজনীয় কর্মকর্তা পদায়ন করবে।",
+        "text_offsets": [
+          0,
+          174
+        ]
+      }
+    ],
+    "context_tokens": 2005,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 16.91,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 16.91,
+  "context_tokens": 2005,
+  "explanation": null,
+  "generation_ms": 18229.96,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2182,
+    "completion_tokens": 91,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 10,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

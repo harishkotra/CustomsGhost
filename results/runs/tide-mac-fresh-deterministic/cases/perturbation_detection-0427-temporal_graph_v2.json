@@ -1,0 +1,283 @@
+{
+  "case_id": "perturbation_detection:427",
+  "task": "perturbation_detection",
+  "system": "temporal_graph_v2",
+  "thread_id": "cluster_00771_t1",
+  "question": {
+    "statement": "The discretionary authority to issue certificates or duplicate documents under the Customs Act, 1969, is contingent upon the officer being satisfied that no fraud has been committed or is intended.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The statement accurately reflects the provisions of the Customs Act, 1969 as stated in clause 204. It mentions that a certificate or duplicate document may be issued at the discretion of an officer of customs not below the rank of Assistant Commissioner of Customs, provided the officer is satisfied that no fraud has been committed or is intended to be committed by the applicant.\", \"verdict\": \"CORRECT\"}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": "CORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_graph_v2",
+    "query": "The discretionary authority to issue certificates or duplicate documents under the Customs Act, 1969, is contingent upon the officer being satisfied that no fraud has been committed or is intended.",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_259",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_259",
+          "section": "clause_259",
+          "merged_clause_id": "clause_586",
+          "title": "Issue of certificate and duplicates of customs' document",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.081,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "204. Issue of certificate and duplicates of customs' document.- A certificate or a duplicate of any certificate, manifest, bill or other customs' document may, 43[on payment of such fee as the Board may determine for this purpose], be furnished, at the discretion of an officer of customs not below the rank of an 10[Assistant Commissioner of Customs], to any person applying for the same, if the said officer is satisfied that no fraud has been committed or is intended to be committed by the applicant.",
+        "text_offsets": [
+          0,
+          504
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_47",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_47",
+          "section": "clause_47",
+          "merged_clause_id": "clause_374",
+          "title": "Power to give credit for, and keep account-current of, duties and charges",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.07809523809523809,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "34. Power to give credit for, and keep account-current of, duties and charges.- An officer of customs, not below the rank of 5[Assistant Commissioner of Customs] may, in the case of any mercantile firm or public body, if he so thinks fit, instead of requiring payment of customs-duties or charges as and when they become due, keep with such firm or body an account-current of such duties and charges, which account shall be settled at intervals of not exceeding one month, and such firm or body shall make a deposit or furnish a security sufficient in the opinion of that officer to cover the amount which may at any time be payable by it in respect of such duties or charges.",
+        "text_offsets": [
+          0,
+          676
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_38",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_38",
+          "section": "clause_38",
+          "merged_clause_id": "clause_365",
+          "title": "Retention of documents and goods obtained during search",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.07545454545454545,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "26D. Retention of documents and goods obtained during search.- Where an officer of Customs or an authorized person carries out any lawful search, inspection, audit, or examination under this Act, and has reasonable cause to believe that any document or goods coming into his possession during such search, inspection, audit, or examination are evidence of the commission of an offence under this Act, or are intended to be used for the purpose of committing any offence under this Act, the officer or his authorized person may take possession of and retain the documents or goods, as the case may be.\n(2) Where an officer of Customs or his authorized person takes possession of a document under sub-section (1) of this section, he shall, at the request of the person otherwise entitled to the document, provide that person with a copy of the document certified by or on behalf of the Custom officer under the seal of the Customs as a true copy.\n(3) Every copy so certified shall be admissible in evidence in Courts as if it were the original.]",
+        "text_offsets": [
+          0,
+          1043
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_107",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_107",
+          "section": "clause_107",
+          "merged_clause_id": "clause_434",
+          "title": "Audit or examination of records",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.07304347826086957,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "83C. Audit or examination of records.- (1) An officer of Customs may at any time enter any premises or place where records are kept pursuant to section 211 of this Act and audit and examine those records either in relation to specific transactions or to the adequacy or integrity of the manual or electronic system or systems by which such records are created and stored.\n(2) For the purposes of sub-section (1) of this section, an officer of Custom shall have full and free access to all lands, buildings and places and to all books, records and documents, whether in the custody or under the control of the licensee, importer, exporter or any other person, for the purpose of inspecting any books, records, and documents and any property, process, or matter that the officer considers.-\n(a) necessary or relevant for the purpose of collecting any duty under the Act or for the purpose of carrying out any other function lawfully conferred on the officer, or\n(b) likely to provide any information otherwise required for the purposes of this Act or for the discharge of any functions under this Act.\n(3) The officer of Customs may make extracts from or copies of any such books, documents or records.\n(4) Notwithstanding sub-section (2) and (3) of this section, an officer of Customs shall not enter any private dwelling except with the consent of an occupier or owner thereof or pursuant to a warrant issued under this Act.]",
+        "text_offsets": [
+          0,
+          1425
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_236",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_236",
+          "section": "clause_236",
+          "merged_clause_id": "clause_563",
+          "title": "Power of the Board to call for and examine records, etc.",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.07083333333333333,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "195. Power of the Board to call for and examine records, etc.- (1) The Board may of its own motion call for and examine the records of any proceedings under this Act for the purpose of satisfying itself as to the legality or propriety of any decision or order passed therein by an officer subordinate to it and may pass such orders as it thinks fit:\nProvided that no order confiscating goods of greater value, or enhancing any fine in lieu of confiscation, or imposing or enhancing any penalty, or requiring payment of any duty not levied or short-levied shall be passed unless the person affected thereby has been given any opportunity of showing cause against it and of being heard in person or through a counsel or other person duly authorised by him.\n(2) No record of any proceedings relating to any decision or order passed by an officer of customs shall be called for and examined under sub-section(1) after the expiry of two years from the date of such decision or order.",
+        "text_offsets": [
+          0,
+          978
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_272",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_272",
+          "section": "clause_272",
+          "merged_clause_id": "clause_599",
+          "title": "Supply of information and copy of decisions",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.0688,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 6,
+        "text": "3[215A. Supply of information and copy of decisions.- (1) Upon an application of a person directly interested in a decision taken by a customs officer under this Act, the Commissioner of Customs or an officer authorised by him shall, subject to payment by the applicant of a fee specified by the Board, deliver within 15 (fifteen) days of the application, a true copy of that decision with a certificate that it is a true copy :\n\nProvided that a copy or other copy or reproduction of the certified copy shall not be admissible as evidence or otherwise accepted in any court of law.\n\n(2) Upon an application of a person directly interested in a decision taken or omitted to have been taken by a customs officer, the Commissioner of Customs shall inform that person in writing within a period of 60 days of the application the reasons for such decision or omission.]",
+        "text_offsets": [
+          0,
+          864
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_247",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_247",
+          "section": "clause_247",
+          "merged_clause_id": "clause_574",
+          "title": "Appearance by the authorised representative",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.06692307692307693,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 7,
+        "text": "1[2[196K]. Appearance by the authorised representative.- Notwithstanding anything contained in this Act, any person, who is entitled or required to attend before any officer of customs, an appellate authority, the Board or the Government in any proceedings under this Act or any, rules made thereunder, otherwise than when required under law to attend personally, may attend in such proceedings by a person authorised by him in writing in this behalf, being a relative of, or a person regularly employed by, the aggrieved person, or an advocate who is entitled to plead in any Court of Law, or a Customs Consultant as defined and licensed under rules prescribed in this behalf, and not being disqualified under sub-section (2).\n(2) No person who has been dismissed from Government service shall be qualified to represent a person under sub-section (1); and if any advocate or Customs Consultant is found guilty of misconduct in connection with any customs proceedings by the authority empowered to take disciplinary action against members of the profession to which he belongs, or if any other person is found guilty of such misconduct by the 3[Commissioner of Customs], the 3[Commissioner of Customs] may direct that he shall be thence forward disqualified to represent a person under sub-section (1) :\nProvided that-\n(a) no such direction shall be issued in respect of any person unless he is given a reasonable opportunity of being heard;\n(b) any person against whom such direction is issued may, within one month from the date of receipt of the direction, appeal to the Board to have the direction cancelled; and\n(c) no such direction shall take effect until one month from the date of receipt thereof by the person concerned or, when an appeal is preferred; until the disposal of the appeal.]",
+        "text_offsets": [
+          0,
+          1797
+        ]
+      }
+    ],
+    "context_tokens": 2005,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 228.73,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 33,
+      "sdk_expanded_candidates": 58,
+      "date_windows": [
+        [
+          "1969-01-01",
+          "1969-12-31"
+        ]
+      ],
+      "ranked_candidates": 70,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 228.73,
+  "context_tokens": 2005,
+  "explanation": null,
+  "generation_ms": 4344.4,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2219,
+    "completion_tokens": 89,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 3,
+  "gold_evidence_recall": 0.6666666666666666,
+  "gold_evidence_hit": true,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

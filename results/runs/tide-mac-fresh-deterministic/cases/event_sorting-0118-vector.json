@@ -1,0 +1,225 @@
+{
+  "case_id": "event_sorting:118",
+  "task": "event_sorting",
+  "system": "vector",
+  "thread_id": "cluster_00307_t0",
+  "question": {
+    "question": "Arrange these events in chronological order (earliest first).",
+    "events_shuffled": [
+      "The government mandates that tariff value determinations be classified as temporary.",
+      "The legal basis for setting tariff values is migrated to the Customs Act.",
+      "The system for setting values is formalized into a bifurcated structure consisting of Table-1 for tariff values and Table-2 for minimum values.",
+      "The government establishes tariff values under the authority of the Customs Act."
+    ]
+  },
+  "answer": "{\"ordered_indices\": [1, 0, 3, 2]}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "method": "json_indices",
+    "format_failure": false,
+    "kendall_tau": -0.3333333333333334,
+    "pairwise_accuracy": 0.3333333333333333
+  },
+  "trace": {
+    "system": "vector",
+    "query": "The government mandates that tariff value determinations be classified as temporary.\nThe legal basis for setting tariff values is migrated to the Customs Act.\nThe system for setting values is formalized into a bifurcated structure consisting of Table-1 for tariff values and Table-2 for minimum values.\nThe government establishes tariff values under the authority of the Customs Act.",
+    "as_of": null,
+    "date_resolution": "unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_30",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_30",
+          "section": "clause_30",
+          "merged_clause_id": "clause_357",
+          "title": "Value of goods for assessment purposes",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8564307689666748,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": ", the time when the goods is taken to the customs port or customs airport or customs station for the purpose of export;\n(c)(i) \"the place of importation\" means the customs port or customs airport or the customs station at which the bill of entry is first submitted; and\n(ii) \"place of exportation\" means the customs port or the station at which the bill of export is submitted.]\n(2) Subject to the provision of sub-section (1), the price referred to in that sub-section in respect of imported goods shall be determined in accordance with the rules made in this behalf.\n(3) Notwithstanding anything contained in this section, the Government may, by notification in the official Gazette, fix, for the purpose of levying customs duties, tariff values 8[or minimum values] for any goods imported or exported as chargeable with customs duty ad valorem:\nProvided that any imported or exported goods, the declared value of which is higher than its tariff value fixed under this sub-section, shall be chargeable with customs duties on the basis of its declared value.\n1[(4) The average rate of exchange prevailing during the thirty days preceding the last working day of the third week of the month preceding the month during which the bill of entry or the bill of export is delivered under sections 79 or 131 or electronically transmitted to the Customs computer system shall be the rate of exchange for the computation of the value of any imported or exported goods and such rate shall be fixed by the Board or by such officer as the Board may authorise in this behalf.]\n(5) For the purpose of this section 2[* *]—\n(a) \"rate of exchange\" means the rate of exchange determined by the Government for the conversion of Bangladesh currency into foreign currency or foreign currency into Bangladesh currency;\n(b) \"foreign currency\" and \"Bangladesh currency\" have the meaning respectively assigned to them in the Foreign Exchange Regulation Act, 1947 (VII of 1947).]\n3[(6) For the purposes of sub-section (1)-\n(a) the value of any goods shall include the freight, insurance, commission and all other cost, charges and expenses incidental to the sale and delivery at the place of importation or exportation; and\n(b) the Board may, by notification in the official Gazette, fix the freight for the transportation of any goods or class of goods by aircraft that are delivered or could have been delivered at a Customs airport to the buyer.]",
+        "text_offsets": [
+          1062,
+          3486
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_280",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_280",
+          "section": "clause_280",
+          "merged_clause_id": "clause_607",
+          "title": "Power to make customs rulings",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8545653820037842,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "4[219A. Power to make customs rulings.- (1) On an application by any person or on a reference by an officer of customs not below the rank of Commissioner or of its own motion, the Board may make customs rulings in respect of any matter specified in the application or reference, as the case may be, if the point raised in the application or reference relates to application of any provision of this Act or the rules to a specific situation or if such point relates to any tariff classification or duty rates or valuation of any goods for customs assessment purpose.\n(2) A customs ruling may be made within thirty working days of the receipt of the application or the reference, as the case may be.\n(3) The Board may decline to make a customs ruling on the ground of insufficient information furnished or in the absence of conclusive evidence provided in support of the contentions in the application or the reference.\n(4) The rulings made by the Board shall be binding upon the concerned persons and officers.\n(5) The Board may from time to time review and amend a customs ruling to correct any error contained in that ruling.]",
+        "text_offsets": [
+          0,
+          1127
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_9",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_9",
+          "section": "clause_9",
+          "merged_clause_id": "clause_336",
+          "title": "Declaration of customs-ports, customs-airports, etc",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.846980094909668,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "9. Declaration of customs-ports, customs-airports, etc.- The Board may, by the notification in the official Gazette, declare-\n(a) the ports and airports which alone shall be customs-ports or customs-airports for the unloading of imported goods and loading of goods for export or any class of such goods;\n(b) the places which alone shall be land customs-stations 5[or customs-inland container depot] for the clearance of goods or any class of goods imported or to be exported by land or inland waterways;\n(c) the routes by which alone goods or any class of goods specified in the notification may pass by land or inland waterways into or out of 6[Bangladesh], or to or from any land customs-station or to or from any land frontier;\n(d) the places which alone shall be ports for the carrying on of coastal trade with any specified customs-ports in 6[Bangladesh]; and\n(e) what shall for the purposes of this Act be deemed to be a custom-house and the limits thereof.",
+        "text_offsets": [
+          0,
+          963
+        ]
+      },
+      {
+        "source": {
+          "id": "20221018_251-Act_2022_133_Customs_২০ জুলাই ২০২২_clause_5",
+          "clause_id": "20221018_251-Act_2022_133_Customs_২০ জুলাই ২০২২_clause_5",
+          "section": "clause_5",
+          "merged_clause_id": "clause_2387",
+          "title": "Definitions",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": null,
+          "document": "20221018_251-Act_2022_133_Customs",
+          "source_file": "customs_sros_OCR/20221018_251-Act_2022_133_Customs/20221018_251-Act_2022_133_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20221018_251-Act_2022_133_Customs/20221018_251-Act_2022_133_Customs_output.json",
+          "ocr_identifier_date": "2022-07-20",
+          "archive_date": "2022-10-18",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8447861075401306,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": "Article 2\nDefinitions\n\nFor the purposes of this TPS-OIC Rules of Origin:\n\na) \"chapters\" and \"headings\" means the chapters and tariff headings (four-digit codes) used in the nomenclature which makes up the Harmonized Commodity Description and Coding System, referred to in this TPS-OIC Rules of Origin as \"the Harmonized System\" or \"HS\";\n\nb) \"classified\" refers to the classification of a product or material under a particular heading;\n\nc) \"consignment\" means products which are either sent simultaneously from one exporter to one consignee or covered by a single transport document covering their shipment from the exporter to the consignee or, in the absence of such a document, by a single invoice;\n\nd) \"customs value\" means the transaction value of imported goods, which is the price actually paid or payable for the goods when sold for export to the country of importation, including other leviable charges and adjustment. In cases where the Customs value cannot be determined on the basis of transaction value, it will be determined using one of the following methods:\n\nThe transaction value of identical goods;\nThe transaction value of similar goods;\nThe deductive value method;\nThe computed value method;\nThe fall-back method;\n\ne) \"goods\" means both materials and the products;\n\nf) \"manufacture\" means any kind of working or processing including assembly or specific operations on both of industrial and agricultural products;\n\ng) \"material\" means any ingredient, raw material, component or part, etc., used in the manufacture of the product;\n\nh) \"product\" means the product being manufactured, even if it is intended for later use in another manufacturing operation;\n\ni) \"territories\" means territories of Participating States including territorial waters;\n\nj) \"value of materials\" means the customs value at the time of importation of the non-originating materials used, or, if this is not known and cannot be ascertained, the first ascertainable price paid for the non-originating materials in a Participating State;\n\nk) \"value of originating materials\" means the value of such materials as defined in subparagraph (j) applied mutatis mutandis;\n\nl) \"value added\" shall be taken to be the ex-works price minus the customs value of each of the materials incorporated which originate in the other Participating States or, where the customs value is not known or cannot be ascertained, the first ascertainable price paid for the materials in a Participating State;\n\nm",
+        "text_offsets": [
+          0,
+          2474
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_276",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_276",
+          "section": "clause_276",
+          "merged_clause_id": "clause_603",
+          "title": "Reward for detection etc. of evasion of duties or violation of laws",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8441606760025024,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 5,
+        "text": " evasion or attempted evasion of customs duties or violation of any provision of this Act or any other law for the time being in force under which a customs officer is authorised to collect tax or other revenue;\n(b) 45[an officer or employee of Customs] or an officer or employee of any other government agency or of a local authority who detects or unearths the evasion or attempted evasion of customs duties or violation of this Act or that other law;\n\nif such supply of information, the act of detection of or unearthing the evasion or attempted evasion of customs duty or violation of law leads to :-\n(i) the seizure and confiscation of goods or other things in relation to which the evasion or attempted evasion or violation takes place; or\n(ii) the realisation of customs duty or other revenue leviable under this Act",
+        "text_offsets": [
+          399,
+          1222
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 28.56,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 28.56,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 14496.43,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2269,
+    "completion_tokens": 17,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 4,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

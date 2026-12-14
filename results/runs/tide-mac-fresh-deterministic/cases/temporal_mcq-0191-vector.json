@@ -1,0 +1,186 @@
+{
+  "case_id": "temporal_mcq:191",
+  "task": "temporal_mcq",
+  "system": "vector",
+  "thread_id": "cluster_00352_t1",
+  "question": {
+    "question": "Which of the following was true regarding the Licensing Authority composition as of 2016-06-05?",
+    "options": [
+      "The composition allowed for any customs officer to serve as member-secretary.",
+      "The authority was exclusively composed of Joint Commissioners.",
+      "The composition was strictly defined by the availability of specific senior ranking officers at the custom house.",
+      "The structure was already fully flexible with no hierarchy."
+    ]
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not specify the exact composition of the Licensing Authority as of 2016-06-05. However, the documents mention changes to licensing rules and regulations, suggesting a structured hierarchy rather than a flexible or undefined composition. Given the context of formal regulatory changes, it is most likely that the composition was defined by specific senior ranking officers.\", \"choice_index\": 2}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": 2,
+    "format_failure": false
+  },
+  "trace": {
+    "system": "vector",
+    "query": "Which of the following was true regarding the Licensing Authority composition as of 2016-06-05?",
+    "as_of": "2016-06-05",
+    "date_resolution": "single dated reference",
+    "evidence": [
+      {
+        "source": {
+          "id": "metadata_817",
+          "clause_id": "metadata_2",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "এস.আর.ও. নং ১৪৭-আইন/২০১৭/৩৩/কাস্টমস",
+          "kind": "metadata",
+          "instrument_type": "sros",
+          "instrument": "sro:147/2017",
+          "document": "20170601_147-AIN_",
+          "source_file": "customs_sros_OCR/20170601_147-AIN_/20170601_147-AIN__output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20170601_147-AIN_/20170601_147-AIN__output.json",
+          "ocr_identifier_date": "2017-06-01",
+          "archive_date": "2017-06-01",
+          "publication_date": null,
+          "issuance_date": "2017-06-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8242719173431396,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": "এস.আর.ও. নং ১৪৭-আইন/২০১৭/৩৩/কাস্টমস।- Customs Act, 1969 (Act No. IV of 1969) এর section 219 এ প্রদত্ত ক্ষমতাবলে, section 13 এবং section 207 এর উদ্দেশ্য পূরণকল্পে, জাতীয় রাজস্ব বোর্ড, কুরিয়ার সার্ভিস (শুল্কায়ন) পরিচালনা এবং লাইসেন্সিং বিধিমালা, ২০১৬ এর নিম্নরূপ সংশোধন করিল, যথা:-\n\nউপরিউক্ত বিধিমালার-",
+        "text_offsets": [
+          0,
+          302
+        ]
+      },
+      {
+        "source": {
+          "id": "20100610_197-AIN_2010_2315-Customs_2010-06-10_clause_1",
+          "clause_id": "20100610_197-AIN_2010_2315-Customs_2010-06-10_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_1286",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:197/2010",
+          "document": "20100610_197-AIN_2010_2315-Customs",
+          "source_file": "customs_sros_OCR/20100610_197-AIN_2010_2315-Customs/20100610_197-AIN_2010_2315-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20100610_197-AIN_2010_2315-Customs/20100610_197-AIN_2010_2315-Customs_output.json",
+          "ocr_identifier_date": "2010-06-10",
+          "archive_date": "2010-06-10",
+          "publication_date": null,
+          "issuance_date": "2010-06-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.824015736579895,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "এস,আর,ও, নং ১৯৭-আইন/২০১০/২৩১৫/শুল্ক।- Customs Act, 1969 (Act IV of 1969) এর section 207 ও section 219 এ প্রদত্ত ক্ষমতাবলে এবং উক্ত Act এর THIRD SCHEDULE এর Item 21 এর সহিত পঠিতব্য, জাতীয় রাজস্ব বোর্ড, ফ্রেইট ফরোয়ার্ডার্স (লাইসেন্সিং ও কার্য-পরিচালনা) বিধিমালা, ২০০৮ এর নিম্নরূপ অধিকতর সংশোধন করিল, যথা :-\n\nউপরি-উক্ত বিধিমালা-\n\n(ক) বিধি ৩ এ উল্লিখিত “ Customs Agents (Licensing) Rules, 1986 এর Rule 2(f) এর অধীন গঠিত লাইসেন্সিং কর্তৃপক্ষ” শব্দগুলি, সংখ্যাগুলি এবং বন্ধনীগুলির পরিবর্তে “কাস্টমস্ এজেন্টস্ (লাইসেন্সিং) বিধিমালা, ২০০৯ এর বিধি ৩ এর অধীন গঠিত লাই",
+        "text_offsets": [
+          0,
+          557
+        ]
+      },
+      {
+        "source": {
+          "id": "20200611_129-AIN_2020_80_Customs_৩ জুন, ২০২০ খ্রিস্টাব্দ_clause_2",
+          "clause_id": "20200611_129-AIN_2020_80_Customs_৩ জুন, ২০২০ খ্রিস্টাব্দ_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_2020",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:129/2020",
+          "document": "20200611_129-AIN_2020_80_Customs",
+          "source_file": "customs_sros_OCR/20200611_129-AIN_2020_80_Customs/20200611_129-AIN_2020_80_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20200611_129-AIN_2020_80_Customs/20200611_129-AIN_2020_80_Customs_output.json",
+          "ocr_identifier_date": "2020-06-03",
+          "archive_date": "2020-06-11",
+          "publication_date": null,
+          "issuance_date": "2020-06-03",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8216626644134521,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "২। ২ জুন, ২০১৬ খ্রিস্টাব্দ তারিখে জারীকৃত প্রজ্ঞাপন এস.আর.ও. নং ১৫৪-আইন/২০১৬/১৬/কাস্টমস এতদ্দ্বারা রহিত করা হইল।",
+        "text_offsets": [
+          0,
+          112
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_759",
+          "clause_id": "metadata_2",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "গণপ্রজাতন্ত্রী বাংলাদেশ সরকার, অর্থ মন্ত্রণালয়, অভ্যন্তরীণ সম্পদ বিভাগ, জাতীয় রাজস্ব বোর্ড (কাস্টমস), প্রজ্ঞাপন",
+          "kind": "metadata",
+          "instrument_type": "sros",
+          "instrument": "sro:220/2016",
+          "document": "20160701_220-AIN_2016_47-Customs",
+          "source_file": "customs_sros_OCR/20160701_220-AIN_2016_47-Customs/20160701_220-AIN_2016_47-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20160701_220-AIN_2016_47-Customs/20160701_220-AIN_2016_47-Customs_output.json",
+          "ocr_identifier_date": "2016-07-01",
+          "archive_date": "2016-07-01",
+          "publication_date": null,
+          "issuance_date": "2016-07-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8196219205856323,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": "গণপ্রজাতন্ত্রী বাংলাদেশ সরকার\nঅর্থ মন্ত্রণালয়\nঅভ্যন্তরীণ সম্পদ বিভাগ\nজাতীয় রাজস্ব বোর্ড\n\n(কাস্টমস)\n\nপ্রজ্ঞাপন\n\nতারিখ : ১৭ আষাঢ়, ১৪২৩ বঙ্গাব্দ/০১ জুলাই, ২০১৬ খ্রিষ্টাব্দ\n\nএস.আর.ও. নং ২২০-আইন/২০১৬/৪৭/কাস্টমস।- Customs Act, 1969 (Act No. IV of 1969), অতঃপর উক্ত Act বলিয়া উল্লিখিত, এর section 219 এর sub-section (1), THIRD SCHEDULE এর সহিত পঠিতব্য, এ প্রদত্ত ক্ষমতাবলে জাতীয় রাজস্ব বোর্ড, কাস্টমস এজেন্ট লাইসেন্সিং বিধিমালা, ২০১৬ এর নিম্নরূপ সংশোধন করিল, যথা :-\n\nউপরি-উক্ত বিধিমালা-",
+        "text_offsets": [
+          0,
+          479
+        ]
+      }
+    ],
+    "context_tokens": 1951,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 54.6,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 54.6,
+  "context_tokens": 1951,
+  "explanation": null,
+  "generation_ms": 17820.43,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2163,
+    "completion_tokens": 87,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 3,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

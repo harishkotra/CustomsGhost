@@ -1,0 +1,257 @@
+{
+  "case_id": "temporal_mcq:134",
+  "task": "temporal_mcq",
+  "system": "temporal_vector_v2",
+  "thread_id": "cluster_00115_t2",
+  "question": {
+    "question": "Under the 2024-06-06 Comprehensive Guarantee regime, what form must the guarantee take when it is required for the clearance of goods?",
+    "options": [
+      "A cash deposit only",
+      "A promissory note",
+      "A bank guarantee",
+      "A personal surety bond"
+    ]
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not specify the exact form of guarantee required under the 2024-06-06 Comprehensive Guarantee regime. However, in customs regulations, a bank guarantee is commonly used to ensure payment of duties and charges within a specified period. This aligns with the public interest clause mentioned in Document 5, which allows for clearance without immediate payment if a guarantee is provided.\", \"choice_index\": 2}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": 2,
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_vector_v2",
+    "query": "Under the 2024-06-06 Comprehensive Guarantee regime, what form must the guarantee take when it is required for the clearance of goods?",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "20250217_2024_2024-06-06_clause_32",
+          "clause_id": "20250217_2024_2024-06-06_clause_32",
+          "section": "clause_32",
+          "merged_clause_id": "clause_1145",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20250217_2024",
+          "source_file": "customs_rules_OCR/20250217_2024/20250217_2024_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20250217_2024/20250217_2024_output.json",
+          "ocr_identifier_date": "2024-06-06",
+          "archive_date": "2025-02-17",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.05846153846153847,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "5.6.3 (a) Are checks conducted on the integrity of the seals on incoming goods by the EO?\nIf yes, the procedure should be briefly explained or a reference to its name / number provided by the EO?\nIf No, what arrangement has the EO in place to deal with this issue?\nYes No\n\n(b) Are incoming goods sealed?\nIf Yes, a brief description of the procedure or a reference to its name / number should be provided by the EO.\nIf No, the EO should explain how incoming goods are kept secure and safe without the use of seals.\nYes No\n\n(c) Are specific types of goods, requiring particular security measures, dealt with by the EO, for example, air cargo / air mail?\nIf Yes, what routines / measures are in place, supported by a brief description or a reference to the name / number of the related procedure should be provided by the EO.\nIf No, how are goods, requiring particular security measures dealt with on arrival?\nYes No",
+        "text_offsets": [
+          0,
+          913
+        ]
+      },
+      {
+        "source": {
+          "id": "20250216_SRO-217-Ain-2024-67-Customs_৬ জুন, ২০২৪_clause_23",
+          "clause_id": "20250216_SRO-217-Ain-2024-67-Customs_৬ জুন, ২০২৪_clause_23",
+          "section": "clause_23",
+          "merged_clause_id": "clause_1088",
+          "title": "Self-Assessment Questionnaire (SAQ)",
+          "kind": "clause",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20250216_SRO-217-Ain-2024-67-Customs",
+          "source_file": "customs_rules_OCR/20250216_SRO-217-Ain-2024-67-Customs/20250216_SRO-217-Ain-2024-67-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20250216_SRO-217-Ain-2024-67-Customs/20250216_SRO-217-Ain-2024-67-Customs_output.json",
+          "ocr_identifier_date": "2024-06-06",
+          "archive_date": "2025-02-16",
+          "publication_date": null,
+          "issuance_date": "2024-06-04",
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.057920258620689655,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": ") Are there written instructions put in place by the EO to deal with the restrictions / regulation?\nIf Yes, a brief description of the instructions should be provided by the EO or a reference to its name / number should be provided by the EO.\nIf No, an explanation is required as to how access to cargo units is restricted or regulated (especially in the open air) by the EO.\nYes / No\n5.4.2 (a) The measures put in place to prevent unauthorized access to and / or tampering with cargo units, particularly in open storage areas, should be described by the EO. Examples include:—\n- constant supervision,\n- training staff and making them aware of risks,\n- proper use of seals,\n- instructions on procedures to follow in the case of unauthorized entry.\n(b) Are these measures set down in instructions for the staff of the EO?\nIf Yes, a brief description of the instructions or a reference to its name / number should be provided by the EO.\nIf No, an explanation should be required from the EO as to how unauthorized access to and / or tampering with cargo units, particularly in open storage areas is controlled.\nYes / No\n5.4.3 (a) Are seals used by the EO to prevent unauthorized tampering with goods?\nIf Yes, what kind? Do they satisfy specific standards (ISO)?\nYes / No\n(b) If No, how does the EO ensure that goods are not tampered with, (if seals are not used)?\n(c) Are there written instructions put in place by the EO for the arrangements at (a) and (b)?\nIf Yes, a brief description of the instructions or a reference to their name / number should be given by the EO.\nYes / No\n5.4.4 (a) The control measures, for checking cargo units, such as the seven-point inspection process (front wall, left side, right side, floor, covering/roof, inside/outside of doors, outside undercarriage, should be described by the EO.\n(b) Are the control measures set down in the form of instructions by the EO?\nIf Yes, a brief description of the instructions or a reference to their name / number provided by the EO.\nIf No, an explanation should be required from the EO as to the how staff are informed as to how cargo units should be checked.\nYes / No\n5.4.5 (a) Who is the owner / operator of the cargo units?\n(b) Who maintains / repairs the cargo units?\n(c",
+        "text_offsets": [
+          13572,
+          15812
+        ]
+      },
+      {
+        "source": {
+          "id": "20250217_2024_2024-06-06_clause_40",
+          "clause_id": "20250217_2024_2024-06-06_clause_40",
+          "section": "clause_40",
+          "merged_clause_id": "clause_1153",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20250217_2024",
+          "source_file": "customs_rules_OCR/20250217_2024/20250217_2024_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20250217_2024/20250217_2024_output.json",
+          "ocr_identifier_date": "2024-06-06",
+          "archive_date": "2025-02-17",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.052258064516129035,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "5.7.4 (a) How are goods protected against unauthorized access to the warehousing part of the EO’s premises?\n\n(b) How compliance with this arrangement is checked, should be described by the EO?\n\n(c) Is there a written procedure dealing with (a) and (b)?\nIf Yes, it should be described in brief by the EO or a reference to its name / number should be provided.\nIf No, how is the arrangement for protecting goods against unauthorized access to the warehousing part of the EO’s premises organized and controlled by the EO?\nYes No",
+        "text_offsets": [
+          0,
+          525
+        ]
+      },
+      {
+        "source": {
+          "id": "20250217_2024_2024-06-06_clause_30",
+          "clause_id": "20250217_2024_2024-06-06_clause_30",
+          "section": "clause_30",
+          "merged_clause_id": "clause_1143",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20250217_2024",
+          "source_file": "customs_rules_OCR/20250217_2024/20250217_2024_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20250217_2024/20250217_2024_output.json",
+          "ocr_identifier_date": "2024-06-06",
+          "archive_date": "2025-02-17",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.05030303030303031,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "5.6.1 (a) The arrangements for ensuring the security and safety of incoming goods should be described by the EO.\n\n(b) How compliance with these arrangements is checked by the EO should be described?\n\n(c) Are there written procedures in place by the EO for the arrangements at (a) and (b)?\nIf Yes, a brief description of the procedures or a reference to their name / number should be provided by the EO.\nIf No, the EO should explain why (a) and (b) are not supported by written procedures and should also specify the nature of the arrangements in place to ensure the security and safety of incoming goods?\nYes No",
+        "text_offsets": [
+          0,
+          611
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_104",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_104",
+          "section": "clause_104",
+          "merged_clause_id": "clause_431",
+          "title": "Clearance for home-consumption",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.05002968974219407,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "83. Clearance for home-consumption.- 3[1] When the owner of any goods entered for home-consumption and assessed under section 80 has paid the import duty and other charges, if any in respect of the same, the appropriate officer, if he is satisfied that the import of the goods is not prohibited or in breach of any restrictions or conditions applying to the importer of such goods, may make an order for the clearance of the same.\n3[(2) Notwithstanding anything contained in sub-section (1) the importer or a class of importers for any goods, notified under section 80(3), shall be allowed clearance without any formal order under sub-section(1) of this section and such goods shall be deemed to have been duly allowed to pass.]\n25[(3) The Board may, by special order, in the public interest, allow any government or semi-government organization or statutory public authority to take clearance of goods without paying the import duty and other charges on submission of a guarantee that such duty and charges shall be paid within specific period to be determined by the Board.]",
+        "text_offsets": [
+          0,
+          1076
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_207-AIN_2024_59_Customs_২৯ মে, ২০২৪_clause_16",
+          "clause_id": "20240606_207-AIN_2024_59_Customs_২৯ মে, ২০২৪_clause_16",
+          "section": "clause_16",
+          "merged_clause_id": "clause_2755",
+          "title": "এক্সপ্রেস সার্ভিসযোগে আনীত কার্গো আগমনের পর গৃহীতব্য কার্যক্রম",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:207/2024",
+          "document": "20240606_207-AIN_2024_59_Customs",
+          "source_file": "customs_sros_OCR/20240606_207-AIN_2024_59_Customs/20240606_207-AIN_2024_59_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_207-AIN_2024_59_Customs/20240606_207-AIN_2024_59_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.04914860681114551,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 6,
+        "text": "১৬। এক্সপ্রেস সার্ভিসযোগে আনীত কার্গো আগমনের পর গৃহীতব্য কার্যক্রম।— (১) এক্সপ্রেস সার্ভিসযোগে আনীত কার্গো আগমনের পর সংশ্লিষ্ট এয়ারলাইন্স বা, প্রযোজ্য ক্ষেত্রে, অন্য কোনো যথোপযুক্ত",
+        "text_offsets": [
+          0,
+          180
+        ]
+      }
+    ],
+    "context_tokens": 2046,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 76.17,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 0,
+      "sdk_expanded_candidates": 0,
+      "date_windows": [
+        [
+          "2024-06-06",
+          "2024-06-06"
+        ]
+      ],
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 76.17,
+  "context_tokens": 2046,
+  "explanation": null,
+  "generation_ms": 19280.07,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2253,
+    "completion_tokens": 93,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 3,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

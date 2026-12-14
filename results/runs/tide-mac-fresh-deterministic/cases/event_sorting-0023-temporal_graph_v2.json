@@ -1,0 +1,229 @@
+{
+  "case_id": "event_sorting:23",
+  "task": "event_sorting",
+  "system": "temporal_graph_v2",
+  "thread_id": "cluster_00013_t2",
+  "question": {
+    "question": "Arrange these events in chronological order (earliest first).",
+    "events_shuffled": [
+      "The government established transit and transshipment bank guarantee requirements and updated definitions for authorized agents.",
+      "The customs authority mandated digital registration, including user IDs and ESPIN, for customs operations.",
+      "The customs rules defined economic risk and the yellow lane selectivity criteria under the customs legal framework.",
+      "The government implemented specific duty exemptions for industrial molds and medical equipment alongside formalized digital cargo declaration procedures."
+    ]
+  },
+  "answer": "{\"ordered_indices\": [2, 0, 1, 3]}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": [
+      2,
+      0,
+      1,
+      3
+    ],
+    "method": "json_indices",
+    "format_failure": false,
+    "kendall_tau": 0.3333333333333334,
+    "pairwise_accuracy": 0.6666666666666666
+  },
+  "trace": {
+    "system": "temporal_graph_v2",
+    "query": "The government established transit and transshipment bank guarantee requirements and updated definitions for authorized agents.\nThe customs authority mandated digital registration, including user IDs and ESPIN, for customs operations.\nThe customs rules defined economic risk and the yellow lane selectivity criteria under the customs legal framework.\nThe government implemented specific duty exemptions for industrial molds and medical equipment alongside formalized digital cargo declaration procedures.",
+    "as_of": null,
+    "date_resolution": "date unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "20230927_১০ অক্টোবর, ২০২৩_clause_7",
+          "clause_id": "20230927_১০ অক্টোবর, ২০২৩_clause_7",
+          "section": "clause_7",
+          "merged_clause_id": "clause_678",
+          "title": "১.৩ কাস্টমস পোস্ট ক্লিয়ারেন্স অডিট এর উদ্দেশ্য",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20230927",
+          "source_file": "customs_gos_OCR/20230927/20230927_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20230927/20230927_output.json",
+          "ocr_identifier_date": "2023-10-10",
+          "archive_date": "2023-09-27",
+          "publication_date": null,
+          "issuance_date": "2023-09-27",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.061000000000000006,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "(ছ) আন্তঃসীমান্ত বাণিজ্য ঝুঁকি কমানো, অর্থ পাচার রোধ, স্যানিটারি ও ফাইটোস্যানিটারি ব্যবস্থার বাস্তবায়ন, TFA, IPR ও ট্রেডমার্কসহ আন্তর্জাতিক বাণিজ্য চুক্তিতে অনুসমর্থন রয়েছে এমন সকল মানদণ্ড যথাযথভাবে পালিত হয়েছে কিনা তা যাচাইকরণ;\n(জ) LC, LCA, IGM, Invoice, Packing List, Proforma Invoice ইত্যাদি পর্যালোচনা করণ; এবং\n(ঝ) বাণিজ্য চুক্তির অধীন আমদানিকৃত/ ছাড়কৃত পণ",
+        "text_offsets": [
+          986,
+          1350
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_182",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_182",
+          "section": "clause_182",
+          "merged_clause_id": "clause_509",
+          "title": "Punishment for offences",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.061000000000000006,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": " term not exceeding six years and to fine not exceeding ten times the value of such goods.] | 9 & 10 |\n| 3. (i) if any person exports or lands goods, or aids in the export or landing of goods, or knowingly keeps or conceals or knowingly permits or procures to be kept or concealed, any goods exported or landed, or intended to be exported or landed, contrary to the provisions of this Act; or (ii) if any person be found to have been on board any conveyance liable to confiscation on account of the commission of the offence under clause 4 of this Table, while such conveyance is within any place which is not a customs- station for the export and landing of goods, | such person shall be liable to a penalty not exceeding 2[fifty thousand taka]. | General  9 & 10 |\n| 4. If any conveyance which has been within the limits of any customs- station in 1[Bangladesh] with goods on board, be afterwards found anywhere in 1[Bangladesh] with the whole or any portion of such goods missing, unless the person-in-charge of the conveyance be able to account for the loss of, or deficiency in, the goods, | the duty in respect of goods so lost or deficient shall be payable by the person-in-charge of the conveyance; and such conveyance shall also be liable to confiscation. | 9 & 10 |\n| 5. (i) If any goods are unloaded from any conveyance inward bound, without the authority of the appropriate officer into any other conveyance at any place other than a",
+        "text_offsets": [
+          2244,
+          3689
+        ]
+      },
+      {
+        "source": {
+          "id": "20220609_124-AIN_2022_72_Customs_১ জুন, ২০২২_clause_1",
+          "clause_id": "20220609_124-AIN_2022_72_Customs_১ জুন, ২০২২_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_2200",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:124/2022",
+          "document": "20220609_124-AIN_2022_72_Customs",
+          "source_file": "customs_sros_OCR/20220609_124-AIN_2022_72_Customs/20220609_124-AIN_2022_72_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20220609_124-AIN_2022_72_Customs/20220609_124-AIN_2022_72_Customs_output.json",
+          "ocr_identifier_date": "2022-06-01",
+          "archive_date": "2022-06-09",
+          "publication_date": null,
+          "issuance_date": "2022-06-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.061000000000000006,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": " Camera & Mouse |\n| 58.06 | 5806.32.90 | SYNTHETIC CLOTH |\n| 71.11 | 7111.00.00 | Dome3-PCB Assy shield cover, SUN Shield |\n| 72.12 | 7212.20.90 | FRAME |\n| 72.26 | 7226.99.90 | Processed plain metal- Alloy Sheet for NBR/DVR Housing; Decoration Steel Sheet for making NBR/DVR Body Casing |\n| 73.18 | 7318.15.90 | Screw |\n| 74.08 | 7408.11.00 | COIL |\n| 84.62 | 8462.90.00 | Turret5-Front Dome-JF, C-2190 466X352X278 Turret 3 1(36), Turret5-Fixing Ring-(STD), Turret5-Rear Dome(3.6mm/6mm)-JF, Back Box (Steel/Plastic), IR board, Front Box, C-3889 111x111x84 dome camera gift, Turret5-Fixing Shell, Enclosure |\n| 84.70 | 8470.10.00 | Calculating machines and pocket-size data recording, reproducing and",
+        "text_offsets": [
+          1643,
+          2343
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_107",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_107",
+          "section": "clause_107",
+          "merged_clause_id": "clause_897",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.061000000000000006,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "১৮. সংশ্লিষ্ট কাস্টমস স্টেশন কর্তৃপক্ষ দাখিলকৃত পণ্য ঘোষণা (বিল অব এন্ট্রি/বিল অব এক্সপোর্ট) অনুসারে সংশ্লিষ্ট স্বীকৃতিপ্রাপ্ত প্রতিষ্ঠানকে প্রযোজ্য শুল্ক ও কর (যদি থাকে) সরকারি কোষাগারে জমা প্রদান করার সুযোগ প্রদান করবে।",
+        "text_offsets": [
+          0,
+          221
+        ]
+      },
+      {
+        "source": {
+          "id": "20150701_213-AIN_2015_50-Customs_১ জুলাই, ২০১৫_clause_2",
+          "clause_id": "20150701_213-AIN_2015_50-Customs_১ জুলাই, ২০১৫_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_1568",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:213/2015",
+          "document": "20150701_213-AIN_2015_50-Customs",
+          "source_file": "customs_sros_OCR/20150701_213-AIN_2015_50-Customs/20150701_213-AIN_2015_50-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20150701_213-AIN_2015_50-Customs/20150701_213-AIN_2015_50-Customs_output.json",
+          "ocr_identifier_date": "2015-07-01",
+          "archive_date": "2015-07-01",
+          "publication_date": null,
+          "issuance_date": "2015-07-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05809523809523809,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "(২) আমদানিকৃত যানবাহনের শুল্ক নিরূপন ও খালাসের সময় হাই-টেক পার্ক কর্তৃপক্ষের অনুমোদন ও তৎসংক্রান্ত প্রত্যয়নপত্র শুল্ক কর্তৃপক্ষের নিকট দাখিল করিতে হইবে।",
+        "text_offsets": [
+          0,
+          154
+        ]
+      }
+    ],
+    "context_tokens": 1978,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 1348.49,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 4,
+      "sdk_seed_count": 142,
+      "sdk_expanded_candidates": 250,
+      "date_windows": [],
+      "ranked_candidates": 268,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 1348.49,
+  "context_tokens": 1978,
+  "explanation": null,
+  "generation_ms": 777.11,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2203,
+    "completion_tokens": 17,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 4,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

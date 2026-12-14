@@ -1,0 +1,212 @@
+{
+  "case_id": "perturbation_detection:350",
+  "task": "perturbation_detection",
+  "system": "vector",
+  "thread_id": "cluster_00491_t1",
+  "question": {
+    "statement": "The 2015-07-01 amendment introduced a formal procedure for licensees to expand their operations to additional customs stations using application form 'B'.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not contain any information about an amendment on 2015-07-01 that introduced a formal procedure for licensees to expand their operations to additional customs stations using application form 'B'. The documents mention the cancellation of certain SROs but do not provide details about the introduction of a specific procedure or form for expanding operations to additional customs stations.\", \"verdict\": \"INCORRECT\"}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "vector",
+    "query": "The 2015-07-01 amendment introduced a formal procedure for licensees to expand their operations to additional customs stations using application form 'B'.",
+    "as_of": null,
+    "date_resolution": "unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "20250217_2024_2024-06-06_clause_5",
+          "clause_id": "20250217_2024_2024-06-06_clause_5",
+          "section": "clause_5",
+          "merged_clause_id": "clause_1118",
+          "title": "অথরাইজড ইকোনমিক অপারেটর (AEO) হিসাবে আবেদনের যোগ্যতা",
+          "kind": "clause",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20250217_2024",
+          "source_file": "customs_rules_OCR/20250217_2024/20250217_2024_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20250217_2024/20250217_2024_output.json",
+          "ocr_identifier_date": "2024-06-06",
+          "archive_date": "2025-02-17",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8486998677253723,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": "৫। অথরাইজড ইকোনমিক অপারেটর (AEO) হিসাবে আবেদনের যোগ্যতা।—(১) অথরাইজড ইকোনমিক অপারেটরের স্বীকৃতি প্রাপ্তির জন্য আবেদনের সাধারণ শর্তাবলি হইবে নিম্নরূপ, যথা:—\n(ক) আন্তর্জাতিক সরবরাহ শৃঙ্খলে কাস্টমস সংক্রান্ত, তথা আমদানি বা রপ্তানি পণ্য খালাস প্রক্রিয়ার সহিত সরাসরি সম্পৃক্ত কোনো ব্যক্তি বা প্রতিষ্ঠান (যেমন—রপ্তানিকারক, আমদানিকারক, লজিস্টিকস অপারেটর, প্রভৃতি) অথরাইজড ইকোনমিক অপারেটরের স্বীকৃতি সনদ প্রাপ্তির জন্য আবেদন করিতে পারিবে;\n(খ) কাস্টমস সংক্রান্ত তথা পণ্য খালাস প্রক্রিয়ার সাথে সরাসরি সম্প",
+        "text_offsets": [
+          0,
+          495
+        ]
+      },
+      {
+        "source": {
+          "id": "20210603_124-AIN_2021_13_Customs_২৪ মে, ২০২১_clause_2",
+          "clause_id": "20210603_124-AIN_2021_13_Customs_২৪ মে, ২০২১_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_2096",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:124/2021",
+          "document": "20210603_124-AIN_2021_13_Customs",
+          "source_file": "customs_sros_OCR/20210603_124-AIN_2021_13_Customs/20210603_124-AIN_2021_13_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20210603_124-AIN_2021_13_Customs/20210603_124-AIN_2021_13_Customs_output.json",
+          "ocr_identifier_date": "2021-05-24",
+          "archive_date": "2021-06-03",
+          "publication_date": null,
+          "issuance_date": "2021-05-24",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8463579416275024,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "২। ১ জুলাই, ২০১৫ খ্রিস্টাব্দ তারিখে জারীকৃত প্রজ্ঞাপন এস.আর.ও. নং ২০৯-আইন/২০১৫/৪৬/কাস্টমস এতদ্বারা রহিত করা হইল।",
+        "text_offsets": [
+          0,
+          112
+        ]
+      },
+      {
+        "source": {
+          "id": "20210603_129-AIN_2021_18_Customs_১০ জ্যৈষ্ঠ, ১৪২৮ বঙ্গাব্দ/২৪ মে, ২০২১ খ্রিষ্টাব্দ_clause_1",
+          "clause_id": "20210603_129-AIN_2021_18_Customs_১০ জ্যৈষ্ঠ, ১৪২৮ বঙ্গাব্দ/২৪ মে, ২০২১ খ্রিষ্টাব্দ_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_2125",
+          "title": "এস.আর.ও. নং- ১২৯-আইন/২০২১/১৮/কাস্টমস",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:129/2021",
+          "document": "20210603_129-AIN_2021_18_Customs",
+          "source_file": "customs_sros_OCR/20210603_129-AIN_2021_18_Customs/20210603_129-AIN_2021_18_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20210603_129-AIN_2021_18_Customs/20210603_129-AIN_2021_18_Customs_output.json",
+          "ocr_identifier_date": "2021-05-24",
+          "archive_date": "2021-06-03",
+          "publication_date": null,
+          "issuance_date": "2021-05-24",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8453614711761475,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": " dia or less |\n|  | 7306.29.10 | Exceeding 8 inch inner dia |\n|  | 7306.29.20 | 8 inch inner dia or less |\n|  | 7306.30.00 | Other, welded, of circular cross-section of iron or non-alloy steel |\n|  | 7306.90.00 | Other black steel pipe |\n| 73.07 | 7307.19.00 | Coupling, tee, reducer |\n|  | 7307.21.00 | Flanges |\n|  | 7307.22.00 | Threaded elbows, bends and sleeves |\n|  | 7307.29.00 | Elbows, tee, reducer |\n|  | 7307.91.00 | Flanges |\n|  | 7307.92.90 | Sleeves |\n|  | 7307.93.00 | Tee, reducer |\n|  | 7307.99.90 | Flexible Joint, tee, reducer |\n| 73.08 | 7308.30.00 | Fire Resistant Door |\n| 73.09 | 7309.00.00 | Reservoirs, tanks, vats and similar containers for any material (other than compressed or liquefied gas) of iron or steel, of a capacity exceeding 300 L, whether or not lined or heat insulted, but not fitted with machanical or thermal equipment |\n| 73.10 | 7310.29.00 | Tank |\n| 73.18 | 7318.14.90 | Screws |\n|  | 7318.16.00 | Nuts |\n|  | 7318.29.90 | Nipple |\n| 73.26 | 7326.90.90 | Hose rack, hose cabinet, single/double door cabinet hanger and Empty CE stainless water fire extinguisher |\n| 83.03 | 8303.00.",
+        "text_offsets": [
+          2494,
+          3620
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_186-AIN_2024_38_Customs_২৯ মে, ২০২৪_clause_2",
+          "clause_id": "20240606_186-AIN_2024_38_Customs_২৯ মে, ২০২৪_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_2654",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:186/2024",
+          "document": "20240606_186-AIN_2024_38_Customs",
+          "source_file": "customs_sros_OCR/20240606_186-AIN_2024_38_Customs/20240606_186-AIN_2024_38_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_186-AIN_2024_38_Customs/20240606_186-AIN_2024_38_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.8434255123138428,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": "২। ১ জুলাই, ২০১৫ খ্রিস্টাব্দ তারিখে জারীকৃত প্রজ্ঞাপন এস.আর.ও. নং ২১০-আইন/২০১৫/৪৭/কাস্টমস এতদ্দ্বারা রহিত করা হইল।",
+        "text_offsets": [
+          0,
+          114
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_85",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_85",
+          "section": "clause_85",
+          "merged_clause_id": "clause_875",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8428195118904114,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 5,
+        "text": "২৩. জাতীয় রাজস্ব বোর্ড কূটনৈতিক প্রক্রিয়া অনুসরণপূর্বক অন্য দ",
+        "text_offsets": [
+          0,
+          61
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 30.61,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": true
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 30.61,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 14974.45,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2246,
+    "completion_tokens": 92,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 1,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

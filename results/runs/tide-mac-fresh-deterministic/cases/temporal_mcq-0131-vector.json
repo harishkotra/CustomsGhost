@@ -1,0 +1,248 @@
+{
+  "case_id": "temporal_mcq:131",
+  "task": "temporal_mcq",
+  "system": "vector",
+  "thread_id": "cluster_00115_t2",
+  "question": {
+    "question": "According to the Customs Act 1969, what is the statutory time limit for claiming a refund of customs duties or charges that were paid erroneously or mistakenly?",
+    "options": [
+      "Three months from the date of payment",
+      "Six months from the date of payment",
+      "One year from the date of payment",
+      "Two years from the date of payment"
+    ]
+  },
+  "answer": "{\"reasoning\": \"The document clearly states that a refund of customs duties or charges must be claimed within six months of the date of payment.\", \"choice_index\": 1}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": 1,
+    "format_failure": false
+  },
+  "trace": {
+    "system": "vector",
+    "query": "According to the Customs Act 1969, what is the statutory time limit for claiming a refund of customs duties or charges that were paid erroneously or mistakenly?",
+    "as_of": null,
+    "date_resolution": "unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_46",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_46",
+          "section": "clause_46",
+          "merged_clause_id": "clause_373",
+          "title": "Refund to be claimed within [six months]",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8803632259368896,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": "33. Refund to be claimed within 4[six months].- (1) No refund of any customs-duties or charges claimed to have been paid or over-paid through inadvertence, 17[error or misconstruction or in any other way] shall be allowed, unless such claim is made within 4[six months] of the date of payment:\n18[“Provided that where the amount so claimed is less than one thousand taka, refund shall not be allowed.”]\n(2) In the case of provisional payment made under section 81, the said period of 4[six months] shall be reckoned from the date of the adjustment of duty after its final assessment.",
+        "text_offsets": [
+          0,
+          583
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_45",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_45",
+          "section": "clause_45",
+          "merged_clause_id": "clause_372",
+          "title": "Untrue statement, error, etc",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8664700388908386,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "32. Untrue statement, error, etc.- (1) If any person, in connection with any matter of customs,-\n(a) make or signs or causes to be made or signed, or delivers or causes to be delivered to an officer of customs any declaration, notice, certificate or other document whatsoever, or\n(b) makes any statement in answer to any question put to him by an officer of customs which he is required by or under this Act to answer, 4[or]\n5[(c)transmits any statement, document, information or record through electronic device or produces soft copy thereof,]\nand such document or statement is untrue in any material particular, he shall be guilty of an offence under this section.\n(2) Where, by reason of any such document or statement as aforesaid or by reason of some collusion, any duty or charge has not been levied or has been short-levied or has been erroneously refunded, the person liable to pay any amount on that account shall be served with a notice 16[**] requiring him to show cause why he should not pay the amount specified in the notice.\n(3) Where, by reason of any inadvertence, error or misconstruction, any duty or charge 1[amounting to not less than one thousand taka] has not been levied or has been short-levied or has been erroneously refunded, the person liable to pay any amount on that account shall be served with a notice within 2[three years] of the relevant date requiring him to show cause why he should not pay the amount specified in the notice.\n(4) The appropriate officer, after considering the representation, if any, of such person as is refereed to in sub-section (2) or sub-section (3) shall determine the amount of duty payable by him which shall in no case exceed the amount specified in the notice, and such person shall pay the amount so determined3[:\nProvided that where the amount so determined is less than one thousand taka, the person concerned shall not be required to make the payment.]\n(5) For the purposes of this section, the expression \"relevant date\" means-\n(a) in any case where duty is not levied, the duty on which an order for the clearance of goods is made;\n(b) in a case where duty is provisionally assessed under section 81, the date of adjustment of duty after its final assessment;\n(c) in a case where duty has been errone",
+        "text_offsets": [
+          0,
+          2272
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_106",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_106",
+          "section": "clause_106",
+          "merged_clause_id": "clause_433",
+          "title": "Limitation of time for amendment assessments",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8464170694351196,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "83B. Limitation of time for amendment assessments.- (1) Where an assessment of duty has been made under this Act, the officer of Customs is not entitled to increase the amount of the assessment after the expiration of three years from the date on which the original assessment was made.\n(2) Notwithstanding sub-section (1) of this section, in any case where the entry or any declaration made in relation to the goods was fraudulent or willfully misleading, the officer of Customs may amend the assessment at any time 26[***] so as to increase the amount of the assessment.",
+        "text_offsets": [
+          0,
+          572
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_262",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_262",
+          "section": "clause_262",
+          "merged_clause_id": "clause_589",
+          "title": "Correction of clerical errors, etc",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8434022665023804,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": "206. Correction of clerical errors, etc.- Clerical or arithmetical errors in any decision or order passed by the 5[Government], the Board or any officer of customs under this Act, or errors arising therein from accidental slip or omission may, at any time, be corrected by the 8[Government], the Board or such officer of customs or his successor in office, as the case may be.",
+        "text_offsets": [
+          0,
+          376
+        ]
+      },
+      {
+        "source": {
+          "id": "20250216_SRO-217-Ain-2024-67-Customs_৬ জুন, ২০২৪_clause_5",
+          "clause_id": "20250216_SRO-217-Ain-2024-67-Customs_৬ জুন, ২০২৪_clause_5",
+          "section": "clause_5",
+          "merged_clause_id": "clause_1070",
+          "title": "অথরাইজড ইকোনোমিক অপারেটর (AEO) হিসাবে আবেদনের যোগ্যতা",
+          "kind": "clause",
+          "instrument_type": "rules",
+          "instrument": null,
+          "document": "20250216_SRO-217-Ain-2024-67-Customs",
+          "source_file": "customs_rules_OCR/20250216_SRO-217-Ain-2024-67-Customs/20250216_SRO-217-Ain-2024-67-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20250216_SRO-217-Ain-2024-67-Customs/20250216_SRO-217-Ain-2024-67-Customs_output.json",
+          "ocr_identifier_date": "2024-06-06",
+          "archive_date": "2025-02-16",
+          "publication_date": null,
+          "issuance_date": "2024-06-04",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8429421186447144,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 5,
+        "text": " EO.] |  |\n| 1.2.4 | An estimate of the amount paid should be provided, for each of the last three years for the following:— - Customs duty; - Excise duty; - Import; - VAT; and - Other relevant import charges. If the EO is operating for less than three years, details for the period of operation should be provided. [If a new business, “Not Applicable” (“N/A”) should be stated by the EO.] |  |\n| 1.3.1 (a) | Does the EO perform customs formalities in its own name and for its own account? | Yes / No |\n| 1.3.1 (b) | Is the EO being represented by someone regarding customs formalities? If Yes, the name, address and approved identification number of the representative, for example, customs broker, should be included by the EO. | Yes / No |\n| 1.3.1 (c) | Does the EO represent other persons in customs formalities? If Yes, who and how (directly or indirectly)? (The most significant clients should be named.) | Yes / No |\n| 2.1.1 | Have infringements of customs and taxation rules been detected in respect of the EO, in the last three years? If so, they should be briefly described by the EO with reference to the following factors:— Minor infringements / repeated infringements / serious infringements. (a) How were the infringements notified by the EO, to customs / tax authority / relevant governmental agencies? (b) What quality assurance measures were introduced by the EO to avoid a recurrence of such infringements? (c) Are notes kept by the EO of these quality assurance measures? (d) Are there written procedures in place to cater for (a), (b) and (c)? If Yes, a brief description of the procedures should be provided by the EO or a reference to the name(s) / number(s) of the related documents should be provided by the EO. If No, what arrangements has the EO put in place to deal with the matter of infringements? | Yes / No |\n| 2.1.2 | Has the EO been convicted of any serious infringement(s) of criminal laws related to its business activities? If Yes, describe the infringement(s) and when committed. Reference should also be made to any court sentence. | Yes / No |\n| 2.2.1 | Does the applicant has",
+        "text_offsets": [
+          24176,
+          26291
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_227",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_227",
+          "section": "clause_227",
+          "merged_clause_id": "clause_554",
+          "title": "Decision of the ADR",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8421036601066589,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 6,
+        "text": "192H. Decision of the ADR.- (1) A dispute may be resolved by an [agreement, including commitment to pay the duty and taxes or refund the same, as the case may be, in the agreed time limit], and may be concluded either wholly or in part where both the parties to the dispute accept the points for determination of the facts or laws applicable to the facts in the dispute, and agree on a settlement.\n(2) Where an agreement is concluded, either wholly or in part, between the applicant importer or exporter [or Pre-shipment Inspection Agency] and the customs commissioner's representative, the facilitator shall record",
+        "text_offsets": [
+          0,
+          615
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 41.31,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 41.31,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 16739.13,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2266,
+    "completion_tokens": 37,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 4,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

@@ -1,0 +1,277 @@
+{
+  "case_id": "perturbation_detection:383",
+  "task": "perturbation_detection",
+  "system": "temporal_graph_v2",
+  "thread_id": "cluster_00559_t0",
+  "question": {
+    "statement": "The requirement for a committee to inspect manufacturing facilities for concessional import duty eligibility was first established in SRO 2019.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not contain any information about a committee inspecting manufacturing facilities for concessional import duty eligibility. The documents mention the cancellation of certain SROs and requirements for manufacturing entities to be registered under the Value Added Tax Act, 1991, but do not provide details about a committee's role in inspecting facilities for import duty eligibility.\", \"verdict\": \"INCORRECT\"}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_graph_v2",
+    "query": "The requirement for a committee to inspect manufacturing facilities for concessional import duty eligibility was first established in SRO 2019.",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "20190530_158-AIN_2019_27_Customs_৩০ মে, ২০১৯_clause_2",
+          "clause_id": "20190530_158-AIN_2019_27_Customs_৩০ মে, ২০১৯_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_1933",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:158/2019",
+          "document": "20190530_158-AIN_2019_27_Customs",
+          "source_file": "customs_sros_OCR/20190530_158-AIN_2019_27_Customs/20190530_158-AIN_2019_27_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20190530_158-AIN_2019_27_Customs/20190530_158-AIN_2019_27_Customs_output.json",
+          "ocr_identifier_date": "2019-05-30",
+          "archive_date": "2019-05-30",
+          "publication_date": null,
+          "issuance_date": "2019-05-30",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.0836190476190476,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "১। আমদানিকারক প্রতিষ্ঠানকে অবশ্যই কম্প্রেসর উৎপাদনকারী হিসাবে মূল্য সংযোজন কর আইন, ১৯৯১ এর অধীনে নিবন্ধিত হইতে হইবে।",
+        "text_offsets": [
+          0,
+          116
+        ]
+      },
+      {
+        "source": {
+          "id": "20190530_159-AIN_2019_28_Customs_৩০ মে, ২০১৯_clause_2",
+          "clause_id": "20190530_159-AIN_2019_28_Customs_৩০ মে, ২০১৯_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_1943",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:159/2019",
+          "document": "20190530_159-AIN_2019_28_Customs",
+          "source_file": "customs_sros_OCR/20190530_159-AIN_2019_28_Customs/20190530_159-AIN_2019_28_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20190530_159-AIN_2019_28_Customs/20190530_159-AIN_2019_28_Customs_output.json",
+          "ocr_identifier_date": "2019-05-30",
+          "archive_date": "2019-05-30",
+          "publication_date": null,
+          "issuance_date": "2019-05-30",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.08093073593073594,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "১। এই প্রজ্ঞাপনের অধীন রেয়াতি সুবিধাপ্রাপ্ত প্রতিষ্ঠানকে মূল্য সংযোজন কর আইন, ১৯৯১ এর অধীন পাদুকা প্রস্তুতকারক প্রতিষ্ঠান হিসাবে নিবন্ধিত হইতে হইবে।",
+        "text_offsets": [
+          0,
+          148
+        ]
+      },
+      {
+        "source": {
+          "id": "20190530_157-AIN_2019_26_Customs_২০১৯-০৫-৩০_clause_2",
+          "clause_id": "20190530_157-AIN_2019_26_Customs_২০১৯-০৫-৩০_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_1924",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:157/2019",
+          "document": "20190530_157-AIN_2019_26_Customs",
+          "source_file": "customs_sros_OCR/20190530_157-AIN_2019_26_Customs/20190530_157-AIN_2019_26_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20190530_157-AIN_2019_26_Customs/20190530_157-AIN_2019_26_Customs_output.json",
+          "ocr_identifier_date": "2019-05-30",
+          "archive_date": "2019-05-30",
+          "publication_date": null,
+          "issuance_date": "2019-05-30",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.0784782608695652,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "১। আমদানিকারক প্রতিষ্ঠানকে অবশ্যই লিফট উৎপাদনকারী হিসাবে মূল্য সংযোজন কর আইন, ১৯৯১ এর অধীনে উৎপাদক হিসাবে নিবন্ধিত হইতে হইবে।",
+        "text_offsets": [
+          0,
+          125
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_191-AIN_2024_43_Customs_২৯ মে, ২০২৪_clause_2",
+          "clause_id": "20240606_191-AIN_2024_43_Customs_২৯ মে, ২০২৪_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_2660",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:191/2024",
+          "document": "20240606_191-AIN_2024_43_Customs",
+          "source_file": "customs_sros_OCR/20240606_191-AIN_2024_43_Customs/20240606_191-AIN_2024_43_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_191-AIN_2024_43_Customs/20240606_191-AIN_2024_43_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.06002225578252922,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "২। ১ ডিসেম্বর, ২০১৯ খ্রিস্টাব্দ তারিখে জারীকৃত প্রজ্ঞাপন এস.আর.ও. নং ৩৬৯-আইন/২০১৯/৫৪/কাস্টমস এতদ্দ্বারা রহিত করা হইল।",
+        "text_offsets": [
+          0,
+          117
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_209-AIN_2024_61_Customs_২৯ মে, ২০২৪_clause_19",
+          "clause_id": "20240606_209-AIN_2024_61_Customs_২৯ মে, ২০২৪_clause_19",
+          "section": "clause_19",
+          "merged_clause_id": "clause_2791",
+          "title": "কারখানা স্থানান্তর",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:209/2024",
+          "document": "20240606_209-AIN_2024_61_Customs",
+          "source_file": "customs_sros_OCR/20240606_209-AIN_2024_61_Customs/20240606_209-AIN_2024_61_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_209-AIN_2024_61_Customs/20240606_209-AIN_2024_61_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.05129037172455819,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "ানান্তরকালে মেশিনারিজ, কাঁচামাল ও উৎপাদিত পণ্যের কোনোরূপ ক্ষয়ক্ষতি হইলে উহার দায়-দায়িত্ব লাইসেন্সি বহন করিবেন এই মর্মে যথাযথ মূল্যমানের নন-জুডিসিয়াল স্ট্যাম্পে অঙ্গীকারনামা সংবলিত দলিলাদিসহ প্রতিষ্ঠানের নিজস্ব প্যাডে আবেদনের ভিত্তিতে যৌক্তিক প্রয়োজনে, কারখানা সাময়িক স্থানান্তরের অনুমোদন প্রদান করা যাইবে।\n(২) সাময়িক স্থানান্তর অনুমোদন প্রাপ্তির পরবর্তী ২ (দুই) মাসের মধ্যে কারখানা চূড়ান্ত স্থানান্তরপূর্বক নূতন ঠিকানা সংবলিত ভ্যাট নিবন্ধনের কপি, Import Registration Certificate (IRC) ও Export Registration Certificate (ERC) কপি (প্রযোজ্য ক",
+        "text_offsets": [
+          322,
+          862
+        ]
+      },
+      {
+        "source": {
+          "id": "20200611_135-AIN_2019_86_Customs_৩ জুন, ২০২০_clause_6",
+          "clause_id": "20200611_135-AIN_2019_86_Customs_৩ জুন, ২০২০_clause_6",
+          "section": "clause_6",
+          "merged_clause_id": "clause_2047",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:135/2019",
+          "document": "20200611_135-AIN_2019_86_Customs",
+          "source_file": "customs_sros_OCR/20200611_135-AIN_2019_86_Customs/20200611_135-AIN_2019_86_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20200611_135-AIN_2019_86_Customs/20200611_135-AIN_2019_86_Customs_output.json",
+          "ocr_identifier_date": "2020-06-03",
+          "archive_date": "2020-06-11",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05050478170478171,
+        "retrieval_path": "SelfGraph semantic seed",
+        "applicability": "date unresolved",
+        "rank": 6,
+        "text": "৬। ৩০ মে, ২০১৯ খ্রিস্টাব্দ তারিখে জারীকৃত প্রজ্ঞাপন এস.আর.ও. নং ১৬৩-আইন/২০১৯/ ৩২/কাস্টমস এতদ্দ্বারা রহিত করা হইল।",
+        "text_offsets": [
+          0,
+          113
+        ]
+      }
+    ],
+    "context_tokens": 1932,
+    "relationships": [
+      {
+        "id": "relation:d105797f180ef5f0eb8dbdf1",
+        "type": "REPEALS",
+        "from": "sourcepassage:e4614ca142b4ab6c2fa43b5d",
+        "to": "instrumentidentifier:d06eab83a4b710de6404b0b3",
+        "event_time": null,
+        "source_id": "20240606_191-AIN_2024_43_Customs_২৯ মে, ২০২৪_clause_2",
+        "target": "sro:369/2019",
+        "scope": "unresolved or partial",
+        "quote": "১ ডিসেম্বর, ২০১৯ খ্রিস্টাব্দ তারিখে জারীকৃত প্রজ্ঞাপন এস.আর.ও. নং ৩৬৯-আইন/২০১৯/৫৪/কাস্টমস এতদ্দ্বারা রহিত করা হইল",
+        "target_in_corpus": false
+      },
+      {
+        "id": "relation:9e9f1a590ca4393459ae3397",
+        "type": "REPEALS",
+        "from": "sourcepassage:d649777d5d4af73aa8e2914b",
+        "to": "instrumentidentifier:0e9c8aa27bc1f5868bb9c2b3",
+        "event_time": null,
+        "source_id": "20200611_135-AIN_2019_86_Customs_৩ জুন, ২০২০_clause_6",
+        "target": "sro:163/2019",
+        "scope": "unresolved or partial",
+        "quote": "৩০ মে, ২০১৯ খ্রিস্টাব্দ তারিখে জারীকৃত প্রজ্ঞাপন এস.আর.ও. নং ১৬৩-আইন/২০১৯/ ৩২/কাস্টমস এতদ্দ্বারা রহিত করা হইল",
+        "target_in_corpus": false
+      }
+    ],
+    "excluded": [],
+    "latency_ms": 362.21,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 36,
+      "sdk_expanded_candidates": 24,
+      "date_windows": [
+        [
+          "2019-01-01",
+          "2019-12-31"
+        ]
+      ],
+      "ranked_candidates": 36,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 362.21,
+  "context_tokens": 1932,
+  "explanation": null,
+  "generation_ms": 4052.39,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2119,
+    "completion_tokens": 87,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 1,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

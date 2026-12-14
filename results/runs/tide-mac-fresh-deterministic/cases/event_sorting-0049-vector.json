@@ -1,0 +1,225 @@
+{
+  "case_id": "event_sorting:49",
+  "task": "event_sorting",
+  "system": "vector",
+  "thread_id": "cluster_00059_t0",
+  "question": {
+    "question": "Arrange these events in chronological order (earliest first).",
+    "events_shuffled": [
+      "Mandatory electronic submission of declarations and documents for consignments cleared through automated Green Lane processing.",
+      "Formal recognition of electronic records, signatures, and electronic payment systems for customs documentation.",
+      "Introduction of both electronic and manual methods for the submission of import and export documentation by customs agents.",
+      "Broadening the definition of documents to encompass information stored in any physical, electronic, or other media format."
+    ]
+  },
+  "answer": "{\"ordered_indices\": [3, 2, 1, 0]}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": [
+      3,
+      2,
+      1,
+      0
+    ],
+    "method": "json_indices",
+    "format_failure": false,
+    "kendall_tau": 0.0,
+    "pairwise_accuracy": 0.5
+  },
+  "trace": {
+    "system": "vector",
+    "query": "Mandatory electronic submission of declarations and documents for consignments cleared through automated Green Lane processing.\nFormal recognition of electronic records, signatures, and electronic payment systems for customs documentation.\nIntroduction of both electronic and manual methods for the submission of import and export documentation by customs agents.\nBroadening the definition of documents to encompass information stored in any physical, electronic, or other media format.",
+    "as_of": null,
+    "date_resolution": "unresolved",
+    "evidence": [
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_58",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_58",
+          "section": "clause_58",
+          "merged_clause_id": "clause_385",
+          "title": "Signature and contents of import manifest and amendment thereof",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.8612138032913208,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 1,
+        "text": "45. Signature and contents of import manifest and amendment thereof.- (1) Every manifest delivered under section 43 or section 44 shall be signed by the person-in-charge of the conveyance or his duly authorised agent and shall specify all goods imported in such conveyance showing separately all goods, if any, intended to be landed, transhipped, transited or taken on to another customs-station or to a destination outside 1[Bangladesh] and stores intended for consumption at the customs-station or in the outward voyage or journey, and shall be made out in such form and contain such further particulars as the Board may from time to time direct 2[:]\n3[Provided that the manifest transmitted to the Customs computer system by a registered user shall be deemed to have been signed by him.]\n(2) The appropriate officer shall permit the person-in-charge of a conveyance or his duly authorised agent to correct any obvious error in the import manifest or to supply any omission which in the opinion of such officer results from accident or inadvertence, by furnishing an amended or supplementary import manifest and shall levy thereon such fees as the Board from time to time directs.\n4[(3) Notwithstanding anything contained in sub-section (2), the Board may specify, by special Order, the manner, conditions, limitations or restrictions under which the appropriate officer shall permit the person-in-charge of a conveyance, or his duly authorised agent, to submit an amended or supplementary import manifest in special circumstances and shall levy thereon such fees as the Board may direct.]",
+        "text_offsets": [
+          0,
+          1591
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_102",
+          "clause_id": "metadata_4",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "পরিশিষ্ট-২",
+          "kind": "metadata",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20240605",
+          "source_file": "customs_gos_OCR/20240605/20240605_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20240605/20240605_output.json",
+          "ocr_identifier_date": "2024-06-03",
+          "archive_date": "2024-06-05",
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8540103435516357,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 2,
+        "text": "পরিশিষ্ট-২\n\n[কার্গো ঘোষণার ওয়েবিল সেগমেন্ট ফরম]\n\nOffice of departure / arrival\nLast Status\n\nGeneral Information:\n- Voyage number\n- Date of departure/Sail\n- Arrived\n- ATA (Actual Time of Arrival)\n- Registration number\n- BL/AWB/TR/RR Ref No\n- BL/AWB/TR/RR Type\n- Nature\n- Last discharge\n- Line number\n- Master BL/AWB\n- ETA (Estimated Time of Arrival)\n- DG Status\n- Port of Origin\n- Consolidated\n- Place of unloading\n\nCarrier/Shipping Agent\nConsignor/Exporter\nShipping agent\n\nTransport:\n- Mode of Transport\n- Vessel/Transport Name\n- Nationality\n- Number of Trucks\n\nNotify\nImporter/Consignee\n\nGoods Details:\n- Total containers\n- Packages codes\n- Category (Full goods declaration)\n- Status\n- Number of degrouped BL/AWB (0)\n- Marks & Numbers\n- Specific Circumstance Indicator\n- Manifested packages\n- Remaining/Exported packages\n- Manifested gross weight\n- Remaining/Exported weight\n- Volume(CBM)\n- Description of goods\n- Location\n\nDeclared Values and Seals Details:\n- P/C Ind\n- Freight amount and currency\n- Value for customs\n- Value for transport\n- Value for insurance\n- Seals number\n- Marks\n- Party\n- Remarks",
+        "text_offsets": [
+          0,
+          1104
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_66",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_66",
+          "section": "clause_66",
+          "merged_clause_id": "clause_393",
+          "title": "Application for port-clearance of vessels",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.852502167224884,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 3,
+        "text": "53. Application for port-clearance of vessels.- (1) Every application for port-clearance Shall be made by the master of a vessel at least twenty-four hours before the intended departure of the vessel:\nProvided that the 1[Commissioner of Customs] or an officer authorised by him in this behalf may for special reasons to be recorded allow a shorter period for the delivery of the said application2[:]\n3[Provided further that when the master is a registered user, he may make the application under this sub-section by transmitting it to the Customs computer system, and an application so transmitted shall be deemed to have been duly signed by him.]\n(2) The master shall, at the time of applying for port-clearance,-\n(a) deliver to the appropriate officer an export manifest in duplicate in such form as may from time to time be prescribed by the Board signed by such master specifying all goods to be exported in the vessel and showing separately all goods and stores entered in the import manifest, and not landed or consumed on board or transhipped;\n(b) deliver to the appropriate officer such bills of export or other documents as such officer acting under the general instructions of the 1[Commissioner of Customs] requires; and\n(c) answer such questions respecting the departure and destination of the vessel as are put to him by the appropriate officer2[:\nProvided that if the master is a registered user, he may transmit to the Customs computer system the export manifest and other documents specified at clauses (b) and (c) and the documents so transmitted shall be deemed to have been signed by him for the purposes of this section.]\n(3) The provisions of section 45, relating to the amendment of import manifest shall, mutatis mutandis, apply also to export manifest delivered under this section or under section 54.",
+        "text_offsets": [
+          0,
+          1825
+        ]
+      },
+      {
+        "source": {
+          "id": "customs-act-1969-english_8th March, 1969_clause_157",
+          "clause_id": "customs-act-1969-english_8th March, 1969_clause_157",
+          "section": "clause_157",
+          "merged_clause_id": "clause_484",
+          "title": "Clearance for exportation",
+          "kind": "clause",
+          "instrument_type": "acts",
+          "instrument": null,
+          "document": "customs-act-1969-english",
+          "source_file": "customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_acts_OCR/customs-act-1969-english/customs-act-1969-english_output.json",
+          "ocr_identifier_date": "1969-03-08",
+          "archive_date": null,
+          "publication_date": null,
+          "issuance_date": null,
+          "effective_date": null,
+          "end_date": null,
+          "language": "en"
+        },
+        "score": 0.852337121963501,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 4,
+        "text": "131. Clearance for exportation.- 2[1] No goods shall be loaded for exportation until-\n(a) in the case of goods other than passengers' baggage and mail bag-\n3[(i) the owner has delivered to the appropriate officer or, if the owner is a registered user, he has transmitted to the Customs computer system, a bill of export in such for in and manner and containing such particulars as the Board may, by order, direct from time to time 4[:\nProvided that the Commissioner of Customs may within a period of six months require the owner who has electronically transmitted a bill of export to the Customs computer system to submit to the appropriate officer a paper bill of export duly signed by him or his authorized agent containing such information as the said Commissioner may specify;]\n(ii) such owner has paid the duties payable on such goods;\n(iii) such bill has been passed by the appropriate officer; and\n(b) in the case of passengers' baggage or mail bags, the appropriate officer has permitted them to be exported :\nProvided that the Board may in the case of any customs-station or wharf, by notification in the official Gazette, and subject to such restrictions and conditions, if any, as it thinks fit, exempt any specified goods or class of goods or any specified person or class of persons, from all or any of the provisions of this section5[:\nProvided further that where the appropriate officer, in a particular case, has reason to believe that exportation of any goods in respect of which exemption has been notified under the first proviso should be intervened before its loading for exportation, he may, upon recording reasons, examine the goods or the bill of export or both, and may take other necessary action under this Act.]\n1[(2) In a case where exemption has been allowed under the proviso to sub-section (1) and any goods have been exported subject of any conditions or under any guarantee or undertaking, the exporter shall forthwith fulfil such conditions or, as the case may be, the terms of the guarantee or undertaking and submit to the appropriate officer documents relating thereto, including proceeds realisation certificate or such other documentary evidence showing the remittance to Bangladesh of the sale proceeds of the goods exported as may be acceptable to the Board.]",
+        "text_offsets": [
+          0,
+          2301
+        ]
+      },
+      {
+        "source": {
+          "id": "20240606_206-AIN_2024_58_Customs_২৯ মে, ২০২৪ খ্রিষ্টাব্দ_clause_5",
+          "clause_id": "20240606_206-AIN_2024_58_Customs_২৯ মে, ২০২৪ খ্রিষ্টাব্দ_clause_5",
+          "section": "clause_5",
+          "merged_clause_id": "clause_2737",
+          "title": "শুল্কায়ন",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:206/2024",
+          "document": "20240606_206-AIN_2024_58_Customs",
+          "source_file": "customs_sros_OCR/20240606_206-AIN_2024_58_Customs/20240606_206-AIN_2024_58_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20240606_206-AIN_2024_58_Customs/20240606_206-AIN_2024_58_Customs_output.json",
+          "ocr_identifier_date": "2024-05-29",
+          "archive_date": "2024-06-06",
+          "publication_date": null,
+          "issuance_date": "2024-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.8515995740890503,
+        "retrieval_path": "cosine similarity",
+        "applicability": "unchecked",
+        "rank": 5,
+        "text": "৫। শুল্কায়ন।⎯ (১) আইনের ধারা ৮১ অনুযায়ী দাখিলকৃত পণ্য ঘোষণা ধারা ৯০ এর বিধান অনুযায়ী শুল্কায়ন করিতে হইবে।\n(২) শুল",
+        "text_offsets": [
+          0,
+          113
+        ]
+      }
+    ],
+    "context_tokens": 2045,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 27.0,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 27.0,
+  "context_tokens": 2045,
+  "explanation": null,
+  "generation_ms": 14794.41,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2260,
+    "completion_tokens": 17,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 4,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

@@ -1,0 +1,252 @@
+{
+  "case_id": "perturbation_detection:310",
+  "task": "perturbation_detection",
+  "system": "temporal_vector_v2",
+  "thread_id": "cluster_00389_t1",
+  "question": {
+    "statement": "The 2023-09-27 PCA Audit Guidelines state that the final audit report must include specific elements detailed in the fourth appendix.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not specify that the final audit report must include specific elements detailed in the fourth appendix. The documents mention the creation and submission of a final audit report but do not refer to a fourth appendix with specific elements.\", \"verdict\": \"INCORRECT\"}",
+  "score": 0.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_vector_v2",
+    "query": "The 2023-09-27 PCA Audit Guidelines state that the final audit report must include specific elements detailed in the fourth appendix.",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "metadata_93",
+          "clause_id": "metadata_8",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "অধ্যায়-৪ রিস্ক ম্যানেজমেন্ট এর ভিত্তিতে অডিটের জন্য ব্যক্তি/প্রতিষ্ঠান নির্বাচন কৌশল",
+          "kind": "metadata",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20230927",
+          "source_file": "customs_gos_OCR/20230927/20230927_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20230927/20230927_output.json",
+          "ocr_identifier_date": "2023-10-10",
+          "archive_date": "2023-09-27",
+          "publication_date": null,
+          "issuance_date": "2023-09-27",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.065,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "কাস্টমস পোস্ট ক্লিয়ারেন্স অডিট ম্যানুয়াল, ২০২৩\nঅধ্যায়-৪\nরিস্ক ম্যানেজমেন্ট এর ভিত্তিতে অডিটের জন্য ব্যক্তি/প্রতিষ্ঠান নির্বাচন কৌশল",
+        "text_offsets": [
+          0,
+          134
+        ]
+      },
+      {
+        "source": {
+          "id": "20230927_১০ অক্টোবর, ২০২৩_clause_3",
+          "clause_id": "20230927_১০ অক্টোবর, ২০২৩_clause_3",
+          "section": "clause_3",
+          "merged_clause_id": "clause_674",
+          "title": "কার্যপদ্ধতি অনুসরণে শৈথিল্য প্রদর্শন রোধ",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20230927",
+          "source_file": "customs_gos_OCR/20230927/20230927_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20230927/20230927_output.json",
+          "ocr_identifier_date": "2023-10-10",
+          "archive_date": "2023-09-27",
+          "publication_date": null,
+          "issuance_date": "2023-09-27",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05625,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "৩। এখানে আরও উল্লেখ্য যে, ম্যানুয়ালে বর্ণিত কার্যপদ্ধতি অনুসরণের ক্ষেত্রে কোনো প্রকার শৈথিল্য যেন প্রদর্শন করা না হয় তা নিশ্চিতকল্পে সংশ্লিষ্ট কমিশনারগণ প্রয়োজনীয় পদক্ষেপ গ্রহণ করবেন। উপরন্তু, এ বিষয়ে জাতীয় রাজস্ব বোর্ডের সংশ্লিষ্ট শাখায় মাসিক প্রতিবেদন দাখিল করবেন।",
+        "text_offsets": [
+          0,
+          273
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_97",
+          "clause_id": "metadata_12",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "অধ্যায়-৮ কাস্টমস পোস্ট ক্লিয়ারেন্স অডিট পরবর্তী পদক্ষেপ",
+          "kind": "metadata",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20230927",
+          "source_file": "customs_gos_OCR/20230927/20230927_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20230927/20230927_output.json",
+          "ocr_identifier_date": "2023-10-10",
+          "archive_date": "2023-09-27",
+          "publication_date": null,
+          "issuance_date": "2023-09-27",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.055303030303030305,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "কাস্টমস পোস্ট ক্লিয়ারেন্স অডিট ম্যানুয়াল, ২০২৩\nঅধ্যায়-৮\nকাস্টমস পোস্ট ক্লিয়ারেন্স অডিট পরবর্তী পদক্ষেপ",
+        "text_offsets": [
+          0,
+          106
+        ]
+      },
+      {
+        "source": {
+          "id": "20230927_১০ অক্টোবর, ২০২৩_clause_57",
+          "clause_id": "20230927_১০ অক্টোবর, ২০২৩_clause_57",
+          "section": "clause_57",
+          "merged_clause_id": "clause_728",
+          "title": "৬.৩.৪ চূড়ান্ত প্রতিবেদন",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20230927",
+          "source_file": "customs_gos_OCR/20230927/20230927_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20230927/20230927_output.json",
+          "ocr_identifier_date": "2023-10-10",
+          "archive_date": "2023-09-27",
+          "publication_date": null,
+          "issuance_date": "2023-09-27",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.054411764705882354,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "৬.৩.৪ চূড়ান্ত প্রতিবেদন—প্রাথমিক প্রতিবেদন উপস্থাপনা এবং প্রতিষ্ঠান থেকে আপত্তি, মন্তব্য বা অন্যান্য প্রতিক্রিয়া সংগ্রহের পর, অডিট দল একটি চূড়ান্ত অডিট প্রতিবেদন তৈরি করবে যা PCA তত্ত্বাবধানকারীর নিকট পাঠাতে হবে। যেকোনো সমস্যা নিষ্পত্তির জন্য প্রতিবেদনের একটি অনুলিপি দায়িত্বশীল কাস্টমস অফিস এবং ইউনিটগুলোতেও পাঠাতে হবে। চূড়ান্ত প্রতিবেদন উপস্থাপনের আগে, তাদের সিদ্ধান্তে সমর্থন করার জন্য প্রয়োজনীয় সমস্ত প্রাসঙ্গিক তথ্য এবং প্রমাণ সঠিকভাবে পরীক্ষিত হয়েছে, ফলাফলগুলো মূল্যায",
+        "text_offsets": [
+          0,
+          482
+        ]
+      },
+      {
+        "source": {
+          "id": "20250121_১০ জানুয়ারি, ২০২৫_clause_121",
+          "clause_id": "20250121_১০ জানুয়ারি, ২০২৫_clause_121",
+          "section": "clause_121",
+          "merged_clause_id": "clause_911",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20250121",
+          "source_file": "customs_gos_OCR/20250121/20250121_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20250121/20250121_output.json",
+          "ocr_identifier_date": "2025-01-10",
+          "archive_date": "2025-01-21",
+          "publication_date": null,
+          "issuance_date": "2025-01-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05149700598802395,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "৬. নিরীক্ষাকালে যতদূর সম্ভব কাস্টমস পোস্ট ক্লিয়ারেন্স অডিট ম্যানুয়াল, ২০২৩ অনুসরণ করতে হবে।",
+        "text_offsets": [
+          0,
+          91
+        ]
+      },
+      {
+        "source": {
+          "id": "20230927_১০ অক্টোবর, ২০২৩_clause_45",
+          "clause_id": "20230927_১০ অক্টোবর, ২০২৩_clause_45",
+          "section": "clause_45",
+          "merged_clause_id": "clause_716",
+          "title": "৫.৩.৪ চূড়ান্ত প্রতিবেদন প্রণয়ন",
+          "kind": "clause",
+          "instrument_type": "gos",
+          "instrument": null,
+          "document": "20230927",
+          "source_file": "customs_gos_OCR/20230927/20230927_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_gos_OCR/20230927/20230927_output.json",
+          "ocr_identifier_date": "2023-10-10",
+          "archive_date": "2023-09-27",
+          "publication_date": null,
+          "issuance_date": "2023-09-27",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05064102564102564,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 6,
+        "text": "৫.৩.৪ চূড়ান্ত প্রতিবেদন প্রণয়ন—চূড়ান্ত প্রতিবেদন প্রণয়ন করতে হবে এবং চূড়ান্ত প্রতিবেদনে প্রয়োজনীয় ব",
+        "text_offsets": [
+          0,
+          106
+        ]
+      }
+    ],
+    "context_tokens": 2046,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 32.5,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 0,
+      "sdk_expanded_candidates": 0,
+      "date_windows": [
+        [
+          "2023-09-27",
+          "2023-09-27"
+        ]
+      ],
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 32.5,
+  "context_tokens": 2046,
+  "explanation": null,
+  "generation_ms": 17645.28,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2248,
+    "completion_tokens": 60,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 1,
+  "gold_evidence_recall": 1.0,
+  "gold_evidence_hit": true,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

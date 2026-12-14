@@ -1,0 +1,223 @@
+{
+  "case_id": "perturbation_detection:51",
+  "task": "perturbation_detection",
+  "system": "temporal_vector_v2",
+  "thread_id": "cluster_00013_t2",
+  "question": {
+    "statement": "SRO 200-Law/2025, issued on June 2, 2025, provides duty exemptions for industrial molds or dies, provided the import duty exceeds 5% of the value.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not contain any information about SRO 200-Law/2025 providing duty exemptions for industrial molds or dies based on the import duty exceeding 5% of the value. The documents mention SRO 200-AIN/2025/22/Customs, which deals with customs duties for specific items listed in the table, but does not mention anything about molds or dies or a 5% threshold for duty exemptions.\", \"verdict\": \"INCORRECT\"}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_vector_v2",
+    "query": "SRO 200-Law/2025, issued on June 2, 2025, provides duty exemptions for industrial molds or dies, provided the import duty exceeds 5% of the value.",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "20250602_200-AIN_2025_22_Customs_২৯ মে, ২০২৫_clause_1",
+          "clause_id": "20250602_200-AIN_2025_22_Customs_২৯ মে, ২০২৫_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_3039",
+          "title": "এস.আর.ও. নং ২০০-আইন/২০২৫/২২/কাস্টমস",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:200/2025",
+          "document": "20250602_200-AIN_2025_22_Customs",
+          "source_file": "customs_sros_OCR/20250602_200-AIN_2025_22_Customs/20250602_200-AIN_2025_22_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_200-AIN_2025_22_Customs/20250602_200-AIN_2025_22_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.08186834733893558,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "ল্লিখিত H.S. Code এবং কলাম (3) এ বর্ণিত পণ্যসমূহের উপর আরোপণীয় আমদানি শুল্ক, যে পরিমাণে মূল্যভিত্তিক ১% (এক শতাংশ) এর অতিরিক্ত হয় সেই পরিমাণ, সমুদয় রেগুলেটরি ডিউটি এবং সমুদয় মূল্য সংযোজন কর ও সম্পূরক শুল্ক, যদি থাকে, হইতে নিম্নবর্ণিত শর্তসাপেক্ষে অব্যাহতি প্রদান করিল, যথা:-\n\n| Heading\n(1) | H.S. Code\n(2) | Description\n(3) |\n| --- | --- | --- |\n| 34.03 | 3403.19.00 | Electric Discharging Machine (EDM) fluid |\n| 68.04 | 6804.30.00 | Polishing Stone/Wheel |\n| 72.18 | 7218.99.00 | Stainless steel ingot |\n| 72.25 | 7225.40.10 | Hot rolled alloy steel sheet |\n|  | 7225.50.10 | Cold rolled alloy steel sheet |\n| 72.28 | 7228.40.00 | Bars and rods of alloy steel not further worked than forged |\n|  | 7228.60.00 | Other bars and rods of alloy steel |\n| 73.19 | 7",
+        "text_offsets": [
+          494,
+          1255
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_200-AIN_2025_22_Customs_২৯ মে, ২০২৫_clause_3",
+          "clause_id": "20250602_200-AIN_2025_22_Customs_২৯ মে, ২০২৫_clause_3",
+          "section": "clause_3",
+          "merged_clause_id": "clause_3041",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:200/2025",
+          "document": "20250602_200-AIN_2025_22_Customs",
+          "source_file": "customs_sros_OCR/20250602_200-AIN_2025_22_Customs/20250602_200-AIN_2025_22_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_200-AIN_2025_22_Customs/20250602_200-AIN_2025_22_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.07157233704292529,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "৩। এই প্রজ্ঞাপন ২ জুন, ২০২৫ খ্রিষ্টাব্দে কার্যকর হইবে এবং ইহা ৩০ জুন, ২০৩০ খ্রিষ্টাব্দ পর্যন্ত বলবৎ থাকিবে।",
+        "text_offsets": [
+          0,
+          107
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_200-AIN_2025_22_Customs_২৯ মে, ২০২৫_clause_2",
+          "clause_id": "20250602_200-AIN_2025_22_Customs_২৯ মে, ২০২৫_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_3040",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:200/2025",
+          "document": "20250602_200-AIN_2025_22_Customs",
+          "source_file": "customs_sros_OCR/20250602_200-AIN_2025_22_Customs/20250602_200-AIN_2025_22_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_200-AIN_2025_22_Customs/20250602_200-AIN_2025_22_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.059759503801520605,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "২। ২১ মে, ২০২৩ খ্রিষ্টাব্দে জারীকৃত প্রজ্ঞাপন এস.আর.ও. নং ১২১-আইন/২০২৩/১৬৫/কাস্টমস এতদ্দ্বারা রহিত করা হইল।",
+        "text_offsets": [
+          0,
+          107
+        ]
+      },
+      {
+        "source": {
+          "id": "20250602_203-AIN_2025_25_Customs_২৯ মে, ২০২৫_clause_1",
+          "clause_id": "20250602_203-AIN_2025_25_Customs_২৯ মে, ২০২৫_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_3047",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:203/2025",
+          "document": "20250602_203-AIN_2025_25_Customs",
+          "source_file": "customs_sros_OCR/20250602_203-AIN_2025_25_Customs/20250602_203-AIN_2025_25_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_203-AIN_2025_25_Customs/20250602_203-AIN_2025_25_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.055392156862745096,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "াদের উপর আরোপনীয় সমুদয় কাস্টমস ডিউটি, রেগুলেটরি ডিউটি, মূল্য সংযোজন কর বা, ক্ষেত্রমত, সম্পূরক শুল্ক, যদি থাকে, হইতে নিম্নবর্ণিত শর্তাধীনে অব্যাহতি প্রদান করিল, যথা:-\n\nTABLE\n\n| Heading | H.S.Code | Description |\n| --- | --- | --- |\n| 05.08 | 0508.00.00 | Coral and similar materials, Simply prepared (Poultry feed grade): Oyster shell |\n| 05.11 | 0511.91.00 | Products of fish or crustaceans, molluscs or other aquatic invertebrates; dead animals (fish meal unfit for human consumers) |\n|  | 0511.99.10 | Artemia wrapped/canned upto 2.5 kg |\n|  | 0511.99.90 | Artemia] |\n| 10.07 | 1007.90.90 | Sorghum |\n| 10.08 | 1008.29.90 | Millet |\n| 11.06 | 1106.10.00 | Guar meal |\n| 12.08 | 1208.10.00 | Flours & meals of Soyabeans |\n| 12.12 | 1212.29.19 | Sea weeds & other algae for use in dairy & poultry & hatchery |\n| 14.04 | 1404.90.99 | Plant extracts (feed grade) |\n| 15.04 | 1504.20.00 | Fish oil",
+        "text_offsets": [
+          481,
+          1375
+        ]
+      },
+      {
+        "source": {
+          "id": "metadata_1574",
+          "clause_id": "metadata_2",
+          "section": "document",
+          "merged_clause_id": null,
+          "title": "পরিশিষ্ট-১",
+          "kind": "metadata",
+          "instrument_type": "sros",
+          "instrument": "sro:193/2025",
+          "document": "20250602_193-AIN_2025_15_Customs",
+          "source_file": "customs_sros_OCR/20250602_193-AIN_2025_15_Customs/20250602_193-AIN_2025_15_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20250602_193-AIN_2025_15_Customs/20250602_193-AIN_2025_15_Customs_output.json",
+          "ocr_identifier_date": "2025-05-29",
+          "archive_date": "2025-06-02",
+          "publication_date": null,
+          "issuance_date": "2025-05-29",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.0543168880455408,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "পরিশিষ্ট-১\n\n[অনুচ্ছেদ ৪ দ্রষ্টব্য]\nকারখানা পরিদর্শন প্রতিবেদন\n\nআমরা নিম্নস্বাক্ষরকারীগণ বিগত ------------খ্রি. তারিখ-------------------- নামীয় ই-বাইক ও ই-বাইক এক্সেসরিজ উৎপাদনকারী শিল্প কারখান",
+        "text_offsets": [
+          0,
+          193
+        ]
+      }
+    ],
+    "context_tokens": 2046,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 35.43,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 0,
+      "sdk_expanded_candidates": 0,
+      "date_windows": [
+        [
+          "2025-06-02",
+          "2025-06-02"
+        ]
+      ],
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [
+        "sro:200/2025"
+      ],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 35.43,
+  "context_tokens": 2046,
+  "explanation": null,
+  "generation_ms": 19994.59,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2258,
+    "completion_tokens": 113,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 8,
+  "gold_evidence_recall": 0.125,
+  "gold_evidence_hit": true,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}

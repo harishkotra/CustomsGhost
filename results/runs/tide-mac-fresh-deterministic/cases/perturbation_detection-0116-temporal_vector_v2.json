@@ -1,0 +1,252 @@
+{
+  "case_id": "perturbation_detection:116",
+  "task": "perturbation_detection",
+  "system": "temporal_vector_v2",
+  "thread_id": "cluster_00079_t0",
+  "question": {
+    "statement": "Under the 2013-06-06 SRO, importers are required to specify their chosen inspection agency only after the goods have arrived at the customs port.",
+    "question": "Is this statement accurate? If not, identify and correct the error."
+  },
+  "answer": "{\"reasoning\": \"The provided documents do not contain information about specifying an inspection agency after the goods have arrived at the customs port. The documents mention requirements for import declarations, usage of imported goods within a year, and the submission of stamped declarations, but do not specify the timing for choosing an inspection agency.\", \"verdict\": \"INCORRECT\"}",
+  "score": 1.0,
+  "scoring": {
+    "parsed": "INCORRECT",
+    "format_failure": false
+  },
+  "trace": {
+    "system": "temporal_vector_v2",
+    "query": "Under the 2013-06-06 SRO, importers are required to specify their chosen inspection agency only after the goods have arrived at the customs port.",
+    "as_of": null,
+    "date_resolution": "evidence date targets",
+    "evidence": [
+      {
+        "source": {
+          "id": "20130606_150-AIN_2013_2437-Customs_2013-06-06_clause_5",
+          "clause_id": "20130606_150-AIN_2013_2437-Customs_2013-06-06_clause_5",
+          "section": "clause_5",
+          "merged_clause_id": "clause_1422",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:150/2013",
+          "document": "20130606_150-AIN_2013_2437-Customs",
+          "source_file": "customs_sros_OCR/20130606_150-AIN_2013_2437-Customs/20130606_150-AIN_2013_2437-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20130606_150-AIN_2013_2437-Customs/20130606_150-AIN_2013_2437-Customs_output.json",
+          "ocr_identifier_date": "2013-06-06",
+          "archive_date": "2013-06-06",
+          "publication_date": null,
+          "issuance_date": "2013-06-06",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05625,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 1,
+        "text": "(৫) পণ্যচালান খালাসের ১ (এক) বৎসরের মধ্যে আমদানিকৃত পণ্যসমূহ নিবন্ধিত সমুদ্রগামী অথবা অভ্যন্তরীণ পণ্যবাহী অথবা যাত্রীবাহী জাহাজ অথবা ড্রেজার প্রস্তুতকারী প্রতিষ্ঠানে ব্যবহার করা হইয়াছে কি না উহা সংশ্লিষ্ট কাস্টমস্, এক্সাইজ ও ভ্যাট বিভাগীয় কর্মকর্তা কর্তৃক শর্ত (৪) অনুযায়ী প্রাপ্ত মতামত বিবেচনা ও সরেজমিনে প্রতিষ্ঠান তদন্তপূর্বক স্বীয় স্বাক্ষরে পরিশিষ্ট-২ অনুযায়ী সরেজমিনে তদন্তের পরবর্তী ৩০ (ত্রিশ) দিনের মধ্যে একটি প্রত্যায়নপত্র সংশ্লিষ্ট কমিশনার অব কাস্টমস্ বরাবর প্রেরণ কর",
+        "text_offsets": [
+          0,
+          476
+        ]
+      },
+      {
+        "source": {
+          "id": "20130606_150-AIN_2013_2437-Customs_2013-06-06_clause_3",
+          "clause_id": "20130606_150-AIN_2013_2437-Customs_2013-06-06_clause_3",
+          "section": "clause_3",
+          "merged_clause_id": "clause_1420",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:150/2013",
+          "document": "20130606_150-AIN_2013_2437-Customs",
+          "source_file": "customs_sros_OCR/20130606_150-AIN_2013_2437-Customs/20130606_150-AIN_2013_2437-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20130606_150-AIN_2013_2437-Customs/20130606_150-AIN_2013_2437-Customs_output.json",
+          "ocr_identifier_date": "2013-06-06",
+          "archive_date": "2013-06-06",
+          "publication_date": null,
+          "issuance_date": "2013-06-06",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.054411764705882354,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 2,
+        "text": "(৩) আমদানিকৃত যন্ত্রপাতি ও উপকরণ শুধু নিবন্ধিত সমুদ্রগামী অথবা অভ্যন্তরীণ পণ্যবাহী অথবা যাত্রীবাহী জাহাজ অথবা ড্রেজার প্রস্তুতকারী প্রতিষ্ঠানে ব্যবহার করিতে হইবে এবং এই মর্মে আমদানিকারক কর্তৃক ১৫০.০০ (একশত পঞ্চাশ) টাকার নন-জুডিশিয়াল স্ট্যাম্পে পরিশিষ্ট-১ অনুযায়ী একটি অঙ্গীকারনামা সংশ্লিষ্ট কমিশনার অব কাস্টমস্ এর নিকট দাখিল করিতে হইবে।",
+        "text_offsets": [
+          0,
+          336
+        ]
+      },
+      {
+        "source": {
+          "id": "20100610_194-AIN_2010_2312-Customs_১০ জুন, ২০১০_clause_1",
+          "clause_id": "20100610_194-AIN_2010_2312-Customs_১০ জুন, ২০১০_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_1270",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:194/2010",
+          "document": "20100610_194-AIN_2010_2312-Customs",
+          "source_file": "customs_sros_OCR/20100610_194-AIN_2010_2312-Customs/20100610_194-AIN_2010_2312-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20100610_194-AIN_2010_2312-Customs/20100610_194-AIN_2010_2312-Customs_output.json",
+          "ocr_identifier_date": "2010-06-10",
+          "archive_date": "2010-06-10",
+          "publication_date": null,
+          "issuance_date": "2010-06-10",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.05066844919786097,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 3,
+        "text": "১। শুধুমাত্র বাংলাদেশে চলাচলকারী ভিন্ন দেশের বিমান সংস্থা কর্তৃক আমদানিয় পণ্য এই প্রজ্ঞাপনে বর্ণিত সুবিধা পাইবে;",
+        "text_offsets": [
+          0,
+          113
+        ]
+      },
+      {
+        "source": {
+          "id": "20150701_213-AIN_2015_50-Customs_১ জুলাই, ২০১৫_clause_5",
+          "clause_id": "20150701_213-AIN_2015_50-Customs_১ জুলাই, ২০১৫_clause_5",
+          "section": "clause_5",
+          "merged_clause_id": "clause_1571",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:213/2015",
+          "document": "20150701_213-AIN_2015_50-Customs",
+          "source_file": "customs_sros_OCR/20150701_213-AIN_2015_50-Customs/20150701_213-AIN_2015_50-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20150701_213-AIN_2015_50-Customs/20150701_213-AIN_2015_50-Customs_output.json",
+          "ocr_identifier_date": "2015-07-01",
+          "archive_date": "2015-07-01",
+          "publication_date": null,
+          "issuance_date": "2015-07-01",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.04857446163178647,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 4,
+        "text": "(৫) হাই-টেক পার্কে অবস্থিত কোন শিল্প প্রতিষ্ঠান এই প্রজ্ঞাপনের আওতায় কেবলমাত্র একবার যানবাহন আমদানি করিতে পারিবে।",
+        "text_offsets": [
+          0,
+          114
+        ]
+      },
+      {
+        "source": {
+          "id": "20130606_148-AIN_2013_2435-Customs_২০১৩-০৬-০৬_clause_1",
+          "clause_id": "20130606_148-AIN_2013_2435-Customs_২০১৩-০৬-০৬_clause_1",
+          "section": "clause_1",
+          "merged_clause_id": "clause_1411",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:148/2013",
+          "document": "20130606_148-AIN_2013_2435-Customs",
+          "source_file": "customs_sros_OCR/20130606_148-AIN_2013_2435-Customs/20130606_148-AIN_2013_2435-Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20130606_148-AIN_2013_2435-Customs/20130606_148-AIN_2013_2435-Customs_output.json",
+          "ocr_identifier_date": "2013-06-06",
+          "archive_date": "2013-06-06",
+          "publication_date": null,
+          "issuance_date": "2013-06-06",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn/en"
+        },
+        "score": 0.04583333333333334,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 5,
+        "text": "(১) শুল্কায়নকালে গাড়ি প্রস্তুতকারক প্রতিষ্ঠান কর্তৃক আমদানিকারক বরাবর সরাসরি ইস্যুকৃত ইন্ভয়েস (Manufacturer's invoice) দাখিল করিতে হইবে; বা",
+        "text_offsets": [
+          0,
+          142
+        ]
+      },
+      {
+        "source": {
+          "id": "20210603_119-AIN_2021_08_Customs_২৪ মে, ২০২১ খ্রিস্টাব্দ_clause_2",
+          "clause_id": "20210603_119-AIN_2021_08_Customs_২৪ মে, ২০২১ খ্রিস্টাব্দ_clause_2",
+          "section": "clause_2",
+          "merged_clause_id": "clause_2083",
+          "title": "",
+          "kind": "clause",
+          "instrument_type": "sros",
+          "instrument": "sro:119/2021",
+          "document": "20210603_119-AIN_2021_08_Customs",
+          "source_file": "customs_sros_OCR/20210603_119-AIN_2021_08_Customs/20210603_119-AIN_2021_08_Customs_output.json",
+          "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20210603_119-AIN_2021_08_Customs/20210603_119-AIN_2021_08_Customs_output.json",
+          "ocr_identifier_date": "2021-05-24",
+          "archive_date": "2021-06-03",
+          "publication_date": null,
+          "issuance_date": "2021-05-24",
+          "effective_date": null,
+          "end_date": null,
+          "language": "bn"
+        },
+        "score": 0.04570973429428687,
+        "retrieval_path": "multilingual semantic search",
+        "applicability": "date unresolved",
+        "rank": 6,
+        "text": "২। সংশ্লিষ্ট মূল্য সংযোজন কর কর্তৃপক্ষ এই প্রজ্ঞাপনের অ",
+        "text_offsets": [
+          0,
+          55
+        ]
+      }
+    ],
+    "context_tokens": 2046,
+    "relationships": [],
+    "excluded": [],
+    "latency_ms": 29.77,
+    "answerability": "source evidence available; legal applicability may be unresolved",
+    "diagnostics": {
+      "event_queries": 1,
+      "sdk_seed_count": 0,
+      "sdk_expanded_candidates": 0,
+      "date_windows": [
+        [
+          "2013-06-06",
+          "2013-06-06"
+        ]
+      ],
+      "ranked_candidates": 4940,
+      "evidence_top_k": 10,
+      "identified_instruments": [],
+      "excluded_count": 0,
+      "comparison_query": false
+    }
+  },
+  "score_expected": true,
+  "status": "ok",
+  "latency_ms": 29.77,
+  "context_tokens": 2046,
+  "explanation": null,
+  "generation_ms": 18183.56,
+  "generation": {
+    "calls": 1,
+    "prompt_tokens": 2244,
+    "completion_tokens": 72,
+    "estimated_usd": 0.0
+  },
+  "gold_evidence_count": 2,
+  "gold_evidence_recall": 0.0,
+  "gold_evidence_hit": false,
+  "judging": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_usd": 0
+  }
+}
