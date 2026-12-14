@@ -2,7 +2,7 @@
 
 **Which rule applied when this shipment arrived?** CustomsGhost helps Bangladesh customs brokers and import compliance teams trace a document to the regulation it changes, check commencement against a shipment date, and show the original Bengali clause behind the finding. An archive date alone does not establish legal applicability.
 
-The live demo uses **HydraDB 0.5.0 with SelfGraph** for graph persistence and traversal. It indexes 22 passages from two demo instruments and retains the repeal reference to an instrument absent from the corpus. Source passages originate from public TIDE. The go-to-market hypothesis is that a brokerage operations lead or an importer’s compliance lead would pay to reduce the time senior staff spend verifying dated rules and assembling evidence for reviews. A pilot would compare time to a source-backed decision and reviewer acceptance against the team's current workflow. Willingness to pay has not been validated.
+The live application uses **HydraDB 0.5.0 with SelfGraph** for graph persistence and traversal. We indexed all 4,940 passages from public TIDE and verified the walkthrough against the full graph. It retains a repeal reference to an instrument absent from the corpus. The go-to-market hypothesis is that a brokerage operations lead or an importer’s compliance lead would pay to reduce the time senior staff spend verifying dated rules and assembling evidence for reviews. A pilot would compare time to a source-backed decision and reviewer acceptance against the team's current workflow. Willingness to pay has not been validated.
 
 ## Run the demo
 
@@ -12,8 +12,8 @@ With Docker running and the repository's dependencies and public data available:
 make setup download prepare index-vector
 make hydradb-up
 curl -fsS http://127.0.0.1:9090/readyz
-make index-hydradb-demo
-make dev-hydradb
+make index-hydradb-full
+CUSTOMSGHOST_HYDRADB_SCOPE=full make dev-hydradb
 ```
 
 Open [localhost:3000](http://127.0.0.1:3000). The demo runs without model calls. To verify the live API from a second terminal, run:
@@ -21,6 +21,8 @@ Open [localhost:3000](http://127.0.0.1:3000). The demo runs without model calls.
 ```sh
 PYTHONPATH=src .venv/bin/python scripts/verify_hydradb_demo.py
 ```
+
+For a quick walkthrough with only the two demonstration instruments, use `make index-hydradb-demo` and `make dev-hydradb`. [Full index manifest](../results/demo/hydradb-full-manifest.json) · [Verified full-graph traces](../results/demo/hydradb-full-traces.json)
 
 ## Walkthrough
 

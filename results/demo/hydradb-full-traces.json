@@ -1,0 +1,1108 @@
+{
+  "status": {
+    "corpus": {
+      "upstream": "5b54d67949571f1aaa6e88c7ee4f496ebd17378f",
+      "input_sha256": "e837c0be87e16dd721df99dee530247eb889388088f77d080a4e5e56ca73c69c",
+      "corpus_sha256": "3b4cb6f24025f14eefe98a02fd6803c65f5fc76213579f7a10017edf791a6177",
+      "documents": 642,
+      "records": 4940,
+      "record_types": {
+        "metadata": 1721,
+        "clause": 3219
+      },
+      "languages": {
+        "bn/en": 1496,
+        "bn": 3016,
+        "en": 427,
+        "und": 1
+      },
+      "explicit_effective_dates": 260,
+      "archive_dated_records": 4274,
+      "empty_records": 0,
+      "characters": 5530602
+    },
+    "graph_ready": true,
+    "graph_backend": "HydraDBStore",
+    "graph_scope": "full corpus",
+    "vectors_ready": true,
+    "generation_configured": false,
+    "download_available": false
+  },
+  "before": {
+    "task": null,
+    "question": {
+      "question": "When does SRO 182-AIN/2010 take effect under the baggage rules?"
+    },
+    "results": [
+      {
+        "system": "vector",
+        "trace": {
+          "system": "vector",
+          "query": "When does SRO 182-AIN/2010 take effect under the baggage rules?",
+          "as_of": "2010-06-30",
+          "date_resolution": "requested",
+          "evidence": [
+            {
+              "source": {
+                "id": "metadata_442",
+                "clause_id": "metadata_2",
+                "section": "document",
+                "merged_clause_id": null,
+                "title": "এস.আর.ও. নং- ১৬২-আইন/২০১৩/২৪৪৯/কাস্টমস",
+                "kind": "metadata",
+                "instrument_type": "sros",
+                "instrument": "sro:162/2013",
+                "document": "20130606_162-AIN_2013_2449-Customs",
+                "source_file": "customs_sros_OCR/20130606_162-AIN_2013_2449-Customs/20130606_162-AIN_2013_2449-Customs_output.json",
+                "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20130606_162-AIN_2013_2449-Customs/20130606_162-AIN_2013_2449-Customs_output.json",
+                "ocr_identifier_date": "2013-06-06",
+                "archive_date": "2013-06-06",
+                "publication_date": null,
+                "issuance_date": "2013-06-06",
+                "effective_date": null,
+                "end_date": null,
+                "language": "bn/en"
+              },
+              "score": 0.8315644860267639,
+              "retrieval_path": "cosine similarity",
+              "applicability": "unchecked",
+              "rank": 1,
+              "text": "এস.আর.ও. নং- ১৬২-আইন/২০১৩/২৪৪৯/কাস্টমস।- Customs Act, 1969 (Act IV of 1969) এর section 219, উক্ত Act এর THIRD SCHEDULE এর item 17 এর সহিত পঠিতব্য, এ প্রদত্ত ক্ষমতাবলে জাতীয় রাজস্ব বোর্ড, Tourists Baggage (Import) Rules, 1981 এর নিম্নরূপ অধিকতর সংশোধন করিল, যথা:-",
+              "text_offsets": [
+                0,
+                262
+              ]
+            },
+            {
+              "source": {
+                "id": "20230601_133-AIN_2023_177_Customs_২১ মে, ২০২৩_clause_1",
+                "clause_id": "20230601_133-AIN_2023_177_Customs_২১ মে, ২০২৩_clause_1",
+                "section": "clause_1",
+                "merged_clause_id": "clause_2520",
+                "title": "এস.আর.ও. নং ১৩৩-আইন/২০২৩/১৭৭/কাস্টমস",
+                "kind": "clause",
+                "instrument_type": "sros",
+                "instrument": "sro:133/2023",
+                "document": "20230601_133-AIN_2023_177_Customs",
+                "source_file": "customs_sros_OCR/20230601_133-AIN_2023_177_Customs/20230601_133-AIN_2023_177_Customs_output.json",
+                "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20230601_133-AIN_2023_177_Customs/20230601_133-AIN_2023_177_Customs_output.json",
+                "ocr_identifier_date": "2023-05-21",
+                "archive_date": "2023-06-01",
+                "publication_date": null,
+                "issuance_date": "2023-05-21",
+                "effective_date": null,
+                "end_date": null,
+                "language": "bn/en"
+              },
+              "score": 0.8272867202758789,
+              "retrieval_path": "cosine similarity",
+              "applicability": "unchecked",
+              "rank": 2,
+              "text": "এস.আর.ও. নং ১৩৩-আইন/২০২৩/১৭৭/কাস্টমস।- Customs Act, 1969 (Act No. IV of 1969) এর section 219, উক্ত Act এর THIRD SCHEDULE এর Item 17 এর সহিত পঠিতব্য, এ প্রদত্ত ক্ষমতাবলে জাতীয় রাজস্ব বোর্ড, Pilgrims Baggage (Import) Rules, 1977 এতদ্দ্বারা রহিত করিল।",
+              "text_offsets": [
+                0,
+                248
+              ]
+            },
+            {
+              "source": {
+                "id": "metadata_375",
+                "clause_id": "metadata_3",
+                "section": "document",
+                "merged_clause_id": null,
+                "title": "এস.আর.ও. নং- ১৭২-আইন/২০১২/২৪০০/কাস্টমস",
+                "kind": "metadata",
+                "instrument_type": "sros",
+                "instrument": "sro:172/2012",
+                "document": "20120607_172-AIN_2012_2400-Customs",
+                "source_file": "customs_sros_OCR/20120607_172-AIN_2012_2400-Customs/20120607_172-AIN_2012_2400-Customs_output.json",
+                "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20120607_172-AIN_2012_2400-Customs/20120607_172-AIN_2012_2400-Customs_output.json",
+                "ocr_identifier_date": "2012-06-07",
+                "archive_date": "2012-06-07",
+                "publication_date": null,
+                "issuance_date": "2012-06-07",
+                "effective_date": null,
+                "end_date": null,
+                "language": "bn/en"
+              },
+              "score": 0.8265189528465271,
+              "retrieval_path": "cosine similarity",
+              "applicability": "unchecked",
+              "rank": 3,
+              "text": "এস.আর.ও. নং- ১৭২-আইন/২০১২/২৪০০/কাস্টমস।- Customs Act, 1969 (Act IV of 1969) এর section 219, উক্ত Act এর THIRD SCHEDULE এর Item 17 এর সহিত পঠিতব্য, এ প্রদত্ত ক্ষমতাবলে জাতীয় রাজস্ব বোর্ড, যাত্রী (অপযটক) ব্যাগেজ (আমদানি) বিধিমালা, ২০১১ বাতিলক্রমে, নিম্নরূপ বিধিমালা প্রণয়ন করিল, যথা:-",
+              "text_offsets": [
+                0,
+                282
+              ]
+            },
+            {
+              "source": {
+                "id": "metadata_158",
+                "clause_id": "metadata_2",
+                "section": "document",
+                "merged_clause_id": null,
+                "title": "এস.আর.ও. নং- ১৭২-আইন/২০১২/২৪০০/কাস্টমস",
+                "kind": "metadata",
+                "instrument_type": "rules",
+                "instrument": null,
+                "document": "20160408_BAGGAGE_RULES2016",
+                "source_file": "customs_rules_OCR/20160408_BAGGAGE_RULES2016/20160408_BAGGAGE_RULES2016_output.json",
+                "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20160408_BAGGAGE_RULES2016/20160408_BAGGAGE_RULES2016_output.json",
+                "ocr_identifier_date": "2012-06-07",
+                "archive_date": "2016-04-08",
+                "publication_date": null,
+                "issuance_date": "2012-06-07",
+                "effective_date": null,
+                "end_date": null,
+                "language": "bn/en"
+              },
+              "score": 0.825264573097229,
+              "retrieval_path": "cosine similarity",
+              "applicability": "unchecked",
+              "rank": 4,
+              "text": "এস.আর.ও. নং- ১৭২-আইন/২০১২/২৪০০/কাস্টমস ।- Customs Act, 1969 (Act IV of 1969) এর section 219, উক্ত Act এর THIRD SCHEDULE এর Item 17 এর সহিত পঠিতব্য, এ প্রদত্ত ক্ষমতাবলে জাতীয় রাজস্ব বোর্ড, যাত্রী (অপর্যটক) ব্যাগেজ (আমদানি) বিধিমালা, ২০১১ বাতিলক্রমে, নিম্নরূপ বিধিমালা প্রণয়ন করিল, যথা:-",
+              "text_offsets": [
+                0,
+                287
+              ]
+            },
+            {
+              "source": {
+                "id": "metadata_274",
+                "clause_id": "metadata_1",
+                "section": "document",
+                "merged_clause_id": null,
+                "title": "",
+                "kind": "metadata",
+                "instrument_type": "sros",
+                "instrument": "sro:195/2010",
+                "document": "20100610_195-AIN_2010_2313-Customs",
+                "source_file": "customs_sros_OCR/20100610_195-AIN_2010_2313-Customs/20100610_195-AIN_2010_2313-Customs_output.json",
+                "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20100610_195-AIN_2010_2313-Customs/20100610_195-AIN_2010_2313-Customs_output.json",
+                "ocr_identifier_date": "2010-06-10",
+                "archive_date": "2010-06-10",
+                "publication_date": null,
+                "issuance_date": "2010-06-10",
+                "effective_date": null,
+                "end_date": null,
+                "language": "bn/en"
+              },
+              "score": 0.8215028047561646,
+              "retrieval_path": "cosine similarity",
+              "applicability": "unchecked",
+              "rank": 5,
+              "text": "গণপ্রজাতন্ত্রী বাংলাদেশ সরকার\nঅর্থ মন্ত্রণালয়\nঅভ্যন্তরীণ সম্পদ বিভাগ\nজাতীয় রাজস্ব বোর্ড\n(শুল্ক)\nপ্রজ্ঞাপন\nতারিখ : ২৭ জ্যৈষ্ঠ, ১৪১৭ বঙ্গাব্দ/১০ জুন, ২০১০ খ্রিষ্টাব্দ।\nএস,আর,ও নং ১৯৫-আইন/২০১০/২৩১৩/শুল্ক।— Customs Act, 1969 (Act IV of 1969) এর section 219, উক্ত Act এর Third Schedule এর Item 17 এর সহিত পঠিতব্য, এ প্রদত্ত ক্ষমতাবলে জাতীয় রাজস্ব বোর্ড, যাত্রী (অপর্যটক) ব্যাগেজ (আমদানি) বিধিমালা, ২০০৯ বাতিলক্রমে, নিম্নরূপ বিধিমালা প্রণয়ন করিল, যথা:-",
+              "text_offsets": [
+                0,
+                446
+              ]
+            }
+          ],
+          "context_tokens": 2004,
+          "relationships": [],
+          "excluded": [],
+          "latency_ms": 120.06,
+          "answerability": "source evidence available; legal applicability may be unresolved",
+          "diagnostics": {
+            "ranked_candidates": 4940,
+            "evidence_top_k": 10,
+            "identified_instruments": [
+              "sro:182/2010"
+            ],
+            "excluded_count": 0,
+            "comparison_query": false
+          }
+        },
+        "answer": null,
+        "generation_ms": null,
+        "status": "retrieval only"
+      },
+      {
+        "system": "temporal_graph_v2",
+        "trace": {
+          "system": "temporal_graph_v2",
+          "query": "When does SRO 182-AIN/2010 take effect under the baggage rules?",
+          "as_of": "2010-06-30",
+          "date_resolution": "requested",
+          "evidence": [
+            {
+              "source": {
+                "id": "20100610_182-AIN_2010_2300-Customs_১০ জুন, ২০১০_clause_9",
+                "clause_id": "20100610_182-AIN_2010_2300-Customs_১০ জুন, ২০১০_clause_9",
+                "section": "clause_9",
+                "merged_clause_id": "clause_1256",
+                "title": "ক্রু/নাবিকদের ব্যক্তিগত ব্যবহার্য সামগ্রী ও পরিবহন সংশ্লিষ্ট সামগ্রী",
+                "kind": "clause",
+                "instrument_type": "sros",
+                "instrument": "sro:182/2010",
+                "document": "20100610_182-AIN_2010_2300-Customs",
+                "source_file": "customs_sros_OCR/20100610_182-AIN_2010_2300-Customs/20100610_182-AIN_2010_2300-Customs_output.json",
+                "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20100610_182-AIN_2010_2300-Customs/20100610_182-AIN_2010_2300-Customs_output.json",
+                "ocr_identifier_date": "2010-06-10",
+                "archive_date": "2010-06-10",
+                "publication_date": null,
+                "issuance_date": "2010-06-10",
+                "effective_date": null,
+                "end_date": null,
+                "language": "bn"
+              },
+              "score": 0.07058163265306122,
+              "retrieval_path": "SelfGraph semantic seed",
+              "applicability": "effective date unknown",
+              "rank": 1,
+              "text": "৯। ক্রু/নাবিকদের ব্যক্তিগত ব্যবহার্য সামগ্রী ও পরিবহন সংশ্লিষ্ট সামগ্রী।— (১) পণ্য বহনকারী কন্টেইনার ট্রেইলার, কাভার্ড ট্রাক বা জাহাজের ক্রু/নাবিক বাংলাদেশে অবস্থানকালীন সময়ের জন্য প্রয়োজনীয় ব্যক্তিগত ব্যবহার্য দ্রব্য, যেমন পরিধেয় বস্ত্র, বিছানাপত্র এবং রান্না করা খাদ্য দ্রব্য শুল্ক-কর ব্যতিরেকে আমদানি করিতে পারিবেন।\n(২) পণ্য বহনকারী যানের সাপ্লাই ট্যাংকে বোঝাইকৃত জ্বালানি, পণ্য বহনকারী যানের জরুরী মেরামতের জন্য প্রয়োজনীয় স্পেয়ার পার্টস্ এবং টুলস শুল্ক-কর মুক্ত হইবে, ত",
+              "text_offsets": [
+                0,
+                473
+              ]
+            },
+            {
+              "source": {
+                "id": "20100610_182-AIN_2010_2300-Customs_১০ জুন, ২০১০_clause_6",
+                "clause_id": "20100610_182-AIN_2010_2300-Customs_১০ জুন, ২০১০_clause_6",
+                "section": "clause_6",
+                "merged_clause_id": "clause_1253",
+                "title": "পণ্য পরিবহনের ক্ষেত্রে সুরক্ষা ব্যবস্থা",
+                "kind": "clause",
+                "instrument_type": "sros",
+                "instrument": "sro:182/2010",
+                "document": "20100610_182-AIN_2010_2300-Customs",
+                "source_file": "customs_sros_OCR/20100610_182-AIN_2010_2300-Customs/20100610_182-AIN_2010_2300-Customs_output.json",
+                "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20100610_182-AIN_2010_2300-Customs/20100610_182-AIN_2010_2300-Customs_output.json",
+                "ocr_identifier_date": "2010-06-10",
+                "archive_date": "2010-06-10",
+                "publication_date": null,
+                "issuance_date": "2010-06-10",
+                "effective_date": null,
+                "end_date": null,
+                "language": "bn/en"
+              },
+              "score": 0.0679484565626791,
+              "retrieval_path": "SelfGraph semantic seed",
+              "applicability": "effective date unknown",
+              "rank": 2,
+              "text": "৬। পণ্য পরিবহনের ক্ষেত্রে সুরক্ষা ব্যবস্থা।— (১) ট্রানশিপমেন্টের ক্ষেত্রে বাংলাদেশের এন্ট্রি পয়েন্ট কাস্টমস্ স্টেশনে কোন পণ্য ভিন্ন বাহনে বা ভিন্ন পরিবহনের মাধ্যমে স্থানান্তরিত হইবার ক্ষেত্রে নিম্নরূপ পদ্ধতি অবলম্বন করিতে হইবে, যথা:-\n(ক) উক্ত পণ্য কনটেইনারজাত বা কাভার্ড ভ্যান বা কাভার্ড ট্রাকজাত হইলে উহা কাস্টমস্ কর্মকর্তা কর্তৃক স্বাক্ষরিত সীল দ্বারা সুরক্ষিত করিতে হইবে; এবং\n(খ) উক্ত পণ্য জাহাজজাত হইলে সংশ্লিষ্ট কাস্টমস্ স্টেশন পণ্যের বিস্তারিত তথ্য অগ্রীম ভিত্তিতে পরবর্তী কাস্টমস্ স্টেশনে প্রে",
+              "text_offsets": [
+                0,
+                500
+              ]
+            },
+            {
+              "source": {
+                "id": "metadata_274",
+                "clause_id": "metadata_1",
+                "section": "document",
+                "merged_clause_id": null,
+                "title": "",
+                "kind": "metadata",
+                "instrument_type": "sros",
+                "instrument": "sro:195/2010",
+                "document": "20100610_195-AIN_2010_2313-Customs",
+                "source_file": "customs_sros_OCR/20100610_195-AIN_2010_2313-Customs/20100610_195-AIN_2010_2313-Customs_output.json",
+                "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20100610_195-AIN_2010_2313-Customs/20100610_195-AIN_2010_2313-Customs_output.json",
+                "ocr_identifier_date": "2010-06-10",
+                "archive_date": "2010-06-10",
+                "publication_date": null,
+                "issuance_date": "2010-06-10",
+                "effective_date": null,
+                "end_date": null,
+                "language": "bn/en"
+              },
+              "score": 0.06714285714285714,
+              "retrieval_path": "SelfGraph semantic seed",
+              "applicability": "effective date unknown",
+              "rank": 3,
+              "text": "গণপ্রজাতন্ত্রী বাংলাদেশ সরকার\nঅর্থ মন্ত্রণালয়\nঅভ্যন্তরীণ সম্পদ বিভাগ\nজাতীয় রাজস্ব বোর্ড\n(শুল্ক)\nপ্রজ্ঞাপন\nতারিখ : ২৭ জ্যৈষ্ঠ, ১৪১৭ বঙ্গাব্দ/১০ জুন, ২০১০ খ্রিষ্টাব্দ।\nএস,আর,ও নং ১৯৫-আইন/২০১০/২৩১৩/শুল্ক।— Customs Act, 1969 (Act IV of 1969) এর section 219, উক্ত Act এর Third Schedule এর Item 17 এর সহিত পঠিতব্য, এ প্রদত্ত ক্ষমতাবলে জাতীয় রাজস্ব বোর্ড, যাত্রী (অপর্যটক) ব্যাগেজ (আমদানি) বিধিমালা, ২০০৯ বাতিলক্রমে, নিম্নরূপ বিধিমালা প্রণয়ন করিল, যথা:-",
+              "text_offsets": [
+                0,
+                446
+              ]
+            }
+          ],
+          "context_tokens": 1918,
+          "relationships": [],
+          "excluded": [
+            {
+              "source_id": "20100610_182-AIN_2010_2300-Customs_১০ জুন, ২০১০_clause_1",
+              "reason": "not yet effective"
+            },
+            {
+              "source_id": "20120607_172-AIN_2012_2400-Customs_০৭ জুন, ২০১২_clause_1",
+              "reason": "not yet effective"
+            },
+            {
+              "source_id": "20160408_BAGGAGE_RULES2016_০৭ জুন, ২০১২_clause_1",
+              "reason": "not yet effective"
+            }
+          ],
+          "latency_ms": 7594.08,
+          "answerability": "source evidence available; legal applicability may be unresolved",
+          "diagnostics": {
+            "event_queries": 1,
+            "sdk_seed_count": 29,
+            "sdk_expanded_candidates": 70,
+            "date_windows": [
+              [
+                "2010-06-30",
+                "2010-06-30"
+              ]
+            ],
+            "ranked_candidates": 79,
+            "evidence_top_k": 10,
+            "identified_instruments": [
+              "sro:182/2010"
+            ],
+            "excluded_count": 3,
+            "comparison_query": false
+          }
+        },
+        "answer": null,
+        "generation_ms": null,
+        "status": "retrieval only"
+      }
+    ]
+  },
+  "after": {
+    "task": null,
+    "question": {
+      "question": "When does SRO 182-AIN/2010 take effect under the baggage rules?"
+    },
+    "results": [
+      {
+        "system": "vector",
+        "trace": {
+          "system": "vector",
+          "query": "When does SRO 182-AIN/2010 take effect under the baggage rules?",
+          "as_of": "2010-07-01",
+          "date_resolution": "requested",
+          "evidence": [
+            {
+              "source": {
+                "id": "metadata_442",
+                "clause_id": "metadata_2",
+                "section": "document",
+                "merged_clause_id": null,
+                "title": "এস.আর.ও. নং- ১৬২-আইন/২০১৩/২৪৪৯/কাস্টমস",
+                "kind": "metadata",
+                "instrument_type": "sros",
+                "instrument": "sro:162/2013",
+                "document": "20130606_162-AIN_2013_2449-Customs",
+                "source_file": "customs_sros_OCR/20130606_162-AIN_2013_2449-Customs/20130606_162-AIN_2013_2449-Customs_output.json",
+                "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20130606_162-AIN_2013_2449-Customs/20130606_162-AIN_2013_2449-Customs_output.json",
+                "ocr_identifier_date": "2013-06-06",
+                "archive_date": "2013-06-06",
+                "publication_date": null,
+                "issuance_date": "2013-06-06",
+                "effective_date": null,
+                "end_date": null,
+                "language": "bn/en"
+              },
+              "score": 0.8315644860267639,
+              "retrieval_path": "cosine similarity",
+              "applicability": "unchecked",
+              "rank": 1,
+              "text": "এস.আর.ও. নং- ১৬২-আইন/২০১৩/২৪৪৯/কাস্টমস।- Customs Act, 1969 (Act IV of 1969) এর section 219, উক্ত Act এর THIRD SCHEDULE এর item 17 এর সহিত পঠিতব্য, এ প্রদত্ত ক্ষমতাবলে জাতীয় রাজস্ব বোর্ড, Tourists Baggage (Import) Rules, 1981 এর নিম্নরূপ অধিকতর সংশোধন করিল, যথা:-",
+              "text_offsets": [
+                0,
+                262
+              ]
+            },
+            {
+              "source": {
+                "id": "20230601_133-AIN_2023_177_Customs_২১ মে, ২০২৩_clause_1",
+                "clause_id": "20230601_133-AIN_2023_177_Customs_২১ মে, ২০২৩_clause_1",
+                "section": "clause_1",
+                "merged_clause_id": "clause_2520",
+                "title": "এস.আর.ও. নং ১৩৩-আইন/২০২৩/১৭৭/কাস্টমস",
+                "kind": "clause",
+                "instrument_type": "sros",
+                "instrument": "sro:133/2023",
+                "document": "20230601_133-AIN_2023_177_Customs",
+                "source_file": "customs_sros_OCR/20230601_133-AIN_2023_177_Customs/20230601_133-AIN_2023_177_Customs_output.json",
+                "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20230601_133-AIN_2023_177_Customs/20230601_133-AIN_2023_177_Customs_output.json",
+                "ocr_identifier_date": "2023-05-21",
+                "archive_date": "2023-06-01",
+                "publication_date": null,
+                "issuance_date": "2023-05-21",
+                "effective_date": null,
+                "end_date": null,
+                "language": "bn/en"
+              },
+              "score": 0.8272867202758789,
+              "retrieval_path": "cosine similarity",
+              "applicability": "unchecked",
+              "rank": 2,
+              "text": "এস.আর.ও. নং ১৩৩-আইন/২০২৩/১৭৭/কাস্টমস।- Customs Act, 1969 (Act No. IV of 1969) এর section 219, উক্ত Act এর THIRD SCHEDULE এর Item 17 এর সহিত পঠিতব্য, এ প্রদত্ত ক্ষমতাবলে জাতীয় রাজস্ব বোর্ড, Pilgrims Baggage (Import) Rules, 1977 এতদ্দ্বারা রহিত করিল।",
+              "text_offsets": [
+                0,
+                248
+              ]
+            },
+            {
+              "source": {
+                "id": "metadata_375",
+                "clause_id": "metadata_3",
+                "section": "document",
+                "merged_clause_id": null,
+                "title": "এস.আর.ও. নং- ১৭২-আইন/২০১২/২৪০০/কাস্টমস",
+                "kind": "metadata",
+                "instrument_type": "sros",
+                "instrument": "sro:172/2012",
+                "document": "20120607_172-AIN_2012_2400-Customs",
+                "source_file": "customs_sros_OCR/20120607_172-AIN_2012_2400-Customs/20120607_172-AIN_2012_2400-Customs_output.json",
+                "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20120607_172-AIN_2012_2400-Customs/20120607_172-AIN_2012_2400-Customs_output.json",
+                "ocr_identifier_date": "2012-06-07",
+                "archive_date": "2012-06-07",
+                "publication_date": null,
+                "issuance_date": "2012-06-07",
+                "effective_date": null,
+                "end_date": null,
+                "language": "bn/en"
+              },
+              "score": 0.8265189528465271,
+              "retrieval_path": "cosine similarity",
+              "applicability": "unchecked",
+              "rank": 3,
+              "text": "এস.আর.ও. নং- ১৭২-আইন/২০১২/২৪০০/কাস্টমস।- Customs Act, 1969 (Act IV of 1969) এর section 219, উক্ত Act এর THIRD SCHEDULE এর Item 17 এর সহিত পঠিতব্য, এ প্রদত্ত ক্ষমতাবলে জাতীয় রাজস্ব বোর্ড, যাত্রী (অপযটক) ব্যাগেজ (আমদানি) বিধিমালা, ২০১১ বাতিলক্রমে, নিম্নরূপ বিধিমালা প্রণয়ন করিল, যথা:-",
+              "text_offsets": [
+                0,
+                282
+              ]
+            },
+            {
+              "source": {
+                "id": "metadata_158",
+                "clause_id": "metadata_2",
+                "section": "document",
+                "merged_clause_id": null,
+                "title": "এস.আর.ও. নং- ১৭২-আইন/২০১২/২৪০০/কাস্টমস",
+                "kind": "metadata",
+                "instrument_type": "rules",
+                "instrument": null,
+                "document": "20160408_BAGGAGE_RULES2016",
+                "source_file": "customs_rules_OCR/20160408_BAGGAGE_RULES2016/20160408_BAGGAGE_RULES2016_output.json",
+                "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_rules_OCR/20160408_BAGGAGE_RULES2016/20160408_BAGGAGE_RULES2016_output.json",
+                "ocr_identifier_date": "2012-06-07",
+                "archive_date": "2016-04-08",
+                "publication_date": null,
+                "issuance_date": "2012-06-07",
+                "effective_date": null,
+                "end_date": null,
+                "language": "bn/en"
+              },
+              "score": 0.825264573097229,
+              "retrieval_path": "cosine similarity",
+              "applicability": "unchecked",
+              "rank": 4,
+              "text": "এস.আর.ও. নং- ১৭২-আইন/২০১২/২৪০০/কাস্টমস ।- Customs Act, 1969 (Act IV of 1969) এর section 219, উক্ত Act এর THIRD SCHEDULE এর Item 17 এর সহিত পঠিতব্য, এ প্রদত্ত ক্ষমতাবলে জাতীয় রাজস্ব বোর্ড, যাত্রী (অপর্যটক) ব্যাগেজ (আমদানি) বিধিমালা, ২০১১ বাতিলক্রমে, নিম্নরূপ বিধিমালা প্রণয়ন করিল, যথা:-",
+              "text_offsets": [
+                0,
+                287
+              ]
+            },
+            {
+              "source": {
+                "id": "metadata_274",
+                "clause_id": "metadata_1",
+                "section": "document",
+                "merged_clause_id": null,
+                "title": "",
+                "kind": "metadata",
+                "instrument_type": "sros",
+                "instrument": "sro:195/2010",
+                "document": "20100610_195-AIN_2010_2313-Customs",
+                "source_file": "customs_sros_OCR/20100610_195-AIN_2010_2313-Customs/20100610_195-AIN_2010_2313-Customs_output.json",
+                "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20100610_195-AIN_2010_2313-Customs/20100610_195-AIN_2010_2313-Customs_output.json",
+                "ocr_identifier_date": "2010-06-10",
+                "archive_date": "2010-06-10",
+                "publication_date": null,
+                "issuance_date": "2010-06-10",
+                "effective_date": null,
+                "end_date": null,
+                "language": "bn/en"
+              },
+              "score": 0.8215028047561646,
+              "retrieval_path": "cosine similarity",
+              "applicability": "unchecked",
+              "rank": 5,
+              "text": "গণপ্রজাতন্ত্রী বাংলাদেশ সরকার\nঅর্থ মন্ত্রণালয়\nঅভ্যন্তরীণ সম্পদ বিভাগ\nজাতীয় রাজস্ব বোর্ড\n(শুল্ক)\nপ্রজ্ঞাপন\nতারিখ : ২৭ জ্যৈষ্ঠ, ১৪১৭ বঙ্গাব্দ/১০ জুন, ২০১০ খ্রিষ্টাব্দ।\nএস,আর,ও নং ১৯৫-আইন/২০১০/২৩১৩/শুল্ক।— Customs Act, 1969 (Act IV of 1969) এর section 219, উক্ত Act এর Third Schedule এর Item 17 এর সহিত পঠিতব্য, এ প্রদত্ত ক্ষমতাবলে জাতীয় রাজস্ব বোর্ড, যাত্রী (অপর্যটক) ব্যাগেজ (আমদানি) বিধিমালা, ২০০৯ বাতিলক্রমে, নিম্নরূপ বিধিমালা প্রণয়ন করিল, যথা:-",
+              "text_offsets": [
+                0,
+                446
+              ]
+            }
+          ],
+          "context_tokens": 2004,
+          "relationships": [],
+          "excluded": [],
+          "latency_ms": 15.85,
+          "answerability": "source evidence available; legal applicability may be unresolved",
+          "diagnostics": {
+            "ranked_candidates": 4940,
+            "evidence_top_k": 10,
+            "identified_instruments": [
+              "sro:182/2010"
+            ],
+            "excluded_count": 0,
+            "comparison_query": false
+          }
+        },
+        "answer": null,
+        "generation_ms": null,
+        "status": "retrieval only"
+      },
+      {
+        "system": "temporal_graph_v2",
+        "trace": {
+          "system": "temporal_graph_v2",
+          "query": "When does SRO 182-AIN/2010 take effect under the baggage rules?",
+          "as_of": "2010-07-01",
+          "date_resolution": "requested",
+          "evidence": [
+            {
+              "source": {
+                "id": "20100610_182-AIN_2010_2300-Customs_১০ জুন, ২০১০_clause_1",
+                "clause_id": "20100610_182-AIN_2010_2300-Customs_১০ জুন, ২০১০_clause_1",
+                "section": "clause_1",
+                "merged_clause_id": "clause_1248",
+                "title": "সংক্ষিপ্ত শিরোনাম ও প্রবর্তন",
+                "kind": "clause",
+                "instrument_type": "sros",
+                "instrument": "sro:182/2010",
+                "document": "20100610_182-AIN_2010_2300-Customs",
+                "source_file": "customs_sros_OCR/20100610_182-AIN_2010_2300-Customs/20100610_182-AIN_2010_2300-Customs_output.json",
+                "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20100610_182-AIN_2010_2300-Customs/20100610_182-AIN_2010_2300-Customs_output.json",
+                "ocr_identifier_date": "2010-06-10",
+                "archive_date": "2010-06-10",
+                "publication_date": null,
+                "issuance_date": "2010-06-10",
+                "effective_date": "2010-07-01",
+                "end_date": null,
+                "language": "bn"
+              },
+              "score": 0.07810422960725076,
+              "retrieval_path": "SelfGraph semantic seed",
+              "applicability": "explicit commencement reached; continued validity unresolved",
+              "rank": 1,
+              "text": "১। সংক্ষিপ্ত শিরোনাম ও প্রবর্তন।— (১) এই বিধিমালা ট্রানশিপমেন্ট ও ট্রানজিট পণ্যের কাস্টমস্ ব্যবস্থাপনা বিধিমালা, ২০১০ নামে অভিহিত হইবে।\n(২) এই বিধিমালা ১ জুলাই, ২০১০ তারিখে কার্যকর হইবে।",
+              "text_offsets": [
+                0,
+                186
+              ]
+            },
+            {
+              "source": {
+                "id": "20100610_182-AIN_2010_2300-Customs_১০ জুন, ২০১০_clause_9",
+                "clause_id": "20100610_182-AIN_2010_2300-Customs_১০ জুন, ২০১০_clause_9",
+                "section": "clause_9",
+                "merged_clause_id": "clause_1256",
+                "title": "ক্রু/নাবিকদের ব্যক্তিগত ব্যবহার্য সামগ্রী ও পরিবহন সংশ্লিষ্ট সামগ্রী",
+                "kind": "clause",
+                "instrument_type": "sros",
+                "instrument": "sro:182/2010",
+                "document": "20100610_182-AIN_2010_2300-Customs",
+                "source_file": "customs_sros_OCR/20100610_182-AIN_2010_2300-Customs/20100610_182-AIN_2010_2300-Customs_output.json",
+                "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20100610_182-AIN_2010_2300-Customs/20100610_182-AIN_2010_2300-Customs_output.json",
+                "ocr_identifier_date": "2010-06-10",
+                "archive_date": "2010-06-10",
+                "publication_date": null,
+                "issuance_date": "2010-06-10",
+                "effective_date": null,
+                "end_date": null,
+                "language": "bn"
+              },
+              "score": 0.0702875150060024,
+              "retrieval_path": "SelfGraph semantic seed",
+              "applicability": "effective date unknown",
+              "rank": 2,
+              "text": "৯। ক্রু/নাবিকদের ব্যক্তিগত ব্যবহার্য সামগ্রী ও পরিবহন সংশ্লিষ্ট সামগ্রী।— (১) পণ্য বহনকারী কন্টেইনার ট্রেইলার, কাভার্ড ট্রাক বা জাহাজের ক্রু/নাবিক বাংলাদেশে অবস্থানকালীন সময়ের জন্য প্রয়োজনীয় ব্যক্তিগত ব্যবহার্য দ্রব্য, যেমন পরিধেয় বস্ত্র, বিছানাপত্র এবং রান্না করা খাদ্য দ্রব্য শুল্ক-কর ব্যতিরেকে আমদানি করিতে পারিবেন।\n(২) পণ্য বহনকারী যানের সাপ্লাই ট্যাংকে বোঝাইকৃত জ্বালানি, পণ্য বহনকারী যানের জরুরী মেরামতের জন্য প্রয়োজনীয় স্পেয়ার পার্টস্ এবং টুলস শুল্ক-কর মুক্ত হইবে, ত",
+              "text_offsets": [
+                0,
+                473
+              ]
+            },
+            {
+              "source": {
+                "id": "20100610_182-AIN_2010_2300-Customs_১০ জুন, ২০১০_clause_6",
+                "clause_id": "20100610_182-AIN_2010_2300-Customs_১০ জুন, ২০১০_clause_6",
+                "section": "clause_6",
+                "merged_clause_id": "clause_1253",
+                "title": "পণ্য পরিবহনের ক্ষেত্রে সুরক্ষা ব্যবস্থা",
+                "kind": "clause",
+                "instrument_type": "sros",
+                "instrument": "sro:182/2010",
+                "document": "20100610_182-AIN_2010_2300-Customs",
+                "source_file": "customs_sros_OCR/20100610_182-AIN_2010_2300-Customs/20100610_182-AIN_2010_2300-Customs_output.json",
+                "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20100610_182-AIN_2010_2300-Customs/20100610_182-AIN_2010_2300-Customs_output.json",
+                "ocr_identifier_date": "2010-06-10",
+                "archive_date": "2010-06-10",
+                "publication_date": null,
+                "issuance_date": "2010-06-10",
+                "effective_date": null,
+                "end_date": null,
+                "language": "bn/en"
+              },
+              "score": 0.06765433891562028,
+              "retrieval_path": "SelfGraph semantic seed",
+              "applicability": "effective date unknown",
+              "rank": 3,
+              "text": "৬। পণ্য পরিবহনের ক্ষেত্রে সুরক্ষা ব্যবস্থা।— (১) ট্রানশিপমেন্টের ক্ষেত্রে বাংলাদেশের এন্ট্রি পয়েন্ট কাস্টমস্ স্টেশনে কোন পণ্য ভিন্ন বাহনে বা ভিন্ন পরিবহনের মাধ্যমে স্থানান্তরিত হইবার ক্ষেত্রে নিম্নরূপ পদ্ধতি অবলম্বন করিতে হইবে, যথা:-\n(ক) উক্ত পণ্য কনটেইনারজাত বা কাভার্ড ভ্যান বা কাভার্ড ট্রাকজাত হইলে উহা কাস্টমস্ কর্মকর্তা কর্তৃক স্বাক্ষরিত সীল দ্বারা সুরক্ষিত করিতে হইবে; এবং\n(খ) উক্ত পণ্য জাহাজজাত হইলে সংশ্লিষ্ট কাস্টমস্ স্টেশন পণ্যের বিস্তারিত তথ্য অগ্রীম ভিত্তিতে পরবর্তী কাস্টমস্ স্টেশনে প্রে",
+              "text_offsets": [
+                0,
+                500
+              ]
+            },
+            {
+              "source": {
+                "id": "metadata_274",
+                "clause_id": "metadata_1",
+                "section": "document",
+                "merged_clause_id": null,
+                "title": "",
+                "kind": "metadata",
+                "instrument_type": "sros",
+                "instrument": "sro:195/2010",
+                "document": "20100610_195-AIN_2010_2313-Customs",
+                "source_file": "customs_sros_OCR/20100610_195-AIN_2010_2313-Customs/20100610_195-AIN_2010_2313-Customs_output.json",
+                "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20100610_195-AIN_2010_2313-Customs/20100610_195-AIN_2010_2313-Customs_output.json",
+                "ocr_identifier_date": "2010-06-10",
+                "archive_date": "2010-06-10",
+                "publication_date": null,
+                "issuance_date": "2010-06-10",
+                "effective_date": null,
+                "end_date": null,
+                "language": "bn/en"
+              },
+              "score": 0.06684873949579832,
+              "retrieval_path": "SelfGraph semantic seed",
+              "applicability": "effective date unknown",
+              "rank": 4,
+              "text": "গণপ্রজাতন্ত্রী বাংলাদেশ সরকার\nঅর্থ মন্ত্রণালয়\nঅভ্যন্তরীণ সম্পদ বিভাগ\nজাতীয় রাজস্ব বোর্ড\n(শুল্ক)\nপ্রজ্ঞাপন\nতারিখ : ২৭ জ্যৈষ্ঠ, ১৪১৭ বঙ্গাব্দ/১০ জুন, ২০১০ খ্রিষ্টাব্দ।\nএস,আর,ও নং ১৯৫-আই",
+              "text_offsets": [
+                0,
+                183
+              ]
+            }
+          ],
+          "context_tokens": 2045,
+          "relationships": [],
+          "excluded": [
+            {
+              "source_id": "20120607_172-AIN_2012_2400-Customs_০৭ জুন, ২০১২_clause_1",
+              "reason": "not yet effective"
+            },
+            {
+              "source_id": "20160408_BAGGAGE_RULES2016_০৭ জুন, ২০১২_clause_1",
+              "reason": "not yet effective"
+            }
+          ],
+          "latency_ms": 4444.48,
+          "answerability": "source evidence available; legal applicability may be unresolved",
+          "diagnostics": {
+            "event_queries": 1,
+            "sdk_seed_count": 29,
+            "sdk_expanded_candidates": 70,
+            "date_windows": [
+              [
+                "2010-07-01",
+                "2010-07-01"
+              ]
+            ],
+            "ranked_candidates": 80,
+            "evidence_top_k": 10,
+            "identified_instruments": [
+              "sro:182/2010"
+            ],
+            "excluded_count": 2,
+            "comparison_query": false
+          }
+        },
+        "answer": null,
+        "generation_ms": null,
+        "status": "retrieval only"
+      }
+    ]
+  },
+  "repeal": {
+    "task": null,
+    "question": {
+      "question": "Which earlier notification does S.R.O. 128-AIN/2017 repeal, and what customs duty concession does it introduce?"
+    },
+    "results": [
+      {
+        "system": "vector",
+        "trace": {
+          "system": "vector",
+          "query": "Which earlier notification does S.R.O. 128-AIN/2017 repeal, and what customs duty concession does it introduce?",
+          "as_of": "2017-07-01",
+          "date_resolution": "requested",
+          "evidence": [
+            {
+              "source": {
+                "id": "metadata_817",
+                "clause_id": "metadata_2",
+                "section": "document",
+                "merged_clause_id": null,
+                "title": "এস.আর.ও. নং ১৪৭-আইন/২০১৭/৩৩/কাস্টমস",
+                "kind": "metadata",
+                "instrument_type": "sros",
+                "instrument": "sro:147/2017",
+                "document": "20170601_147-AIN_",
+                "source_file": "customs_sros_OCR/20170601_147-AIN_/20170601_147-AIN__output.json",
+                "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20170601_147-AIN_/20170601_147-AIN__output.json",
+                "ocr_identifier_date": "2017-06-01",
+                "archive_date": "2017-06-01",
+                "publication_date": null,
+                "issuance_date": "2017-06-01",
+                "effective_date": null,
+                "end_date": null,
+                "language": "bn/en"
+              },
+              "score": 0.84003084897995,
+              "retrieval_path": "cosine similarity",
+              "applicability": "unchecked",
+              "rank": 1,
+              "text": "এস.আর.ও. নং ১৪৭-আইন/২০১৭/৩৩/কাস্টমস।- Customs Act, 1969 (Act No. IV of 1969) এর section 219 এ প্রদত্ত ক্ষমতাবলে, section 13 এবং section 207 এর উদ্দেশ্য পূরণকল্পে, জাতীয় রাজস্ব বোর্ড, কুরিয়ার সার্ভিস (শুল্কায়ন) পরিচালনা এবং লাইসেন্সিং বিধিমালা, ২০১৬ এর নিম্নরূপ সংশোধন করিল, যথা:-\n\nউপরিউক্ত বিধিমালার-",
+              "text_offsets": [
+                0,
+                302
+              ]
+            },
+            {
+              "source": {
+                "id": "20190629_222-AIN_2019_40_Customs_২৯ জুন, ২০১৯_clause_1",
+                "clause_id": "20190629_222-AIN_2019_40_Customs_২৯ জুন, ২০১৯_clause_1",
+                "section": "clause_1",
+                "merged_clause_id": "clause_1966",
+                "title": "এস.আর.ও. নং ২২২-আইন/২০১৯/৪০/কাস্টমস",
+                "kind": "clause",
+                "instrument_type": "sros",
+                "instrument": "sro:222/2019",
+                "document": "20190629_222-AIN_2019_40_Customs",
+                "source_file": "customs_sros_OCR/20190629_222-AIN_2019_40_Customs/20190629_222-AIN_2019_40_Customs_output.json",
+                "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20190629_222-AIN_2019_40_Customs/20190629_222-AIN_2019_40_Customs_output.json",
+                "ocr_identifier_date": "2019-06-29",
+                "archive_date": "2019-06-29",
+                "publication_date": null,
+                "issuance_date": "2019-06-29",
+                "effective_date": null,
+                "end_date": null,
+                "language": "bn/en"
+              },
+              "score": 0.8388612270355225,
+              "retrieval_path": "cosine similarity",
+              "applicability": "unchecked",
+              "rank": 2,
+              "text": "এস.আর.ও. নং ২২২-আইন/২০১৯/৪০/কাস্টমস।— Customs Act, 1969 (Act No. IV of 1969) এর section 18 এর sub-section (2) তে প্রদত্ত ক্ষমতাবলে সরকার, এই বিভাগের ১২ আষাঢ়, ১৪২৫ বঙ্গাব্দ মোতাবেক ২৬ জুন, ২০১৮ খ্রিস্টাব্দ তারিখের প্রজ্ঞাপন এস.আর.ও. নং ১৯৭-আইন/২০১৮/৩৬/কাস্টমস এর নিম্নরূপ অধিকতর সংশোধন করিল, যথা:-\n\nউপরি-উক্ত প্রজ্ঞাপনের ক্রমিক (৬৩) এর অধীন TABLE-II এর কলাম (1) এ উল্লিখিত Heading 27.10 এর বিপরীতে কলাম (2) এ উল্লিখিত H.S. Code “2710.19.21” এর পরিবর্তে H.S. Code “2710.19.31” প্রতিস্থাপিত হইবে।",
+              "text_offsets": [
+                0,
+                493
+              ]
+            },
+            {
+              "source": {
+                "id": "20170601_127-AIN__১ জুন, ২০১৭ খ্রিস্টাব্দ_clause_1",
+                "clause_id": "20170601_127-AIN__১ জুন, ২০১৭ খ্রিস্টাব্দ_clause_1",
+                "section": "clause_1",
+                "merged_clause_id": "clause_1712",
+                "title": "এস.আর.ও. নং ১২৭-আইন/২০১৭/১৩/কাস্টমস",
+                "kind": "clause",
+                "instrument_type": "sros",
+                "instrument": "sro:127/2017",
+                "document": "20170601_127-AIN_",
+                "source_file": "customs_sros_OCR/20170601_127-AIN_/20170601_127-AIN__output.json",
+                "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20170601_127-AIN_/20170601_127-AIN__output.json",
+                "ocr_identifier_date": "2017-06-01",
+                "archive_date": "2017-06-01",
+                "publication_date": null,
+                "issuance_date": "2017-06-01",
+                "effective_date": null,
+                "end_date": null,
+                "language": "bn/en"
+              },
+              "score": 0.8387953639030457,
+              "retrieval_path": "cosine similarity",
+              "applicability": "unchecked",
+              "rank": 3,
+              "text": "এস.আর.ও. নং ১২৭-আইন/২০১৭/১৩/কাস্টমস।— Customs Act, 1969 (Act No. IV of 1969) এর section 19 এর sub-section (1) এ প্রদত্ত ক্ষমতাবলে সরকার, জাতীয় রাজস্ব বোর্ডের সহিত পরামর্শক্রমে, জনস্বার্থে, এই বিভাগের ১৮ ফাল্গুন, ১৪২৩ বঙ্গাব্দ মোতাবেক ০২ মার্চ, ২০১৭ খ্রিস্টাব্দ তারিখের প্রজ্ঞাপন এস.আর.ও. নং ৪৭-আইন/২০১৭/০৩/কাস্টমস এতদ্দ্বারা বাতিল করিল।",
+              "text_offsets": [
+                0,
+                337
+              ]
+            },
+            {
+              "source": {
+                "id": "20190530_143-AIN_2019_12_Customs_৩০ মে, ২০১৯ খ্রিষ্টাব্দ_clause_1",
+                "clause_id": "20190530_143-AIN_2019_12_Customs_৩০ মে, ২০১৯ খ্রিষ্টাব্দ_clause_1",
+                "section": "clause_1",
+                "merged_clause_id": "clause_1897",
+                "title": "এস.আর.ও. নং ১৪৩-আইন/২০১৯/১২/কাস্টমস",
+                "kind": "clause",
+                "instrument_type": "sros",
+                "instrument": "sro:143/2019",
+                "document": "20190530_143-AIN_2019_12_Customs",
+                "source_file": "customs_sros_OCR/20190530_143-AIN_2019_12_Customs/20190530_143-AIN_2019_12_Customs_output.json",
+                "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20190530_143-AIN_2019_12_Customs/20190530_143-AIN_2019_12_Customs_output.json",
+                "ocr_identifier_date": "2019-05-30",
+                "archive_date": "2019-05-30",
+                "publication_date": null,
+                "issuance_date": "2019-05-30",
+                "effective_date": null,
+                "end_date": null,
+                "language": "bn/en"
+              },
+              "score": 0.8375715017318726,
+              "retrieval_path": "cosine similarity",
+              "applicability": "unchecked",
+              "rank": 4,
+              "text": "এস.আর.ও. নং ১৪৩-আইন/২০১৯/১২/কাস্টমস।- Customs Act, 1969 (Act No. IV of 1969) এর section 19 এর sub-section (1) এ প্রদত্ত ক্ষমতাবলে সরকার, জাতীয় রাজস্ব বোর্ডের সহিত পরামর্শক্রমে, জনস্বার্থে, এই বিভাগ কর্তৃক জারিকৃত নিম্নবর্ণিত প্রজ্ঞাপনদ্বয় এতদ্দ্বারা বাতিল করিল, যথা :-\n(১) এস, আর, ও, নং ২৭০-আইন/২০১৮/৪২/কাস্টমস, তারিখ, ০৩ আশ্বিন ১৪২৫ মোতাবেক ১৮ সেপ্টে",
+              "text_offsets": [
+                0,
+                351
+              ]
+            }
+          ],
+          "context_tokens": 2045,
+          "relationships": [],
+          "excluded": [],
+          "latency_ms": 20.05,
+          "answerability": "source evidence available; legal applicability may be unresolved",
+          "diagnostics": {
+            "ranked_candidates": 4940,
+            "evidence_top_k": 10,
+            "identified_instruments": [
+              "sro:128/2017"
+            ],
+            "excluded_count": 0,
+            "comparison_query": false
+          }
+        },
+        "answer": null,
+        "generation_ms": null,
+        "status": "retrieval only"
+      },
+      {
+        "system": "temporal_graph_v2",
+        "trace": {
+          "system": "temporal_graph_v2",
+          "query": "Which earlier notification does S.R.O. 128-AIN/2017 repeal, and what customs duty concession does it introduce?",
+          "as_of": "2017-07-01",
+          "date_resolution": "requested",
+          "evidence": [
+            {
+              "source": {
+                "id": "20170601_128-AIN__১ জুন, ২০১৭_clause_1",
+                "clause_id": "20170601_128-AIN__১ জুন, ২০১৭_clause_1",
+                "section": "clause_1",
+                "merged_clause_id": "clause_1713",
+                "title": "এস.আর.ও. নং ১২৮-আইন/২০১৭/১৪/কাস্টমস",
+                "kind": "clause",
+                "instrument_type": "sros",
+                "instrument": "sro:128/2017",
+                "document": "20170601_128-AIN_",
+                "source_file": "customs_sros_OCR/20170601_128-AIN_/20170601_128-AIN__output.json",
+                "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20170601_128-AIN_/20170601_128-AIN__output.json",
+                "ocr_identifier_date": "2017-06-01",
+                "archive_date": "2017-06-01",
+                "publication_date": null,
+                "issuance_date": "2017-06-01",
+                "effective_date": null,
+                "end_date": null,
+                "language": "bn/en"
+              },
+              "score": 0.07522887864823348,
+              "retrieval_path": "SelfGraph semantic seed",
+              "applicability": "effective date unknown",
+              "rank": 1,
+              "text": "এস.আর.ও. নং ১২৮-আইন/২০১৭/১৪/কাস্টমস ।- Customs Act, 1969 (Act No. IV of 1969), অতঃপর উক্ত Act বলিয়া উল্লিখিত, এর section 19 এর sub-section (1) Ges মূল্য সংযোজন কর আইন, ১৯৯১ (১৯৯১ সনের ২২ নং আইন) এর ধারা ১৪ এর উপ-ধারা (১) এ প্রদত্ত ক্ষমতাবলে সরকার, জনস্বার্থে, জাতীয় রাজস্ব বোর্ডের সহিত পরামর্শক্রমে, এই বিভাগের ২১ জ্যৈষ্ঠ, ১৪১৯ বঙ্গাব্দ মোতাবেক ৪ জুন, ২০১২ খ্রিস্টাব্দ তারিখের প্রজ্ঞাপন এস,আর,ও, নং ১৩৫-আইন/২০১২/১৫/কাস্টমস রহিত করিয়া, উক্ত Act এর FIRST SCHEDULE ভুক্ত Heading এবং নিম্নবর্ণিত TABLE এর কলাম (১) এ উল্লিখিত Heading এ",
+              "text_offsets": [
+                0,
+                530
+              ]
+            },
+            {
+              "source": {
+                "id": "metadata_817",
+                "clause_id": "metadata_2",
+                "section": "document",
+                "merged_clause_id": null,
+                "title": "এস.আর.ও. নং ১৪৭-আইন/২০১৭/৩৩/কাস্টমস",
+                "kind": "metadata",
+                "instrument_type": "sros",
+                "instrument": "sro:147/2017",
+                "document": "20170601_147-AIN_",
+                "source_file": "customs_sros_OCR/20170601_147-AIN_/20170601_147-AIN__output.json",
+                "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20170601_147-AIN_/20170601_147-AIN__output.json",
+                "ocr_identifier_date": "2017-06-01",
+                "archive_date": "2017-06-01",
+                "publication_date": null,
+                "issuance_date": "2017-06-01",
+                "effective_date": null,
+                "end_date": null,
+                "language": "bn/en"
+              },
+              "score": 0.0735,
+              "retrieval_path": "SelfGraph semantic seed",
+              "applicability": "effective date unknown",
+              "rank": 2,
+              "text": "এস.আর.ও. নং ১৪৭-আইন/২০১৭/৩৩/কাস্টমস।- Customs Act, 1969 (Act No. IV of 1969) এর section 219 এ প্রদত্ত ক্ষমতাবলে, section 13 এবং section 207 এর উদ্দেশ্য পূরণকল্পে, জাতীয় রাজস্ব বোর্ড, কুরিয়ার সার্ভিস (শুল্কায়ন) পরিচালনা এবং লাইসেন্সিং বিধিমালা, ২০১৬ এর নিম্নরূপ সংশোধন করিল, যথা:-\n\nউপরিউক্ত বিধিমালার-",
+              "text_offsets": [
+                0,
+                302
+              ]
+            },
+            {
+              "source": {
+                "id": "20170601_127-AIN__১ জুন, ২০১৭ খ্রিস্টাব্দ_clause_1",
+                "clause_id": "20170601_127-AIN__১ জুন, ২০১৭ খ্রিস্টাব্দ_clause_1",
+                "section": "clause_1",
+                "merged_clause_id": "clause_1712",
+                "title": "এস.আর.ও. নং ১২৭-আইন/২০১৭/১৩/কাস্টমস",
+                "kind": "clause",
+                "instrument_type": "sros",
+                "instrument": "sro:127/2017",
+                "document": "20170601_127-AIN_",
+                "source_file": "customs_sros_OCR/20170601_127-AIN_/20170601_127-AIN__output.json",
+                "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20170601_127-AIN_/20170601_127-AIN__output.json",
+                "ocr_identifier_date": "2017-06-01",
+                "archive_date": "2017-06-01",
+                "publication_date": null,
+                "issuance_date": "2017-06-01",
+                "effective_date": null,
+                "end_date": null,
+                "language": "bn/en"
+              },
+              "score": 0.06795454545454545,
+              "retrieval_path": "SelfGraph semantic seed",
+              "applicability": "effective date unknown",
+              "rank": 3,
+              "text": "এস.আর.ও. নং ১২৭-আইন/২০১৭/১৩/কাস্টমস।— Customs Act, 1969 (Act No. IV of 1969) এর section 19 এর sub-section (1) এ প্রদত্ত ক্ষমতাবলে সরকার, জাতীয় রাজস্ব বোর্ডের সহিত পরামর্শক্রমে, জনস্বার্থে, এই বিভাগের ১৮ ফাল্গুন, ১৪২৩ বঙ্গাব্দ মোতাবেক ০২ মার্চ, ২০১৭ খ্রিস্টাব্দ তারিখের প্রজ্ঞাপন এস.আর.ও. নং ৪৭-আইন/২০১৭/০৩/কাস্টমস এতদ্দ্বারা বাতিল করিল।",
+              "text_offsets": [
+                0,
+                337
+              ]
+            },
+            {
+              "source": {
+                "id": "20170601_128-AIN__১ জুন, ২০১৭_clause_3",
+                "clause_id": "20170601_128-AIN__১ জুন, ২০১৭_clause_3",
+                "section": "clause_3",
+                "merged_clause_id": "clause_1715",
+                "title": "",
+                "kind": "clause",
+                "instrument_type": "sros",
+                "instrument": "sro:128/2017",
+                "document": "20170601_128-AIN_",
+                "source_file": "customs_sros_OCR/20170601_128-AIN_/20170601_128-AIN__output.json",
+                "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20170601_128-AIN_/20170601_128-AIN__output.json",
+                "ocr_identifier_date": "2017-06-01",
+                "archive_date": "2017-06-01",
+                "publication_date": null,
+                "issuance_date": "2017-06-01",
+                "effective_date": null,
+                "end_date": null,
+                "language": "bn"
+              },
+              "score": 0.06400730404028754,
+              "retrieval_path": "SelfGraph semantic seed",
+              "applicability": "effective date unknown",
+              "rank": 4,
+              "text": "২। যন্ত্রপাতি বা যন্ত্রাংশ বা উভয়ের আমদানির ক্ষেত্রে রেয়াতি সুবিধা শিল্প প্রতিষ্ঠান ও বাণিজ্যিক আমদানিকারক উভয়ের জন্য প্রযোজ্য হইলেও পৃথক চালানে কেবল যন্ত্রাংশ আমদানির ক্ষেত্রে বাণিজ্যিক আমদানিকারকের জন্য উক্ত রেয়াতি সুবিধা প্রযোজ্য হইবে না।",
+              "text_offsets": [
+                0,
+                241
+              ]
+            },
+            {
+              "source": {
+                "id": "20170601_128-AIN__১ জুন, ২০১৭_clause_2",
+                "clause_id": "20170601_128-AIN__১ জুন, ২০১৭_clause_2",
+                "section": "clause_2",
+                "merged_clause_id": "clause_1714",
+                "title": "",
+                "kind": "clause",
+                "instrument_type": "sros",
+                "instrument": "sro:128/2017",
+                "document": "20170601_128-AIN_",
+                "source_file": "customs_sros_OCR/20170601_128-AIN_/20170601_128-AIN__output.json",
+                "source_url": "https://github.com/icsetepa44/TIDE/blob/5b54d67949571f1aaa6e88c7ee4f496ebd17378f/Document%20Parsing/Custom_Data/Data/customs_sros_OCR/20170601_128-AIN_/20170601_128-AIN__output.json",
+                "ocr_identifier_date": "2017-06-01",
+                "archive_date": "2017-06-01",
+                "publication_date": null,
+                "issuance_date": "2017-06-01",
+                "effective_date": null,
+                "end_date": null,
+                "language": "bn/en"
+              },
+              "score": 0.06346069783397039,
+              "retrieval_path": "SelfGraph semantic seed",
+              "applicability": "effective date unknown",
+              "rank": 5,
+              "text": "১। একই H. S. Code এর আওতাভুক্ত মূলধনী যন্ত্রপাতি",
+              "text_offsets": [
+                0,
+                48
+              ]
+            }
+          ],
+          "context_tokens": 2045,
+          "relationships": [
+            {
+              "id": "relation:270dd9727b05ffe57c5077a1",
+              "type": "REPEALS",
+              "from": "sourcepassage:534c7cdc28faa319dbf14da9",
+              "to": "instrumentidentifier:38f559d082612e8aebf22c0e",
+              "event_time": null,
+              "source_id": "20170601_128-AIN__১ জুন, ২০১৭_clause_1",
+              "target": "sro:135/2012",
+              "scope": "unresolved or partial",
+              "quote": "ারা ১৪ এর উপ-ধারা (১) এ প্রদত্ত ক্ষমতাবলে সরকার, জনস্বার্থে, জাতীয় রাজস্ব বোর্ডের সহিত পরামর্শক্রমে, এই বিভাগের ২১ জ্যৈষ্ঠ, ১৪১৯ বঙ্গাব্দ মোতাবেক ৪ জুন, ২০১২ খ্রিস্টাব্দ তারিখের প্রজ্ঞাপন এস,আর,ও, নং ১৩৫-আইন/২০১২/১৫/কাস্টমস রহিত করিয়া, উক্ত Act এর FIRST SCHEDULE ভুক্ত Heading এবং নিম্নবর্ণিত TABLE এর কলাম (১) এ উল্লিখিত Heading এবং কলাম (২) এ উল্লিখিত H. S. Code এর অধীন যন্ত্রপাতি বা যন্ত্রাংশের বা উভয়ের উপর আরোপনীয় আমদানি শুল্ক, যেই পরিমাণে মূল্যভিত্তিক ১% (এক শতাংশ) এর অতিরিক্ত হয় সেই পরিমাণ, এবং সমুদয় মূল্য সংযোজন কর, সম্পূরক শুল্ক (যদি থাকে), নিম্নবর্ণ",
+              "target_in_corpus": false
+            },
+            {
+              "id": "relation:04c1aad53b33f5fa52b219de",
+              "type": "REPEALS",
+              "from": "sourcepassage:3151c2ced8de4c46fc5d5dcb",
+              "to": "instrumentidentifier:3a831aa2a447c8c67e1dba5b",
+              "event_time": null,
+              "source_id": "20170601_127-AIN__১ জুন, ২০১৭ খ্রিস্টাব্দ_clause_1",
+              "target": "sro:47/2017",
+              "scope": "unresolved or partial",
+              "quote": "— Customs Act, 1969 (Act No. IV of 1969) এর section 19 এর sub-section (1) এ প্রদত্ত ক্ষমতাবলে সরকার, জাতীয় রাজস্ব বোর্ডের সহিত পরামর্শক্রমে, জনস্বার্থে, এই বিভাগের ১৮ ফাল্গুন, ১৪২৩ বঙ্গাব্দ মোতাবেক ০২ মার্চ, ২০১৭ খ্রিস্টাব্দ তারিখের প্রজ্ঞাপন এস.আর.ও. নং ৪৭-আইন/২০১৭/০৩/কাস্টমস এতদ্দ্বারা বাতিল করিল",
+              "target_in_corpus": false
+            }
+          ],
+          "excluded": [
+            {
+              "source_id": "20180607_145-AIN_2018_11_Customs_২৯ মে, ২০১৮_clause_2",
+              "reason": "not yet effective"
+            }
+          ],
+          "latency_ms": 11780.11,
+          "answerability": "source evidence available; legal applicability may be unresolved",
+          "diagnostics": {
+            "event_queries": 1,
+            "sdk_seed_count": 35,
+            "sdk_expanded_candidates": 37,
+            "date_windows": [
+              [
+                "2017-07-01",
+                "2017-07-01"
+              ]
+            ],
+            "ranked_candidates": 48,
+            "evidence_top_k": 10,
+            "identified_instruments": [
+              "sro:128/2017"
+            ],
+            "excluded_count": 1,
+            "comparison_query": false
+          }
+        },
+        "answer": null,
+        "generation_ms": null,
+        "status": "retrieval only"
+      }
+    ]
+  }
+}
