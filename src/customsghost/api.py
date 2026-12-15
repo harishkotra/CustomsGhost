@@ -25,6 +25,21 @@ engine = None
 guard = threading.Lock()
 
 
+def generation_available():
+    url = os.getenv("LLM_BASE_URL", "").rstrip("/")
+    return bool(url and os.getenv("LLM_MODEL")
+                and (url != "https://api.openai.com/v1" or os.getenv("LLM_API_KEY")))
+
+
+class LunaModel(Model):
+    def _request(self, route, payload, prompt, limit):
+        payload.pop("temperature", None)
+        payload["max_completion_tokens"] = payload.pop("max_tokens")
+        payload["reasoning_effort"] = "none"
+        payload["store"] = False
+        return super()._request(route, payload, prompt, limit)
+
+
 @asynccontextmanager
 async def lifespan(_app):
     yield
@@ -112,7 +127,7 @@ def status():
         "graph_backend": "HydraDBStore" if hydradb else "SQLiteStore",
         "graph_scope": graph_scope,
         "vectors_ready": (DATA / "vectors/manifest.json").exists(),
-        "generation_configured": bool(os.getenv("LLM_BASE_URL") and os.getenv("LLM_MODEL")),
+        "generation_configured": generation_available(),
         "download_available": bool(os.getenv("CUSTOMSGHOST_BUNDLE") and Path(os.environ["CUSTOMSGHOST_BUNDLE"]).is_file()),
     }
 
@@ -213,9 +228,13 @@ def investigate(request: Investigation):
             for system in request.systems
         ]
     model = None
-    if request.generate:
+    if request.generate and generation_available():
         try:
-            model = Model()
+            if (os.getenv("LLM_BASE_URL", "").rstrip("/") == "https://api.openai.com/v1"
+                    and os.getenv("LLM_MODEL") == "gpt-6-luna"):
+                model = LunaModel(trust_env=False)
+            else:
+                model = Model()
         except ValueError:
             pass
     try:

@@ -4,10 +4,6 @@ set -euo pipefail
 export PYTHONPATH=src
 uv sync --locked --no-dev
 
-# Model installation is local to Ollama. Start evidence retrieval even if
-# the public model registry is temporarily unavailable.
-.venv/bin/python -u deploy/warm_model.py &
-
 .venv/bin/python -m customsghost download
 if [ ! -s "$CUSTOMSGHOST_DATA/corpus_manifest.json" ]; then
     .venv/bin/python -m customsghost prepare
