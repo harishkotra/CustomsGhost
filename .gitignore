@@ -1,5 +1,7 @@
 .venv/
 .env
+.env.*
+!.env.example
 data/*
 !data/README.md
 __pycache__/
@@ -7,3 +9,10 @@ __pycache__/
 .DS_Store
 *.egg-info/
 results/runs/
+local/
+docs/submission*.md
+.coverage
+htmlcov/
+node_modules/
+playwright-report/
+test-results/

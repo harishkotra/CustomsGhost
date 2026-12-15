@@ -2,8 +2,6 @@
 
 **The right regulation. At the right time. With proof.**
 
-**Hackathon submission:** [live HydraDB walkthrough, evidence, benchmark results, and reproduction](docs/submission.md).
-
 CustomsGhost investigates historical Bangladesh customs regulations using original clauses, statutory references and evidence about dates. A regulation can be authentic and relevant while having no legal effect on a shipment's date. CustomsGhost makes that distinction visible when the source supports it and exposes unresolved applicability.
 
 The [Prove It hackathon](https://luma.com/hlswhrnt) asks entrants to build on SelfGraph, choose an industry and beat vector RAG on a public benchmark. We test whether SelfGraph ontology grounding, amendment traversal and temporal evidence selection improve performance against matched vector retrievers on [TIDE](https://github.com/icsetepa44/TIDE).
@@ -13,9 +11,12 @@ The [Prove It hackathon](https://luma.com/hlswhrnt) asks entrants to build on Se
 ```mermaid
 flowchart LR
   T[TIDE source passages] --> V[Vanilla and temporal vector RAG]
-  T --> G[SelfGraph SQLiteStore and regulatory traversal]
+  T --> G[SelfGraph regulatory graph]
+  G --> H[(HydraDB live workspace)]
+  G --> S[(SQLite benchmark snapshot)]
+  H --> B[Shared evidence budget and answer generator]
+  S --> B
   V --> B[Shared evidence budget and answer generator]
-  G --> B
   B --> A[Investigation workspace]
   B --> E[TIDE scoring and artifact export]
   E --> R[Benchmark Arena]
@@ -25,7 +26,45 @@ SelfGraph owns graph persistence, source evidence, ontology-aware matching and b
 
 ## Run locally
 
-For the live HydraDB-backed investigation demo, see the [submission walkthrough](docs/submission.md).
+### HydraDB workspace
+
+Install Docker, Python 3.11–3.13, and `uv`, then run:
+
+```sh
+git clone https://github.com/harishkotra/CustomsGhost.git
+cd CustomsGhost
+export EMBEDDING_BASE_URL=''
+make setup download prepare index-vector
+make hydradb-up
+curl -fsS http://127.0.0.1:9090/readyz
+make index-hydradb-full
+CUSTOMSGHOST_HYDRADB_SCOPE=full make dev-hydradb
+```
+
+Open [localhost:3000](http://127.0.0.1:3000). After Docker reports ready, the full index imports 4,940 public TIDE passages. For a quick preview, replace the last two commands with `make index-hydradb-demo` and `make dev-hydradb`. The workspace retrieves evidence without an LLM.
+
+Query the live workspace from a second terminal:
+
+```sh
+curl -fsS http://127.0.0.1:3000/api/investigate \
+  -H 'Content-Type: application/json' \
+  -d '{"question":"When does SRO 182-AIN/2010 take effect under the baggage rules?",
+       "date":"2010-07-01","systems":["temporal_graph_v2"],"generate":false}'
+```
+
+[Full HydraDB manifest](results/demo/hydradb-full-manifest.json) · [Verified API traces](results/demo/hydradb-full-traces.json)
+
+### Technology and code map
+
+| Area | Stack | Entry point |
+|---|---|---|
+| Graph ingestion and traversal | SelfGraph, HydraDB 0.5.0, Bolt | [`graph.py`](src/customsghost/graph.py), [`backends/hydradb.py`](src/customsghost/backends/hydradb.py) |
+| Vector retrieval | multilingual E5, ONNX Runtime, NumPy cosine ranking | [`vector.py`](src/customsghost/vector.py) |
+| Temporal evidence and ranking | Python, typed date windows, shared token budget | [`temporal.py`](src/customsghost/temporal.py), [`retrieval.py`](src/customsghost/retrieval.py) |
+| API and workspace | FastAPI, Uvicorn, vanilla JavaScript and CSS | [`api.py`](src/customsghost/api.py), [`web/`](src/customsghost/web/) |
+| Evaluation | TIDE scoring, Ollama, Qwen2.5, pytest | [`benchmark.py`](src/customsghost/benchmark.py), [`tests/`](tests/) |
+
+### Local benchmark setup
 
 Install Python 3.11 or newer and `uv`. The first setup downloads the pinned toolkit and roughly 130 MB of source snapshots and local embedding weights. The optional local generator adds roughly 1.12 GB.
 
@@ -84,6 +123,18 @@ Every matched systems comparison uses the same questions, answer model, prompts,
 
 ## Measured results
 
+The 170-question matched TIDE run used local Qwen2.5:14b, a 2,048-token evidence budget, and the same pinned text across the three arms. All 510 pairs returned answers at $0 in model API spend. The live HydraDB walkthrough and the SQLite-backed experiment have separate manifests.
+
+| System | Answer macro accuracy | Exact event orders | Annotated evidence recall |
+|---|---:|---:|---:|
+| Vanilla vector | 42.17% | 4/31 | 7.44% |
+| Temporal vector | 42.32% | 2/31 | 11.44% |
+| Revised SelfGraph | 42.32% | 2/31 | 11.44% |
+
+[Paired intervals and trace analysis](results/runs/tide-mac-fresh-deterministic/analysis.md) · [Per-question latency and API cost](results/runs/tide-mac-fresh-deterministic/latency.md)
+
+### Earlier experiments
+
 The event-evidence experiment tested direct and source-anchored ordering with identical evidence on 24 fresh event threads. [Audit and matched results](docs/event-evidence-follow-up.md)
 
 The temporal follow-up used 36 fresh answer-scored cases and 160 fresh retrieval cases. See the [follow-up analysis](docs/temporal-follow-up.md) for the frozen setting, the matched temporal vector comparison and the paired results.
@@ -97,11 +148,11 @@ The frozen held-out answer run scored 12 questions, four per deterministic task,
 | SelfGraph ablation | 41.67% | 75.00% | 0.00% | 50.00% | 1.73% |
 | Full SelfGraph | 41.67% | 75.00% | 0.00% | 50.00% | 4.08% |
 
-Full SelfGraph versus vanilla vector RAG was +0.00 percentage points on macro answer accuracy (95% paired thread bootstrap interval [+0.00, +0.00] points). These results leave the hackathon performance target unestablished. Free-form answer accuracy requires the judge council.
+Full SelfGraph versus vanilla vector RAG was +0.00 percentage points on macro answer accuracy (95% paired thread bootstrap interval [+0.00, +0.00] points).
 
 [Answer report](results/runs/heldout-deterministic/benchmark_report.md) · [Retrieval report](results/runs/heldout-retrieval/benchmark_report.md) · [Experiment analysis](docs/experiment-analysis.md)
 
-## Demo
+## Try the workspace
 
 - In **Investigation**, compare retrieval for S.R.O. 128-AIN/2017 and inspect its Bengali original passage, identifier and archive date.
 - In **Time Machine**, enter a historical date to retrieve a new snapshot. Applicability remains unresolved where the text omits an effective date.
@@ -112,8 +163,30 @@ Full SelfGraph versus vanilla vector RAG was +0.00 percentage points on macro an
 
 [Benchmark Arena screenshot](docs/screenshots/benchmark.png) · [Date-boundary demo traces](results/demo/)
 
-[Demo script](docs/submission.md) · [Limitations](docs/limitations.md) · [Implementation checklist](docs/checklist.md)
+[Live graph evidence](results/demo/hydradb-full-traces.json) · [Matched evaluation](results/runs/tide-mac-fresh-deterministic/benchmark_report.md) · [Latency and cost](results/runs/tide-mac-fresh-deterministic/latency.md)
+
+## Contribute
+
+Fork the repository, create a branch, and run the Python tests before opening a pull request:
+
+```sh
+gh repo fork harishkotra/CustomsGhost --clone
+cd CustomsGhost
+git switch -c feature/evidence-export
+make setup test
+```
+
+Good starting points:
+
+- Export a dated evidence packet with excerpts, source links, and the graph path.
+- Add bilingual search aliases backed by actual regulation text.
+- Visualize partial amendments by affected clause and date.
+- Add a reviewer workflow for ambiguous effective dates, with human judgments distinguishable from extracted facts.
+
+For retrieval changes, test on development data first. Preserve corpus/QA separation and include a source-backed example plus the command to reproduce it.
 
 ## Upstream credits
 
 TIDE benchmark and evaluation code are published by the TIDE authors under MIT. SelfGraph is Apache-2.0. The pinned multilingual E5 ONNX weights and Qwen2.5 GGUF weights retain their original model licenses and are fetched separately. CustomsGhost is a research prototype for investigating evidence; legal determinations require reviewing the authoritative instruments.
+
+Built by [Harish Kotra](https://harishkotra.me) · [Check out my other builds](https://dailybuild.xyz)
