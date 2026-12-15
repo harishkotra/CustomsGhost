@@ -9,7 +9,7 @@ APP_REVISION=full-git-commit-sha
 
 The hostname must reach the VPS's existing Traefik instance, with the `websecure` entry point, Docker discovery, and the `letsencrypt` resolver. The project does not publish its own host ports. Only the app is registered with Traefik.
 
-On first startup the app pins its checkout to `APP_REVISION`, builds the local multilingual E5 index, and imports the full source corpus into HydraDB. A separate background task pulls `qwen2.5:1.5b` into cloud-disabled Ollama for interactive answers. Benchmark Arena reads the existing benchmark artifacts, which retain their recorded model and settings.
+On first startup the app pins its checkout to `APP_REVISION`, downloads the checksum-verified multilingual E5 index, and imports the full source corpus into HydraDB. A separate background task pulls `qwen2.5:1.5b` into cloud-disabled Ollama for interactive answers. Benchmark Arena reads the existing benchmark artifacts, which retain their recorded model and settings.
 
 To check the public deployment:
 

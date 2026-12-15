@@ -12,7 +12,18 @@ uv sync --locked --no-dev
 if [ ! -s "$CUSTOMSGHOST_DATA/corpus_manifest.json" ]; then
     .venv/bin/python -m customsghost prepare
 fi
-.venv/bin/python -m customsghost index-vector
+if [ ! -s "$CUSTOMSGHOST_DATA/vectors/manifest.json" ]; then
+    index_archive=$(mktemp)
+    trap 'rm -f "$index_archive"' EXIT
+    curl -fsSL --retry 3 -o "$index_archive" \
+        https://github.com/harishkotra/CustomsGhost/releases/download/tide-e5-index-v1/customsghost-e5-index.tar.gz
+    echo "02b8d2fadf966930ba0897b791933018b20daa24d26e3799cae0edc639b37817  $index_archive" | sha256sum -c -
+    mkdir -p "$CUSTOMSGHOST_DATA/vectors"
+    tar -xzf "$index_archive" -C "$CUSTOMSGHOST_DATA/vectors" parent.npy vectors.npy
+    tar -xzf "$index_archive" -C "$CUSTOMSGHOST_DATA/vectors" manifest.json
+    rm -f "$index_archive"
+    trap - EXIT
+fi
 
 .venv/bin/python - <<'PY'
 import time
