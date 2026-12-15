@@ -4,7 +4,12 @@
 
 CustomsGhost investigates historical Bangladesh customs regulations using original clauses, statutory references and evidence about dates. A regulation can be authentic and relevant while having no legal effect on a shipment's date. CustomsGhost makes that distinction visible when the source supports it and exposes unresolved applicability.
 
-The [Prove It hackathon](https://luma.com/hlswhrnt) asks entrants to build on SelfGraph, choose an industry and beat vector RAG on a public benchmark. We test whether SelfGraph ontology grounding, amendment traversal and temporal evidence selection improve performance against matched vector retrievers on [TIDE](https://github.com/icsetepa44/TIDE).
+<img width="1211" height="1127" alt="Screenshot at Dec 15 16-56-20" src="https://github.com/user-attachments/assets/76ce6879-ee47-463a-a2e5-9039eed15ce9" />
+<img width="3264" height="3216" alt="screencapture-srv2223980-hstgr-cloud-2026-12-15-16_53_41" src="https://github.com/user-attachments/assets/b2b552e6-d310-4570-b4b9-39511a03d382" />
+<img width="3264" height="2976" alt="screencapture-srv2223980-hstgr-cloud-2026-12-15-16_53_53" src="https://github.com/user-attachments/assets/92687788-f481-4d73-96e2-7e00f8340611" />
+<img width="3264" height="2706" alt="screencapture-srv2223980-hstgr-cloud-2026-12-15-16_53_19" src="https://github.com/user-attachments/assets/30096e40-cd23-44f6-b1aa-034ae8690888" />
+<img width="3264" height="2706" alt="screencapture-srv2223980-hstgr-cloud-2026-12-15-16_53_13" src="https://github.com/user-attachments/assets/c771562e-7f93-4399-a134-c1c92eccc888" />
+<img width="1609" height="1201" alt="Screenshot at Dec 15 16-57-10" src="https://github.com/user-attachments/assets/3fde1100-d7bf-4d15-8f7f-9f3a2876769b" />
 
 ## Architecture
 
