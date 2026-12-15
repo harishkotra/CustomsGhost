@@ -1,0 +1,118 @@
+services:
+  init:
+    image: alpine:3.22
+    command:
+      - /bin/sh
+      - -ec
+      - |
+        if [ ! -s /auth/token ]; then
+          umask 077
+          od -An -N32 -tx1 /dev/urandom | tr -d ' \n' > /auth/token.tmp
+          chown 10001:10001 /auth/token.tmp
+          mv /auth/token.tmp /auth/token
+        fi
+        chown 10001:10001 /graph
+    volumes:
+      - graph_auth:/auth
+      - graph_data:/graph
+    networks: [backend]
+
+  hydradb:
+    image: ghcr.io/hydra-db/hydradb:0.5.0
+    depends_on:
+      init:
+        condition: service_completed_successfully
+    environment:
+      CLOUD_PROVIDER: local
+      LOCAL_PATH: /data
+      GRAPH_NAMESPACE: default
+      GRAPH_ID: default
+      GRAPH_CELL_ID: cell-0
+      GRAPH_CELLS: cell-0
+      GRAPH_NODE_ID: node-0
+      GRAPH_ADVERTISED_BOLT_ADDR: hydradb:7687
+      GRAPH_BOLT_NODE_ADDRESSES: node-0=hydradb:7687
+      GRAPH_AUTH_TOKEN_FILE: /auth/token
+      GRAPH_ALLOW_PLAINTEXT: "true"
+    volumes:
+      - graph_auth:/auth:ro
+      - graph_data:/data
+    networks: [backend]
+    mem_limit: 2g
+    restart: unless-stopped
+
+  ollama:
+    image: ollama/ollama:0.40.4
+    environment:
+      OLLAMA_NO_CLOUD: "1"
+      OLLAMA_NUM_PARALLEL: "1"
+      OLLAMA_MAX_LOADED_MODELS: "1"
+      OLLAMA_CONTEXT_LENGTH: "4096"
+    volumes:
+      - ollama_models:/root/.ollama
+    networks: [backend]
+    mem_limit: 2500m
+    cpus: 1.5
+    restart: unless-stopped
+
+  app:
+    image: ghcr.io/astral-sh/uv:python3.12-bookworm@sha256:85d4cb1afa769a7338e095b927bee941cf5ec92266c7424b3f6c0f2748567248
+    depends_on:
+      init:
+        condition: service_completed_successfully
+      hydradb:
+        condition: service_started
+      ollama:
+        condition: service_started
+    entrypoint: ["/bin/bash", "-ec"]
+    command:
+      - |
+        source_dir="/workspace/$$APP_REVISION"
+        if [ ! -d "$$source_dir/.git" ]; then
+          mkdir -p "$$source_dir"
+          git init -q "$$source_dir"
+        fi
+        cd "$$source_dir"
+        if [ ! -f deploy/start.sh ]; then
+          git fetch -q --depth 1 https://github.com/harishkotra/CustomsGhost.git "$$APP_REVISION"
+          git checkout -q --detach FETCH_HEAD
+        fi
+        exec bash deploy/start.sh
+    environment:
+      APP_REVISION: "${APP_REVISION:?Set a committed deployment revision}"
+      CUSTOMSGHOST_DATA: /data
+      CUSTOMSGHOST_HYDRADB_SCOPE: full
+      CUSTOMSGHOST_HYDRADB_URI: bolt://hydradb:7687
+      CUSTOMSGHOST_HYDRADB_TOKEN_FILE: /auth/token
+      EMBEDDING_BASE_URL: ""
+      EMBEDDING_THREADS: "1"
+      OPENBLAS_NUM_THREADS: "1"
+      LLM_BASE_URL: http://ollama:11434/v1
+      LLM_MODEL: qwen2.5:1.5b
+      MAX_CONTEXT_TOKENS: "1024"
+    labels:
+      traefik.enable: "true"
+      traefik.docker.network: customsghost_front
+      traefik.http.routers.customsghost.rule: "Host(`${APP_HOST:?Set the application hostname}`)"
+      traefik.http.routers.customsghost.entrypoints: websecure
+      traefik.http.routers.customsghost.tls.certresolver: letsencrypt
+      traefik.http.services.customsghost.loadbalancer.server.port: "3000"
+    volumes:
+      - app_checkout:/workspace
+      - app_data:/data
+      - graph_auth:/auth:ro
+    networks: [front, backend]
+    mem_limit: 1500m
+    restart: unless-stopped
+
+networks:
+  front:
+    name: customsghost_front
+  backend: {}
+
+volumes:
+  graph_auth: {}
+  graph_data: {}
+  ollama_models: {}
+  app_checkout: {}
+  app_data: {}
